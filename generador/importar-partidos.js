@@ -472,9 +472,15 @@ async function main() {
       );
     const completo = p.prorroga ? 120 : 90;
     const totalMin = acts.reduce((s, a) => s + a.minutos, 0);
-    if (totalMin > 11 * completo)
+    // Criterio de la web: quien entra en el minuto 90 (o en el 120 con
+    // prórroga) lleva 1' simbólico aunque el sustituido siga con 90, así
+    // que esos minutos se permiten de más. Cualquier otro exceso se avisa.
+    const descuento = acts
+      .filter((a) => a.minutos === 1)
+      .reduce((s, a) => s + a.minutos, 0);
+    if (totalMin > 11 * completo + descuento)
       aviso(
-        `partido Nº ${p.n} (${p.fecha}): los jugadores suman ${totalMin}' y en un partido caben como mucho ${11 * completo}' (11 × ${completo})`,
+        `partido Nº ${p.n} (${p.fecha}): los jugadores suman ${totalMin}' y en un partido caben como mucho ${11 * completo}' (11 × ${completo}${descuento ? ` + ${descuento}' de entradas en el ${completo}` : ''})`,
       );
     if (acts.length > 14)
       aviso(
