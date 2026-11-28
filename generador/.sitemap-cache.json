@@ -5632,7 +5632,7 @@
     "lastmod": "2026-11-15"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/temporada-2007-08.html": {
-    "hash": "4ae3330a1426cd4750d9fa7db3a3e6aabdc97fb5",
+    "hash": "6bb1f718b269cf100ff59207be79757b75d79525",
     "lastmod": "2026-11-28"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/rival-real-tapia-cf.html": {
@@ -5776,7 +5776,7 @@
     "lastmod": "2026-11-28"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/real-sporting-de-gijon-b-real-oviedo-2008-02-03.html": {
-    "hash": "70e48bb7aac830b570830e6bc66dc4880197c61b",
+    "hash": "74d16660ba46ddbbed712f56e5470e403e3b6168",
     "lastmod": "2026-11-28"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-real-aviles-industrial-cf-2008-02-10.html": {
@@ -5808,31 +5808,31 @@
     "lastmod": "2026-11-28"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/candas-cf-real-oviedo-2008-04-13.html": {
-    "hash": "a2ba88ad720d2ef4a5c975a732f23f234f3d0e2b",
+    "hash": "a85364f066f6c18eed09447f5b74df2d97a87043",
     "lastmod": "2026-11-28"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-caudal-deportivo-2008-04-20.html": {
-    "hash": "f8f2e1877953bdc7d011b3e1bea6baa8c4f9ffc5",
+    "hash": "29ccfdd522f4998a9a6f11ecf0ebaaa193727830",
     "lastmod": "2026-11-28"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/club-hispano-de-castrillon-real-oviedo-2008-04-27.html": {
-    "hash": "55e93b8d2cbb88a624b096cb498c4d8d4fe013a6",
+    "hash": "9dc1cf80a8a3f4545335427923beb0153d7acc05",
     "lastmod": "2026-11-28"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-cd-tuilla-2008-05-04.html": {
-    "hash": "56fa48134b0027d4a1e49e4e67bada838491953f",
+    "hash": "21a6b0848b3c7201ed261f84b22ff966ae0bb5fa",
     "lastmod": "2026-11-28"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-cd-cudillero-2008-05-18.html": {
-    "hash": "9f882e618e9c30bfc47e91635aa4391f33904630",
+    "hash": "ecc802c0593e75049f693a0eb36e25409b06973c",
     "lastmod": "2026-11-28"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/caravaca-cf-real-oviedo-2008-05-25.html": {
-    "hash": "d469e83d2a1d29697537a7762f17726f12844930",
+    "hash": "912e43bddf6d30338f1b3361cb84cd79a0cc41ed",
     "lastmod": "2026-11-28"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-caravaca-cf-2008-06-01.html": {
-    "hash": "c719f7b939ef561873810ad04d24ae0166e48d7a",
+    "hash": "4a7cdc359be58c7518728858ddf7c5c4a7cf6486",
     "lastmod": "2026-11-28"
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/javier-diaz-lopez.html": {
@@ -5860,7 +5860,7 @@
     "lastmod": "2026-11-25"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/jugadores.html": {
-    "hash": "e8a009fb4df40b5fa5f372c25ed5cc08af9779aa",
+    "hash": "8d39be4cc2bb5f4998634a7484badd1cbb148e8d",
     "lastmod": "2026-11-28"
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/entrenador-francisco-jose-carrasco-hidalgo.html": {
@@ -5917,6 +5917,10 @@
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/rival-rc-celta-fortuna.html": {
     "hash": "816b2706ab2341caf34ecd5c39696950f6710741",
+    "lastmod": "2026-11-28"
+  },
+  "https://taramunde.github.io/SangreCarbayona2/fichas/hector-carrasco-rojo.html": {
+    "hash": "13cf18ceb067dde9fd47217e7347deb304c5e8e6",
     "lastmod": "2026-11-28"
   }
 }
