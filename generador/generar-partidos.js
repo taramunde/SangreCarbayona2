@@ -581,6 +581,41 @@ partidos.forEach((p, i) => {
             ${nombre !== OVIEDO && nombreAntiguo ? `<span class="nombre-actual">${(clubInfo.get(claveEquipo(p.club)) || {}).desaparecido ? e(p.club) : bi(`hoy ${e(p.club)}`, `now ${e(p.club)}`)}</span>` : ''}
           </div>`;
 
+  // Precedentes hasta entonces: enfrentamiento anterior contra el
+  // mismo club (con cualquiera de sus nombres), balance hasta esa fecha
+  // y el siguiente, si lo hay.
+  const idxRival = rival.partidos.indexOf(p);
+  const previos = rival.partidos.slice(0, idxRival);
+  const siguienteRival = rival.partidos[idxRival + 1];
+  const rPrev = resumenNumeros(previos);
+  const bloquePrecedentes = `
+        <section class="bloque" aria-label="Precedentes">
+          <h2>${bi('Precedentes hasta entonces', 'Head-to-head up to then')}</h2>
+          ${
+            previos.length
+              ? `<p class="precedentes-balance">${bi(
+                  `Antes de este partido: <strong>${nPartidosTxt(previos.length)}</strong> · <strong>${vedEs(rPrev)}</strong> · ${rPrev.gf}-${rPrev.gc} en goles`,
+                  `Before this match: <strong>${previos.length} ${previos.length === 1 ? 'match' : 'matches'}</strong> · <strong>${vedEn(rPrev)}</strong> · ${rPrev.gf}-${rPrev.gc} on goals`,
+                )}</p>
+          <h3 class="precedentes-sub">${bi('Enfrentamiento anterior', 'Previous meeting')}</h3>
+          <ul class="lista-partidos">
+          ${htmlFilaPartido(previos[previos.length - 1], { mostrarTemporada: true })}
+          </ul>`
+              : `<p class="precedentes-balance">${bi(
+                  `Primer enfrentamiento contra ${e(p.rival)} en los datos de la web (desde la temporada ${e(nombreTemporada(temporadasIds[0]))}).`,
+                  `First meeting with ${e(p.rival)} in the site's data (since the ${e(nombreTemporada(temporadasIds[0]))} season).`,
+                )}</p>`
+          }
+          ${
+            siguienteRival
+              ? `<h3 class="precedentes-sub">${bi('Siguiente enfrentamiento', 'Next meeting')}</h3>
+          <ul class="lista-partidos">
+          ${htmlFilaPartido(siguienteRival, { mostrarTemporada: true })}
+          </ul>`
+              : ''
+          }
+        </section>`;
+
   const cuerpo = `
         <section class="bloque" aria-label="Resultado">
           <div class="marcador">
@@ -665,6 +700,8 @@ partidos.forEach((p, i) => {
         </section>`
             : ''
         }
+
+        ${bloquePrecedentes}
 
         <section class="bloque">
           <h2>${bi('Más partidos', 'More matches')}</h2>

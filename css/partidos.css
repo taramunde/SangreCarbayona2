@@ -791,3 +791,22 @@
   font-size: 0.85em;
   margin-left: 4px;
 }
+
+/* Precedentes hasta entonces (páginas de partido) */
+.precedentes-balance {
+  margin: 0 0 14px;
+  color: #445;
+}
+
+.precedentes-balance strong {
+  color: var(--primary-color, #1a365d);
+}
+
+.precedentes-sub {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: #778;
+  margin: 14px 0 6px;
+}
