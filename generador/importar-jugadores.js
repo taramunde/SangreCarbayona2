@@ -157,9 +157,19 @@ function construirPersona(f, tipo) {
   const fn = fechaISO(f['Fecha de nacimiento']);
   if (fn === undefined) problemas.push('fecha de nacimiento no válida');
   d.fechaNacimiento = fn || '';
+  // Apodo que ya tiene otra persona (p. ej. dos "Moisés"): está permitido,
+  // cada uno va por su código; solo se avisa.
+  const avisos = [];
+  const codigoPrevio = codigoDe(d.nombreCompleto);
+  const mismoApodo = Object.entries({ ...MJ, ...ME })
+    .filter(([k, x]) => apodo && norm(x.apodo) === norm(apodo) && k !== codigoPrevio)
+    .map(([k]) => k);
   let img = texto(f['Imagen']);
   const carpeta = tipo === 'jugador' ? 'img/jugadores/' : 'img/entrenadores/';
-  if (!img && apodo) img = `${carpeta}${apodo.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^A-Za-z0-9]+/g, '')}.webp`;
+  // Sin imagen, el archivo se llama como el apodo; con apodo repetido se usa
+  // el nombre completo para no pisar la foto del otro.
+  const base = mismoApodo.length ? d.nombreCompleto : apodo;
+  if (!img && base) img = `${carpeta}${base.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^A-Za-z0-9]+/g, '')}.webp`;
   else if (img && !/^https?:\/\//.test(img) && !img.startsWith('img/')) img = carpeta + img;
   d.imagen = img;
   if (tipo === 'jugador' && norm(f['Fallecido']) === 'si') {
@@ -172,11 +182,11 @@ function construirPersona(f, tipo) {
   const codigo = codigoDe(d.nombreCompleto);
   const maestro = tipo === 'jugador' ? MJ : ME;
   if (maestro[codigo]) problemas.push(`ya existe en la web (código ${codigo})`);
-  const mismoApodo = Object.entries({ ...MJ, ...ME })
-    .filter(([k, x]) => apodo && norm(x.apodo) === norm(apodo) && k !== codigo)
-    .map(([k]) => k);
-  if (mismoApodo.length) problemas.push(`el apodo "${apodo}" ya lo usa ${mismoApodo.join(', ')}`);
-  return { codigo, d, problemas, fila: f._fila, apodo };
+  if (mismoApodo.length)
+    avisos.push(
+      `apodo "${apodo}" repetido con ${mismoApodo.map((k) => (MJ[k] || ME[k]).nombreCompleto).join(', ')} (se permite: cada uno tiene su código)`,
+    );
+  return { codigo, d, problemas, avisos, fila: f._fila, apodo };
 }
 
 function bloquesSeleccion(filasSel, conjunto, entrenador) {
@@ -290,7 +300,10 @@ async function main() {
         .filter(Boolean)
         .join(', ');
       if (p.problemas.length) console.log(`  ✖ ${etiqueta} fila ${p.fila} ${p.apodo || ''}: ${p.problemas.join('; ')}`);
-      else console.log(`  ✔ ${etiqueta} ${p.apodo} → ${p.codigo}${extra ? ` (+ ${extra})` : ''}`);
+      else {
+        console.log(`  ✔ ${etiqueta} ${p.apodo} → ${p.codigo}${extra ? ` (+ ${extra})` : ''}`);
+        (p.avisos || []).forEach((a) => console.log(`      ⚠ ${a}`));
+      }
     });
   lineas(jug, 'Jugador');
   lineas(ent, 'Entrenador');

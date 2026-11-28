@@ -9235,6 +9235,20 @@ CLUB_DATA.jugadoresMaestro = {
     fechaNacimiento: '',
     imagen: 'https://i.postimg.cc/nrbqpPmy/resized-Silueta.png',
   },
+  'moises-lopez-lazo': {
+    nombre: 'Moisés',
+    apellidos: 'López Lazo',
+    nombreCompleto: 'Moisés López Lazo',
+    apodo: 'Moisés',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MI',
+    altura: 1.8,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Avilés',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1983-07-25',
+    imagen: 'https://i.postimg.cc/MZ4c4hgw/Moises-PNG.webp',
+  },
 }; // fin jugadoresMaestro
 
 // ── ENTRENADORES ────────────────────────────────────────────
