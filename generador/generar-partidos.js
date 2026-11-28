@@ -1376,6 +1376,76 @@ function nombreParaOrdenar(nombre) {
   console.log(`  ✔ js/data-indice-partidos.js (${claves.length} entradas)`);
 }
 
+// ── PRECEDENTES PARA LA WEB (js/data-precedentes.js) ──────────
+// Lo usa js/precedentes.js para enseñar el último enfrentamiento (y
+// todos los anteriores) contra el rival del próximo partido en
+// Alineación, Calendario y la portada. Va agrupado por club con su
+// nombre ACTUAL (js/data-equipos.js), así que un rival que hoy se llama
+// distinto (Celta Fortuna = antiguo Celta B) encuentra sus partidos.
+{
+  // Reglas nombre → club, las mismas de js/data-equipos.js, para que
+  // la web pueda reconocer cualquier nombre (antiguo o actual).
+  const reglas = [];
+  C.clubesHistoricos(CLUB_DATA).forEach((club) => {
+    const k = claveEquipo(club.nombre);
+    reglas.push([k, k, null, null]);
+    club.alias.forEach((a) =>
+      reglas.push([claveEquipo(a.nombre), k, a.desde, a.hasta]),
+    );
+  });
+
+  const clubes = {};
+  rivalesOrdenados.forEach(({ nombre, partidos: lista }) => {
+    const k = claveEquipo(nombre);
+    const escudo = escudoDe(nombre);
+    clubes[k] = {
+      n: nombre,
+      u: slugRival(nombre),
+      e: escudo ? escudo.replace(/^\.\.\//, '') : null,
+      p: lista.map((p) => {
+        const goles = [
+          ...p.jugadores
+            .filter((j) => !j.esPortero && j.goles > 0)
+            .map((j) => (j.goles > 1 ? `${j.nombre} (${j.goles})` : j.nombre)),
+          ...(p.golesEnPropia || []).map(
+            (og) =>
+              `${og.jugador}${og.goles > 1 ? ` (${og.goles})` : ''} (p.p.)`,
+          ),
+        ];
+        const x = {
+          f: p.fecha,
+          t: p.tid,
+          c: p.competicion,
+          j: p.jornada ?? null,
+          l: p.oviedoLocal ? 1 : 0,
+          m: [p.golesLocal, p.golesVisitante],
+          u: p.slug,
+        };
+        if (p.penaltisLocal !== null && p.penaltisLocal !== undefined) {
+          x.pen = [p.penaltisLocal, p.penaltisVisitante];
+        }
+        if (claveEquipo(p.rival) !== k) x.r = p.rival; // nombre de entonces
+        if (goles.length) x.g = goles;
+        return x;
+      }),
+    };
+  });
+
+  const datos = { desde: temporadasIds[0], reglas, clubes };
+  const contenido =
+    '// ARCHIVO GENERADO por generador/generar-partidos.js — no editar a mano.\n' +
+    '// Precedentes del Real Oviedo contra cada club (lo usa js/precedentes.js).\n' +
+    '// prettier-ignore\n' +
+    `const PRECEDENTES = ${JSON.stringify(datos)};\n`;
+  fs.writeFileSync(
+    path.join(__dirname, '..', 'js', 'data-precedentes.js'),
+    contenido,
+  );
+  console.log(
+    `  ✔ js/data-precedentes.js (${Object.keys(clubes).length} clubes, ${Math.round(contenido.length / 1024)} KB)`,
+  );
+}
+
 // ── LIMPIEZA: borrar páginas que ya no corresponden a ningún dato ──
 let borrados = 0;
 fs.readdirSync(outputDir).forEach((f) => {

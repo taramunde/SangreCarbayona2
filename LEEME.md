@@ -41,6 +41,7 @@ cambiar los valores.
 18. [Generar, formatear y subir los cambios](#18-generar-formatear-y-subir-los-cambios)
 19. [Si aparece un conflicto al hacer git pull](#19-si-aparece-un-conflicto-al-hacer-git-pull)
 20. [Goles en propia puerta y goles sin autor](#20-goles-en-propia-puerta-y-goles-sin-autor)
+21. [Precedentes contra el rival](#21-precedentes-contra-el-rival)
 
 ---
 
@@ -914,4 +915,30 @@ en la lista de partidos de su ficha. Ejemplo: Mario Prieto en el Oviedo
 
 Todos los goles en propia de **2008/09 a 2025/26** están metidos y
 comprobados con realoviedo.info.
+
+---
+
+## 21. Precedentes contra el rival
+
+En **Alineación** (debajo del marcador), en el **Calendario** (en cada
+partido pendiente) y en el **próximo partido de la portada** sale el
+último enfrentamiento contra ese rival, con su escudo, y el balance. En
+Alineación se pueden desplegar todos los anteriores, con filtros de
+casa/fuera y competición.
+
+**No hay que meter nada a mano.** Sale solo de los partidos de las
+fichas: `npm run generar` / `npm run subir` escriben
+`js/data-precedentes.js` (archivo generado, no editar).
+
+- Si un rival se llama hoy distinto que en los partidos antiguos (Celta
+  Fortuna = antiguo R.C. Celta de Vigo B), basta con que esté en
+  `js/data-equipos.js` (sección 'Filiales que han cambiado de nombre' o
+  la general). Si no, saldrá "Primer enfrentamiento".
+- El escudo sale de la lista de la liga actual (`js/clasificacion.js`) o
+  de `js/data-escudos.js`; si no hay, un círculo con las iniciales. Un
+  filial con nombre propio (Celta Fortuna, Sporting Atlético...) se
+  indica en `CLUB_DATA.filiales` para que use el escudo de su primer
+  equipo.
+- Tandas de penaltis: el partido cuenta como victoria o derrota según
+  quién gane la tanda, pero esos goles no suman.
 

@@ -938,6 +938,11 @@ const App = {
             <div class="hero-badge-result hero-badge--proximo">
                 <i class="fas fa-calendar-alt"></i> ${t('proximo_partido_label')} · ${esLocal ? t('en_casa') : t('fuera')}${fechaHoraTexto ? ` · ${fechaHoraTexto}` : ''}
             </div>
+            ${
+              window.Precedentes
+                ? `<div class="prec-hero">${window.Precedentes.htmlLinea(esLocal ? proximo.equipo2 : proximo.equipo1, proximo.fecha)}</div>`
+                : ''
+            }
         </div>`;
     }
 

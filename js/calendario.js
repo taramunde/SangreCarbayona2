@@ -78,6 +78,13 @@
     return url ? `<img src="${url}" alt="${alt}" class="${claseCss}">` : '';
   }
 
+  // Último precedente contra el rival (js/precedentes.js), solo en los
+  // partidos que aún no se han jugado. Si no está cargado, nada.
+  function precedenteHTML(p, rival, clase) {
+    if (p.jugado || !window.Precedentes) return '';
+    return `<div class="${clase}">${window.Precedentes.htmlLinea(rival, p.fecha)}</div>`;
+  }
+
   // Fecha + hora reales de un partido especial, formateadas en el idioma
   // activo (sin depender de app.js, que no se carga en calendario.html).
   function formatearFechaHora(fechaStr, horaStr) {
@@ -307,6 +314,7 @@
                 ${imgEscudo(escudoDer, equipoDer, 'cal-team-escudo')}
                 <span class="cal-team-nombre${equipoDer === OVIEDO ? ' es-oviedo' : ''}">${equipoDer}</span>
             </div>
+            ${precedenteHTML(p, rival, 'prec-cal')}
         `;
     block.appendChild(card);
     return block;
@@ -449,6 +457,7 @@
                             ${imgEscudo(escudoDer, equipoDer, 'cal-team-escudo')}
                             <span class="cal-team-nombre${equipoDer === OVIEDO ? ' es-oviedo' : ''}">${equipoDer}</span>
                         </div>
+                        ${precedenteHTML(p, rival, 'prec-cal')}
                     `;
 
           block.appendChild(card);
@@ -633,6 +642,7 @@
                         <span class="home-team-nombre">${equipoDer}</span>
                     </div>
                 </div>
+                ${precedenteHTML(proximo, rival, 'prec-home')}
                 <div class="home-match-footer">
                     <span class="home-match-label"><i class="fas fa-calendar-alt"></i> ${etiquetaFooter}</span>
                     <a href="alineacion.html" class="home-match-alineacion">${t('ver_alineacion') || 'Ver alineación'} <i class="fas fa-arrow-right"></i></a>

@@ -95,4 +95,31 @@ CLUB_DATA.equiposHistoricos = [
     nombre: 'Real Madrid',
     otrosNombres: ['Madrid F.C.', 'Real Madrid C.F.'],
   },
+
+  // ── Filiales que han cambiado de nombre ─────────────────────
+  // Siguen siendo el MISMO filial (no se juntan con su primer equipo).
+  {
+    nombre: 'R.C. Celta Fortuna',
+    nota: 'Filial del R.C. Celta de Vigo. Fue Club Turista, Celta Turista (1988-1996) y R.C. Celta de Vigo B (1996-2023); desde la temporada 2023-24 se llama Celta Fortuna, en homenaje al Real Fortuna, uno de los dos clubes que fundaron el Celta.',
+    notaEn: 'R.C. Celta de Vigo reserve team. Formerly Club Turista, Celta Turista (1988-1996) and R.C. Celta de Vigo B (1996-2023); since the 2023-24 season it has been called Celta Fortuna, after Real Fortuna, one of the two clubs that founded Celta.',
+    otrosNombres: ['R.C. Celta de Vigo B', 'Celta de Vigo B', 'Celta B', 'Celta Turista'],
+  },
+  {
+    nombre: 'Sporting Atlético',
+    nota: 'Filial del Real Sporting de Gijón. Fue C.D. Gijón (1960-1979), Sporting de Gijón Atlético (1979-1991) y Real Sporting de Gijón B (1991-2023); en julio de 2023 recuperó el nombre de Sporting Atlético.',
+    notaEn: 'Real Sporting de Gijón reserve team. Formerly C.D. Gijón (1960-1979), Sporting de Gijón Atlético (1979-1991) and Real Sporting de Gijón B (1991-2023); in July 2023 it went back to the name Sporting Atlético.',
+    otrosNombres: ['Real Sporting de Gijón B', 'Sporting de Gijón B', 'Sporting de Gijón Atlético'],
+  },
+  {
+    nombre: 'Rayo Cantabria',
+    nota: 'Filial del Racing de Santander. Se llamó Racing de Santander B entre 1993 y 2019, cuando recuperó el nombre de Rayo Cantabria.',
+    notaEn: 'Racing de Santander reserve team. It was called Racing de Santander B from 1993 to 2019, when it went back to the name Rayo Cantabria.',
+    otrosNombres: ['Racing de Santander B', 'Real Racing Club de Santander B'],
+  },
+  {
+    nombre: 'Atlético Madrileño',
+    nota: 'Filial del Atlético de Madrid. Se llamó Atlético de Madrid B entre 1991 y 2025, cuando recuperó su nombre histórico de Atlético Madrileño.',
+    notaEn: 'Atlético de Madrid reserve team. It was called Atlético de Madrid B from 1991 to 2025, when it went back to its historic name, Atlético Madrileño.',
+    otrosNombres: ['Atlético de Madrid B'],
+  },
 ];

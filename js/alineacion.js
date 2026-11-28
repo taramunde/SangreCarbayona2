@@ -379,6 +379,18 @@
     const scoreboardEl = document.getElementById('alineacionScoreboard');
     if (scoreboardEl) scoreboardEl.innerHTML = renderMarcador();
 
+    // Precedentes contra este rival (js/precedentes.js): el último
+    // enfrentamiento destacado y el resto en un desplegable.
+    const precEl = document.getElementById('alineacionPrecedentes');
+    if (precEl && window.Precedentes) {
+      const rival = !partido
+        ? ''
+        : partido.equipoLocal === OVIEDO
+          ? partido.equipoVisitante
+          : partido.equipoLocal;
+      window.Precedentes.renderTarjeta(precEl, rival, partido && partido.fecha);
+    }
+
     if (!partido) {
       container.innerHTML = '';
       return;

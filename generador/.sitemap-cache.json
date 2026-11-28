@@ -4896,8 +4896,8 @@
     "lastmod": "2026-10-23"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/rivales.html": {
-    "hash": "7e980dd216f24f56a6cf004b8dfd112bbbd6a5aa",
-    "lastmod": "2026-11-22"
+    "hash": "c62b5f259315018ec33f897dd21be60b5dfc3ade",
+    "lastmod": "2026-11-28"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/ud-almeria-real-oviedo-2026-10-24.html": {
     "hash": "8cd33e4b9c3a3ee43be767f48fcae91e5c81412d",
@@ -5901,6 +5901,22 @@
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/stefan-rodriguez-oreiro.html": {
     "hash": "4be635f7db32ef3c125eede0d2f6a56f9e65bc85",
+    "lastmod": "2026-11-28"
+  },
+  "https://taramunde.github.io/SangreCarbayona2/partidos/rival-sporting-atletico.html": {
+    "hash": "da2526b72c5f26ef08aff975ce47c81bdcea1218",
+    "lastmod": "2026-11-28"
+  },
+  "https://taramunde.github.io/SangreCarbayona2/partidos/rival-atletico-madrileno.html": {
+    "hash": "c582807f7e3905cc89b3bc2c4768c243ad0ad9cd",
+    "lastmod": "2026-11-28"
+  },
+  "https://taramunde.github.io/SangreCarbayona2/partidos/rival-rayo-cantabria.html": {
+    "hash": "03188417fa37f6e478030d07d4c83798d3bf2af6",
+    "lastmod": "2026-11-28"
+  },
+  "https://taramunde.github.io/SangreCarbayona2/partidos/rival-rc-celta-fortuna.html": {
+    "hash": "816b2706ab2341caf34ecd5c39696950f6710741",
     "lastmod": "2026-11-28"
   }
 }

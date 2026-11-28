@@ -23,7 +23,7 @@ const { cifrarSiHaceFalta } = require('./cifrar-privado');
 const RAIZ = path.join(__dirname, '..');
 const MENSAJE = 'Actualización automática';
 const GENERADOS =
-  /^(fichas\/|partidos\/|sitemap\.xml$|generador\/\.sitemap-cache\.json$)/;
+  /^(fichas\/|partidos\/|sitemap\.xml$|generador\/\.sitemap-cache\.json$|js\/data-precedentes\.js$|js\/data-indice-partidos\.js$)/;
 
 function run(cmd, opciones = {}) {
   return execSync(cmd, {
