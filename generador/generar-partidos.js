@@ -177,15 +177,23 @@ function golesOviedo(p) {
 function golesRival(p) {
   return p.oviedoLocal ? p.golesVisitante : p.golesLocal;
 }
-// Resultado del Oviedo según el marcador (V/E/D). Un empate decidido
-// por penaltis cuenta como empate en las estadísticas, como es habitual.
+// Resultado del Oviedo según el marcador (V/E/D). Criterio de la web
+// (el mismo de las fichas, el calendario y el buscador): con tanda de
+// penaltis el partido cuenta como victoria o derrota según quién la
+// gane, aunque los goles de la tanda no sumen a favor ni en contra.
 function resultadoOviedo(p) {
   const a = golesOviedo(p);
   const b = golesRival(p);
   if (a === null || a === undefined || b === null || b === undefined) {
     return p.resultado || '';
   }
-  return a > b ? 'V' : a < b ? 'D' : 'E';
+  if (a !== b) return a > b ? 'V' : 'D';
+  if (p.penaltisLocal !== null && p.penaltisLocal !== undefined) {
+    const pO = p.oviedoLocal ? p.penaltisLocal : p.penaltisVisitante;
+    const pR = p.oviedoLocal ? p.penaltisVisitante : p.penaltisLocal;
+    if (pO !== pR) return pO > pR ? 'V' : 'D';
+  }
+  return 'E';
 }
 const TEXTO_RES = { V: 'Victoria', E: 'Empate', D: 'Derrota' };
 const NOTA_PORTEROS = bi(
