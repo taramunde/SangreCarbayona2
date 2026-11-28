@@ -940,7 +940,7 @@ const App = {
             </div>
             ${
               window.Precedentes
-                ? `<div class="prec-hero">${window.Precedentes.htmlLinea(esLocal ? proximo.equipo2 : proximo.equipo1, proximo.fecha)}</div>`
+                ? window.Precedentes.htmlFranja(esLocal ? proximo.equipo2 : proximo.equipo1, proximo.fecha)
                 : ''
             }
         </div>`;

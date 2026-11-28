@@ -463,16 +463,81 @@
   margin: 4px 0 10px;
 }
 
-/* Bloque grande "próximo partido" de la portada (fondo oscuro) */
-.prec-hero .prec-linea {
-  color: rgba(255, 255, 255, 0.75);
+/* Bloque grande "próximo partido" de la portada (fondo oscuro):
+   franja de una sola línea bajo la etiqueta dorada */
+.prec-franja {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 2px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  white-space: nowrap;
+  min-width: 0;
 }
-.prec-hero .prec-linea-mas {
-  color: #ffcc00 !important;
+
+.prec-franja a {
+  text-decoration: none;
+  color: inherit;
 }
-.prec-hero .prec-escudo-generico {
+
+.prec-franja-ultimo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.prec-franja-label {
+  font-size: 0.66rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.prec-franja .prec-res {
+  font-size: 0.76rem;
+  padding: 1px 7px;
+}
+
+.prec-franja .prec-escudo-xs {
+  width: 18px;
+  height: 18px;
+}
+
+.prec-franja .prec-escudo-generico {
   background: rgba(255, 255, 255, 0.15);
   color: #fff;
+}
+
+.prec-franja-fecha {
+  font-size: 0.74rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.prec-franja-ultimo:hover .prec-franja-fecha {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.prec-franja-mas {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #ffcc00 !important;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 204, 0, 0.3);
+}
+
+.prec-franja-mas i {
+  font-size: 0.6rem;
+  margin-left: 2px;
+}
+
+.prec-franja-mas:hover {
+  background: rgba(255, 204, 0, 0.12);
 }
 
 @media (max-width: 600px) {

@@ -373,7 +373,36 @@
       </span>`;
   }
 
+  // Versión compacta para el bloque grande de la portada (fondo
+  // oscuro): una sola línea, sin "En casa/Fuera" y con fecha corta.
+  // "ÚLTIMO PRECEDENTE  [escudo] 1-4  mar 2015  +5 ›"
+  function htmlFranja(nombreRival, antesDe) {
+    if (!DATOS || !nombreRival) return '';
+    const { club, partidos } = precedentes(nombreRival, antesDe);
+    if (!club || !partidos.length) {
+      return `<div class="prec-franja"><span class="prec-franja-label">${esc(tr('prec_primero', 'Primer enfrentamiento'))}</span></div>`;
+    }
+    const u = partidos[0];
+    const [y, m, d] = u.f.split('-');
+    const mesAno = new Date(y, m - 1, d).toLocaleDateString(
+      lang() === 'en' ? 'en-GB' : 'es-ES',
+      { month: 'short', year: 'numeric' },
+    );
+    const resto = partidos.length - 1;
+    return `
+      <div class="prec-franja">
+        <a class="prec-franja-ultimo" href="${urlPartido(u)}">
+          <span class="prec-franja-label">${esc(tr('prec_ultimo_corto', 'Último precedente'))}</span>
+          ${escudo(nombreRival, club, 'prec-escudo-xs')}
+          <span class="prec-res prec-res-${u.res}">${esc(u.m[0] ?? '-')}-${esc(u.m[1] ?? '-')}</span>
+          <span class="prec-franja-fecha">${esc(mesAno)}</span>
+        </a>
+        ${resto > 0 ? `<a class="prec-franja-mas" href="${urlRival(club)}" title="${esc(tr('prec_historial', 'Historial completo'))}">+${resto} <i class="fas fa-chevron-right"></i></a>` : ''}
+      </div>`;
+  }
+
   window.Precedentes = {
+    htmlFranja,
     disponible: Boolean(DATOS),
     buscar: precedentes,
     renderTarjeta,
