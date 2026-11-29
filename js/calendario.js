@@ -762,6 +762,9 @@
         .home-match-next {
             border-left: 4px solid #ffcc00;
             background: linear-gradient(135deg, #fffbea 0%, #fff 60%);
+            /* .match-item (styles.css) lo pone todo en fila y los nombres se
+               quedaban sin sitio: aquí va apilado (equipos / precedente / pie) */
+            display: block;
         }
 
         .home-match-teams {
@@ -794,7 +797,10 @@
             text-align: center;
             line-height: 1.2;
             white-space: normal;
-            overflow-wrap: break-word;
+            /* que nunca se parta una palabra ("Ovied-o", "Fortun-a") */
+            overflow-wrap: normal;
+            word-break: normal;
+            hyphens: none;
             max-width: 100%;
         }
 
