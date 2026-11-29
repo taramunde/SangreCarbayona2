@@ -6570,6 +6570,21 @@ CLUB_DATA.jugadoresMaestro = {
     fechaFallecimiento: '2023-02-28',
   },
 
+  'jose-angel-perez-cebrian': {
+    nombre: 'José Ángel',
+    apellidos: 'Pérez Cebrián',
+    nombreCompleto: 'José Ángel Pérez Cebrián',
+    apodo: 'Pepín',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MCO',
+    altura: 1.76,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Alicante',
+    provinciaNacimiento: 'Alicante',
+    fechaNacimiento: '1975-10-28',
+    imagen: 'img/jugadores/Pepin2006.webp',
+  },
+
   'jorge-marcos-pombo-escobar': {
     nombre: 'Jorge Marcos',
     apellidos: 'Pombo Escobar',
