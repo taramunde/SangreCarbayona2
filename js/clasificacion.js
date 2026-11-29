@@ -1118,8 +1118,8 @@
     {
       equipo1: 'Cádiz C.F.',
       equipo2: 'Córdoba C.F.',
-      goles1: null,
-      goles2: null,
+      goles1: 1,
+      goles2: 3,
     },
     {
       equipo1: 'S.D. Eibar',
@@ -1136,8 +1136,8 @@
     {
       equipo1: 'Granada C.F.',
       equipo2: 'A.D. Ceuta F.C.',
-      goles1: null,
-      goles2: null,
+      goles1: 3,
+      goles2: 1,
     },
     {
       equipo1: 'C.D. Leganés',
@@ -1154,8 +1154,8 @@
     {
       equipo1: 'R.C.D. Mallorca',
       equipo2: 'C.D. Castellón',
-      goles1: null,
-      goles2: null,
+      goles1: 0,
+      goles2: 0,
     },
     {
       equipo1: 'Real Oviedo',
