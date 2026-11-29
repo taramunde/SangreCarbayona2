@@ -849,6 +849,66 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'img/jugadores/Limones.webp',
   },
 
+  'gaston-fernando-pezzuti': {
+    nombre: 'Gastón Fernando',
+    apellidos: 'Pezzuti',
+    nombreCompleto: 'Gastón Fernando Pezzuti',
+    apodo: 'Gastón Pezzuti',
+    posicion: 'Portero',
+    posicionCorta: 'PO',
+    altura: 1.85,
+    nacionalidad: ['Argentina'],
+    lugarNacimiento: 'Buenos Aires',
+    provinciaNacimiento: 'Buenos Aires',
+    fechaNacimiento: '1976-02-09',
+    imagen: 'https://i.postimg.cc/brYgsd1K/Gaston-Pezzuti-PNG.webp',
+    seleccion: {
+      pais: 'Argentina',
+      bandera: 'https://flagcdn.com/16x12/ar.webp',
+      datos: [
+        {
+          categoria: 'U20',
+          partidos: 1,
+          goles: 0,
+          asistencias: 0,
+          minutos: 1,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
+  },
+
+  'francisco-javier-fernandez-porron': {
+    nombre: 'Francisco Javier',
+    apellidos: 'Fernández Porrón',
+    nombreCompleto: 'Francisco Javier Fernández Porrón',
+    apodo: 'Javi Porrón',
+    posicion: 'Portero',
+    posicionCorta: 'PO',
+    altura: 1.79,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Oviedo',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1987-06-13',
+    imagen: 'https://i.postimg.cc/X7pKhRLc/Javi-Porron-PNG.webp',
+  },
+
+  'ivan-cosio-martinez': {
+    nombre: 'Iván',
+    apellidos: 'Cosío Martínez',
+    nombreCompleto: 'Iván Cosío Martínez',
+    apodo: 'Iván Cosío',
+    posicion: 'Portero',
+    posicionCorta: 'PO',
+    altura: '-',
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Oviedo',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1984-04-26',
+    imagen: 'img/jugadores/IvanCosio.webp',
+  },
+
   // ── DEFENSAS ──────────────────────────────────────────────
 
   'eric-bertrand-bailly': {
