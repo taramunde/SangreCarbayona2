@@ -1106,8 +1106,8 @@
     {
       equipo1: 'Albacete Balompié',
       equipo2: 'C.D. Tenerife',
-      goles1: null,
-      goles2: null,
+      goles1: 4,
+      goles2: 0,
     },
     {
       equipo1: 'U.D. Almería',
@@ -1124,14 +1124,14 @@
     {
       equipo1: 'S.D. Eibar',
       equipo2: 'Burgos C.F.',
-      goles1: null,
-      goles2: null,
+      goles1: 3,
+      goles2: 0,
     },
     {
       equipo1: 'C.D. Eldense',
       equipo2: 'Girona F.C.',
-      goles1: null,
-      goles2: null,
+      goles1: 3,
+      goles2: 2,
     },
     {
       equipo1: 'Granada C.F.',
@@ -1142,14 +1142,14 @@
     {
       equipo1: 'C.D. Leganés',
       equipo2: 'C.E. Sabadell',
-      goles1: null,
-      goles2: null,
+      goles1: 0,
+      goles2: 0,
     },
     {
       equipo1: 'U.D. Las Palmas',
       equipo2: 'F.C. Andorra',
-      goles1: null,
-      goles2: null,
+      goles1: 4,
+      goles2: 1,
     },
     {
       equipo1: 'R.C.D. Mallorca',
@@ -1169,8 +1169,8 @@
     {
       equipo1: 'Real Valladolid',
       equipo2: 'Real Sociedad B',
-      goles1: null,
-      goles2: null,
+      goles1: 3,
+      goles2: 1,
     },
 
     // Jornada 17 (06/12/2026)
