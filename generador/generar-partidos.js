@@ -392,6 +392,14 @@ ${cuerpo}
       </div>
     </main>
 
+    <!-- Compartir página (js/compartir-pagina.js) -->
+    <div class="container">
+      <div class="page-share">
+        <p data-i18n="compartir_pagina">Comparte esta página</p>
+        <div class="page-share-buttons" id="pageShareButtons"></div>
+      </div>
+    </div>
+
     <footer class="main-footer" id="footer-placeholder"></footer>
 
     <!-- Generado por generador/generar-partidos.js: no editar a mano -->
@@ -402,6 +410,7 @@ ${cuerpo}
     <script src="../js/seo.js?nocache=${nc}"></script>
     <script src="../js/script.js?nocache=${nc}"></script>
     <script src="../js/main.js?nocache=${nc}"></script>
+    <script src="../js/compartir-pagina.js?nocache=${nc}"></script>
   </body>
 </html>
 `;
