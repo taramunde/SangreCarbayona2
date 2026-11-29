@@ -7,9 +7,11 @@
  * 2. Si has cambiado el borrador de la zona privada
  *    (privado-fuente/contenido.html), te pide el PIN y lo cifra en
  *    js/data-privado.js (ver cifrar-privado.js). Si no, no pregunta nada.
- * 3. Genera fichas, páginas de partidos y sitemap YA sobre esa versión
+ * 3. Ordena jugadoresMaestro (sección según posición y alfabético por
+ *    apodo; ver ordenar-jugadores.js).
+ * 4. Genera fichas, páginas de partidos y sitemap YA sobre esa versión
  *    al día, para que no choquen con las que hay en GitHub.
- * 4. Hace commit y sube.
+ * 5. Hace commit y sube.
  *
  * Si mientras tanto alguien subió algo y vuelve a haber choque SOLO en
  * archivos generados (fichas/, partidos/, sitemap), se resuelven solos
@@ -19,6 +21,7 @@
 const { execSync } = require('child_process');
 const path = require('path');
 const { cifrarSiHaceFalta } = require('./cifrar-privado');
+const { ordenarArchivo } = require('./ordenar-jugadores');
 
 const RAIZ = path.join(__dirname, '..');
 const MENSAJE = 'Actualización automática';
@@ -113,10 +116,19 @@ async function main() {
     parar('Zona privada: ' + e.message + '\n(No se ha subido nada.)');
   }
 
-  // 3. Generar sobre la versión al día.
+  // 3. Ordenar el maestro de jugadores. Si no se puede, se avisa y se
+  //    sigue con el archivo tal cual (no se pierde nada).
+  console.log('\n▶ Ordenando jugadores…');
+  try {
+    ordenarArchivo({ silencio: true });
+  } catch (e) {
+    console.log(`  ⚠ No se ha ordenado data-jugadores.js: ${e.message}`);
+  }
+
+  // 4. Generar sobre la versión al día.
   generar();
 
-  // 4. Commit (si hay algo) y subida, con reintento si GitHub cambió entretanto.
+  // 5. Commit (si hay algo) y subida, con reintento si GitHub cambió entretanto.
   run('git add -A', { silencio: true });
   if (intentar('git diff --cached --quiet')) {
     console.log('\n✔ No hay cambios que subir.');
