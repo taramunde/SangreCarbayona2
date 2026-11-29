@@ -1553,6 +1553,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.ibb.co/4w1xdYkf/Colo-PNG.webp',
   },
 
+  'daniel-perez-del-hoyo': {
+    nombre: 'Daniel',
+    apellidos: 'Pérez del Hoyo',
+    nombreCompleto: 'Daniel Pérez del Hoyo',
+    apodo: 'Corvera',
+    posicion: 'Defensa',
+    posicionCorta: 'LD',
+    altura: 1.82,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Avilés',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1987-04-11',
+    imagen: 'img/jugadores/Corvera.webp',
+  },
+
   'guillermo-gaston-cotugno-lima': {
     nombre: 'Guillermo Gastón',
     apellidos: 'Cotugno Lima',
@@ -1906,6 +1921,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'img/jugadores/Eze.webp',
   },
 
+  'federico-jose-bahon-lopez': {
+    nombre: 'Federico José',
+    apellidos: 'Bahón López',
+    nombreCompleto: 'Federico José Bahón López',
+    apodo: 'Fede Bahón',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: 1.84,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Colindres',
+    provinciaNacimiento: 'Cantabria',
+    fechaNacimiento: '1974-02-09',
+    imagen: 'img/jugadores/FedeBahon.webp',
+  },
+
   'jose-manuel-fernandez-reyes': {
     nombre: 'José Manuel',
     apellidos: 'Fernández Reyes',
@@ -2051,6 +2081,21 @@ CLUB_DATA.jugadoresMaestro = {
         },
       ],
     },
+  },
+
+  'carlos-alberto-guerra-lopez': {
+    nombre: 'Carlos Alberto',
+    apellidos: 'Guerra López',
+    nombreCompleto: 'Carlos Alberto Guerra López',
+    apodo: 'Guerra',
+    posicion: 'Defensa',
+    posicionCorta: 'LI',
+    altura: 1.84,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'La Línea de la Concepción',
+    provinciaNacimiento: 'Cádiz',
+    fechaNacimiento: '1981-10-15',
+    imagen: 'img/jugadores/Guerra.webp',
   },
 
   'hugo-ojeda-zaragoza': {
@@ -2515,6 +2560,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.ibb.co/CLpnVpb/Juanpa-PNG.webp',
   },
 
+  'julian-gonzalez-menendez': {
+    nombre: 'Julián',
+    apellidos: 'González Menéndez',
+    nombreCompleto: 'Julián González Menéndez',
+    apodo: 'Julián',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: '-',
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Oviedo',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1985-12-01',
+    imagen: 'img/jugadores/Julian.webp',
+  },
+
   'enrique-torrent-rallo': {
     nombre: 'Enrique',
     apellidos: 'Torrent Rallo',
@@ -2528,6 +2588,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Valencia',
     fechaNacimiento: '1994-02-14',
     imagen: 'https://i.ibb.co/SDkLsSn2/Kike-Torrent-PNG.webp',
+  },
+
+  'sergio-labrado-varela': {
+    nombre: 'Sergio',
+    apellidos: 'Labrado Varela',
+    nombreCompleto: 'Sergio Labrado Varela',
+    apodo: 'Labrado',
+    posicion: 'Defensa',
+    posicionCorta: 'LI',
+    altura: 1.77,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Avilés',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1987-04-11',
+    imagen: 'https://i.postimg.cc/263BPmwQ/Sergio-Labrado-PNG.webp',
   },
 
   'mouhamed-lamine-gueye': {
@@ -2725,6 +2800,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '2006-03-01',
     imagen: 'img/jugadores/MarcoEsteban.webp',
+  },
+
+  'mario-castro-fernandez': {
+    nombre: 'Mario',
+    apellidos: 'Castro Fernández',
+    nombreCompleto: 'Mario Castro Fernández',
+    apodo: 'Mario Castro',
+    posicion: 'Defensa',
+    posicionCorta: 'LD',
+    altura: '-',
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Oviedo',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1989-03-29',
+    imagen: 'img/jugadores/MarioCastro.webp',
   },
 
   'mario-hernandez-fernandez': {
@@ -2978,6 +3068,21 @@ CLUB_DATA.jugadoresMaestro = {
     },
   },
 
+  'pablo-lopez-vidal': {
+    nombre: 'Pablo',
+    apellidos: 'López Vidal',
+    nombreCompleto: 'Pablo López Vidal',
+    apodo: 'Pablo López',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: 1.77,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'La Coruña',
+    provinciaNacimiento: 'La Coruña',
+    fechaNacimiento: '1977-09-21',
+    imagen: 'https://i.postimg.cc/JnC9F4mg/Pablo-Lopez-PNG.webp',
+  },
+
   'pablo-pelaez-naredo': {
     nombre: 'Pablo',
     apellidos: 'Peláez Naredo',
@@ -3200,6 +3305,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/CxD7QC1h/Rene-Perez-PNG.webp',
   },
 
+  'ricardo-jose-barreda-gonzalez': {
+    nombre: 'Ricardo José',
+    apellidos: 'Barreda González',
+    nombreCompleto: 'Ricardo José Barreda González',
+    apodo: 'Ricardo',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: 1.8,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Gijón',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1974-11-23',
+    imagen: 'https://i.postimg.cc/7LnVxx0j/Ricardo-(2)-PNG.webp',
+  },
+
   'ricardo-segura-martinez': {
     nombre: 'Ricardo',
     apellidos: 'Segura Martínez',
@@ -3345,6 +3465,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Albacete',
     fechaNacimiento: '1987-08-22',
     imagen: 'https://i.ibb.co/nqG2vRbd/Sergio-S-nchez-PNG.webp',
+  },
+
+  'sergio-sanchez-quiroga': {
+    nombre: 'Sergio',
+    apellidos: 'Sánchez Quiroga',
+    nombreCompleto: 'Sergio Sánchez Quiroga',
+    apodo: 'Sergio Sánchez',
+    posicion: 'Defensa',
+    posicionCorta: 'LD',
+    altura: 1.78,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Pola de Siero',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1976-03-01',
+    imagen: 'https://i.postimg.cc/C1tf0tPW/Sergio-Sanchez-Quiroga-PNG.webp',
   },
 
   'adrian-jimena-vior': {
