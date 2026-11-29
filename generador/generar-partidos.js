@@ -20,6 +20,7 @@
 const fs = require('fs');
 const path = require('path');
 const C = require('./partidos-comun');
+const { rutaTarjeta, generarTarjetas } = require('./tarjetas-compartir');
 
 const {
   SITE_BASE_URL,
@@ -310,8 +311,21 @@ function pagina({
   subtitulo,
   subtituloEn,
   cuerpo,
+  tarjeta, // { datos, alt } → imagen propia para WhatsApp/Telegram/X
 }) {
   const canonical = urlAbsoluta(slug);
+  let ogImagen = OG_IMAGE;
+  let ogExtra = '';
+  let twCard = 'summary';
+  if (tarjeta) {
+    trabajosTarjetas.push({ slug, datos: tarjeta.datos });
+    ogImagen = `${SITE_BASE_URL}/${rutaTarjeta(slug, tarjeta.datos)}`;
+    twCard = 'summary_large_image';
+    ogExtra = `
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="${e(tarjeta.alt)}" />`;
+  }
   const migasHtml = migas
     .map((m, i) =>
       i === migas.length - 1
@@ -350,13 +364,13 @@ function pagina({
     <meta property="og:description" content="${e(descripcion)}" />
     <meta property="og:type" content="${ogType}" />
     <meta property="og:url" content="${canonical}" />
-    <meta property="og:image" content="${OG_IMAGE}" />
+    <meta property="og:image" content="${ogImagen}" />${ogExtra}
     <meta property="og:site_name" content="Sangre Carbayona" />
     <meta property="og:locale" content="es_ES" />
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="${twCard}" />
     <meta name="twitter:title" content="${e(titulo)}" />
     <meta name="twitter:description" content="${e(descripcion)}" />
-    <meta name="twitter:image" content="${OG_IMAGE}" />
+    <meta name="twitter:image" content="${ogImagen}" />
     <link rel="icon" type="image/webp" href="../img/varios/LogoSangreCarbayona.webp" />
     <link rel="stylesheet" href="../css/styles.css?nocache=${nc}" />
     <link rel="stylesheet" href="../css/partidos.css?nocache=${nc}" />
@@ -474,6 +488,7 @@ function rangoTemporadas(x, en = false) {
 const temporadasIds = [...porTemporada.keys()].sort(); // antigua → reciente
 
 const escritos = new Set();
+const trabajosTarjetas = []; // imágenes de compartir (tarjetas-compartir.js)
 function escribir(slug, html) {
   fs.writeFileSync(path.join(outputDir, `${slug}.html`), html);
   escritos.add(`${slug}.html`);
@@ -749,6 +764,23 @@ partidos.forEach((p, i) => {
       subtitulo: `${compYJornadaEs} · ${fechaLarga(p.fecha)}`,
       subtituloEn: `${compYJornadaEn} · ${fechaLargaEn(p.fecha)}`,
       cuerpo,
+      tarjeta: {
+        alt: `Escudos de ${p.local} y ${p.visitante}: ${marcador(p)}`,
+        datos: {
+          arriba: `TEMPORADA ${temporadaNom}`,
+          linea: compYJornadaEs,
+          local: p.local,
+          visitante: p.visitante,
+          escudoLocal: escudoDe(p.local),
+          escudoVisitante: escudoDe(p.visitante),
+          centro: marcador(p).replace(/\s*\(.*$/, ''),
+          centroPeq:
+            p.penaltisLocal !== null && p.penaltisLocal !== undefined
+              ? `Penaltis: ${p.penaltisLocal}-${p.penaltisVisitante}`
+              : '',
+          pie: fechaLarga(p.fecha),
+        },
+      },
     }),
   );
 });
@@ -1035,6 +1067,20 @@ ${notaClub ? `        <section class="bloque"><h2>${bi('Sobre el club', 'About t
       subtitulo: `Historial: ${nPartidosTxt(r.pj)} desde ${nombreTemporada(lista[0].tid)}${antiguosTxt.length ? ` · También como ${antiguosTxt.join(', ')}` : ''}`,
       subtituloEn: `Head-to-head: ${r.pj} ${r.pj === 1 ? 'match' : 'matches'} since ${nombreTemporada(lista[0].tid)}${antiguosTxt.length ? ` · Also as ${antiguosTxt.join(', ')}` : ''}`,
       cuerpo,
+      tarjeta: {
+        alt: `Escudos de ${OVIEDO} y ${nombre}: ${r.v} victorias, ${r.e} empates, ${r.d} derrotas`,
+        datos: {
+          arriba: 'PRECEDENTES',
+          linea: `${nPartidosTxt(r.pj)} · ${r.gf}-${r.gc} en goles · desde ${nombreTemporada(lista[0].tid)}`,
+          local: OVIEDO,
+          visitante: nombre,
+          escudoLocal: escudoDe(OVIEDO),
+          escudoVisitante: escudoDe(nombre),
+          centro: `${r.v}-${r.e}-${r.d}`,
+          centroPeq: 'victorias · empates · derrotas',
+          pie: `Último: ${ultimo.local} ${marcador(ultimo)} ${ultimo.visitante}`,
+        },
+      },
     }),
   );
 });
@@ -1524,6 +1570,8 @@ if (avisos.length) {
   avisos.forEach((a) => console.log(`   - ${a}`));
 }
 
-console.log(
+generarTarjetas(trabajosTarjetas)
+  .catch((err) => console.warn(`  ⚠ Tarjetas de compartir: ${err.message}`))
+  .then(() => console.log(
   `\n✅ ¡ÉXITO! ${escritos.size} páginas generadas en /${CARPETA_PARTIDOS}/ (${partidos.length} partidos, ${temporadasIds.length} temporadas, ${rivalesOrdenados.length} rivales), ${borrados} antiguas eliminadas.`,
-);
+));
