@@ -1359,7 +1359,7 @@ const App = {
         <a href="${fichaUrl}" class="squad-link">
           <div class="squad-image">
             <img src="${miembro.imagen}" alt="${miembro.nombre}">
-            <span class="squad-number" style="font-size: 1.2rem;">DT</span>
+            <span class="squad-number" style="font-size: 1.2rem;">${t('abrev_entrenador') || 'ENT'}</span>
             <div class="squad-overlay"><span class="view-profile">${t('ver_ficha') || 'Ver ficha'}</span></div>
             ${bajaBadgeHtml}
           </div>
