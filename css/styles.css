@@ -329,8 +329,11 @@ img {
   background: rgba(15, 35, 64, 0.98);
   z-index: 2000;
   display: flex;
-  align-items: center;
+  /* Arriba (no centrado): así la lista de resultados tiene sitio
+     debajo y no se sale de la pantalla en PC */
+  align-items: flex-start;
   justify-content: center;
+  padding-top: max(80px, 12vh);
   opacity: 0;
   visibility: hidden;
   transition: var(--transition);

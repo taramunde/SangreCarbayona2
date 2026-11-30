@@ -247,7 +247,8 @@
         box-shadow: 0 8px 40px rgba(0,0,0,0.25);
         overflow: hidden;
         z-index: 9999;
-        max-height: 480px;
+        max-height: min(480px, calc(100vh - max(80px, 12vh) - 110px));
+        max-height: min(480px, calc(100dvh - max(80px, 12vh) - 110px));
         overflow-y: auto;
         display: none;
       }
