@@ -226,6 +226,46 @@
   transform: translateY(-1px);
 }
 
+/* Partidos jugados con página propia: toda la tarjeta enlaza a
+   partidos/{slug}.html. El precedente (que lleva sus propios enlaces)
+   queda por encima del enlace invisible. */
+.cal-match-card.cal-con-ficha {
+  cursor: pointer;
+}
+.cal-ficha-link {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border-radius: inherit;
+}
+.cal-ficha-link:focus-visible {
+  outline: 3px solid #ffd700;
+  outline-offset: 2px;
+}
+.cal-match-card.cal-con-ficha .prec-cal {
+  position: relative;
+  z-index: 3;
+}
+.cal-match-card.cal-con-ficha:active {
+  transform: scale(0.99);
+}
+.cal-ver-ficha {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.68em;
+  font-weight: 600;
+  color: #003da5;
+  opacity: 0.75;
+  white-space: nowrap;
+}
+.cal-ver-ficha i {
+  font-size: 0.85em;
+}
+.cal-match-card.cal-con-ficha:hover .cal-ver-ficha {
+  opacity: 1;
+  text-decoration: underline;
+}
+
 /* Estado visual de la tarjeta */
 .cal-match-card.estado-victoria {
   border-left-color: #1a8f3c;

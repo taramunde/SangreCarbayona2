@@ -313,6 +313,7 @@ const translations = {
       'Todos los partidos del Real Oviedo · Segunda División',
 
     ver_alineacion: 'Ver alineación',
+    cal_ver_partido: 'Ver partido',
     prec_titulo: 'Precedentes',
     prec_ultimo: 'Último precedente',
     prec_ultimo_corto: 'Último precedente',
@@ -929,6 +930,7 @@ const translations = {
     calendario_subtitulo: 'All Real Oviedo matches · Second Division',
 
     ver_alineacion: 'View lineup',
+    cal_ver_partido: 'View match',
     prec_titulo: 'Head-to-head',
     prec_ultimo: 'Last meeting',
     prec_ultimo_corto: 'Last meeting',

@@ -108,6 +108,39 @@
     return p.aproximada ? `${base} (${t('aproximada') || 'aprox.'})` : base;
   }
 
+  // ── Página del partido (/partidos/) ─────────────────
+  // Usa INDICE_PARTIDOS (js/data-indice-partidos.js, generado por
+  // generador/generar-partidos.js). El Oviedo no juega dos partidos el
+  // mismo día, así que basta con la fecha. Si el partido aún no está en
+  // el índice (recién jugado y sin generar) no se enlaza, para no
+  // llevar a un 404.
+  let _indicePorFecha = null;
+  function urlFichaPartido(fecha) {
+    if (typeof INDICE_PARTIDOS === 'undefined' || !fecha) return null;
+    if (!_indicePorFecha) {
+      _indicePorFecha = {};
+      Object.keys(INDICE_PARTIDOS).forEach((k) => {
+        const f = k.split('|')[1];
+        if (f) _indicePorFecha[f] = INDICE_PARTIDOS[k];
+      });
+    }
+    const slug = _indicePorFecha[fecha];
+    return slug ? `partidos/${slug}.html` : null;
+  }
+
+  // Enlace invisible que cubre toda la tarjeta (ver .cal-ficha-link en
+  // css/calendario.css) + aviso "Ver partido" bajo el resultado.
+  function enlaceFicha(p, equipoIzq, equipoDer) {
+    const href = p.jugado ? urlFichaPartido(p.fecha) : null;
+    if (!href) return { clase: '', enlace: '', aviso: '' };
+    const titulo = `${equipoIzq} ${p.goles1}-${p.goles2} ${equipoDer}`.replace(/"/g, '&quot;');
+    return {
+      clase: ' cal-con-ficha',
+      enlace: `<a class="cal-ficha-link" href="${href}" aria-label="${titulo}"></a>`,
+      aviso: `<span class="cal-ver-ficha">${t('cal_ver_partido') || 'Ver partido'} <i class="fas fa-chevron-right"></i></span>`,
+    };
+  }
+
   // ── Datos de partidos del Oviedo ─────────────────────
   function getPartidosOviedo() {
     if (typeof enfrentamientos === 'undefined') return [];
@@ -264,6 +297,7 @@
     const escudoDer = esLocal ? escudoR : escudoO;
 
     const estado = getEstado(p);
+    const ficha = enlaceFicha(p, equipoIzq, equipoDer);
     let centroHTML;
     if (p.jugado) {
       const badgeClass = {
@@ -280,6 +314,7 @@
                 <div class="cal-resultado">${p.goles1}<span class="cal-resultado-sep">–</span>${p.goles2}</div>
                 ${extrasResultadoHTML(p)}
                 <span class="cal-resultado-badge ${badgeClass}">${badgeText}</span>
+                ${ficha.aviso}
             `;
     } else {
       centroHTML = `
@@ -298,10 +333,11 @@
         `;
 
     const card = document.createElement('div');
-    card.className = `cal-match-card estado-${estado}${esProximo ? ' proximo-partido' : ''}`;
+    card.className = `cal-match-card estado-${estado}${esProximo ? ' proximo-partido' : ''}${ficha.clase}`;
     card.dataset.estado = estado;
     card.dataset.localidad = esLocal ? 'local' : 'visitante';
     card.innerHTML = `
+            ${ficha.enlace}
             ${esProximo ? `<div class="cal-proximo-badge">${t('proximo_partido')}</div>` : ''}
             <div class="cal-team local">
                 ${imgEscudo(escudoIzq, equipoIzq, 'cal-team-escudo')}
@@ -393,6 +429,11 @@
           const escudoR = getEscudo(rival);
           const estado = getEstado(p);
           const esProximo = esMismoPartido(p, proximo);
+          const ficha = enlaceFicha(
+            p,
+            esLocal ? OVIEDO : rival,
+            esLocal ? rival : OVIEDO,
+          );
 
           // Datos visuales del resultado
           let centroHTML;
@@ -416,6 +457,7 @@
                                 ${golesIzq}<span class="cal-resultado-sep">–</span>${golesDer}
                             </div>
                             <span class="cal-resultado-badge ${badgeClass}">${badgeText}</span>
+                            ${ficha.aviso}
                         `;
           } else if (p.aplazado) {
             centroHTML = `
@@ -438,13 +480,14 @@
           const escudoDer = esLocal ? escudoR : escudoO;
 
           const card = document.createElement('div');
-          card.className = `cal-match-card estado-${estado}${esProximo ? ' proximo-partido' : ''}`;
+          card.className = `cal-match-card estado-${estado}${esProximo ? ' proximo-partido' : ''}${ficha.clase}`;
 
           // Datos para filtros
           card.dataset.estado = estado;
           card.dataset.localidad = esLocal ? 'local' : 'visitante';
 
           card.innerHTML = `
+                        ${ficha.enlace}
                         ${esProximo ? `<div class="cal-proximo-badge">${t('proximo_partido')}</div>` : ''}
                         <div class="cal-team local">
                             ${imgEscudo(escudoIzq, equipoIzq, 'cal-team-escudo')}
