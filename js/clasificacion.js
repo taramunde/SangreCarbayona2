@@ -1163,8 +1163,8 @@
       fecha: '2026-11-30',
       hora: '20:30',
       aproximada: false,
-      goles1: null,
-      goles2: null,
+      goles1: 2,
+      goles2: 2,
     },
     {
       equipo1: 'Real Valladolid',

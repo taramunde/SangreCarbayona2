@@ -838,4 +838,5 @@ const INDICE_PARTIDOS = {
   "2026-27|2026-11-07": "cadiz-cf-real-oviedo-2026-11-07",
   "2026-27|2026-11-14": "real-oviedo-girona-fc-2026-11-14",
   "2026-27|2026-11-22": "cordoba-cf-real-oviedo-2026-11-22",
+  "2026-27|2026-11-30": "real-oviedo-rc-celta-fortuna-2026-11-30",
 };
