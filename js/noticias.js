@@ -46,39 +46,39 @@ const MEDIOS_CONFIG = {
 const NOTICIAS_DATA = [
   {
     medio: 'lavozdeasturias',
-    url: 'https://www.lavozdeasturias.es/noticia/azulcarbayon/2026/11/22/real-oviedo-tirarse-pelos/00031795355947517914284.htm',
-    titulo: 'Un Real Oviedo para tirarse de los pelos.',
+    url: 'https://www.lavozdeasturias.es/noticia/azulcarbayon/2026/11/30/real-oviedo-levanta-cabeza/00031796070269920486622.htm',
+    titulo: 'El Real Oviedo no levanta cabeza.',
     descripcion:
-      'Los azules fueron inferiores al Córdoba desde el inicio y los de Iván Ania (3-0) aprovecharon los errores de un equipo muy débil. Segunda derrota seguida para Raúl González.',
-    imagen: 'img/varios/J15LVA.webp',
-    fecha: '22 noviembre 2026',
+      'Los azules siguen sin ganar con Raúl al frente y desaprovecharon un 2-0 ante un Celta Fortuna que acabó empatando en la recta final (2-2). Gritos de «Pachuca vete ya» y «directiva dimisión» al descanso y al final.',
+    imagen: 'img/varios/J16LVA.webp',
+    fecha: '30 noviembre 2026',
   },
   {
     medio: 'lanuevaespana',
-    url: 'https://www.lne.es/real-oviedo/2026/11/22/ania-le-gana-partida-raul-136719562.html',
-    titulo: 'Ania le gana la partida a Raúl: derrota sonrojante del Real Oviedo en Córdoba (3-0).',
+    url: 'https://www.lne.es/real-oviedo/2026/11/30/oviedo-deshace-favor-empate-decepcionante-137035729.html',
+    titulo: 'El Oviedo se deshace con todo a favor: empate decepcionante y enfado de la grada (2-2).',
     descripcion:
-      'Los azules cierran su visita al Nuevo Arcángel con una dura derrota ante un Córdoba muy superior, que sentenció el choque con eficacia ante las constantes facilidades defensivas del bloque carbayón.',
-    imagen: 'img/varios/J15LNE.webp',
-    fecha: '22 noviembre 2026',
+      'Los azules se dejan igualar tras un 2-0 a favor en una final inexplicable. Isfan había anotado un doblete y Aarón mantuvo al equipo con dos grandes paradas.',
+    imagen: 'img/varios/J16LNE.webp',
+    fecha: '30 noviembre 2026',
   },
   {
     medio: 'elcomercio',
-    url: 'https://www.elcomercio.es/real-oviedo/real-oviedo-empeora-sintomas-reaccion-cordoba-resultado-goles-20261122165413-nt.html',
-    titulo: 'El Real Oviedo empeora y no da síntomas de reacción tampoco contra el Córdoba.',
+    url: 'https://www.elcomercio.es/real-oviedo/directo-real-oviedo-celta-fortuna-goles-20261130201123-di.html',
+    titulo: 'El Real Oviedo de Raúl no arranca.',
     descripcion:
-      'El equipo azul sigue sin mejorar y encadena la segunda derrota consecutiva desde la llegada de Raúl en un desastroso partido.',
-    imagen: 'img/varios/J15EC.webp',
-    fecha: '22 noviembre 2026',
+      'Los azules, que ganaban 2-0, se dejan empatar ante el Celta Fortuna y solo las paradas de Aarón evitan una tragedia mayor.',
+    imagen: 'img/varios/J16EC.webp',
+    fecha: '30 noviembre 2026',
   },
   {
     medio: 'killerasturias',
-    url: 'https://killerasturias.com/index.php/cronicas/la-cronica-oviedo',
-    titulo: 'La Crónica: El Oviedo pierde los papeles en Córdoba.',
+    url: 'https://killerasturias.com/node/20118',
+    titulo: 'La Crónica: Al Oviedo se le apagan las luces.',
     descripcion:
-      'El conjunto carbayón suma su segunda derrota consecutiva de la mano del nuevo entrenador y ofrece una de sus versiones más débiles de la temporada.',
-    imagen: 'img/varios/J15KA.webp',
-    fecha: '22 noviembre 2026',
+      'El conjunto carbayón deja escapar en la recta final el primer triunfo de Raúl y suma un empate contra el Celta Fortuna en el Carlos Tartiere.',
+    imagen: 'img/varios/J16KA.webp',
+    fecha: '30 noviembre 2026',
   },
 ];
 
