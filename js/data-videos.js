@@ -118,4 +118,11 @@ CLUB_DATA.videos = [
     fecha: '2026-11-22',
     videoId: 'GHHlaJTy4pk',
   },
+  {
+    id: 17,
+    jornada: 16,
+    titulo: 'Real Oviedo Vs R.C. Celta Fortuna',
+    fecha: '2026-11-30',
+    videoId: 'usv6bGOCvPw',
+  },
 ];
