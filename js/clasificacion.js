@@ -1112,8 +1112,8 @@
     {
       equipo1: 'U.D. Almería',
       equipo2: 'Real Sporting de Gijón',
-      goles1: null,
-      goles2: null,
+      goles1: 1,
+      goles2: 0,
     },
     {
       equipo1: 'Cádiz C.F.',
