@@ -155,6 +155,12 @@ const CLUB_DATA = {
       fotoPosition: 'center 30%',
       actual: false,
     },
+    {
+      id: '2006-07',
+      nombre: '2006/07',
+      fotoPosition: 'center 30%',
+      actual: false,
+    },
   ],
 
   // ===================================

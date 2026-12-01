@@ -1828,4 +1828,65 @@ CLUB_DATA.temporadas['2007-08'] = {
   ],
 };
 
+// ===================================
+// TEMPORADA 2006/2007
+// ===================================
+CLUB_DATA.temporadas['2006-07'] = {
+  competicion: 'Segunda División B',
+  grupo: 'Grupo: 2',
+
+  
+  estadisticasEquipo: {
+    posicion: 1,
+    desglose: {
+      'Segunda División B': {
+        partidos:    38,
+        victorias:   7,
+        empates:     11,
+        derrotas:    20,
+        golesFavor:  27,
+        golesContra: 47,
+      },
+      'Copa del Rey (Juan Carlos I)': {
+        partidos:    1,
+        victorias:   0,
+        empates:     0,
+        derrotas:    1,
+        golesFavor:  1,
+        golesContra: 2,
+      },
+      'Copa de la R.F.E.F. (Fase Regional)': {
+        partidos:    6,
+        victorias:   2,
+        empates:     2,
+        derrotas:    2,
+        golesFavor:  11,
+        golesContra: 9,
+      },
+    },
+  },
+
+  jugadores: [
+
+    // PORTEROS
+
+
+    
+    // DEFENSAS
+    
+
+    // CENTROCAMPISTAS
+    
+
+    // DELANTEROS
+    
+
+  ],
+
+  // ENTRENADORES
+  cuerpoTecnico: [
+    
+  ],
+};
+
 window.CLUB_DATA = CLUB_DATA;
