@@ -1837,7 +1837,7 @@ CLUB_DATA.temporadas['2006-07'] = {
 
   
   estadisticasEquipo: {
-    posicion: 1,
+    posicion: 19,
     desglose: {
       'Segunda División B': {
         partidos:    38,
