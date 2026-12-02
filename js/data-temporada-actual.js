@@ -3057,7 +3057,7 @@ CLUB_DATA.temporadas['2026-27'] = {
       dorsal: 19,
       posicion: 'Mediocentro',
       enClubDesde: '2025',
-      contratoHasta: '2028',
+      contratoHasta: '2026',
       stats: {},
       partidos: [],
     },
