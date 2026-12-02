@@ -40,6 +40,17 @@
         'El contador no está disponible ahora mismo, seguramente por los bloqueos de LaLiga a Cloudflare durante los partidos. Si quieres verlo, usa una VPN.',
       bloqueoCache:
         'No se puede actualizar ahora mismo, seguramente por los bloqueos de LaLiga a Cloudflare durante los partidos. Para ver las cifras al día, usa una VPN.',
+      verMapa: 'Toca un país para ver desde qué zonas nos visitan',
+      cerrar: 'Cerrar',
+      visitasDe: 'visitas',
+      cargando: 'Cargando…',
+      sinCiudades:
+        'Aún no hay datos por ciudad de este país. Se guardan desde que se añadió el mapa.',
+      errorCiudades:
+        'No se pueden cargar las zonas ahora mismo (puede ser un bloqueo de LaLiga a Cloudflare).',
+      aproximado:
+        'Ubicación aproximada: la deduce la red desde la que se conecta cada visita, así que a veces sale la ciudad del operador.',
+      zonaDesconocida: 'Zona sin identificar',
     },
     en: {
       total: 'Total visits',
@@ -58,6 +69,17 @@
         'The counter is unavailable right now, most likely because of LaLiga’s blocking of Cloudflare in Spain during matches. Use a VPN if you want to see it.',
       bloqueoCache:
         'Can’t update right now, most likely because of LaLiga’s blocking of Cloudflare in Spain during matches. Use a VPN to see the latest figures.',
+      verMapa: 'Tap a country to see which areas our visitors come from',
+      cerrar: 'Close',
+      visitasDe: 'visits',
+      cargando: 'Loading…',
+      sinCiudades:
+        'No city data for this country yet. It is collected since the map was added.',
+      errorCiudades:
+        'Can’t load the areas right now (it may be LaLiga’s blocking of Cloudflare).',
+      aproximado:
+        'Approximate location: it comes from each visitor’s network, so sometimes it shows the provider’s city.',
+      zonaDesconocida: 'Unidentified area',
     },
   };
 
@@ -124,7 +146,9 @@
     const max = lista.length ? lista[0].total : 1;
 
     const filas = lista
-      .map((p) => fila(bandera(p.pais), nombrePais(p.pais), p.total, total, max))
+      .map((p) =>
+        fila(bandera(p.pais), nombrePais(p.pais), p.total, total, max, p.pais),
+      )
       .join('');
     const filaOtros =
       otros > 0
@@ -155,6 +179,7 @@
       ${
         filas
           ? `<h3 class="visitas-subtitulo">${tx('top')}</h3>
+             <p class="visitas-pista"><i class="fas fa-map-location-dot"></i> ${tx('verMapa')}</p>
              <ul class="visitas-paises">${filas}${filaOtros}</ul>`
           : ''
       }
@@ -185,11 +210,15 @@
     return partes.length ? `<p class="visitas-desde">${partes.join(' · ')}</p>` : '';
   }
 
-  function fila(icono, nombre, n, total, max) {
+  function fila(icono, nombre, n, total, max, codigo) {
     const pct = total ? Math.round((n / total) * 1000) / 10 : 0;
     const ancho = Math.max(2, Math.round((n / max) * 100));
+    const clicable = codigo && codigo !== 'XX';
+    const attrs = clicable
+      ? ` class="visitas-pais visitas-pais-clicable" data-pais="${codigo}" role="button" tabindex="0" aria-haspopup="dialog" title="${nombre}"`
+      : ' class="visitas-pais"';
     return `
-      <li class="visitas-pais">
+      <li${attrs}>
         ${icono}
         <span class="visitas-pais-nombre">${nombre}</span>
         <span class="visitas-barra"><span style="width:${ancho}%"></span></span>
@@ -208,7 +237,235 @@
   function render() {
     renderWidget();
     renderFooter();
+    if (paisAbierto) pintarModal();
   }
+
+  // ---------- Mapa por país (recuadro emergente) ----------
+  //
+  // Al tocar un país se abre un recuadro con un mapa (Leaflet +
+  // teselas de CARTO/OpenStreetMap, gratis) y las ciudades o zonas
+  // aproximadas desde donde se ha visitado. Leaflet solo se descarga
+  // la primera vez que se abre.
+
+  const LEAFLET_CSS = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css';
+  const LEAFLET_JS = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js';
+
+  let paisAbierto = null;
+  let estadoCiudades = null; // { pais, estado: 'cargando'|'ok'|'error', ciudades }
+  let mapa = null;
+  let promesaLeaflet = null;
+  let focoPrevio = null;
+
+  function esc(t) {
+    return String(t == null ? '' : t).replace(/[&<>"']/g, (c) => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
+    })[c]);
+  }
+
+  function cargarLeaflet() {
+    if (window.L) return Promise.resolve(window.L);
+    if (promesaLeaflet) return promesaLeaflet;
+    promesaLeaflet = new Promise((ok, mal) => {
+      const css = document.createElement('link');
+      css.rel = 'stylesheet';
+      css.href = LEAFLET_CSS;
+      document.head.appendChild(css);
+      const js = document.createElement('script');
+      js.src = LEAFLET_JS;
+      js.onload = () => ok(window.L);
+      js.onerror = () => {
+        promesaLeaflet = null;
+        mal(new Error('leaflet'));
+      };
+      document.head.appendChild(js);
+    });
+    return promesaLeaflet;
+  }
+
+  function crearModal() {
+    let m = document.getElementById('visitasModal');
+    if (m) return m;
+    m = document.createElement('div');
+    m.id = 'visitasModal';
+    m.className = 'visitas-modal';
+    m.hidden = true;
+    m.innerHTML = `
+      <div class="visitas-modal-fondo" data-cerrar></div>
+      <div class="visitas-modal-caja" role="dialog" aria-modal="true" aria-labelledby="visitasModalTitulo">
+        <div class="visitas-modal-cabecera">
+          <span class="visitas-modal-bandera"></span>
+          <h3 id="visitasModalTitulo" class="visitas-modal-titulo"></h3>
+          <span class="visitas-modal-total"></span>
+          <button type="button" class="visitas-modal-cerrar" data-cerrar><i class="fas fa-xmark"></i></button>
+        </div>
+        <div class="visitas-mapa" id="visitasMapa"></div>
+        <div class="visitas-modal-cuerpo"></div>
+      </div>`;
+    m.addEventListener('click', (e) => {
+      if (e.target.closest('[data-cerrar]')) cerrarModal();
+    });
+    document.body.appendChild(m);
+    return m;
+  }
+
+  function abrirModal(codigo) {
+    focoPrevio = document.activeElement;
+    paisAbierto = codigo;
+    const m = crearModal();
+    m.hidden = false;
+    document.body.classList.add('visitas-modal-abierto');
+    pintarModal();
+    m.querySelector('.visitas-modal-cerrar').focus();
+
+    if (!estadoCiudades || estadoCiudades.pais !== codigo || estadoCiudades.estado === 'error') {
+      estadoCiudades = { pais: codigo, estado: 'cargando', ciudades: [] };
+      pintarModal();
+      pedir('/ciudades?pais=' + encodeURIComponent(codigo))
+        .then((r) => {
+          if (paisAbierto !== codigo) return;
+          estadoCiudades = { pais: codigo, estado: 'ok', ciudades: r.ciudades || [] };
+          pintarModal();
+        })
+        .catch(() => {
+          if (paisAbierto !== codigo) return;
+          estadoCiudades = { pais: codigo, estado: 'error', ciudades: [] };
+          pintarModal();
+        });
+    }
+  }
+
+  function cerrarModal() {
+    const m = document.getElementById('visitasModal');
+    if (m) m.hidden = true;
+    document.body.classList.remove('visitas-modal-abierto');
+    paisAbierto = null;
+    if (mapa) {
+      mapa.remove();
+      mapa = null;
+    }
+    if (focoPrevio && focoPrevio.focus) focoPrevio.focus();
+  }
+
+  function nombreZona(c) {
+    if (c.ciudad && c.region && c.region !== c.ciudad) return `${esc(c.ciudad)} <small>(${esc(c.region)})</small>`;
+    return esc(c.ciudad || c.region) || tx('zonaDesconocida');
+  }
+
+  function pintarModal() {
+    const m = document.getElementById('visitasModal');
+    if (!m || !paisAbierto) return;
+    const codigo = paisAbierto;
+    const p = datos && (datos.paises || []).find((x) => x.pais === codigo);
+
+    m.querySelector('.visitas-modal-bandera').innerHTML = bandera(codigo);
+    m.querySelector('.visitas-modal-titulo').textContent = nombrePais(codigo);
+    m.querySelector('.visitas-modal-total').textContent = p ? `${numero(p.total)} ${tx('visitasDe')}` : '';
+    m.querySelector('.visitas-modal-cerrar').setAttribute('aria-label', tx('cerrar'));
+
+    const cuerpo = m.querySelector('.visitas-modal-cuerpo');
+    const divMapa = m.querySelector('#visitasMapa');
+    const est = estadoCiudades && estadoCiudades.pais === codigo ? estadoCiudades : null;
+
+    if (!est || est.estado === 'cargando') {
+      divMapa.hidden = true;
+      cuerpo.innerHTML = `<p class="visitas-modal-nota"><i class="fas fa-spinner fa-spin"></i> ${tx('cargando')}</p>`;
+      return;
+    }
+    if (est.estado === 'error') {
+      divMapa.hidden = true;
+      cuerpo.innerHTML = `<p class="visitas-modal-nota"><i class="fas fa-circle-info"></i> ${tx('errorCiudades')}</p>`;
+      return;
+    }
+    if (!est.ciudades.length) {
+      divMapa.hidden = true;
+      cuerpo.innerHTML = `<p class="visitas-modal-nota"><i class="fas fa-circle-info"></i> ${tx('sinCiudades')}</p>`;
+      return;
+    }
+
+    const max = est.ciudades[0].total || 1;
+    const sumaCiudades = est.ciudades.reduce((s, c) => s + c.total, 0);
+    cuerpo.innerHTML = `
+      <ol class="visitas-ciudades">
+        ${est.ciudades
+          .map((c, i) => `
+            <li class="visitas-ciudad" data-i="${i}">
+              <span class="visitas-ciudad-nombre">${c.ciudad ? esc(c.ciudad) : esc(c.region) || tx('zonaDesconocida')}${c.ciudad && c.region && c.region !== c.ciudad ? ` <small>${esc(c.region)}</small>` : ''}</span>
+              <span class="visitas-barra"><span style="width:${Math.max(3, Math.round((c.total / max) * 100))}%"></span></span>
+              <span class="visitas-ciudad-num">${numero(c.total)}</span>
+            </li>`)
+          .join('')}
+      </ol>
+      <p class="visitas-modal-nota visitas-modal-aprox"><i class="fas fa-circle-info"></i> ${tx('aproximado')}</p>`;
+
+    const conCoords = est.ciudades.filter((c) => c.lat != null && c.lon != null);
+    if (!conCoords.length) {
+      divMapa.hidden = true;
+      return;
+    }
+    divMapa.hidden = false;
+    cargarLeaflet()
+      .then((L) => {
+        if (paisAbierto !== codigo) return;
+        if (mapa) mapa.remove();
+        mapa = L.map(divMapa, { scrollWheelZoom: false, attributionControl: true });
+        L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
+          subdomains: 'abcd',
+          maxZoom: 12,
+          attribution:
+            '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a>',
+        }).addTo(mapa);
+
+        const marcadores = conCoords.map((c) => {
+          const radio = 6 + Math.round(Math.sqrt(c.total / max) * 16);
+          const mk = L.circleMarker([c.lat, c.lon], {
+            radius: radio,
+            color: '#FFD700',
+            weight: 2,
+            fillColor: '#003DA5',
+            fillOpacity: 0.75,
+          })
+            .bindPopup(`<strong>${nombreZona(c)}</strong><br>${numero(c.total)} ${tx('visitasDe')}`)
+            .addTo(mapa);
+          mk._scCiudad = c;
+          return mk;
+        });
+
+        const grupo = L.featureGroup(marcadores);
+        mapa.fitBounds(grupo.getBounds(), { padding: [30, 30], maxZoom: 9 });
+        setTimeout(() => mapa && mapa.invalidateSize(), 50);
+
+        // Tocar una ciudad de la lista la centra en el mapa.
+        cuerpo.querySelectorAll('.visitas-ciudad').forEach((li) => {
+          li.addEventListener('click', () => {
+            const c = est.ciudades[Number(li.dataset.i)];
+            const mk = marcadores.find((x) => x._scCiudad === c);
+            if (mk && mapa) {
+              mapa.setView(mk.getLatLng(), Math.max(mapa.getZoom(), 8));
+              mk.openPopup();
+            }
+          });
+        });
+      })
+      .catch(() => {
+        divMapa.hidden = true;
+      });
+  }
+
+  document.addEventListener('click', (e) => {
+    const li = e.target.closest && e.target.closest('.visitas-pais-clicable');
+    if (li) abrirModal(li.dataset.pais);
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && paisAbierto) {
+      cerrarModal();
+      return;
+    }
+    const li = e.target.closest && e.target.closest('.visitas-pais-clicable');
+    if (li && (e.key === 'Enter' || e.key === ' ')) {
+      e.preventDefault();
+      abrirModal(li.dataset.pais);
+    }
+  });
 
   // main.js (al inyectar el footer) e i18n.js (al cambiar de idioma)
   // llaman a esto para repintar.

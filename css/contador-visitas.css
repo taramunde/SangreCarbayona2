@@ -189,6 +189,203 @@
   margin-right: 4px;
 }
 
+/* --- Países clicables (abren el mapa) --- */
+.visitas-pista {
+  margin: -2px 24px 4px;
+  font-size: 0.8rem;
+  color: var(--gray-500);
+}
+
+.visitas-pista i {
+  color: var(--secondary-color);
+  margin-right: 4px;
+}
+
+.visitas-pais-clicable {
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background 0.15s ease;
+}
+
+.visitas-pais-clicable:hover,
+.visitas-pais-clicable:focus-visible {
+  background: var(--gray-50);
+  outline: none;
+}
+
+.visitas-pais-clicable:focus-visible {
+  box-shadow: 0 0 0 2px var(--secondary-color);
+}
+
+.visitas-pais-clicable .visitas-pais-nombre {
+  text-decoration: underline dotted var(--gray-400);
+  text-underline-offset: 3px;
+}
+
+/* --- Recuadro emergente con el mapa --- */
+.visitas-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.visitas-modal[hidden] {
+  display: none !important;
+}
+
+body.visitas-modal-abierto {
+  overflow: hidden;
+}
+
+.visitas-modal-fondo {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 20, 60, 0.55);
+  backdrop-filter: blur(2px);
+}
+
+.visitas-modal-caja {
+  position: relative;
+  width: 100%;
+  max-width: 640px;
+  max-height: calc(100vh - 32px);
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border-radius: 14px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+  overflow: hidden;
+  animation: visitasModalEntra 0.18s ease-out;
+}
+
+@keyframes visitasModalEntra {
+  from { opacity: 0; transform: translateY(12px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+
+.visitas-modal-cabecera {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px 14px 20px;
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+  color: var(--white);
+}
+
+.visitas-modal-bandera .visitas-bandera {
+  display: block;
+}
+
+.visitas-modal-titulo {
+  flex: 1;
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--white);
+}
+
+.visitas-modal-total {
+  font-family: var(--font-heading);
+  color: var(--secondary-light);
+  white-space: nowrap;
+}
+
+.visitas-modal-cerrar {
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--white);
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.visitas-modal-cerrar:hover,
+.visitas-modal-cerrar:focus-visible {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.visitas-mapa {
+  height: 300px;
+  flex-shrink: 0;
+  background: var(--gray-100);
+}
+
+.visitas-mapa[hidden] {
+  display: none;
+}
+
+.visitas-modal-cuerpo {
+  overflow-y: auto;
+  padding: 8px 20px 4px;
+}
+
+.visitas-ciudades {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.visitas-ciudad {
+  display: grid;
+  grid-template-columns: minmax(110px, 1.3fr) 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 4px;
+  border-bottom: 1px solid var(--gray-100);
+  cursor: pointer;
+}
+
+.visitas-ciudad:hover {
+  background: var(--gray-50);
+}
+
+.visitas-ciudad-nombre {
+  font-weight: 600;
+  color: var(--gray-800);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.visitas-ciudad-nombre small {
+  font-weight: 400;
+  color: var(--gray-500);
+}
+
+.visitas-ciudad-num {
+  min-width: 40px;
+  font-family: var(--font-heading);
+  color: var(--primary-color);
+  text-align: right;
+}
+
+.visitas-modal-nota {
+  margin: 12px 0;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--gray-500);
+}
+
+.visitas-modal-nota i {
+  color: var(--gray-400);
+  margin-right: 4px;
+}
+
+.visitas-modal-aprox {
+  font-size: 0.75rem;
+}
+
+.visitas-modal .leaflet-popup-content {
+  font-family: var(--font-body, inherit);
+}
+
 /* --- Móvil --- */
 @media (max-width: 600px) {
   .visitas-cifras {
@@ -216,5 +413,27 @@
   }
   .visitas-barra {
     display: none;
+  }
+  .visitas-pista {
+    margin-left: 16px;
+    margin-right: 16px;
+  }
+  .visitas-modal {
+    padding: 0;
+    align-items: flex-end;
+  }
+  .visitas-modal-caja {
+    max-width: none;
+    max-height: 92vh;
+    border-radius: 16px 16px 0 0;
+  }
+  .visitas-mapa {
+    height: 240px;
+  }
+  .visitas-ciudad {
+    grid-template-columns: 1fr auto;
+  }
+  .visitas-modal-cuerpo {
+    padding: 6px 16px 4px;
   }
 }

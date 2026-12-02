@@ -4,8 +4,9 @@ La web (GitHub Pages) no puede guardar datos, así que el contador vive en un
 **Cloudflare Worker** con una base de datos **D1**. Todo gratis con el plan
 Free (100.000 visitas contadas al día de margen).
 
-Solo se guardan totales por país y por día. **Ni IPs, ni cookies**: el país lo
-da Cloudflare. En la web solo se usa `sessionStorage` (para no contar dos veces
+Solo se guardan totales por país, por día y por ciudad aproximada. **Ni IPs,
+ni cookies**: el país y la ciudad los deduce Cloudflare (las coordenadas se
+redondean a ~10 km y solo sirven para el mapa). En la web solo se usa `sessionStorage` (para no contar dos veces
 la misma sesión) y `localStorage` (visitas pendientes por bloqueo y últimas
 cifras vistas).
 
@@ -70,6 +71,16 @@ publicada ya cuenta, y aparecen el widget de la portada y la línea del footer.
 ---
 
 ## Notas
+
+- **Mapa por país**: en el widget de la portada, al tocar un país se abre un
+  recuadro con un mapa (Leaflet + teselas de CARTO/OpenStreetMap, gratis) y
+  la lista de ciudades o zonas aproximadas. Los datos salen de
+  `GET /ciudades?pais=ES`. La tabla `visitas_ciudad` la crea el Worker solo
+  la primera vez (no hay que tocar la consola de D1). Las visitas anteriores
+  a este cambio solo tienen país, así que el desglose por ciudad empieza a
+  llenarse desde que se pega el `worker.js` nuevo en Cloudflare.
+  Para ver las ciudades en la consola de D1:
+  `SELECT * FROM visitas_ciudad ORDER BY total DESC;`
 
 - **Bloqueos de LaLiga**: los días de partido, varios operadores españoles
   bloquean IPs de Cloudflare y el Worker no responde (`ERR_CONNECTION_TIMED_OUT`).

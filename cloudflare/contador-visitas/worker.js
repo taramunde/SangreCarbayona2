@@ -8,10 +8,13 @@
                      en su momento (bloqueos de LaLiga) y llega más tarde;
                      se acepta hasta MAX_DIAS_ATRAS días atrás
      GET  /stats  -> solo devuelve las estadísticas (cacheadas 30 s)
+     GET  /ciudades?pais=ES -> ciudades/zonas aproximadas de ese país, con
+                     coordenadas redondeadas (~10 km), para el mapa
 
    Necesita una base de datos D1 enlazada con el nombre de variable "DB"
-   (ver LEEME.md). No guarda IPs ni nada personal: solo totales por país
-   y por día.
+   (ver LEEME.md). No guarda IPs ni nada personal: solo totales por país,
+   por día y por ciudad aproximada (la que Cloudflare deduce de la IP).
+   La tabla de ciudades la crea el propio Worker la primera vez.
    =================================== */
 
 // Solo cuentan las visitas que vengan de la web publicada.
@@ -30,6 +33,7 @@ const BOTS =
   /bot|crawl|spider|slurp|facebookexternalhit|whatsapp|telegram|discord|preview|headless|lighthouse|pagespeed|curl|wget|python|axios|node-fetch|go-http/i;
 
 const MAX_PAISES = 10;
+const MAX_CIUDADES = 60;
 const MAX_DIAS_ATRAS = 30;
 
 export default {
@@ -59,6 +63,12 @@ export default {
                 'ON CONFLICT(dia) DO UPDATE SET total = total + 1',
             ).bind(dia),
           ]);
+          // Aparte y sin que un fallo aquí estropee el contador principal.
+          try {
+            await sumarCiudad(env, pais, request.cf || {});
+          } catch (err) {
+            console.error('ciudad', err);
+          }
         }
         return responderJson(await estadisticas(env), cors, 'no-store');
       }
@@ -68,6 +78,17 @@ export default {
           await estadisticas(env),
           cors,
           'public, max-age=30',
+        );
+      }
+
+      if (url.pathname === '/ciudades' && request.method === 'GET') {
+        const pais = normalizarPais(
+          (url.searchParams.get('pais') || '').toUpperCase(),
+        );
+        return responderJson(
+          await ciudades(env, pais),
+          cors,
+          'public, max-age=60',
         );
       }
 
@@ -100,6 +121,62 @@ async function estadisticas(env) {
     desde: (desde.results[0] && desde.results[0].desde) || null,
     paises: paises.results,
   };
+}
+
+// ---------- Ciudades (mapa) ----------
+
+let tablaCiudadesLista = false;
+
+async function asegurarTablaCiudades(env) {
+  if (tablaCiudadesLista) return;
+  await env.DB.prepare(
+    'CREATE TABLE IF NOT EXISTS visitas_ciudad (' +
+      'pais TEXT NOT NULL, region TEXT NOT NULL, ciudad TEXT NOT NULL, ' +
+      'lat REAL, lon REAL, total INTEGER NOT NULL DEFAULT 0, ' +
+      'PRIMARY KEY (pais, region, ciudad))',
+  ).run();
+  tablaCiudadesLista = true;
+}
+
+// Cloudflare deduce ciudad, región y coordenadas de la IP (aproximado).
+// Las coordenadas se redondean a 1 decimal (~10 km): solo sirven para
+// pintar el punto en el mapa.
+async function sumarCiudad(env, pais, cf) {
+  if (pais === 'XX') return;
+  const ciudad = limpiarTexto(cf.city);
+  const region = limpiarTexto(cf.region);
+  if (!ciudad && !region) return;
+  const lat = redondear(cf.latitude);
+  const lon = redondear(cf.longitude);
+  await asegurarTablaCiudades(env);
+  await env.DB.prepare(
+    'INSERT INTO visitas_ciudad (pais, region, ciudad, lat, lon, total) ' +
+      'VALUES (?1, ?2, ?3, ?4, ?5, 1) ' +
+      'ON CONFLICT(pais, region, ciudad) DO UPDATE SET total = total + 1, ' +
+      'lat = COALESCE(lat, excluded.lat), lon = COALESCE(lon, excluded.lon)',
+  )
+    .bind(pais, region, ciudad, lat, lon)
+    .run();
+}
+
+async function ciudades(env, pais) {
+  await asegurarTablaCiudades(env);
+  const res = await env.DB.prepare(
+    'SELECT ciudad, region, lat, lon, total FROM visitas_ciudad ' +
+      'WHERE pais = ?1 ORDER BY total DESC LIMIT ?2',
+  )
+    .bind(pais, MAX_CIUDADES)
+    .all();
+  return { pais, ciudades: res.results || [] };
+}
+
+function limpiarTexto(t) {
+  return String(t || '').trim().slice(0, 80);
+}
+
+function redondear(n) {
+  const v = parseFloat(n);
+  return Number.isFinite(v) ? Math.round(v * 10) / 10 : null;
 }
 
 // Cloudflare da 'XX' si no sabe el país y 'T1' para la red Tor.
