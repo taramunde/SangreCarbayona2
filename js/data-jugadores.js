@@ -330,36 +330,6 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'img/jugadores/Femenias.webp',
   },
 
-  'gaston-fernando-pezzuti': {
-    nombre: 'Gastón Fernando',
-    apellidos: 'Pezzuti',
-    nombreCompleto: 'Gastón Fernando Pezzuti',
-    apodo: 'Gastón Pezzuti',
-    posicion: 'Portero',
-    posicionCorta: 'PO',
-    altura: 1.85,
-    nacionalidad: ['Argentina'],
-    lugarNacimiento: 'Buenos Aires',
-    provinciaNacimiento: 'Buenos Aires',
-    fechaNacimiento: '1976-02-09',
-    imagen: 'https://i.postimg.cc/brYgsd1K/Gaston-Pezzuti-PNG.webp',
-    seleccion: {
-      pais: 'Argentina',
-      bandera: 'https://flagcdn.com/16x12/ar.webp',
-      datos: [
-        {
-          categoria: 'U20',
-          partidos: 1,
-          goles: 0,
-          asistencias: 0,
-          minutos: 1,
-          amarillas: 0,
-          rojas: 0,
-        },
-      ],
-    },
-  },
-
   'gorka-giralt-amotxategi': {
     nombre: 'Gorka',
     apellidos: 'Giralt Amotxategi',
@@ -808,6 +778,36 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Las Palmas',
     fechaNacimiento: '1978-03-25',
     imagen: 'https://i.ibb.co/MyvJdTvK/Orlando-Quintana-PNG.webp',
+  },
+
+  'gaston-fernando-pezzuti': {
+    nombre: 'Gastón Fernando',
+    apellidos: 'Pezzuti',
+    nombreCompleto: 'Gastón Fernando Pezzuti',
+    apodo: 'Pezzuti',
+    posicion: 'Portero',
+    posicionCorta: 'PO',
+    altura: 1.85,
+    nacionalidad: ['Argentina'],
+    lugarNacimiento: 'Buenos Aires',
+    provinciaNacimiento: 'Buenos Aires',
+    fechaNacimiento: '1976-02-09',
+    imagen: 'https://i.postimg.cc/brYgsd1K/Gaston-Pezzuti-PNG.webp',
+    seleccion: {
+      pais: 'Argentina',
+      bandera: 'https://flagcdn.com/16x12/ar.webp',
+      datos: [
+        {
+          categoria: 'U20',
+          partidos: 1,
+          goles: 0,
+          asistencias: 0,
+          minutos: 1,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
   },
 
   'pol-freixanet-viejo': {
