@@ -51,6 +51,8 @@
       aproximado:
         'Ubicación aproximada: la deduce la red desde la que se conecta cada visita, así que a veces sale la ciudad del operador.',
       zonaDesconocida: 'Zona sin identificar',
+      capaMapa: 'Mapa',
+      capaSatelite: 'Satélite',
     },
     en: {
       total: 'Total visits',
@@ -80,6 +82,8 @@
       aproximado:
         'Approximate location: it comes from each visitor’s network, so sometimes it shows the provider’s city.',
       zonaDesconocida: 'Unidentified area',
+      capaMapa: 'Map',
+      capaSatelite: 'Satellite',
     },
   };
 
@@ -250,6 +254,8 @@
   const LEAFLET_CSS = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css';
   const LEAFLET_JS = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js';
 
+  const CLAVE_CAPA = 'sc_visitas_capa'; // 'mapa' o 'satelite' (se recuerda)
+
   let paisAbierto = null;
   let estadoCiudades = null; // { pais, estado: 'cargando'|'ok'|'error', ciudades }
   let mapa = null;
@@ -408,11 +414,59 @@
         if (paisAbierto !== codigo) return;
         if (mapa) mapa.remove();
         mapa = L.map(divMapa, { scrollWheelZoom: false, attributionControl: true });
-        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-          maxZoom: 12,
-          attribution:
-            '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>',
-        }).addTo(mapa);
+        // Dos fondos gratis y sin clave: mapa normal (OpenStreetMap) y
+        // satélite (Esri) con los nombres de ciudades y fronteras encima.
+        const capas = {
+          mapa: L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            maxZoom: 12,
+            attribution:
+              '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>',
+          }),
+          satelite: L.layerGroup([
+            L.tileLayer(
+              'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+              {
+                maxZoom: 12,
+                attribution:
+                  'Imágenes &copy; <a href="https://www.esri.com" target="_blank" rel="noopener">Esri</a>, Maxar, Earthstar Geographics',
+              },
+            ),
+            L.tileLayer(
+              'https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',
+              { maxZoom: 12 },
+            ),
+          ]),
+        };
+        let capaActual = leerJSON(CLAVE_CAPA, 'mapa') === 'satelite' ? 'satelite' : 'mapa';
+        capas[capaActual].addTo(mapa);
+
+        const Selector = L.Control.extend({
+          options: { position: 'topright' },
+          onAdd() {
+            const div = L.DomUtil.create('div', 'visitas-capas');
+            div.innerHTML = ['mapa', 'satelite']
+              .map(
+                (k) =>
+                  `<button type="button" data-capa="${k}" class="${k === capaActual ? 'activa' : ''}">` +
+                  `<i class="fas ${k === 'mapa' ? 'fa-map' : 'fa-earth-europe'}"></i> ${tx(k === 'mapa' ? 'capaMapa' : 'capaSatelite')}</button>`,
+              )
+              .join('');
+            L.DomEvent.disableClickPropagation(div);
+            div.addEventListener('click', (e) => {
+              const btn = e.target.closest('button[data-capa]');
+              if (!btn || btn.dataset.capa === capaActual) return;
+              mapa.removeLayer(capas[capaActual]);
+              capaActual = btn.dataset.capa;
+              capas[capaActual].addTo(mapa);
+              guardarJSON(CLAVE_CAPA, capaActual);
+              div.querySelectorAll('button').forEach((b) =>
+                b.classList.toggle('activa', b.dataset.capa === capaActual),
+              );
+            });
+            return div;
+          },
+        });
+        new Selector().addTo(mapa);
 
         const marcadores = conCoords.map((c) => {
           const radio = 6 + Math.round(Math.sqrt(c.total / max) * 16);

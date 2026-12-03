@@ -386,6 +386,37 @@ body.visitas-modal-abierto {
   font-family: var(--font-body, inherit);
 }
 
+/* Botones Mapa / Satélite */
+.visitas-capas {
+  display: flex;
+  background: var(--white);
+  border-radius: 8px;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+.visitas-capas button {
+  border: none;
+  background: var(--white);
+  color: var(--gray-700, #333);
+  font: 600 0.8rem var(--font-body, inherit);
+  padding: 7px 11px;
+  cursor: pointer;
+}
+
+.visitas-capas button + button {
+  border-left: 1px solid var(--gray-100);
+}
+
+.visitas-capas button i {
+  margin-right: 4px;
+}
+
+.visitas-capas button.activa {
+  background: var(--primary-color);
+  color: var(--white);
+}
+
 /* --- Móvil --- */
 @media (max-width: 600px) {
   .visitas-cifras {
