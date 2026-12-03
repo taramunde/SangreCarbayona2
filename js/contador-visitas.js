@@ -413,12 +413,12 @@
       .then((L) => {
         if (paisAbierto !== codigo) return;
         if (mapa) mapa.remove();
-        mapa = L.map(divMapa, { scrollWheelZoom: false, attributionControl: true });
+        mapa = L.map(divMapa, { scrollWheelZoom: true, attributionControl: true, maxZoom: 17 });
         // Dos fondos gratis y sin clave: mapa normal (OpenStreetMap) y
         // satélite (Esri) con los nombres de ciudades y fronteras encima.
         const capas = {
           mapa: L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-            maxZoom: 12,
+            maxZoom: 17,
             attribution:
               '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>',
           }),
@@ -426,14 +426,14 @@
             L.tileLayer(
               'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
               {
-                maxZoom: 12,
+                maxZoom: 17,
                 attribution:
                   'Imágenes &copy; <a href="https://www.esri.com" target="_blank" rel="noopener">Esri</a>, Maxar, Earthstar Geographics',
               },
             ),
             L.tileLayer(
               'https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',
-              { maxZoom: 12 },
+              { maxZoom: 17 },
             ),
           ]),
         };
@@ -484,7 +484,7 @@
         });
 
         const grupo = L.featureGroup(marcadores);
-        mapa.fitBounds(grupo.getBounds(), { padding: [30, 30], maxZoom: 9 });
+        mapa.fitBounds(grupo.getBounds(), { padding: [30, 30], maxZoom: conCoords.length === 1 ? 12 : 11 });
         setTimeout(() => mapa && mapa.invalidateSize(), 50);
 
         // Tocar una ciudad de la lista la centra en el mapa.
@@ -493,7 +493,7 @@
             const c = est.ciudades[Number(li.dataset.i)];
             const mk = marcadores.find((x) => x._scCiudad === c);
             if (mk && mapa) {
-              mapa.setView(mk.getLatLng(), Math.max(mapa.getZoom(), 11));
+              mapa.setView(mk.getLatLng(), Math.max(mapa.getZoom(), 13));
               mk.openPopup();
             }
           });
