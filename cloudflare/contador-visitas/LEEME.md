@@ -73,7 +73,7 @@ publicada ya cuenta, y aparecen el widget de la portada y la línea del footer.
 ## Notas
 
 - **Mapa por país**: en el widget de la portada, al tocar un país se abre un
-  recuadro con un mapa (Leaflet + teselas de CARTO/OpenStreetMap, gratis) y
+  recuadro con un mapa (Leaflet + teselas de OpenStreetMap, gratis y sin clave) y
   la lista de ciudades o zonas aproximadas. Los datos salen de
   `GET /ciudades?pais=ES`. La tabla `visitas_ciudad` la crea el Worker solo
   la primera vez (no hay que tocar la consola de D1). Las visitas anteriores

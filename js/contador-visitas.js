@@ -243,7 +243,7 @@
   // ---------- Mapa por país (recuadro emergente) ----------
   //
   // Al tocar un país se abre un recuadro con un mapa (Leaflet +
-  // teselas de CARTO/OpenStreetMap, gratis) y las ciudades o zonas
+  // teselas de OpenStreetMap, gratis y sin clave) y las ciudades o zonas
   // aproximadas desde donde se ha visitado. Leaflet solo se descarga
   // la primera vez que se abre.
 
@@ -408,11 +408,10 @@
         if (paisAbierto !== codigo) return;
         if (mapa) mapa.remove();
         mapa = L.map(divMapa, { scrollWheelZoom: false, attributionControl: true });
-        L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
-          subdomains: 'abcd',
+        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
           maxZoom: 12,
           attribution:
-            '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a>',
+            '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>',
         }).addTo(mapa);
 
         const marcadores = conCoords.map((c) => {
