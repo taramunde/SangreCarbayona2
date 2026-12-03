@@ -6,7 +6,7 @@ Free (100.000 visitas contadas al día de margen).
 
 Solo se guardan totales por país, por día y por ciudad aproximada. **Ni IPs,
 ni cookies**: el país y la ciudad los deduce Cloudflare (las coordenadas se
-redondean a ~10 km y solo sirven para el mapa). En la web solo se usa `sessionStorage` (para no contar dos veces
+redondean a ~1 km y solo sirven para el mapa). En la web solo se usa `sessionStorage` (para no contar dos veces
 la misma sesión) y `localStorage` (visitas pendientes por bloqueo y últimas
 cifras vistas).
 

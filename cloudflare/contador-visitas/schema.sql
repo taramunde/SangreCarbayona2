@@ -13,7 +13,7 @@ CREATE TABLE IF NOT EXISTS visitas_dia (
 );
 
 -- Ciudad / zona aproximada (la deduce Cloudflare de la IP; la IP no se
--- guarda). Coordenadas redondeadas a ~10 km, solo para el mapa.
+-- guarda). Coordenadas redondeadas a ~1 km, solo para el mapa.
 -- El Worker crea esta tabla solo si no existe, no hace falta pegarla.
 CREATE TABLE IF NOT EXISTS visitas_ciudad (
   pais   TEXT NOT NULL,

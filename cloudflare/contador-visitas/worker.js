@@ -9,7 +9,7 @@
                      se acepta hasta MAX_DIAS_ATRAS días atrás
      GET  /stats  -> solo devuelve las estadísticas (cacheadas 30 s)
      GET  /ciudades?pais=ES -> ciudades/zonas aproximadas de ese país, con
-                     coordenadas redondeadas (~10 km), para el mapa
+                     coordenadas redondeadas (~1 km), para el mapa
 
    Necesita una base de datos D1 enlazada con el nombre de variable "DB"
    (ver LEEME.md). No guarda IPs ni nada personal: solo totales por país,
@@ -139,7 +139,8 @@ async function asegurarTablaCiudades(env) {
 }
 
 // Cloudflare deduce ciudad, región y coordenadas de la IP (aproximado).
-// Las coordenadas se redondean a 1 decimal (~10 km): solo sirven para
+// Las coordenadas (las del centro de la ciudad que da Cloudflare, no las
+// de la persona) se redondean a 2 decimales (~1 km): solo sirven para
 // pintar el punto en el mapa.
 async function sumarCiudad(env, pais, cf) {
   if (pais === 'XX') return;
@@ -153,7 +154,7 @@ async function sumarCiudad(env, pais, cf) {
     'INSERT INTO visitas_ciudad (pais, region, ciudad, lat, lon, total) ' +
       'VALUES (?1, ?2, ?3, ?4, ?5, 1) ' +
       'ON CONFLICT(pais, region, ciudad) DO UPDATE SET total = total + 1, ' +
-      'lat = COALESCE(lat, excluded.lat), lon = COALESCE(lon, excluded.lon)',
+      'lat = COALESCE(excluded.lat, lat), lon = COALESCE(excluded.lon, lon)',
   )
     .bind(pais, region, ciudad, lat, lon)
     .run();
@@ -176,7 +177,7 @@ function limpiarTexto(t) {
 
 function redondear(n) {
   const v = parseFloat(n);
-  return Number.isFinite(v) ? Math.round(v * 10) / 10 : null;
+  return Number.isFinite(v) ? Math.round(v * 100) / 100 : null;
 }
 
 // Cloudflare da 'XX' si no sabe el país y 'T1' para la red Tor.

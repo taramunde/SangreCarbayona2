@@ -493,7 +493,7 @@
             const c = est.ciudades[Number(li.dataset.i)];
             const mk = marcadores.find((x) => x._scCiudad === c);
             if (mk && mapa) {
-              mapa.setView(mk.getLatLng(), Math.max(mapa.getZoom(), 8));
+              mapa.setView(mk.getLatLng(), Math.max(mapa.getZoom(), 11));
               mk.openPopup();
             }
           });
