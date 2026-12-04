@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Álex Arias (Alejandro Miguel Arias de Haro) – Mediapunta del Real Oviedo | Sangre Carbayona</title>
+
+    <!-- Rutas ajustadas con ../ para salir de la carpeta fichas -->
+    <link
+      rel="icon"
+      type="image/webp"
+      href="../img/varios/LogoSangreCarbayona.webp"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/ficha-jugador-styles.css" />
+    <link rel="stylesheet" href="../css/partidos.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Ajuste uniforme de fotos de jugadores -->
+    <style>
+      .player-main-photo,
+      .squad-image img,
+      .player-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 20%;
+        transform: scale(1.08);
+        filter: brightness(1.08) contrast(0.95); /* compensa el oscurecimiento visual por scale + sombras */
+      }
+
+      /* Para la ficha individual - altura fija */
+      .player-photo-wrapper {
+        height: 450px;
+        overflow: hidden;
+      }
+
+      .player-main-photo {
+        height: 100%;
+      }
+    </style>
+
+    <!-- ============================================================
+         META OPEN GRAPH — URLs ABSOLUTAS para WhatsApp / Telegram
+         ============================================================ -->
+    <meta
+      name="description"
+      content="Álex Arias (Alejandro Miguel Arias de Haro), mediapunta del Real Oviedo (2006/07): 19 partidos. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta property="og:title" content="Alejandro Miguel Arias de Haro - Real Oviedo" />
+    <meta
+      property="og:description"
+      content="Álex Arias (Alejandro Miguel Arias de Haro), mediapunta del Real Oviedo (2006/07): 19 partidos. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta property="og:image" content="https://taramunde.github.io/SangreCarbayona2/img/jugadores/AlexArias.webp" />
+    <meta property="og:image:alt" content="Foto de Alejandro Miguel Arias de Haro - Real Oviedo" />
+    <meta
+      property="og:url"
+      content="https://taramunde.github.io/SangreCarbayona2/fichas/alejandro-miguel-arias-de-haro.html"
+    />
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Sangre Carbayona" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Alejandro Miguel Arias de Haro - Real Oviedo" />
+    <meta
+      name="twitter:description"
+      content="Álex Arias (Alejandro Miguel Arias de Haro), mediapunta del Real Oviedo (2006/07): 19 partidos. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta name="twitter:image" content="https://taramunde.github.io/SangreCarbayona2/img/jugadores/AlexArias.webp" />
+
+    <!-- ============================================================
+         CANONICAL: las fichas históricas con sufijo de temporada
+         (ej: alvaro-lemos-2024-25.html) tienen el mismo contenido que
+         la ficha sin sufijo del mismo jugador. Sin esta etiqueta,
+         Google las trataría como contenido duplicado. https://taramunde.github.io/SangreCarbayona2/fichas/alejandro-miguel-arias-de-haro.html
+         siempre apunta a la versión sin sufijo, tanto si esta página
+         ES esa versión canónica como si es una variante histórica.
+         ============================================================ -->
+    <link rel="canonical" href="https://taramunde.github.io/SangreCarbayona2/fichas/alejandro-miguel-arias-de-haro.html" />
+
+    <!-- Datos estructurados (JSON-LD) para resultados enriquecidos
+         de Google al buscar el nombre del jugador. El objeto completo
+         lo construye generador/generar.js (ver construirJsonLdPersona),
+         para poder omitir con seguridad los campos que no tengamos
+         confirmados en vez de dejarlos vacíos o inventados. -->
+    <script type="application/ld+json">
+      {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Alejandro Miguel Arias de Haro",
+  "url": "https://taramunde.github.io/SangreCarbayona2/fichas/alejandro-miguel-arias-de-haro.html",
+  "image": "https://taramunde.github.io/SangreCarbayona2/img/jugadores/AlexArias.webp",
+  "jobTitle": "Mediapunta",
+  "birthDate": "1989-06-13",
+  "height": "1.7 m",
+  "nationality": "Española",
+  "birthPlace": {
+    "@type": "Place",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Avilés",
+      "addressRegion": "Asturias"
+    }
+  },
+  "memberOf": {
+    "@type": "SportsTeam",
+    "name": "Real Oviedo",
+    "sport": "Fútbol"
+  }
+}
+    </script>
+
+    <link rel="preconnect" href="https://taramunde.github.io/SangreCarbayona2/img/jugadores/AlexArias.webp" />
+
+    <!-- Datos inyectados para que app.js funcione -->
+    <script>
+      window.PLAYER_DATA_STATIC = {
+        id: 'alejandro-miguel-arias-de-haro',
+        season: '2006-07',
+        nombre: 'Alejandro Miguel Arias de Haro',
+        imagen: 'https://taramunde.github.io/SangreCarbayona2/img/jugadores/AlexArias.webp',
+        posicion: 'Mediapunta',
+        codigo: 'alejandro-miguel-arias-de-haro',
+      };
+    </script>
+  </head>
+  <body>
+    <!-- Título real en el HTML servido, para que los buscadores lo vean
+         sin depender de que se ejecute el JavaScript: app.js reemplaza
+         todo el contenedor de la foto/nombre por su cuenta, así que aquí
+         no puede vivir el <h1> visible normal — se oculta visualmente
+         con .sr-only (sigue siendo legible por lectores de pantalla y
+         buscadores). -->
+    <h1 class="sr-only">
+      Alejandro Miguel Arias de Haro — Ficha del Real Oviedo | Sangre Carbayona
+    </h1>
+
+    <!-- Header (Rutas con ../) -->
+    <header class="main-header" id="header-placeholder"></header>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+      <div class="search-container">
+        <form class="search-form">
+          <input
+            type="text"
+            data-i18n="buscar"
+            placeholder="Buscar en la web..."
+            aria-label="Buscar en la web"
+          />
+          <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <button class="close-search" id="closeSearch">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Player Hero -->
+    <section class="player-hero">
+      <div class="player-hero-bg"><div class="bg-pattern"></div></div>
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="../index.html" data-i18n="nav_inicio">Inicio</a
+          ><span>/</span> <a href="#" data-i18n="nav_equipo">Equipo</a><span>/</span>
+          <a href="../primer-equipo.html" data-i18n="nav_primer_equipo"
+            >Primer Equipo</a
+          ><span>/</span>
+          <span class="current">Alejandro Miguel Arias de Haro</span>
+        </div>
+        <div class="player-hero-content" id="fichaJugadorContent"></div>
+      </div>
+    </section>
+
+    <!-- Stats Tabs -->
+    <section class="player-stats-section">
+      <div class="container">
+        <div class="stats-tabs">
+          <button
+            class="stats-tab active"
+            data-tab="Overview"
+            data-i18n="rendimiento"
+          >
+            Resumen
+          </button>
+          <button class="stats-tab" data-tab="Matches" data-i18n="partidos">
+            Partidos
+          </button>
+          <button class="stats-tab" data-tab="Career" data-i18n="historial">
+            Trayectoria
+          </button>
+        </div>
+        <div class="tab-content active" id="tabOverview"></div>
+        <div class="tab-content" id="tabMatches"></div>
+        <div class="tab-content" id="tabCareer"></div>
+      </div>
+    </section>
+
+    <!-- Lista ESTÁTICA de partidos (la escribe generador/generar.js a
+         partir de los datos). Está en el HTML servido para que Google la
+         lea sin ejecutar JavaScript y siga los enlaces a /partidos/. -->
+    <!-- Resumen ESTÁTICO en texto (lo escribe generador/generar.js).
+         Es contenido visible en el HTML servido: sin él, Google solo ve
+         una página casi vacía hasta ejecutar el JavaScript y suele
+         dejarla como "rastreada, actualmente sin indexar". -->
+    <section class="ficha-resumen-estatico">
+      <div class="container">
+        <div class="ficha-resumen-caja">
+          <h2><span data-en="Álex Arias (Alejandro Miguel Arias de Haro) at Real Oviedo">Álex Arias (Alejandro Miguel Arias de Haro) en el Real Oviedo</span></h2>
+          <p><span data-en="<strong>Alejandro Miguel Arias de Haro</strong>, known as <strong>Álex Arias</strong>, was part of Real Oviedo's squad as attacking midfielder in the 2006/07 season. With the club: 19 matches. Born in Avilés (Asturias) on June 13, 1989."><strong>Alejandro Miguel Arias de Haro</strong>, conocido como <strong>Álex Arias</strong>, formó parte de la plantilla del Real Oviedo como mediapunta en la temporada 2006/07. Con el club suma 19 partidos. Nació en Avilés (Asturias) el 13 de junio de 1989.</span></p>
+          <p class="ficha-resumen-enlaces"><a href="../partidos/jugadores.html"><span data-en="All players and managers from A to Z">Todos los jugadores y entrenadores de la A a la Z</span></a> · <a href="../partidos/index.html"><span data-en="Real Oviedo results">Resultados del Real Oviedo</span></a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ficha-partidos-estaticos">
+      <div class="container">
+        <details>
+          <summary><span data-en="Matches by Alejandro Miguel Arias de Haro with Real Oviedo (19)">Partidos de Alejandro Miguel Arias de Haro con el Real Oviedo (19)</span></summary>
+          <ul>
+          <li><small data-en="26 May 2007">26 may 2007</small><a href="../partidos/cultural-y-deportiva-leonesa-real-oviedo-2007-05-26.html">Cultural y Deportiva Leonesa 1-0 Real Oviedo</a></li>
+          <li><small data-en="19 May 2007">19 may 2007</small><a href="../partidos/real-oviedo-club-marino-de-luanco-2007-05-19.html">Real Oviedo 1-1 Club Marino de Luanco</a></li>
+          <li><small data-en="29 Apr 2007">29 abr 2007</small><a href="../partidos/real-union-club-real-oviedo-2007-04-29.html">Real Unión Club 3-1 Real Oviedo</a></li>
+          <li><small data-en="22 Apr 2007">22 abr 2007</small><a href="../partidos/real-oviedo-real-sociedad-b-2007-04-22.html">Real Oviedo 2-3 Real Sociedad B</a></li>
+          <li><small data-en="15 Apr 2007">15 abr 2007</small><a href="../partidos/sd-eibar-real-oviedo-2007-04-15.html">S.D. Eibar 3-0 Real Oviedo</a></li>
+          <li><small data-en="8 Apr 2007">8 abr 2007</small><a href="../partidos/real-oviedo-cf-palencia-2007-04-08.html">Real Oviedo 0-0 C.F. Palencia</a></li>
+          <li><small data-en="3 Mar 2007">3 mar 2007</small><a href="../partidos/real-oviedo-amurrio-club-2007-03-03.html">Real Oviedo 2-0 Amurrio Club</a></li>
+          <li><small data-en="24 Jan 2007">24 ene 2007</small><a href="../partidos/real-oviedo-racing-de-santander-b-2007-01-24.html">Real Oviedo 0-2 Racing de Santander B</a></li>
+          <li><small data-en="10 Jan 2007">10 ene 2007</small><a href="../partidos/racing-de-santander-b-real-oviedo-2007-01-10.html">Racing de Santander B 1-1 Real Oviedo</a></li>
+          <li><small data-en="17 Dec 2006">17 dic 2006</small><a href="../partidos/real-oviedo-burgos-cf-2006-12-17.html">Real Oviedo 1-1 Burgos C.F.</a></li>
+          <li><small data-en="13 Dec 2006">13 dic 2006</small><a href="../partidos/real-oviedo-rc-celta-de-vigo-b-2006-12-13.html">Real Oviedo 2-0 R.C. Celta de Vigo B</a></li>
+          <li><small data-en="3 Dec 2006">3 dic 2006</small><a href="../partidos/real-oviedo-real-union-club-2006-12-03.html">Real Oviedo 1-0 Real Unión Club</a></li>
+          <li><small data-en="22 Nov 2006">22 nov 2006</small><a href="../partidos/cd-universidad-de-oviedo-real-oviedo-2006-11-22.html">C.D. Universidad de Oviedo 2-1 Real Oviedo</a></li>
+          <li><small data-en="16 Nov 2006">16 nov 2006</small><a href="../partidos/real-oviedo-cd-universidad-de-oviedo-2006-11-16.html">Real Oviedo 3-0 C.D. Universidad de Oviedo</a></li>
+          <li><small data-en="29 Oct 2006">29 oct 2006</small><a href="../partidos/cd-logrones-real-oviedo-2006-10-29.html">C.D. Logroñés 0-0 Real Oviedo</a></li>
+          <li><small data-en="21 Oct 2006">21 oct 2006</small><a href="../partidos/real-oviedo-cd-universidad-de-oviedo-2006-10-21.html">Real Oviedo 2-4 C.D. Universidad de Oviedo</a></li>
+          <li><small data-en="15 Oct 2006">15 oct 2006</small><a href="../partidos/real-oviedo-sd-lemona-2006-10-15.html">Real Oviedo 1-0 S.D. Lemona</a></li>
+          <li><small data-en="8 Oct 2006">8 oct 2006</small><a href="../partidos/amurrio-club-real-oviedo-2006-10-08.html">Amurrio Club 1-0 Real Oviedo</a></li>
+          <li><small data-en="30 Aug 2006">30 ago 2006</small><a href="../partidos/sd-eibar-real-oviedo-2006-08-30.html">S.D. Eibar 2-1 Real Oviedo</a></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer" id="footer-placeholder"></footer>
+
+    <!-- Scripts (Rutas con ../) -->
+    <script src="../js/i18n.js?nocache=20261204v14"></script>
+    <script src="../js/data-club.js?nocache=20261204v14"></script>
+    <script src="../js/data-jugadores.js?nocache=20261204v14"></script>
+    <script src="../js/busqueda.js?nocache=20261204v14"></script>
+    <script src="../js/data-temporada-actual.js?nocache=20261204v14"></script>
+    <script src="../js/data-historico.js?nocache=20261204v14"></script>
+    <script src="../js/data-utils.js?nocache=20261204v14"></script>
+    <script src="../js/data-indice-partidos.js?nocache=20261204v14"></script>
+    <script src="../js/data-resumenes.js?nocache=20261204v14"></script>
+    <script src="../js/app.js?nocache=20261204v14"></script>
+    <script src="../js/script.js?nocache=20261204v14"></script>
+    <script src="../js/main.js?nocache=20261204v14"></script>
+  </body>
+</html>
