@@ -447,7 +447,11 @@
     goleador:
       /maximo goleador|maximos goleadores|pichichi|mas goles|quien (ha )?marcado mas|quienes (han )?marcado mas|goleadores/,
     masPartidos:
-      /mas partidos|mas veces ha jugado|mas apariciones|quien (ha )?jugado mas/,
+      /mas partidos|mas veces ha jugado|mas apariciones|mas encuentros|quien(es)? (ha |han )?jugado mas/,
+    masAsistencias:
+      /mas asistencias|maximos? asistentes?|\basistentes\b|mas pases de gol|quien(es)? (ha |han )?dado mas (asistencias|pases)|quien(es)? (ha |han )?asistido mas/,
+    masMinutos: /mas minutos/,
+    masVictorias: /mas victorias|mas partidos ganados|quien(es)? (ha |han )?ganado mas/,
     // También el verbo ("¿a quién ha goleado más el Oviedo?"); \b evita
     // "goleador".
     goleada:
@@ -1231,6 +1235,28 @@
       plu: 'rojas',
       titulo: 'Más tarjetas rojas',
     },
+    asistencias: {
+      clase: 'jugador',
+      excluirPortero: true,
+      valor: (s) => s.asist,
+      sing: 'asistencia',
+      plu: 'asistencias',
+      titulo: 'Máximos asistentes',
+    },
+    minutos: {
+      clase: 'jugador',
+      valor: (s) => s.min,
+      sing: 'minuto',
+      plu: 'minutos',
+      titulo: 'Más minutos jugados',
+    },
+    victoriasEntrenador: {
+      clase: 'entrenador',
+      valor: (s) => s.v,
+      sing: 'victoria',
+      plu: 'victorias',
+      titulo: 'Entrenadores con más victorias',
+    },
   };
 
   function rankingPersonas(f, clave, ascendente) {
@@ -1258,25 +1284,305 @@
     return filas;
   }
 
-  function respuestaRanking(f, clave, ascendente) {
+  function respuestaRanking(f, clave, ascendente, cuantos) {
     const cfg = RANKINGS[clave];
     const filas = rankingPersonas(f, clave, ascendente);
     const ctx = contexto(f);
     if (!filas.length) return `No tengo datos para ese ranking${esc(ctx)}.`;
     const titulo =
       typeof cfg.titulo === 'function' ? cfg.titulo(ascendente) : cfg.titulo;
-    const top = filas.slice(0, 10);
+    // "Los 20 máximos goleadores", "top 5": tantos como se pidan; si no,
+    // los 10 primeros.
+    const n = cuantos || 10;
+    const top = filas.slice(0, n);
     return (
       `<b>${esc(titulo)}${esc(ctx)}:</b><ol>` +
       top
         .map(
           (x) =>
-            `<li>${enlace(x.per.nombre, x.per.url)} — ${plural(x.valor, cfg.sing, cfg.plu)}${cfg.sufijo || ''}</li>`,
+            `<li>${enlace(x.per.nombre, x.per.url)} — ${x.valor.toLocaleString('es-ES')} ${x.valor === 1 ? cfg.sing : cfg.plu}${cfg.sufijo || ''}</li>`,
         )
         .join('') +
       '</ol>' +
-      (filas.length > 10
+      (filas.length > n
         ? `<small>El ranking completo está en el ${enlace('buscador', url('buscador.html'))}.</small>`
+        : '')
+    );
+  }
+
+  // "Los 20 máximos goleadores", "top 5 de asistentes", "dime 3
+  // porteros con más partidos": cuántos puestos se piden (máx. 100).
+  function detectarTop(q) {
+    const m =
+      q.match(/\btop (\d+)\b/) ||
+      q.match(
+        /\b(?:los|las|dime|dame|lista de|listado de)? ?(\d+) (?:maximos|mayores|mejores|primeros|primeras|jugadores|porteros|entrenadores|goleadores|asistentes|que mas)\b/,
+      );
+    if (!m) return null;
+    const n = parseInt(m[1], 10);
+    return n > 0 && n <= 100 ? n : null;
+  }
+
+  // ── UMBRALES ─────────────────────────────────────────────────
+  // "Jugadores con más de 100 partidos", "porteros con al menos 50
+  // partidos", "¿quién ha marcado 20 goles o más?", "entre 10 y 20
+  // goles", "entrenadores con más de 30 victorias", "jugadores con 2
+  // rojas en la 2006/07". Se responde solo con la lista de quien cumple
+  // la condición y su cifra: nada más.
+  const NUMEROS_TEXTO = {
+    un: 1,
+    uno: 1,
+    una: 1,
+    dos: 2,
+    tres: 3,
+    cuatro: 4,
+    cinco: 5,
+    seis: 6,
+    siete: 7,
+    ocho: 8,
+    nueve: 9,
+    diez: 10,
+    once: 11,
+    doce: 12,
+    quince: 15,
+    veinte: 20,
+    veinticinco: 25,
+    treinta: 30,
+    cuarenta: 40,
+    cincuenta: 50,
+    sesenta: 60,
+    setenta: 70,
+    ochenta: 80,
+    noventa: 90,
+    cien: 100,
+    ciento: 100,
+    doscientos: 200,
+    doscientas: 200,
+    trescientos: 300,
+    trescientas: 300,
+    cuatrocientos: 400,
+    quinientos: 500,
+    mil: 1000,
+  };
+  const RE_NUM_TXT = `(\\d+(?:\\.\\d{3})*|${Object.keys(NUMEROS_TEXTO)
+    .sort((a, b) => b.length - a.length)
+    .join('|')})`;
+
+  // Qué se cuenta. El orden importa: lo más largo primero.
+  const STATS_UMBRAL = [
+    { re: 'partidos ganados|victorias', clave: 'v', sing: 'victoria', plu: 'victorias' },
+    { re: 'partidos empatados|empates', clave: 'e', sing: 'empate', plu: 'empates' },
+    { re: 'partidos perdidos|derrotas', clave: 'd', sing: 'derrota', plu: 'derrotas' },
+    { re: 'partidos dirigidos|partidos|encuentros|apariciones|veces', clave: 'pj', sing: 'partido', plu: 'partidos' },
+    { re: 'goles encajados|goles en contra', clave: 'encajados', sing: 'gol encajado', plu: 'goles encajados' },
+    { re: 'goles|gol', clave: 'goles', sing: 'gol', plu: 'goles' },
+    { re: 'asistencias|asistencia|pases de gol', clave: 'asist', sing: 'asistencia', plu: 'asistencias' },
+    { re: 'tarjetas amarillas|amarillas|amarilla', clave: 'amar', sing: 'amarilla', plu: 'amarillas' },
+    { re: 'tarjetas rojas|rojas|roja|expulsiones', clave: 'rojas', sing: 'roja', plu: 'rojas' },
+    { re: 'tarjetas', clave: 'tarjetas', sing: 'tarjeta', plu: 'tarjetas' },
+    { re: 'minutos', clave: 'min', sing: 'minuto', plu: 'minutos' },
+    { re: 'temporadas|campanas', clave: 'temporadas', sing: 'temporada', plu: 'temporadas' },
+  ];
+  const RE_STAT_TXT = `(${STATS_UMBRAL.map((s) => s.re).join('|')})`;
+
+  const OPS_UMBRAL = [
+    ['>', 'mas de|mas que|por encima de|superiores a|superior a|pasan de|pasa de|pasado de|sobrepasan|sobrepasa|superan|supera|superado|superen'],
+    ['>=', 'al menos|por lo menos|como minimo|un minimo de|minimo de|minimo'],
+    ['<', 'menos de|por debajo de|inferiores a|inferior a|no llegan a|no llega a|no lleguen a'],
+    ['<=', 'como maximo|como mucho|un maximo de|maximo de'],
+    ['=', 'exactamente|justo|con'],
+  ];
+  const PRE_NUM = '(?:(?:los|las|el|la) )?';
+  const RE_UMBRAL_OP = new RegExp(
+    `\\b(${OPS_UMBRAL.map((o) => o[1]).join('|')}) ${PRE_NUM}${RE_NUM_TXT} ${RE_STAT_TXT}\\b(?: o (mas|menos)\\b)?`,
+  );
+  // "20 goles o más" / "20 o más goles" (sin nada delante).
+  const RE_UMBRAL_SUFIJO = new RegExp(
+    `\\b${RE_NUM_TXT} ${RE_STAT_TXT} o (mas|menos)\\b`,
+  );
+  const RE_UMBRAL_SUFIJO2 = new RegExp(
+    `\\b${RE_NUM_TXT} o (mas|menos) ${RE_STAT_TXT}\\b`,
+  );
+  const RE_UMBRAL_ENTRE = new RegExp(
+    `\\bentre ${PRE_NUM}${RE_NUM_TXT} y ${PRE_NUM}${RE_NUM_TXT} ${RE_STAT_TXT}\\b`,
+  );
+
+  // Solo la condición, sin decir qué se cuenta ("¿y con más de 150?"),
+  // para los seguimientos.
+  const RE_SOLO_CIFRA = new RegExp(
+    `\\b(${OPS_UMBRAL.slice(0, 4)
+      .map((o) => o[1])
+      .join('|')}) ${PRE_NUM}${RE_NUM_TXT}\\b`,
+  );
+
+  function numeroDe(t) {
+    if (t in NUMEROS_TEXTO) return NUMEROS_TEXTO[t];
+    return parseInt(String(t).replace(/\./g, ''), 10);
+  }
+
+  function statDe(t) {
+    return STATS_UMBRAL.find((s) => new RegExp(`^(?:${s.re})$`).test(t));
+  }
+
+  // Devuelve { op, n, n2?, stat, texto } o null. "texto" es el trozo de
+  // la pregunta reconocido, para quitarlo antes de buscar temporadas
+  // ("entre 10 y 20 goles" no es un rango de temporadas).
+  function detectarUmbral(pregunta) {
+    const t = minusculasSinTildes(pregunta).replace(/\s+/g, ' ');
+    let m = t.match(RE_UMBRAL_ENTRE);
+    if (m) {
+      let a = numeroDe(m[1]);
+      let b = numeroDe(m[2]);
+      if (a > b) [a, b] = [b, a];
+      return { op: 'entre', n: a, n2: b, stat: statDe(m[3]), texto: m[0] };
+    }
+    m = t.match(RE_UMBRAL_OP);
+    if (m) {
+      let op = OPS_UMBRAL.find((o) => new RegExp(`^(?:${o[1]})$`).test(m[1]))[0];
+      if (m[4] === 'mas') op = '>=';
+      else if (m[4] === 'menos') op = '<=';
+      return { op, n: numeroDe(m[2]), stat: statDe(m[3]), texto: m[0] };
+    }
+    m = t.match(RE_UMBRAL_SUFIJO);
+    if (m)
+      return {
+        op: m[3] === 'mas' ? '>=' : '<=',
+        n: numeroDe(m[1]),
+        stat: statDe(m[2]),
+        texto: m[0],
+      };
+    m = t.match(RE_UMBRAL_SUFIJO2);
+    if (m)
+      return {
+        op: m[2] === 'mas' ? '>=' : '<=',
+        n: numeroDe(m[1]),
+        stat: statDe(m[3]),
+        texto: m[0],
+      };
+    return null;
+  }
+
+  function cumpleUmbral(v, u) {
+    switch (u.op) {
+      case '>':
+        return v > u.n;
+      case '>=':
+        return v >= u.n;
+      case '<':
+        return v < u.n;
+      case '<=':
+        return v <= u.n;
+      case 'entre':
+        return v >= u.n && v <= u.n2;
+      default:
+        return v === u.n;
+    }
+  }
+
+  function textoUmbral(u, entrenador) {
+    const st = u.stat;
+    const unidad = (n) =>
+      `${n.toLocaleString('es-ES')} ${n === 1 ? st.sing : st.plu}` +
+      (entrenador && st.clave === 'pj' ? (n === 1 ? ' dirigido' : ' dirigidos') : '');
+    if (u.op === 'entre')
+      return `entre ${u.n.toLocaleString('es-ES')} y ${unidad(u.n2)}`;
+    const pre = {
+      '>': 'más de ',
+      '>=': 'al menos ',
+      '<': 'menos de ',
+      '<=': 'como máximo ',
+      '=': '',
+    }[u.op];
+    return pre + unidad(u.n);
+  }
+
+  function respuestaPlantilla(f) {
+    const filas = rankingPersonas(f, 'partidos');
+    const ctx = contexto(f);
+    if (!filas.length) return `No tengo jugadores registrados${esc(ctx)}.`;
+    return (
+      `<b>${plural(filas.length, 'jugador', 'jugadores')}</b>${esc(ctx)}:<ol>` +
+      filas
+        .map(
+          (x) =>
+            `<li>${enlace(x.per.nombre, x.per.url)} — ${plural(x.valor, 'partido', 'partidos')}</li>`,
+        )
+        .join('') +
+      '</ol>'
+    );
+  }
+
+  function respuestaUmbral(u, f, q) {
+    const st = u.stat;
+    const entrenador = /entrenador|mister|tecnico|\bdirigid/.test(q);
+    const soloPortero =
+      !entrenador && (st.clave === 'encajados' || /\bporter[oa]s?\b|guardamet/.test(q));
+    if (entrenador && !['pj', 'v', 'e', 'd', 'temporadas'].includes(st.clave))
+      return 'De los entrenadores solo tengo partidos dirigidos, victorias, empates, derrotas y temporadas.';
+    const valor = (s) => {
+      switch (st.clave) {
+        case 'pj':
+          return s.pj;
+        case 'encajados':
+        case 'goles':
+          return s.goles; // en los porteros, s.goles ya son los encajados
+        case 'asist':
+          return s.asist;
+        case 'amar':
+          return s.amar;
+        case 'rojas':
+          return s.rojas;
+        case 'tarjetas':
+          return s.amar + s.rojas;
+        case 'min':
+          return s.min;
+        case 'temporadas':
+          return s.temporadas.size;
+        default:
+          return s[st.clave]; // v, e, d
+      }
+    };
+    const filas = [];
+    M.personas.forEach((per) => {
+      if (per.clase !== (entrenador ? 'entrenador' : 'jugador')) return;
+      const esPortero = per.d.posicion === 'Portero';
+      if (soloPortero && !esPortero) return;
+      // Los goles de un portero son los que encaja: fuera de "goles".
+      if (!soloPortero && st.clave === 'goles' && esPortero) return;
+      const s = statsPersona(per, f);
+      if (!s.pj) return;
+      const v = valor(s);
+      if (cumpleUmbral(v, u)) filas.push({ per, v });
+    });
+    filas.sort(
+      (a, b) => b.v - a.v || a.per.nombre.localeCompare(b.per.nombre, 'es'),
+    );
+    const quien = entrenador
+      ? ['entrenador', 'entrenadores']
+      : soloPortero
+        ? ['portero', 'porteros']
+        : ['jugador', 'jugadores'];
+    const cond = textoUmbral(u, entrenador);
+    const ctx = contexto(f);
+    if (!filas.length)
+      return `Ningún ${quien[0]} tiene ${esc(cond)}${esc(ctx)}.`;
+    const MAX = 100;
+    const unidad = (n) =>
+      st.clave === 'min'
+        ? `${n.toLocaleString('es-ES')} min`
+        : plural(n, st.sing, st.plu);
+    return (
+      `<b>${plural(filas.length, quien[0], quien[1])}</b> con ${esc(cond)}${esc(ctx)}:<ol>` +
+      filas
+        .slice(0, MAX)
+        .map(
+          (x) =>
+            `<li>${enlace(x.per.nombre, x.per.url)} — ${unidad(x.v)}</li>`,
+        )
+        .join('') +
+      '</ol>' +
+      (filas.length > MAX
+        ? `<small>… y ${filas.length - MAX} más.</small>`
         : '')
     );
   }
@@ -1447,21 +1753,6 @@
       t =
         `El Oviedo ${encajados ? 'encajó' : 'marcó'} <b>${plural(n, 'gol', 'goles')}</b> en ${plural(b.pj, 'partido', 'partidos')}${esc(ctx)}` +
         ` (${media(n)} por partido).`;
-      t += `<br><small>${encajados ? `Marcó ${b.gf}` : `Encajó ${b.gc}`}. Balance: ${textoBalance(b)}.</small>`;
-      const extremo = conMarcador
-        .slice()
-        .sort((a, c) =>
-          encajados
-            ? c.golesContra - a.golesContra
-            : c.golesFavor - a.golesFavor,
-        )[0];
-      if (extremo)
-        t += `<br>Partido con más goles ${encajados ? 'encajados' : 'marcados'}:<ul>${filaPartido(extremo)}</ul>`;
-      if (!encajados && !f.rival) {
-        const g = rankingPersonas(f, 'goles')[0];
-        if (g)
-          t += `Máximo goleador: ${enlace(g.per.nombre, g.per.url)} (${plural(g.valor, 'gol', 'goles')}).`;
-      }
     } else {
       t = `El Oviedo ha jugado <b>${plural(b.pj, 'partido', 'partidos')}</b>${esc(ctx)}: ${textoBalance(b)}.`;
     }
@@ -1488,17 +1779,15 @@
       t += `<br><small>Todos los partidos: ${enlace(`temporada ${nombreTemporada(f.temporada)}`, url(`partidos/temporada-${f.temporada}.html`))}.</small>`;
     if (f.rival) {
       t += `<br>Último: <ul>${filaPartido(lista[lista.length - 1])}</ul>Historial completo: ${enlaceHistorialRival(f.rival)}.`;
-    } else if (f.temporada && !it.goles && !it.encajados) {
-      const g = rankingPersonas(f, 'goles')[0];
-      if (g)
-        t += `<br>Máximo goleador: ${enlace(g.per.nombre, g.per.url)} (${plural(g.valor, 'gol', 'goles')}).`;
     }
     return t;
   }
 
   const EJEMPLOS = [
     '¿Cuántos goles ha marcado Linares?',
+    '¿Qué jugadores tienen más de 100 partidos?',
     '¿Cuántas veces hemos jugado contra el Sporting?',
+    '¿Quién ha dado más asistencias?',
     '¿Quién es el máximo goleador contra el Lugo?',
     '¿De dónde es Borja Bastón?',
     '¿Quién era el entrenador en la 2017/18?',
@@ -1629,6 +1918,32 @@
         .trim()
         .replace(/^(?:y|e|pero|entonces|también|tambien)\s+/i, '');
       return { texto: `${prev.nombrePrefijo} ${original}`, entendido: null };
+    }
+
+    // "Jugadores con más de 100 partidos" → "¿y con más de 150?" / "¿y
+    // menos de 10?": se cambia solo la cifra (y el sentido) de la
+    // condición anterior; el resto de la pregunta nueva se añade como
+    // filtro ("¿y con más de 50 en Segunda B?").
+    const umbralPrev = detectarUmbral(prev.texto);
+    if (umbralPrev && !detectarUmbral(pregunta)) {
+      const t = minusculasSinTildes(pregunta).replace(/[¿?¡!]/g, ' ').replace(/\s+/g, ' ');
+      const m = t.match(RE_SOLO_CIFRA);
+      if (m) {
+        const restoNuevo = t
+          .replace(m[0], ' ')
+          .replace(/^\s*(?:y|e|pero|entonces|tambien)\b/, ' ')
+          .replace(/\b(?:con|y)\s*$/, ' ')
+          .replace(/^\s*con\b/, ' ')
+          .replace(/\s+/g, ' ')
+          .trim();
+        const base = minusculasSinTildes(prev.texto)
+          .replace(/\s+/g, ' ')
+          .replace(umbralPrev.texto, `${m[1]} ${m[2]} ${umbralPrev.stat.plu}`);
+        return {
+          texto: restoNuevo ? `${base} ${restoNuevo}` : base,
+          combinado: true,
+        };
+      }
     }
 
     let qQuePregunta = actual.intenciones ? actual.pregunta : prev.pregunta;
@@ -1806,10 +2121,19 @@
       );
     }
 
-    const rango = detectarRango(pregunta);
+    // "Más de 100 partidos", "entre 10 y 20 goles": se quita de la
+    // pregunta antes de buscar temporadas, para que esos números no se
+    // tomen por años.
+    const umbral = detectarUmbral(pregunta);
+    const sinUmbral = umbral
+      ? minusculasSinTildes(pregunta)
+          .replace(/\s+/g, ' ')
+          .replace(umbral.texto, ' ')
+      : pregunta;
+    const rango = detectarRango(sinUmbral);
     if (rango && rango.noExiste)
       return `No tengo datos de esas temporadas (${esc(rango.noExiste)}).`;
-    const temp = rango ? rango.unica : detectarTemporada(q, pregunta);
+    const temp = rango ? rango.unica : detectarTemporada(q, sinUmbral);
     if (temp && temp.noExiste)
       return `No tengo datos de la temporada ${esc(temp.noExiste)}.`;
     const f = {
@@ -1821,6 +2145,7 @@
     };
 
     const persona = ents.personas[0];
+    if (umbral && umbral.stat && !persona) return respuestaUmbral(umbral, f, q);
     if (persona) {
       const per = persona.ref;
       if (it.dorsal) return respuestaDorsal(per);
@@ -1848,20 +2173,39 @@
     if (it.estadio && f.rival) return respuestaEstadio(f.rival);
     if (it.titulos) return respuestaTitulos();
     if (it.hatTrick) return respuestaHatTricks(f);
+    const top = detectarTop(q);
     if (it.tarjetasRanking) {
       const tipoTarjeta = /roja|expuls/.test(q) ? 'rojas' : 'amarillas';
-      return respuestaRanking(f, tipoTarjeta);
+      return respuestaRanking(f, tipoTarjeta, false, top);
     }
     if (it.portero && it.encajados)
-      return respuestaRanking(f, 'encajados', it.menos);
+      return respuestaRanking(f, 'encajados', it.menos, top);
     if (it.portero && it.masPartidos)
-      return respuestaRanking(f, 'partidosPortero');
+      return respuestaRanking(f, 'partidosPortero', false, top);
+    if (it.entrenador && it.masVictorias)
+      return respuestaRanking(f, 'victoriasEntrenador', false, top);
     if (it.entrenador && it.masPartidos)
-      return respuestaRanking(f, 'partidosEntrenador');
+      return respuestaRanking(f, 'partidosEntrenador', false, top);
     if (it.temporadas && it.masPartidos)
-      return respuestaRanking(f, 'temporadas');
-    if (it.goleador && !it.goleada) return respuestaRanking(f, 'goles');
-    if (it.masPartidos) return respuestaRanking(f, 'partidos');
+      return respuestaRanking(f, 'temporadas', false, top);
+    if (it.masAsistencias) return respuestaRanking(f, 'asistencias', false, top);
+    if (it.masMinutos) return respuestaRanking(f, 'minutos', false, top);
+    if (it.goleador && !it.goleada)
+      return respuestaRanking(f, 'goles', false, top);
+    if (it.masPartidos) return respuestaRanking(f, 'partidos', false, top);
+    // "Jugadores de la 2006/07", "plantilla de la temporada pasada",
+    // "¿qué jugadores jugaron contra el Sporting?": quién jugó, con sus
+    // partidos.
+    if (
+      (f.temporada || f.rango || f.rival) &&
+      /\bplantilla\b|\bjugadores\b|quienes jugaron|quien jugo/.test(q) &&
+      !it.entrenador &&
+      !it.goles &&
+      !it.asistencias &&
+      !it.tarjetas &&
+      !it.encajados
+    )
+      return respuestaPlantilla(f);
     if (it.entrenador && (f.temporada || f.rango || f.rival))
       return respuestaEntrenadorTemporada(f);
     if (
