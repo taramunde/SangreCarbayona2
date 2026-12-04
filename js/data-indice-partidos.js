@@ -24,7 +24,6 @@ const INDICE_PARTIDOS = {
   "2006-07|2006-12-10": "cd-alfaro-real-oviedo-2006-12-10",
   "2006-07|2006-12-13": "real-oviedo-rc-celta-de-vigo-b-2006-12-13",
   "2006-07|2006-12-17": "real-oviedo-burgos-cf-2006-12-17",
-  "2006-07|2007-01-06": "club-marino-de-luanco-real-oviedo-2007-01-07",
   "2006-07|2007-01-07": "club-marino-de-luanco-real-oviedo-2007-01-07",
   "2006-07|2007-01-10": "racing-de-santander-b-real-oviedo-2007-01-10",
   "2006-07|2007-01-14": "real-oviedo-cultural-y-deportiva-leonesa-2007-01-14",
