@@ -5860,7 +5860,7 @@
     "lastmod": "2026-12-01"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/jugadores.html": {
-    "hash": "d531cdbde24aaeb2ced4a8e7a02479b1334f3d91",
+    "hash": "95f9029ca82c7578e53b8dc7333997e21606e76c",
     "lastmod": "2026-12-04"
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/entrenador-francisco-jose-carrasco-hidalgo.html": {
@@ -6241,6 +6241,10 @@
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/alberto-mier-martinez.html": {
     "hash": "cc0da2b1b8446a321be92fb877c59d099753ee38",
+    "lastmod": "2026-12-04"
+  },
+  "https://taramunde.github.io/SangreCarbayona2/fichas/marcos-gabriel-pitiot.html": {
+    "hash": "2c079417eabfe7ae5061c119c007e8ce4ba7e49d",
     "lastmod": "2026-12-04"
   }
 }
