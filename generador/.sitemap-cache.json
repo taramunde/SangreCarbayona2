@@ -5860,7 +5860,7 @@
     "lastmod": "2026-12-01"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/jugadores.html": {
-    "hash": "d7c621bd3beb371ad98769cf19cfe38f0c682779",
+    "hash": "d531cdbde24aaeb2ced4a8e7a02479b1334f3d91",
     "lastmod": "2026-12-04"
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/entrenador-francisco-jose-carrasco-hidalgo.html": {
@@ -5960,7 +5960,7 @@
     "lastmod": "2026-12-02"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/temporada-2006-07.html": {
-    "hash": "4e384552ce4d4c5d3cd5e1de60aaedb3053a29cd",
+    "hash": "3d1bb0cafe0ceb96357579359d533fcd12265e55",
     "lastmod": "2026-12-04"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/rival-logrones-cf.html": {
@@ -6056,7 +6056,7 @@
     "lastmod": "2026-12-04"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/rc-celta-de-vigo-b-real-oviedo-2006-12-06.html": {
-    "hash": "ccb09726003e3ae0165c7853096f361df3ff3ca6",
+    "hash": "c3fcf17522890a64a8b914296165b3dd7b51baf6",
     "lastmod": "2026-12-04"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/cd-alfaro-real-oviedo-2006-12-10.html": {
@@ -6064,7 +6064,7 @@
     "lastmod": "2026-12-04"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-rc-celta-de-vigo-b-2006-12-13.html": {
-    "hash": "aa15c142cd39f593f39c1f9ab052ee4eea838ad3",
+    "hash": "a19db00e54e52817f59a0746c88b926bcb7f3864",
     "lastmod": "2026-12-04"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-burgos-cf-2006-12-17.html": {
@@ -6088,7 +6088,7 @@
     "lastmod": "2026-12-04"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-racing-de-santander-b-2007-01-24.html": {
-    "hash": "2310c8d3db11a51b266ede8bb5335395bd8701a4",
+    "hash": "819b78de84a73b296a16fdb91a0710853dafbc22",
     "lastmod": "2026-12-04"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/cd-guijuelo-real-oviedo-2007-01-28.html": {
@@ -6237,6 +6237,10 @@
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/luis-alvarez-alonso.html": {
     "hash": "0c733df9fe5320bf7fb4b08354a26970f6967aa5",
+    "lastmod": "2026-12-04"
+  },
+  "https://taramunde.github.io/SangreCarbayona2/fichas/alberto-mier-martinez.html": {
+    "hash": "cc0da2b1b8446a321be92fb877c59d099753ee38",
     "lastmod": "2026-12-04"
   }
 }
