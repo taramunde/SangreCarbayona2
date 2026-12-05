@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/webp"
+      href="img/varios/LogoSangreCarbayona.webp"
+    />
+    <title>Mapa de campos | Sangre Carbayona</title>
+    <meta
+      name="description"
+      content="Mapa con todos los campos de fútbol en los que ha jugado el Real Oviedo: partidos, resultados y balance en cada estadio, con sus nombres a lo largo del tiempo."
+    />
+    <link rel="stylesheet" href="css/styles.css?nocache=20261205v6" />
+    <link rel="stylesheet" href="css/legal.css?nocache=20261205v6" />
+    <link rel="stylesheet" href="css/campos.css?nocache=20261205v6" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="main-header" id="header-placeholder"></header>
+    <div class="search-overlay" id="searchOverlay">
+      <div class="search-container">
+        <form class="search-form">
+          <input
+            type="text"
+            data-i18n="buscar"
+            placeholder="Buscar en la web..."
+            aria-label="Buscar en la web"
+          />
+          <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <button class="close-search" id="closeSearch">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+    </div>
+    <section class="page-header">
+      <div class="page-header-bg">
+        <img
+          src="https://picsum.photos/seed/stadium-derbis/1920/400"
+          alt="Estadio"
+        />
+      </div>
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html" data-i18n="nav_inicio">Inicio</a><span>/</span>
+          <span class="current" data-i18n="nav_campos">Mapa de campos</span>
+        </div>
+        <h1 class="page-title" data-i18n="nav_campos">Mapa de campos</h1>
+        <p class="page-subtitle">
+          Todos los campos en los que ha jugado el Real Oviedo
+        </p>
+      </div>
+    </section>
+
+    <section class="campos-section">
+      <div class="container" id="camposApp">
+        <div class="cp-resumen" id="camposResumen"></div>
+
+        <div class="cp-filtros">
+          <select id="camposTemporada" aria-label="Temporada"></select>
+          <select id="camposCompeticion" aria-label="Competición"></select>
+          <label class="cp-check">
+            <input type="checkbox" id="camposTartiere" />
+            Incluir el Tartiere
+          </label>
+        </div>
+
+        <div class="cp-mapa-wrap">
+          <div id="camposMapa" class="cp-mapa"></div>
+          <div class="cp-mapa-botones">
+            <button type="button" id="camposPeninsula">Península</button>
+            <button type="button" id="camposCanarias">Canarias</button>
+          </div>
+          <div class="cp-leyenda">
+            <span><i style="background: #1f9d55"></i>Más victorias</span>
+            <span><i style="background: #e0a800"></i>Igualado</span>
+            <span><i style="background: #d64545"></i>Más derrotas</span>
+            <span><i style="background: #1a365d"></i>Carlos Tartiere</span>
+            <span class="cp-leyenda-nota">El tamaño indica cuántas veces se ha jugado allí · ≈ ubicación aproximada</span>
+          </div>
+        </div>
+
+        <div class="cp-lista-cab">
+          <h2>Campos</h2>
+          <input
+            type="search"
+            id="camposBuscar"
+            placeholder="Buscar campo, ciudad o club…"
+            aria-label="Buscar campo, ciudad o club"
+          />
+        </div>
+        <div class="cp-lista" id="camposLista"></div>
+      </div>
+    </section>
+
+    <!-- Compartir página -->
+    <div class="container">
+      <div class="page-share">
+        <p data-i18n="compartir_pagina">Comparte esta página</p>
+        <div class="page-share-buttons" id="pageShareButtons"></div>
+      </div>
+    </div>
+
+    <footer class="main-footer" id="footer-placeholder"></footer>
+
+    <script src="js/data-club.js?nocache=20261205v6"></script>
+    <script src="js/data-jugadores.js?nocache=20261205v6"></script>
+    <script src="js/data-temporada-actual.js?nocache=20261205v6"></script>
+    <script src="js/data-historico.js?nocache=20261205v6"></script>
+    <script src="js/data-utils.js?nocache=20261205v6"></script>
+    <script src="js/data-equipos.js?nocache=20261205v6"></script>
+    <script src="js/data-goles-propia.js?nocache=20261205v6"></script>
+    <script src="js/data-campos.js?nocache=20261205v6"></script>
+    <script src="js/busqueda.js?nocache=20261205v6"></script>
+    <script src="js/i18n.js?nocache=20261205v6"></script>
+    <script src="js/seo.js?nocache=20261205v6"></script>
+    <script src="js/main.js?nocache=20261205v6"></script>
+    <script src="js/script.js?nocache=20261205v6"></script>
+    <script src="js/buscador.js?nocache=20261205v6"></script>
+    <script src="js/campos.js?nocache=20261205v6"></script>
+    <script src="js/compartir-pagina.js?nocache=20261205v6"></script>
+  </body>
+</html>

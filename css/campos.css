@@ -1,0 +1,289 @@
+/* campos.html: mapa de campos donde ha jugado el Oviedo
+   (la cabecera de página viene de legal.css) */
+
+.campos-section {
+  padding: 40px 0 30px;
+}
+
+.cp-resumen {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.cp-dato {
+  background: var(--primary-color);
+  color: #fff;
+  border-radius: 12px;
+  padding: 16px 12px;
+  text-align: center;
+}
+
+.cp-dato b {
+  display: block;
+  font-family: 'Oswald', sans-serif;
+  font-size: 2rem;
+  line-height: 1.1;
+  color: var(--secondary-color);
+}
+
+.cp-dato span {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.cp-filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.cp-filtros select,
+.cp-lista-cab input {
+  padding: 9px 12px;
+  border: 1px solid #cfd8e3;
+  border-radius: 8px;
+  font: inherit;
+  background: #fff;
+}
+
+.cp-check {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.cp-mapa-wrap {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.cp-mapa {
+  height: 560px;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+  background: #e8eef5;
+  z-index: 0;
+}
+
+.cp-mapa-botones {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 500;
+  display: flex;
+  gap: 6px;
+}
+
+.cp-mapa-botones button {
+  border: none;
+  background: #fff;
+  color: var(--primary-color);
+  font-weight: 600;
+  padding: 7px 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+.cp-mapa-botones button:hover {
+  background: var(--secondary-color);
+}
+
+.cp-leyenda {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.cp-leyenda i {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 6px;
+  vertical-align: -1px;
+}
+
+.cp-leyenda-nota {
+  color: #777;
+}
+
+/* Ventana del campo en el mapa */
+.cp-popup h3 {
+  font-family: 'Oswald', sans-serif;
+  color: var(--primary-color);
+  margin: 0 0 4px;
+  font-size: 1.15rem;
+}
+
+.cp-popup p {
+  margin: 2px 0;
+}
+
+.cp-antes {
+  color: #666;
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+.cp-club {
+  font-weight: 600;
+}
+
+.cp-aprox {
+  color: #b7791f;
+  font-weight: 700;
+}
+
+.cp-balance .v {
+  color: #1f9d55;
+  font-weight: 700;
+}
+.cp-balance .e {
+  color: #b7791f;
+  font-weight: 700;
+}
+.cp-balance .d {
+  color: #d64545;
+  font-weight: 700;
+}
+
+.cp-partidos {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0;
+  max-height: 190px;
+  overflow-y: auto;
+  border-top: 1px solid #e3e8ef;
+}
+
+.cp-partidos li {
+  padding: 5px 0;
+  border-bottom: 1px solid #eef2f6;
+}
+
+.cp-partidos a {
+  color: var(--primary-dark);
+  text-decoration: none;
+  display: block;
+}
+
+.cp-partidos a:hover {
+  text-decoration: underline;
+}
+
+.cp-partidos small {
+  color: #777;
+}
+
+/* Lista de campos */
+.cp-lista-cab {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.cp-lista-cab h2 {
+  font-family: 'Oswald', sans-serif;
+  color: var(--primary-color);
+  margin: 0;
+}
+
+.cp-lista-cab input {
+  min-width: 260px;
+}
+
+.cp-lista {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.cp-fila {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  background: #fff;
+  border: 1px solid #e3e8ef;
+  border-radius: 10px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font: inherit;
+  transition: box-shadow 0.15s;
+}
+
+.cp-fila:hover {
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+.cp-punto {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+}
+
+.cp-fila-txt {
+  flex: 1;
+  min-width: 0;
+}
+
+.cp-fila-txt b {
+  display: block;
+  color: var(--primary-dark);
+}
+
+.cp-fila-txt small {
+  color: #666;
+}
+
+.cp-fila-num {
+  flex: none;
+  text-align: right;
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.4rem;
+  color: var(--primary-color);
+  line-height: 1.1;
+}
+
+.cp-fila-num small {
+  display: block;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 0.75rem;
+  color: #777;
+}
+
+.cp-vacio {
+  color: #777;
+  padding: 20px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .cp-resumen {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .cp-lista {
+    grid-template-columns: 1fr;
+  }
+  .cp-mapa {
+    height: 420px;
+  }
+  .cp-lista-cab input {
+    min-width: 0;
+    width: 100%;
+  }
+}

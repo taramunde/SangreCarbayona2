@@ -5200,8 +5200,8 @@
     "lastmod": "2026-11-08"
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/ignacio-mendez-jardon.html": {
-    "hash": "9763e9579d33188694be958534c8b5498e690277",
-    "lastmod": "2026-11-07"
+    "hash": "516ffbf1202e95cc9b768f589f08b4c6977a764a",
+    "lastmod": "2026-12-05"
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/entrenador-julio-raul-gonzalez-perez.html": {
     "hash": "e4ecc83c3a386ca9b2658d22a29391575c7549a8",
@@ -5860,7 +5860,7 @@
     "lastmod": "2026-12-01"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/jugadores.html": {
-    "hash": "1925b1f7875d9630489caddba331e51cfb8a6854",
+    "hash": "d6150f3d4ba25171b4f25ffe0b6e4f7ed06ee884",
     "lastmod": "2026-12-05"
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/entrenador-francisco-jose-carrasco-hidalgo.html": {
@@ -6269,6 +6269,22 @@
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/raul-castillo-rubio.html": {
     "hash": "dbbc6fc2e792fdab668658e9646b2ff4ddec26a2",
+    "lastmod": "2026-12-05"
+  },
+  "https://taramunde.github.io/SangreCarbayona2/campos.html": {
+    "hash": null,
+    "lastmod": "2026-12-05"
+  },
+  "https://taramunde.github.io/SangreCarbayona2/fichas/entrenador-jose-antonio-velazquez-garcia.html": {
+    "hash": "b7de574651249550b70940bba86c4492f3cd6b10",
+    "lastmod": "2026-12-05"
+  },
+  "https://taramunde.github.io/SangreCarbayona2/fichas/entrenador-ramiro-solis-vazquez.html": {
+    "hash": "d639c9e4d7453d802468d90dd1a4a081577126c0",
+    "lastmod": "2026-12-05"
+  },
+  "https://taramunde.github.io/SangreCarbayona2/fichas/entrenador-ismael-jesus-diaz-galan.html": {
+    "hash": "bd2b8bc223f13607aa12e55c3d71e207c4bf9751",
     "lastmod": "2026-12-05"
   }
 }

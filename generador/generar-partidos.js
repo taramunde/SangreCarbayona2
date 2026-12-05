@@ -544,13 +544,19 @@ partidos.forEach((p, i) => {
       name: `${p.competicion} ${temporadaNom}`,
     },
   };
-  if (p.oviedoLocal) {
+  // Estadio del partido (js/data-campos.js): nombre que tenía ese día.
+  const campo = CLUB_DATA.campoDePartido
+    ? CLUB_DATA.campoDePartido(p.local, p.fecha)
+    : null;
+  const nombreEstadio = campo ? campo.nombre : p.oviedoLocal ? ESTADIO_OVIEDO : '';
+  const ciudadEstadio = campo ? campo.datos.ciudad : p.oviedoLocal ? 'Oviedo' : '';
+  if (nombreEstadio) {
     eventoLd.location = {
       '@type': 'Place',
-      name: ESTADIO_OVIEDO,
+      name: nombreEstadio,
       address: {
         '@type': 'PostalAddress',
-        addressLocality: 'Oviedo',
+        addressLocality: ciudadEstadio,
         addressCountry: 'ES',
       },
     };
@@ -589,8 +595,8 @@ partidos.forEach((p, i) => {
   const datos = [
     `<span><i class="fas fa-trophy"></i>${bi(e(compYJornadaEs), e(compYJornadaEn))}</span>`,
     `<span><i class="far fa-calendar-alt"></i>${bi(e(fechaLarga(p.fecha)), e(fechaLargaEn(p.fecha)))}</span>`,
-    p.oviedoLocal
-      ? `<span><i class="fas fa-map-marker-alt"></i>${e(ESTADIO_OVIEDO)}</span>`
+    nombreEstadio
+      ? `<span><i class="fas fa-map-marker-alt"></i><a href="../campos.html" title="Ver en el mapa de campos">${e(nombreEstadio)}</a>${ciudadEstadio && !p.oviedoLocal ? ` (${e(ciudadEstadio)})` : ''}</span>`
       : '',
     `<span><i class="fas fa-layer-group"></i>${temporadaBi(p.tid)}</span>`,
   ]

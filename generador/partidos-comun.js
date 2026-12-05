@@ -39,6 +39,7 @@ const EQUIPOS_FILE = path.join(__dirname, '../js/data-equipos.js');
 const ESCUDOS_FILE = path.join(__dirname, '../js/data-escudos.js');
 const GOLES_PROPIA_FILE = path.join(__dirname, '../js/data-goles-propia.js');
 const RESUMENES_FILE = path.join(__dirname, '../js/data-resumenes.js');
+const CAMPOS_FILE = path.join(__dirname, '../js/data-campos.js');
 
 // Carga los archivos de datos en un "navegador simulado", igual que
 // generar.js, y devuelve window.CLUB_DATA.
@@ -68,7 +69,7 @@ function cargarClubData() {
   }
   // Archivos opcionales: nombres históricos de clubes y escudos. Si no
   // existen, cada nombre es un club distinto y no se muestran escudos.
-  [EQUIPOS_FILE, ESCUDOS_FILE, GOLES_PROPIA_FILE, RESUMENES_FILE].forEach((f) => {
+  [EQUIPOS_FILE, ESCUDOS_FILE, GOLES_PROPIA_FILE, RESUMENES_FILE, CAMPOS_FILE].forEach((f) => {
     if (!fs.existsSync(f)) return;
     try {
       vm.runInContext(fs.readFileSync(f, 'utf-8'), sandbox, {
@@ -79,6 +80,10 @@ function cargarClubData() {
       process.exit(1);
     }
   });
+  // Campo de cada partido (js/data-campos.js), si existe.
+  if (sandbox.window.campoDePartido) {
+    sandbox.window.CLUB_DATA.campoDePartido = sandbox.window.campoDePartido;
+  }
   return sandbox.window.CLUB_DATA;
 }
 
