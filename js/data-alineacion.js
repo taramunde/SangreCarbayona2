@@ -82,29 +82,29 @@
 /* global CLUB_DATA */
 
 CLUB_DATA.alineacion = {
-  paraFecha: '2026-11-30',
+  paraFecha: '2026-12-05',
 
   estado: 'confirmada',
   formacion: '4231',
   titulares: [
     { slot: 'gk', jugadorId: 'aaron-escandell-banacloche' },
-    { slot: 'def1', jugadorId: 'samuel-rodriguez-de-la-riva' },
+    { slot: 'def1', jugadorId: 'juan-cruz-alvaro-armada' },
     { slot: 'def2', jugadorId: 'carlos-dominguez-caceres' },
     { slot: 'def3', jugadorId: 'david-costas-cordal', capitan: true },
     { slot: 'def4', jugadorId: 'ignacio-vidal-miralles' },
-    { slot: 'mid1', jugadorId: 'enzo-perez-miranda' },
-    { slot: 'mid2', jugadorId: 'daniel-villahermosa-martinez' },
-    { slot: 'mid3', jugadorId: 'ilyas-chaira-oihi' },
+    { slot: 'mid1', jugadorId: 'daniel-villahermosa-martinez' },
+    { slot: 'mid2', jugadorId: 'enzo-perez-miranda' },
+    { slot: 'mid3', jugadorId: 'jacobo-gonzalez-rodriganez' },
     { slot: 'mid4', jugadorId: 'mikel-goti-lopez' },
-    { slot: 'mid5', jugadorId: 'jacobo-gonzalez-rodriganez' },
+    { slot: 'mid5', jugadorId: 'ilyas-chaira-oihi' },
     { slot: 'fwd1', jugadorId: 'alexandru-mihai-isfan' },
   ],
   suplentes: [
     'miguel-de-jesus-narvaez-lopez',
-    'juan-cruz-alvaro-armada',
     'youness-lachhab',
     'alberto-reina-campos',
     'carlos-fernandez-luna',
+    'samuel-rodriguez-de-la-riva',
     'aritz-aldasoro-sarriegi',
     'estanislau-pedrola-fortuny',
     'victor-garcia-mingo',
