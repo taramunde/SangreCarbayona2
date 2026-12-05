@@ -1,0 +1,174 @@
+/* legal.html: aviso legal, privacidad y cookies */
+
+/* Cabecera de página (igual que en palmares.css) */
+.page-header {
+  position: relative;
+  min-height: 400px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  padding-bottom: 40px;
+}
+.page-header-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+.page-header-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.page-header-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 26, 110, 0.55);
+}
+.page-header .container {
+  position: relative;
+  z-index: 1;
+}
+.page-header .breadcrumb {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.85rem;
+  margin-bottom: 10px;
+}
+.page-header .breadcrumb a {
+  color: rgba(255, 255, 255, 0.75);
+  text-decoration: none;
+}
+.page-header .breadcrumb .current {
+  color: var(--secondary-color, #fdb913);
+  font-weight: 600;
+}
+.page-header .breadcrumb span {
+  margin: 0 6px;
+}
+.page-header .page-title {
+  font-family: var(--font-heading, 'Oswald', sans-serif);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  color: #ffffff;
+  text-transform: uppercase;
+  margin: 0 0 8px;
+  letter-spacing: 1px;
+}
+.page-header .page-subtitle {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1rem;
+  margin: 0;
+}
+
+.legal-section {
+  padding: 50px 0 30px;
+}
+
+.legal-contenido {
+  max-width: 860px;
+}
+
+.legal-indice {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 35px;
+}
+
+.legal-indice a {
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: var(--primary-color);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.legal-indice a:hover {
+  background: var(--secondary-color);
+  color: var(--primary-dark);
+}
+
+.legal-bloque {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
+  padding: 30px 34px;
+  margin-bottom: 30px;
+  /* Que el título no quede bajo la cabecera fija al saltar al ancla */
+  scroll-margin-top: 110px;
+  line-height: 1.65;
+}
+
+.legal-bloque h2 {
+  font-family: 'Oswald', sans-serif;
+  color: var(--primary-color);
+  margin: 0 0 18px;
+  font-size: 1.8rem;
+}
+
+.legal-bloque h3 {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 500;
+  color: var(--primary-dark);
+  margin: 24px 0 8px;
+  font-size: 1.2rem;
+}
+
+.legal-bloque p,
+.legal-bloque li {
+  color: #333;
+}
+
+.legal-bloque ul {
+  padding-left: 22px;
+  margin: 8px 0;
+}
+
+.legal-bloque li {
+  margin-bottom: 6px;
+}
+
+.legal-bloque a {
+  color: var(--primary-color);
+  text-decoration: underline;
+}
+
+.legal-tabla-wrap {
+  overflow-x: auto;
+  margin: 12px 0;
+}
+
+.legal-tabla {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.legal-tabla th,
+.legal-tabla td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid #e3e8ef;
+  vertical-align: top;
+}
+
+.legal-tabla th {
+  background: var(--primary-color);
+  color: #fff;
+  font-weight: 600;
+}
+
+.legal-fecha {
+  color: #777;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .legal-bloque {
+    padding: 22px 18px;
+  }
+}
