@@ -9036,6 +9036,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '1975-11-20',
     imagen: 'img/jugadores/NachoGarcia.webp',
+    seleccion: {
+      pais: 'España',
+      bandera: 'https://flagcdn.com/16x12/es.webp',
+      datos: [
+        {
+          categoria: 'U18',
+          partidos: 0,
+          goles: 0,
+          asistencias: 0,
+          minutos: 0,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
   },
 
   'ignacio-mendez-jardon': {
