@@ -1,0 +1,7 @@
+/* ===================================
+   DATA-FOTOS-CAMPOS.JS — GENERADO SOLO, no editar a mano.
+   Lo crea generador/generar-fotos-campos.js a partir de las
+   fotos que hay en img/campos/ (ver img/campos/LEEME.md).
+   =================================== */
+
+window.FOTOS_CAMPOS = {};

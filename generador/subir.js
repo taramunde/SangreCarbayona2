@@ -26,7 +26,7 @@ const { ordenarArchivo } = require('./ordenar-jugadores');
 const RAIZ = path.join(__dirname, '..');
 const MENSAJE = 'Actualización automática';
 const GENERADOS =
-  /^(fichas\/|partidos\/|sitemap\.xml$|generador\/\.sitemap-cache\.json$|js\/data-precedentes\.js$|js\/data-indice-partidos\.js$)/;
+  /^(fichas\/|partidos\/|sitemap\.xml$|generador\/\.sitemap-cache\.json$|js\/data-precedentes\.js$|js\/data-indice-partidos\.js$|js\/data-fotos-campos\.js$)/;
 
 function run(cmd, opciones = {}) {
   return execSync(cmd, {
@@ -52,6 +52,8 @@ function generar() {
   run('node generador/generar.js', { silencio: true });
   run('node generador/generar-sitemap.js', { silencio: true });
   run('node generador/generar-previa-partido.js', { silencio: true });
+  // Sin silencio: así se ve si alguna foto de img/campos/ tiene mal el nombre.
+  run('node generador/generar-fotos-campos.js');
 }
 
 function archivosEnConflicto() {

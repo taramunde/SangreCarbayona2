@@ -183,15 +183,20 @@
   }
 
   // ── Fotos de los campos ───────────────────────────────
-  // Se buscan solas en img/campos/{id}.webp (o .jpg / .png); si el
-  // campo lleva "foto" en data-campos.js se usa esa ruta. Si no hay
-  // foto, simplemente no sale nada.
+  // La lista de fotos la hace sola generador/generar-fotos-campos.js
+  // (js/data-fotos-campos.js) al hacer `npm run subir`, a partir de lo
+  // que haya en img/campos/. Si el campo lleva "foto" en data-campos.js
+  // se usa esa ruta. Si no hay foto, simplemente no sale nada.
   const fotosCache = new Map(); // id campo → ruta encontrada | null
 
   function candidatasFoto(id) {
     const c = window.CAMPOS_POR_ID[id] || {};
     if (c.foto) return [c.foto];
-    return ['webp', 'jpg', 'png'].map((ext) => `img/campos/${id}.${ext}`);
+    const lista = window.FOTOS_CAMPOS;
+    if (lista) return lista[id] ? [encodeURI(lista[id])] : [];
+    // Sin la lista generada: se prueba con el id sin guiones.
+    const base = id.replace(/-/g, '');
+    return ['webp', 'jpg', 'png'].map((ext) => `img/campos/${base}.${ext}`);
   }
 
   function buscarFoto(id) {

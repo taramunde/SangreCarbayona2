@@ -29,9 +29,10 @@
      tenía el campo ESE día.
 
    FOTO DEL CAMPO (opcional)
-     Se busca sola en img/campos/{id}.webp (o .jpg / .png). Si se
-     quiere otra ruta: foto: 'img/carpeta/archivo.webp'. Ver la
-     lista de ids en img/campos/LEEME.md.
+     Basta con dejarla en img/campos/ con el id sin guiones
+     (elmolinon.webp) o el nombre del campo (hermanos llana.jpg):
+     `npm run subir` la encuentra sola. Si se quiere otra ruta:
+     foto: 'img/carpeta/archivo.webp'. Ver img/campos/LEEME.md.
 
    UBICACIÓN
      lat/lon del campo (OpenStreetMap / Wikipedia). "aprox: true" =

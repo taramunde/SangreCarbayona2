@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "description": "Web de aficionados del Real Oviedo Sangre Carbayona",
   "scripts": {
-    "generar": "node generador/generar-partidos.js && node generador/generar.js && node generador/generar-sitemap.js && node generador/generar-previa-partido.js",
+    "generar": "node generador/generar-partidos.js && node generador/generar.js && node generador/generar-sitemap.js && node generador/generar-previa-partido.js && node generador/generar-fotos-campos.js",
+    "fotos-campos": "node generador/generar-fotos-campos.js",
     "subir": "node generador/subir.js",
     "forzar": "node generador/generar-partidos.js && node generador/generar.js && node generador/generar-sitemap.js && git add . && git commit -m \"Subida forzada\" && git push origin main --force",
     "ordenar-jugadores": "node generador/ordenar-jugadores.js",
