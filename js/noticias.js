@@ -46,39 +46,39 @@ const MEDIOS_CONFIG = {
 const NOTICIAS_DATA = [
   {
     medio: 'lavozdeasturias',
-    url: 'https://www.lavozdeasturias.es/noticia/azulcarbayon/2026/11/30/real-oviedo-levanta-cabeza/00031796070269920486622.htm',
-    titulo: 'El Real Oviedo no levanta cabeza.',
+    url: 'https://www.lavozdeasturias.es/noticia/azulcarbayon/2026/12/05/real-oviedo-diluye-andorra/00031796494758548519664.htm',
+    titulo: 'El Real Oviedo se diluye en Andorra.',
     descripcion:
-      'Los azules siguen sin ganar con Raúl al frente y desaprovecharon un 2-0 ante un Celta Fortuna que acabó empatando en la recta final (2-2). Gritos de «Pachuca vete ya» y «directiva dimisión» al descanso y al final.',
-    imagen: 'img/varios/J16LVA.webp',
-    fecha: '30 noviembre 2026',
+      'Los azules vuelven a jugar otro partido nefasto y caen con merecimiento ante un rival que es penúltimo y llevaba casi dos meses sin ganar.',
+    imagen: 'img/varios/J17LVA.webp',
+    fecha: '5 diciembre 2026',
   },
   {
     medio: 'lanuevaespana',
-    url: 'https://www.lne.es/real-oviedo/2026/11/30/oviedo-deshace-favor-empate-decepcionante-137035729.html',
-    titulo: 'El Oviedo se deshace con todo a favor: empate decepcionante y enfado de la grada (2-2).',
+    url: 'https://www.lne.es/real-oviedo/2026/12/05/oviedo-sigue-caida-libre-derrota-137223117.html',
+    titulo: 'El Oviedo sigue en caída libre: derrota dolorosa en Andorra (1-0).',
     descripcion:
-      'Los azules se dejan igualar tras un 2-0 a favor en una final inexplicable. Isfan había anotado un doblete y Aarón mantuvo al equipo con dos grandes paradas.',
-    imagen: 'img/varios/J16LNE.webp',
-    fecha: '30 noviembre 2026',
+      'Los de Raúl, superados en intensidad y juego, solo reaccionan en el tramo final y caen con merecimiento para agrandar la herida.',
+    imagen: 'img/varios/J17LNE.webp',
+    fecha: '5 diciembre 2026',
   },
   {
     medio: 'elcomercio',
-    url: 'https://www.elcomercio.es/real-oviedo/directo-real-oviedo-celta-fortuna-goles-20261130201123-di.html',
-    titulo: 'El Real Oviedo de Raúl no arranca.',
+    url: 'https://www.elcomercio.es/real-oviedo/directo-andorra-real-oviedo-goles-resumen-clasificacion-20261205171159-di.html',
+    titulo: 'Final del partido: Andorra 1-0 Real Oviedo.',
     descripcion:
-      'Los azules, que ganaban 2-0, se dejan empatar ante el Celta Fortuna y solo las paradas de Aarón evitan una tragedia mayor.',
-    imagen: 'img/varios/J16EC.webp',
-    fecha: '30 noviembre 2026',
+      'Nuevo paso en falso a domicilio ante el Andorra, decidido por un gol de Hugo López.',
+    imagen: 'img/varios/J17EC.webp',
+    fecha: '5 diciembre 2026',
   },
   {
     medio: 'killerasturias',
-    url: 'https://killerasturias.com/node/20118',
-    titulo: 'La Crónica: Al Oviedo se le apagan las luces.',
+    url: 'https://killerasturias.com/cronicas/la-cronica-el-oviedo-de-raul-desperdicia-otra-bala-en-andorra',
+    titulo: 'La Crónica: El Oviedo de Raúl desperdicia otra bala en Andorra.',
     descripcion:
-      'El conjunto carbayón deja escapar en la recta final el primer triunfo de Raúl y suma un empate contra el Celta Fortuna en el Carlos Tartiere.',
-    imagen: 'img/varios/J16KA.webp',
-    fecha: '30 noviembre 2026',
+      'El conjunto carbayón vuelve a perder una gran oportunidad de estrenar las victorias con el técnico madrileño y suma una nueva derrota ante el penúltimo clasificado.',
+    imagen: 'img/varios/J17KA.webp',
+    fecha: '5 diciembre 2026',
   },
 ];
 
