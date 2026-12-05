@@ -168,8 +168,11 @@
       .join('');
     return (
       `<div class="cp-popup">` +
-      `<h3>${esc(titulo)}</h3>` +
+      `<div class="cp-cab">` +
+      `<span class="cp-foto-hueco" data-campo="${esc(g.id)}"></span>` +
+      `<div class="cp-cab-txt"><h3>${esc(titulo)}</h3>` +
       (antes.length ? `<p class="cp-antes">También: ${esc(antes.join(' / '))}</p>` : '') +
+      `</div></div>` +
       `<p class="cp-lugar"><i class="fas fa-map-marker-alt"></i> ${esc(c.ciudad)}${c.aprox ? ' <span class="cp-aprox" title="Ubicación aproximada">≈</span>' : ''}</p>` +
       `<p class="cp-club">${esc(clubesDelCampo(g.partidos).join(', '))}</p>` +
       `<p class="cp-balance"><b>${g.partidos.length}</b> ${g.partidos.length === 1 ? 'partido' : 'partidos'} · ` +
@@ -177,6 +180,148 @@
       `<ul class="cp-partidos">${filas}</ul>` +
       `</div>`
     );
+  }
+
+  // ── Fotos de los campos ───────────────────────────────
+  // Se buscan solas en img/campos/{id}.webp (o .jpg / .png); si el
+  // campo lleva "foto" en data-campos.js se usa esa ruta. Si no hay
+  // foto, simplemente no sale nada.
+  const fotosCache = new Map(); // id campo → ruta encontrada | null
+
+  function candidatasFoto(id) {
+    const c = window.CAMPOS_POR_ID[id] || {};
+    if (c.foto) return [c.foto];
+    return ['webp', 'jpg', 'png'].map((ext) => `img/campos/${id}.${ext}`);
+  }
+
+  function buscarFoto(id) {
+    if (fotosCache.has(id)) return Promise.resolve(fotosCache.get(id));
+    const rutas = candidatasFoto(id);
+    return new Promise((ok) => {
+      const probar = (i) => {
+        if (i >= rutas.length) {
+          fotosCache.set(id, null);
+          return ok(null);
+        }
+        const img = new Image();
+        img.onload = () => {
+          fotosCache.set(id, rutas[i]);
+          ok(rutas[i]);
+        };
+        img.onerror = () => probar(i + 1);
+        img.src = rutas[i];
+      };
+      probar(0);
+    });
+  }
+
+  function htmlFoto(id, ruta) {
+    const c = window.CAMPOS_POR_ID[id] || {};
+    const nombre = c.nombre || '';
+    return (
+      `<span class="cp-foto-hueco con-foto" data-campo="${esc(id)}">` +
+      `<button type="button" class="cp-foto" title="Ver foto más grande" ` +
+      `data-foto="${esc(ruta)}" data-nombre="${esc(nombre)}">` +
+      `<img src="${esc(ruta)}" alt="${esc(nombre)}" /></button></span>`
+    );
+  }
+
+  // Leaflet vuelve a pintar la ventana desde su contenido (texto), así
+  // que la foto se mete en ese contenido, no directamente en la página.
+  async function ponerFotoEnPopup(popup) {
+    const contenido = popup.getContent();
+    if (typeof contenido !== 'string') return;
+    const m = contenido.match(/<span class="cp-foto-hueco" data-campo="([^"]+)"><\/span>/);
+    if (!m) return;
+    const ruta = await buscarFoto(m[1]);
+    if (!ruta) return;
+    popup.setContent(contenido.replace(m[0], htmlFoto(m[1], ruta)));
+  }
+
+  function abrirFoto(ruta, nombre) {
+    const capaFoto = document.createElement('div');
+    capaFoto.className = 'cp-visor';
+    capaFoto.innerHTML =
+      `<figure><img src="${esc(ruta)}" alt="${esc(nombre)}" />` +
+      `<figcaption>${esc(nombre)}</figcaption></figure>` +
+      `<button type="button" class="cp-visor-cerrar" aria-label="Cerrar">&times;</button>`;
+    const cerrar = () => {
+      capaFoto.remove();
+      document.removeEventListener('keydown', teclas);
+    };
+    const teclas = (e) => {
+      if (e.key === 'Escape') cerrar();
+    };
+    capaFoto.addEventListener('click', (e) => {
+      if (e.target === capaFoto || e.target.closest('.cp-visor-cerrar')) cerrar();
+    });
+    document.addEventListener('keydown', teclas);
+    document.body.appendChild(capaFoto);
+  }
+
+  // ── Capas del mapa: normal / satélite ─────────────────
+  const CLAVE_CAPA = 'sc-campos-capa';
+  let capasBase = null;
+
+  function crearCapasBase() {
+    const normal = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+    });
+    // Imágenes de satélite de Esri (gratis, sin clave) + nombres de
+    // ciudades encima para no perderse.
+    const satelite = L.layerGroup([
+      L.tileLayer(
+        'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+        {
+          maxZoom: 19,
+          attribution: 'Imágenes &copy; Esri, Maxar, Earthstar Geographics',
+        },
+      ),
+      L.tileLayer(
+        'https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',
+        { maxZoom: 19 },
+      ),
+    ]);
+    return { normal, satelite };
+  }
+
+  function ponerCapa(tipo) {
+    if (!mapa || !capasBase) return;
+    if (!capasBase[tipo]) tipo = 'normal';
+    Object.values(capasBase).forEach((c) => mapa.removeLayer(c));
+    capasBase[tipo].addTo(mapa);
+    document.querySelectorAll('.cp-capa-btn').forEach((b) => {
+      const activo = b.dataset.capa === tipo;
+      b.classList.toggle('activo', activo);
+      b.setAttribute('aria-pressed', activo ? 'true' : 'false');
+    });
+    try {
+      localStorage.setItem(CLAVE_CAPA, tipo);
+    } catch (e) {
+      /* sin almacenamiento: da igual */
+    }
+  }
+
+  function capaGuardada() {
+    try {
+      return localStorage.getItem(CLAVE_CAPA) || 'normal';
+    } catch (e) {
+      return 'normal';
+    }
+  }
+
+  // En pantallas estrechas la ventana es más pequeña y se aparta de
+  // los botones de arriba (Mapa/Satélite, Península, Canarias).
+  function opcionesPopup() {
+    const ancho = document.getElementById('camposMapa').clientWidth || 400;
+    const movil = ancho < 560;
+    return {
+      maxWidth: Math.min(320, ancho - 80),
+      minWidth: Math.min(240, ancho - 80),
+      autoPanPaddingTopLeft: L.point(10, movil ? 84 : 54),
+      autoPanPaddingBottomRight: L.point(10, 10),
+    };
   }
 
   function pintarMapa(grupos) {
@@ -197,7 +342,7 @@
         fillOpacity: 0.9,
       })
         .bindTooltip(`${c.nombreActual || c.nombre} · ${n}`, { direction: 'top' })
-        .bindPopup(htmlPopup(g), { maxWidth: 320, minWidth: 240 });
+        .bindPopup(htmlPopup(g), opcionesPopup());
       m.addTo(capa);
       marcadores.set(g.id, m);
     });
@@ -326,10 +471,16 @@
     try {
       await cargarLeaflet();
       mapa = L.map('camposMapa', { scrollWheelZoom: false, worldCopyJump: false });
-      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-        maxZoom: 18,
-        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
-      }).addTo(mapa);
+      capasBase = crearCapasBase();
+      ponerCapa(capaGuardada());
+      document.querySelectorAll('.cp-capa-btn').forEach((b) =>
+        b.addEventListener('click', () => ponerCapa(b.dataset.capa)),
+      );
+      mapa.on('popupopen', (e) => ponerFotoEnPopup(e.popup));
+      document.getElementById('camposMapa').addEventListener('click', (e) => {
+        const f = e.target.closest('.cp-foto');
+        if (f) abrirFoto(f.dataset.foto, f.dataset.nombre);
+      });
       capa = L.layerGroup().addTo(mapa);
       // La rueda del ratón solo hace zoom tras pulsar el mapa (si no,
       // al bajar por la página se queda "enganchado" en el mapa).

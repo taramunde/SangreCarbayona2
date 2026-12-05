@@ -28,6 +28,11 @@
      (desde/hasta, opcionales). Cada partido muestra el nombre que
      tenía el campo ESE día.
 
+   FOTO DEL CAMPO (opcional)
+     Se busca sola en img/campos/{id}.webp (o .jpg / .png). Si se
+     quiere otra ruta: foto: 'img/carpeta/archivo.webp'. Ver la
+     lista de ids en img/campos/LEEME.md.
+
    UBICACIÓN
      lat/lon del campo (OpenStreetMap / Wikipedia). "aprox: true" =
      solo se conoce la localidad, no el punto exacto del campo.

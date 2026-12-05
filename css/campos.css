@@ -117,7 +117,112 @@
   color: #777;
 }
 
+/* Selector mapa normal / satélite */
+.cp-mapa-botones {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.cp-capas {
+  display: flex;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.cp-mapa-botones .cp-capas button {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.cp-mapa-botones .cp-capas button + button {
+  border-left: 1px solid #dfe5ec;
+}
+
+.cp-mapa-botones .cp-capas button.activo {
+  background: var(--primary-color);
+  color: #fff;
+}
+
 /* Ventana del campo en el mapa */
+.cp-cab {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+
+.cp-cab-txt {
+  flex: 1;
+  min-width: 0;
+}
+
+.cp-foto-hueco:not(.con-foto) {
+  display: none;
+}
+
+.cp-foto {
+  display: block;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: zoom-in;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.25);
+}
+
+.cp-foto img {
+  display: block;
+  width: 96px;
+  height: 68px;
+  object-fit: cover;
+}
+
+/* Visor de la foto a tamaño grande */
+.cp-visor {
+  position: fixed;
+  inset: 0;
+  z-index: 3000;
+  background: rgba(10, 20, 35, 0.88);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  cursor: zoom-out;
+}
+
+.cp-visor figure {
+  margin: 0;
+  max-width: 100%;
+  text-align: center;
+}
+
+.cp-visor img {
+  max-width: min(1100px, 100%);
+  max-height: 80vh;
+  border-radius: 10px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+}
+
+.cp-visor figcaption {
+  color: #fff;
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
+
+.cp-visor-cerrar {
+  position: absolute;
+  top: 14px;
+  right: 18px;
+  border: none;
+  background: none;
+  color: #fff;
+  font-size: 2.4rem;
+  line-height: 1;
+  cursor: pointer;
+}
 .cp-popup h3 {
   font-family: 'Oswald', sans-serif;
   color: var(--primary-color);
@@ -125,7 +230,8 @@
   font-size: 1.15rem;
 }
 
-.cp-popup p {
+.cp-popup p,
+.leaflet-popup-content .cp-popup p {
   margin: 2px 0;
 }
 
@@ -279,11 +385,28 @@
   .cp-lista {
     grid-template-columns: 1fr;
   }
-  .cp-mapa {
-    height: 420px;
-  }
   .cp-lista-cab input {
     min-width: 0;
     width: 100%;
+  }
+  .cp-mapa-botones {
+    top: 8px;
+    right: 8px;
+    left: 56px;
+    gap: 5px;
+  }
+  .cp-mapa-botones button {
+    padding: 6px 9px;
+    font-size: 0.85rem;
+  }
+  .cp-foto img {
+    width: 80px;
+    height: 58px;
+  }
+  .cp-mapa {
+    height: 480px;
+  }
+  .cp-partidos {
+    max-height: 130px;
   }
 }

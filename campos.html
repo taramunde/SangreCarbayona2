@@ -80,6 +80,14 @@
         <div class="cp-mapa-wrap">
           <div id="camposMapa" class="cp-mapa"></div>
           <div class="cp-mapa-botones">
+            <div class="cp-capas" role="group" aria-label="Tipo de mapa">
+              <button type="button" class="cp-capa-btn activo" data-capa="normal" aria-pressed="true">
+                <i class="fas fa-map"></i> Mapa
+              </button>
+              <button type="button" class="cp-capa-btn" data-capa="satelite" aria-pressed="false">
+                <i class="fas fa-satellite"></i> Satélite
+              </button>
+            </div>
             <button type="button" id="camposPeninsula">Península</button>
             <button type="button" id="camposCanarias">Canarias</button>
           </div>
