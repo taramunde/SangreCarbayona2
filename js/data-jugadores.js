@@ -6107,6 +6107,21 @@ CLUB_DATA.jugadoresMaestro = {
     },
   },
 
+  'manuel-lanzarote-bruno': {
+    nombre: 'Manuel',
+    apellidos: 'Lanzarote Bruno',
+    nombreCompleto: 'Manuel Lanzarote Bruno',
+    apodo: 'Lanzarote',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MCO',
+    altura: 1.78,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Barcelona',
+    provinciaNacimiento: 'Barcelona',
+    fechaNacimiento: '1984-01-20',
+    imagen: 'img/jugadores/Lanzarote.webp',
+  },
+
   'emmanuel-gonzalez-rodriguez': {
     nombre: 'Emmanuel',
     apellidos: 'González Rodríguez',
@@ -8665,21 +8680,6 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Abiyán',
     fechaNacimiento: '1991-12-25',
     imagen: 'https://i.ibb.co/Swjh1C9B/Kon-PNG.webp',
-  },
-
-  'manuel-lanzarote-bruno': {
-    nombre: 'Manuel',
-    apellidos: 'Lanzarote Bruno',
-    nombreCompleto: 'Manuel Lanzarote Bruno',
-    apodo: 'Lanzarote',
-    posicion: 'Delantero',
-    posicionCorta: 'EI',
-    altura: 1.78,
-    nacionalidad: ['Española'],
-    lugarNacimiento: 'Barcelona',
-    provinciaNacimiento: 'Barcelona',
-    fechaNacimiento: '1984-01-20',
-    imagen: 'img/jugadores/Lanzarote.webp',
   },
 
   'leonardo-exequiel-sequeira': {
