@@ -17,6 +17,7 @@
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
+const { escribirSiCambia } = require('./escribir-si-cambia');
 const sharp = require('sharp');
 
 const RAIZ = path.join(__dirname, '..');
@@ -196,7 +197,7 @@ function escribirEnPagina(archivo, bloque) {
     );
     html = html.replace(/[ \t]*<\/head>/, `    ${b.trimStart()}${NL}  </head>`);
   }
-  fs.writeFileSync(ruta, html);
+  escribirSiCambia(ruta, html);
 }
 
 async function main() {

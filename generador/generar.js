@@ -1,6 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
+const { escribirSiCambia } = require('./escribir-si-cambia');
 
 const SITE_BASE_URL = 'https://taramunde.github.io/SangreCarbayona2';
 const PC = require('./partidos-comun');
@@ -407,7 +408,7 @@ let contador = 0;
 // 7a. Ficha canónica sin sufijo (temporada más reciente del jugador)
 Object.values(mapaJugadores).forEach(({ jugador, temporadaId }) => {
   const slug = jugador.codigo;
-  fs.writeFileSync(
+  escribirSiCambia(
     path.join(outputDir, `${slug}.html`),
     generarHtmlFicha(jugador, temporadaId, slug),
   );
@@ -419,7 +420,7 @@ Object.values(mapaJugadores).forEach(({ jugador, temporadaId }) => {
 //     ej: alvaro-lemos-collazo-2024-25.html
 fichasHistoricas.forEach(({ jugador, temporadaId }) => {
   const slug = `${jugador.codigo}-${temporadaId}`;
-  fs.writeFileSync(
+  escribirSiCambia(
     path.join(outputDir, `${slug}.html`),
     generarHtmlFicha(jugador, temporadaId, slug),
   );
@@ -536,7 +537,7 @@ Object.entries(mapaEntrenadores).forEach(([slug, { miembro, temporadaId }]) => {
     "window.PLAYER_DATA_STATIC = {\n        tipo: 'entrenador',",
   );
 
-  fs.writeFileSync(filePath, htmlContent);
+  escribirSiCambia(filePath, htmlContent);
   contadorEnt++;
   console.log(`  ✔ ${fileName}  [entrenador] (datos de ${temporadaId})`);
 });

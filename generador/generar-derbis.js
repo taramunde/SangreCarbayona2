@@ -1,6 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
+const { escribirSiCambia } = require('./escribir-si-cambia');
 
 const SITE_BASE_URL = 'https://taramunde.github.io/SangreCarbayona2';
 
@@ -135,7 +136,7 @@ DERBIS_DATA.forEach((partido) => {
     .replace(/\{\{CANONICAL_URL\}\}/g, canonicalUrl)
     .replace(/\{\{STARTDATE_JSON\}\}/g, startDateJson);
 
-  fs.writeFileSync(path.join(outputDir, `${slug}.html`), html);
+  escribirSiCambia(path.join(outputDir, `${slug}.html`), html);
   contador++;
   console.log(`  ✔ ${slug}.html  (${partido.local.nombre} ${partido.resultado} ${partido.visitante.nombre})`);
 });

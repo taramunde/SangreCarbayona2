@@ -19,6 +19,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const { escribirSiCambia } = require('./escribir-si-cambia');
 const C = require('./partidos-comun');
 const { rutaTarjeta, generarTarjetas } = require('./tarjetas-compartir');
 
@@ -490,7 +491,7 @@ const temporadasIds = [...porTemporada.keys()].sort(); // antigua → reciente
 const escritos = new Set();
 const trabajosTarjetas = []; // imágenes de compartir (tarjetas-compartir.js)
 function escribir(slug, html) {
-  fs.writeFileSync(path.join(outputDir, `${slug}.html`), html);
+  escribirSiCambia(path.join(outputDir, `${slug}.html`), html);
   escritos.add(`${slug}.html`);
 }
 
@@ -1475,7 +1476,7 @@ function nombreParaOrdenar(nombre) {
     'const INDICE_PARTIDOS = {\n' +
     claves.map((k) => `  ${JSON.stringify(k)}: ${JSON.stringify(indice[k])},`).join('\n') +
     '\n};\n';
-  fs.writeFileSync(
+  escribirSiCambia(
     path.join(__dirname, '..', 'js', 'data-indice-partidos.js'),
     contenido,
   );
@@ -1543,7 +1544,7 @@ function nombreParaOrdenar(nombre) {
     '// Precedentes del Real Oviedo contra cada club (lo usa js/precedentes.js).\n' +
     '// prettier-ignore\n' +
     `const PRECEDENTES = ${JSON.stringify(datos)};\n`;
-  fs.writeFileSync(
+  escribirSiCambia(
     path.join(__dirname, '..', 'js', 'data-precedentes.js'),
     contenido,
   );
