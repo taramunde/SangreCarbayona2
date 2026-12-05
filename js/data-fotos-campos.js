@@ -4,4 +4,6 @@
    fotos que hay en img/campos/ (ver img/campos/LEEME.md).
    =================================== */
 
-window.FOTOS_CAMPOS = {};
+window.FOTOS_CAMPOS = {
+  "carlos-tartiere": "img/campos/carlostartiere.webp"
+};
