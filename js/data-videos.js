@@ -128,7 +128,7 @@ CLUB_DATA.videos = [
   {
     id: 18,
     jornada: 17,
-    titulo: 'Real Oviedo Vs R.C. Celta Fortuna',
+    titulo: 'F.C. Andorra Vs Real Oviedo',
     fecha: '2026-12-05',
     videoId: 'X6GN_8i-qIQ',
   },
