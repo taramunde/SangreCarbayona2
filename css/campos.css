@@ -1,3 +1,21 @@
+/* Cabecera: la imagen es un mapa muy claro, así que se oscurece
+   más por la izquierda y por abajo, donde van las letras. */
+.cp-cabecera::after {
+  background:
+    linear-gradient(90deg, rgba(10, 27, 58, 0.92) 0%, rgba(10, 27, 58, 0.7) 45%, rgba(0, 26, 110, 0.35) 100%),
+    linear-gradient(0deg, rgba(10, 27, 58, 0.75) 0%, rgba(10, 27, 58, 0) 60%);
+}
+
+.cp-cabecera img {
+  object-position: center 45%;
+}
+
+.page-header .page-title,
+.page-header .page-subtitle,
+.page-header .breadcrumb {
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+}
+
 /* campos.html: mapa de campos donde ha jugado el Oviedo
    (la cabecera de página viene de legal.css) */
 
