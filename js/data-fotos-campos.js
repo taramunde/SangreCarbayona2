@@ -5,5 +5,6 @@
    =================================== */
 
 window.FOTOS_CAMPOS = {
-  "carlos-tartiere": "img/campos/carlostartiere.webp"
+  "carlos-tartiere": "img/campos/carlostartiere.webp",
+  "campo-navarro": "img/campos/tabiella.webp"
 };

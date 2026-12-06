@@ -59,7 +59,7 @@ del paso 2 va en `CLUB_DATA.camposExcepciones`, con la fecha del partido.
 | campocastrillon | Campo del Club Hispano | Castrillón |
 | campocudillero | Campo del C.D. Cudillero | Cudillero |
 | campocolloto | Campo de la S.D. Colloto | Colloto (Siero) |
-| camponavarro | Campo del Navarro C.F. | Valliniello (Avilés) |
+| tabiella | Campo de Tabiella | Avilés |
 | lacruzceares | Campo de La Cruz | Ceares (Gijón) |
 | campogijonindustrial | Campo del Gijón Industrial | Gijón |
 | vegadeanzo | Estadio Marqués de la Vega de Anzo | Grado |

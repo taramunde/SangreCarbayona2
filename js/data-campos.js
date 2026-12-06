@@ -61,7 +61,7 @@ CLUB_DATA.campos = [
   { id: 'campo-castrillon', nombres: [{ nombre: "Campo del Club Hispano" }], ciudad: 'Castrillón', lat: 43.55646, lon: -5.97549, aprox: true },
   { id: 'campo-cudillero', nombres: [{ nombre: "Campo del C.D. Cudillero" }], ciudad: 'Cudillero', lat: 43.56156, lon: -6.1641, aprox: true },
   { id: 'campo-colloto', nombres: [{ nombre: "Campo de la S.D. Colloto" }], ciudad: 'Colloto (Siero)', lat: 43.37949, lon: -5.79207, aprox: true },
-  { id: 'campo-navarro', nombres: [{ nombre: "Campo del Navarro C.F." }], ciudad: 'Valliniello (Avilés)', lat: 43.57438, lon: -5.90481, aprox: true },
+  { id: 'campo-navarro', nombres: [{ nombre: "Campo de Tabiella" }], ciudad: 'Avilés', lat: 43.5702, lon: -5.8928 },
   { id: 'la-cruz-ceares', nombres: [{ nombre: "Campo de La Cruz" }], ciudad: 'Ceares (Gijón)', lat: 43.53038, lon: -5.65529, aprox: true },
   { id: 'campo-gijon-industrial', nombres: [{ nombre: "Campo del Gijón Industrial" }], ciudad: 'Gijón', lat: 43.53537, lon: -5.69716, aprox: true },
   { id: 'vega-de-anzo', nombres: [{ nombre: "Estadio Marqués de la Vega de Anzo" }], ciudad: 'Grado', lat: 43.38989, lon: -6.01017 },
