@@ -72,7 +72,7 @@ CLUB_DATA.campos = [
   { id: 'campo-gijon-industrial', nombres: [{ nombre: "Campo del Gijón Industrial" }], ciudad: 'Gijón', provincia: 'Asturias', lat: 43.53537, lon: -5.69716, aprox: true },
   { id: 'vega-de-anzo', nombres: [{ nombre: "Estadio Marqués de la Vega de Anzo" }], ciudad: 'Grado', provincia: 'Asturias', lat: 43.38989, lon: -6.01017 },
   { id: 'campo-olloniego', nombres: [{ nombre: "Campo del Nalón C.F." }], ciudad: 'Olloniego (Oviedo)', provincia: 'Asturias', lat: 43.29878, lon: -5.82882, aprox: true },
-  { id: 'la-xungueira', nombres: [{ nombre: "Campo La Xungueira" }], ciudad: 'Tapia de Casariego', provincia: 'Asturias', lat: 43.56723, lon: -6.94529 },
+  { id: 'la-xungueira', nombres: [{ nombre: "Campo La Xungueira" }], ciudad: 'Tapia de Casariego', provincia: 'Asturias', lat: 43.565492, lon: -6.940656 },
   { id: 'campo-ribadesella', nombres: [{ nombre: "Campo Municipal de Ribadesella" }], ciudad: 'Ribadesella', provincia: 'Asturias', lat: 43.44566, lon: -5.08355, aprox: true },
   { id: 'el-sardinero', nombres: [{ nombre: "Campos de Sport de El Sardinero" }], ciudad: 'Santander', provincia: 'Cantabria', lat: 43.47669, lon: -3.79157 },
   { id: 'la-albericia', nombres: [{ nombre: "Instalaciones Nando Yosu (La Albericia)" }], ciudad: 'Santander', provincia: 'Cantabria', lat: 43.46238, lon: -3.84885 },
