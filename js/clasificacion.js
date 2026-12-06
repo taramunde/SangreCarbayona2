@@ -1216,8 +1216,8 @@
     {
       equipo1: 'Girona F.C.',
       equipo2: 'Real Valladolid',
-      goles1: null,
-      goles2: null,
+      goles1: 2,
+      goles2: 0,
     },
     {
       equipo1: 'Real Sociedad B',
