@@ -137,6 +137,9 @@ function grupoDe(posicion, maestro) {
 
 const RONDAS = [
   'Previa Regional',
+  'Ronda Previa',
+  'Ronda Previa (Ida)',
+  'Ronda Previa (Vuelta)',
   'Primera Ronda',
   'Primera Ronda (Ida)',
   'Primera Ronda (Vuelta)',
@@ -172,6 +175,7 @@ const COMPETICIONES_BASE = [
   'Copa del Rey (Juan Carlos I)',
   'Copa del Rey (Felipe VI)',
   'Copa de la R.F.E.F. (Fase Regional)',
+  'Copa de la R.F.E.F. (Fase Nacional)',
   'Copa R.F.E.F.',
 ];
 
