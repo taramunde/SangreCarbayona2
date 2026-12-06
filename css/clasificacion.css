@@ -8,6 +8,33 @@
   background: linear-gradient(135deg, #001a6e 0%, #0033cc 60%, #0057b8 100%);
 }
 
+/* Foto del Tartiere de fondo, oscurecida para que se lean las letras */
+.clasi-hero {
+  min-height: 320px;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(rgba(0, 18, 60, 0.62), rgba(0, 18, 60, 0.72)),
+    url('../img/varios/CabeceraClasificacion.webp') center 12% / cover no-repeat,
+    #001a6e;
+}
+
+.clasi-hero > .container {
+  width: 100%;
+}
+
+/* En el móvil el escudo se aparta a la derecha para no tapar el título */
+@media (max-width: 600px) {
+  .clasi-hero {
+    background-position: 0 0, 0% 30%, 0 0;
+  }
+}
+
+.clasi-hero-content h1,
+.clasi-hero-content p {
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+}
+
 .clasi-hero-bg {
   position: absolute;
   inset: 0;
