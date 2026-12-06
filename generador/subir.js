@@ -9,6 +9,9 @@
  *    js/data-privado.js (ver cifrar-privado.js). Si no, no pregunta nada.
  * 3. Ordena jugadoresMaestro (sección según posición y alfabético por
  *    apodo; ver ordenar-jugadores.js).
+ * 3b. Revisa que todas las copias de cada partido digan lo mismo y
+ *    corrige solo lo seguro (ver revisar-partidos.js); lo dudoso lo
+ *    enseña para que lo mires, pero no para la subida.
  * 4. Genera fichas, páginas de partidos y sitemap YA sobre esa versión
  *    al día, para que no choquen con las que hay en GitHub.
  * 5. Hace commit y sube.
@@ -125,6 +128,14 @@ async function main() {
     ordenarArchivo({ silencio: true });
   } catch (e) {
     console.log(`  ⚠ No se ha ordenado data-jugadores.js: ${e.message}`);
+  }
+
+  // 3b. Revisar partidos: corrige lo seguro y avisa de lo dudoso.
+  console.log('\n▶ Revisando partidos…');
+  try {
+    run('node generador/revisar-partidos.js --aplicar');
+  } catch (e) {
+    console.log('  ⚠ No se han podido revisar los partidos; se sigue igual.');
   }
 
   // 4. Generar sobre la versión al día.

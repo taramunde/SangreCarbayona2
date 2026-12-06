@@ -42,6 +42,7 @@ cambiar los valores.
 19. [Si aparece un conflicto al hacer git pull](#19-si-aparece-un-conflicto-al-hacer-git-pull)
 20. [Goles en propia puerta y goles sin autor](#20-goles-en-propia-puerta-y-goles-sin-autor)
 21. [Precedentes contra el rival](#21-precedentes-contra-el-rival)
+22. [Revisar que cada partido diga lo mismo en todas las fichas](#22-revisar-que-cada-partido-diga-lo-mismo-en-todas-las-fichas)
 
 ---
 
@@ -678,7 +679,7 @@ En la carpeta del proyecto, por terminal:
 | Comando | Qué hace |
 |---|---|
 | `npm run generar` | Regenera las páginas de partidos (`/partidos/`), las fichas y el sitemap a partir de los datos, sin subir nada a GitHub. Úsalo para previsualizar en local. |
-| `npm run subir` | Primero descarga lo nuevo de GitHub, luego genera, hace commit y sube. El comando normal del día a día. |
+| `npm run subir` | Primero descarga lo nuevo de GitHub, corrige solo lo seguro de `revisar-partidos` (sección 22), luego genera, hace commit y sube. El comando normal del día a día. |
 | `npm run forzar` | Como `subir`, pero con `git push --force`. Solo si sabes lo que haces — sobrescribe lo que haya en GitHub. |
 | `node generador/generar-derbis.js` | Regenera las fichas de derbis. **No** está incluido en `generar`/`subir`: hay que ejecutarlo aparte si has tocado `data-derbis.js`, antes de subir. |
 
@@ -942,3 +943,38 @@ fichas: `npm run generar` / `npm run subir` escriben
 - Tandas de penaltis: el partido cuenta como victoria o derrota según
   quién gane la tanda, pero esos goles no suman.
 
+## 22. Revisar que cada partido diga lo mismo en todas las fichas
+
+Cada partido está copiado en el `partidos[]` de cada jugador y entrenador
+que estuvo en él. Si una copia tiene una errata (otro marcador, el rival
+escrito distinto, otra ronda…), esa ficha y las estadísticas que salen
+de ella quedan mal. Lo revisa:
+
+```
+npm run revisar-partidos                  (solo avisa, no cambia nada)
+npm run revisar-partidos 2011-12          (solo una temporada)
+npm run revisar-partidos -- --aplicar     (corrige lo seguro)
+```
+
+Junta las copias por fecha (el Oviedo no juega dos partidos el mismo
+día) y compara competición, jornada/ronda, local, visitante, goles y
+penaltis. Saca tres listas:
+
+- **🔧 Se corrigen solos:** la mayoría de copias dice claramente una cosa
+  (al menos 2 copias y el doble que todas las demás juntas). Ejemplo: 13
+  fichas dicen 1-1 y una dice 4-3 → se pone 1-1. También el resultado
+  V/E/D, que se recalcula siempre desde el marcador (con penaltis queda
+  en `E`; quién pasa lo dicen `penaltisLocal`/`penaltisVisitante`).
+- **⚠ Sin mayoría clara:** está igualado (2 contra 1, 1 contra 1…). No se
+  toca: míralo en realoviedo.info y corrígelo a mano.
+- **⚠ No cuadran:** penaltis a medias o empatados, penaltis sin empate
+  (salvo en una vuelta, donde el empate es en el global), o el Oviedo no
+  es ni local ni visitante.
+
+`npm run subir` lo pasa siempre con `--aplicar` antes de generar: lo
+seguro lo corrige solo y lo dudoso lo enseña, pero no para la subida.
+
+> Lo que **no** puede saber es si la ronda o el marcador son los de la
+> realidad cuando todas las copias coinciden en el error (p. ej. todas
+> con "Previa Regional"). Eso hay que comprobarlo contra RSSSF o
+> realoviedo.info.

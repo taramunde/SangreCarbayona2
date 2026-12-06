@@ -9,6 +9,7 @@
     "forzar": "node generador/generar-partidos.js && node generador/generar.js && node generador/generar-sitemap.js && git add . && git commit -m \"Subida forzada\" && git push origin main --force",
     "ordenar-jugadores": "node generador/ordenar-jugadores.js",
     "revisar-goles": "node generador/revisar-goles.js",
+    "revisar-partidos": "node generador/revisar-partidos.js",
     "plantilla-jugadores": "node generador/crear-plantilla-jugadores.js",
     "importar-jugadores": "node generador/importar-jugadores.js",
     "plantilla-partidos": "node generador/crear-plantilla-partidos.js",
