@@ -6,5 +6,7 @@
 
 window.FOTOS_CAMPOS = {
   "carlos-tartiere": "img/campos/carlostartiere.webp",
+  "campo-castrillon": "img/campos/elferrota.webp",
+  "roman-suarez-puerta": "img/campos/romansuarezpuerta.webp",
   "campo-navarro": "img/campos/tabiella.webp"
 };

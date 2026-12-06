@@ -58,7 +58,7 @@ CLUB_DATA.campos = [
   { id: 'la-mata-candas', nombres: [{ nombre: "Estadio La Mata" }], ciudad: 'Candás', lat: 43.58975, lon: -5.77618 },
   { id: 'el-bayu', nombres: [{ nombre: "Estadio El Bayu" }], ciudad: 'Pola de Siero', lat: 43.38407, lon: -5.66025 },
   { id: 'alejandro-ortea', nombres: [{ nombre: "Campo Alejandro Ortea" }], ciudad: 'Noreña', lat: 43.39203, lon: -5.70433 },
-  { id: 'campo-castrillon', nombres: [{ nombre: "Campo del Club Hispano" }], ciudad: 'Castrillón', lat: 43.55646, lon: -5.97549, aprox: true },
+  { id: 'campo-castrillon', nombres: [{ nombre: "Campo de El Ferrota" }], ciudad: 'Castrillón', lat: 43.55719, lon: -5.97753 },
   { id: 'campo-cudillero', nombres: [{ nombre: "Campo del C.D. Cudillero" }], ciudad: 'Cudillero', lat: 43.56156, lon: -6.1641, aprox: true },
   { id: 'campo-colloto', nombres: [{ nombre: "Campo de la S.D. Colloto" }], ciudad: 'Colloto (Siero)', lat: 43.37949, lon: -5.79207, aprox: true },
   { id: 'campo-navarro', nombres: [{ nombre: "Campo de Tabiella" }], ciudad: 'Avilés', lat: 43.5702, lon: -5.8928 },
