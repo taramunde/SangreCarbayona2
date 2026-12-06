@@ -1240,8 +1240,8 @@
     {
       equipo1: 'C.D. Tenerife',
       equipo2: 'C.D. Eldense',
-      goles1: null,
-      goles2: null,
+      goles1: 1,
+      goles2: 1,
     },
 
     // Jornada 18 (13/12/2026)
