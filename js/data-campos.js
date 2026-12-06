@@ -109,7 +109,7 @@ CLUB_DATA.campos = [
   { id: 'anoeta', nombres: [{ nombre: "Estadio de Anoeta", hasta: '2019-06-30' }, { nombre: "Reale Arena", desde: '2019-07-01' }], ciudad: 'San Sebastián', provincia: 'Guipúzcoa', lat: 43.30139, lon: -1.97357 },
   { id: 'zubieta', nombres: [{ nombre: "Instalaciones de Zubieta" }], ciudad: 'Zubieta (San Sebastián)', provincia: 'Guipúzcoa', lat: 43.2589, lon: -2.02382, aprox: true },
   { id: 'ipurua', nombres: [{ nombre: "Estadio Municipal de Ipurua" }], ciudad: 'Éibar', provincia: 'Guipúzcoa', lat: 43.18172, lon: -2.47588 },
-  { id: 'mendizorroza', nombres: [{ nombre: "Estadio de Mendizorroza" }], ciudad: 'Vitoria', provincia: 'Álava', lat: 42.83742, lon: -2.6909 },
+  { id: 'mendizorroza', nombres: [{ nombre: "Estadio de Mendizorroza" }], ciudad: 'Vitoria', provincia: 'Álava', lat: 42.837111, lon: -2.688044 },
   { id: 'lasesarre', nombres: [{ nombre: "Estadio de Lasesarre" }], ciudad: 'Baracaldo', provincia: 'Vizcaya', lat: 43.30293, lon: -2.98654 },
   { id: 'las-llanas', nombres: [{ nombre: "Campo de Las Llanas" }], ciudad: 'Sestao', provincia: 'Vizcaya', lat: 43.31127, lon: -3.00925 },
   { id: 'arlonagusia', nombres: [{ nombre: "Campo de Arlonagusia" }], ciudad: 'Lemona', provincia: 'Vizcaya', lat: 43.20993, lon: -2.77691 },
