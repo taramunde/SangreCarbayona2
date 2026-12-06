@@ -1936,7 +1936,12 @@ img {
   background: #0088cc;
 }
 .page-share-btn.twitter {
-  background: #1da1f2;
+  background: #000;
+}
+/* Logo de X (antes pájaro de Twitter) en SVG en línea */
+.icono-x {
+  display: inline-block;
+  vertical-align: -0.125em;
 }
 
 /* ===================================

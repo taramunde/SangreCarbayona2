@@ -1283,11 +1283,11 @@
 }
 
 .player-social.twitter {
-  background-color: #1da1f2 !important;
+  background-color: #000 !important;
 }
 
 .player-social.twitter:hover {
-  background-color: #0d8bd9 !important;
+  background-color: #333 !important;
 }
 
 /* ===================================

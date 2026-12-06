@@ -12,7 +12,7 @@ function generarEnlacesCompartir(url, texto, claseBase, orden) {
   const enlaces = {
     whatsapp: `<a href="https://api.whatsapp.com/send?text=${encodeURIComponent(texto + '\n\n' + url)}" target="_blank" rel="noopener noreferrer" class="${claseBase} whatsapp" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>`,
     telegram: `<a href="https://t.me/share/url?url=${urlCodificada}&text=${textoCodificado}" target="_blank" rel="noopener noreferrer" class="${claseBase} telegram" title="Telegram"><i class="fab fa-telegram-plane"></i></a>`,
-    twitter: `<a href="https://twitter.com/intent/tweet?url=${urlCodificada}&text=${textoCodificado}" target="_blank" rel="noopener noreferrer" class="${claseBase} twitter" title="Twitter"><i class="fab fa-twitter"></i></a>`,
+    twitter: `<a href="https://x.com/intent/post?url=${urlCodificada}&text=${textoCodificado}" target="_blank" rel="noopener noreferrer" class="${claseBase} twitter" title="X"><svg class="icono-x" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>`,
   };
   return (orden || ['whatsapp', 'telegram', 'twitter'])
     .map((clave) => enlaces[clave])

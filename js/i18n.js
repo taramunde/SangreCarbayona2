@@ -572,7 +572,7 @@ const translations = {
     privado_pin_label: 'Introduce el PIN de acceso',
     privado_entrar: 'Entrar',
     compartir_whatsapp: 'Compartir en WhatsApp',
-    compartir_twitter: 'Compartir en Twitter',
+    compartir_twitter: 'Compartir en X',
     compartir_telegram: 'Compartir en Telegram',
     compartir_facebook: 'Compartir en Facebook',
 
@@ -1185,7 +1185,7 @@ const translations = {
     privado_pin_label: 'Enter the access PIN',
     privado_entrar: 'Enter',
     compartir_whatsapp: 'Share on WhatsApp',
-    compartir_twitter: 'Share on Twitter',
+    compartir_twitter: 'Share on X',
     compartir_telegram: 'Share on Telegram',
     compartir_facebook: 'Share on Facebook',
 
