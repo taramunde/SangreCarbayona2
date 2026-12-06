@@ -27,8 +27,14 @@ const CLUB_DATA = {
     email: 'info@realoviedo.es',
   },
 
-  // Nombre de la competición actual (cambiar aquí si el equipo asciende/desciende)
-  competicionActual: 'LaLiga Hypermotion',
+  // ── CATEGORÍA ACTUAL ── cambiar SOLO esto si el equipo asciende o
+  // desciende. Valores: 'Primera División', 'Segunda División',
+  // 'Primera Federación', 'Segunda Federación', 'Tercera Federación'.
+  // De aquí salen solos el nombre de la liga (LaLiga Hypermotion…) y los
+  // textos de la web ("Real Oviedo en Segunda División", etc.).
+  // Si cambia el nombre comercial de una liga, se cambia en
+  // CLUB_DATA.ligasPorCategoria (al final de este archivo).
+  categoriaActual: 'Segunda División',
 
   // Temporada actual (por defecto)
   temporadaActual: '2026-27',
@@ -201,3 +207,17 @@ const CLUB_DATA = {
 };
 
 window.CLUB_DATA = CLUB_DATA;
+
+// Nombre de cada categoría: liga (nombre comercial) y nombre en inglés.
+CLUB_DATA.ligasPorCategoria = {
+  'Primera División': { liga: 'LaLiga EA Sports', en: 'First Division' },
+  'Segunda División': { liga: 'LaLiga Hypermotion', en: 'Second Division' },
+  'Primera Federación': { liga: 'Primera Federación', en: 'Primera Federación' },
+  'Segunda Federación': { liga: 'Segunda Federación', en: 'Segunda Federación' },
+  'Tercera Federación': { liga: 'Tercera Federación', en: 'Tercera Federación' },
+};
+
+// Nombre de la liga actual (lo usan clasificación, portada, fichas…).
+CLUB_DATA.competicionActual =
+  (CLUB_DATA.ligasPorCategoria[CLUB_DATA.categoriaActual] || {}).liga ||
+  CLUB_DATA.categoriaActual;

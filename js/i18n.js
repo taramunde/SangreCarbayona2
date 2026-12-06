@@ -64,15 +64,15 @@ const translations = {
     plantilla: 'Plantilla',
     patrocinadores: 'Patrocinadores',
     proximo_partido: 'Próximo Partido',
-    laliga_temporada: 'LaLiga Hypermotion 2026/27',
+    laliga_temporada: '{liga} {temporada}',
     ascenso_directo: 'Ascenso Directo',
     playoff_ascenso: 'Playoff de Ascenso',
     champions: 'Champions',
     europa: 'Europa',
     conference: 'Conference',
     descenso: 'Descenso',
-    temporada_actual: 'Temporada 2026/27 - Segunda Div.',
-    laliga_hypermotion: 'LaLiga Hypermotion',
+    temporada_actual: 'Temporada {temporada} - {division}',
+    laliga_hypermotion: '{liga}',
 
     // ============================================
     // HERO MATCH (NUEVOS)
@@ -311,7 +311,7 @@ const translations = {
     calendario_fuera: 'Fuera',
     laliga_ea_sports: 'LaLiga EA Sports',
     calendario_subtitulo:
-      'Todos los partidos del Real Oviedo · Segunda División',
+      'Todos los partidos del Real Oviedo · {division}',
 
     ver_alineacion: 'Ver alineación',
     cal_ver_partido: 'Ver partido',
@@ -438,7 +438,7 @@ const translations = {
     palmares_subtitulo:
       'Todos los títulos oficiales conquistados por el Real Oviedo',
     estadios_subtitulo:
-      'Direcciones de los estadios de Segunda División y de los rivales de Copa para tus desplazamientos',
+      'Direcciones de los estadios de {division} y de los rivales de Copa para tus desplazamientos',
     ovsp_subtitulo:
       'Jugadores y entrenadores que han vestido las dos camisetas: Real Oviedo y Real Sporting de Gijón',
     busc_titulo_nacional: 'Título nacional',
@@ -476,7 +476,7 @@ const translations = {
     // ============================================
     clasificacion_titulo: 'Clasificación',
     clasificacion_subtitulo:
-      'Seguimiento jornada a jornada · Real Oviedo en Segunda División',
+      'Seguimiento jornada a jornada · Real Oviedo en {division}',
     tabla_clasificacion: 'Tabla de Clasificación',
     champions_league: 'Champions League',
     europa_league: 'Europa League',
@@ -683,15 +683,15 @@ const translations = {
     plantilla: 'Squad',
     patrocinadores: 'Sponsors',
     proximo_partido: 'Next Match',
-    laliga_temporada: 'LaLiga Hypermotion 2026/27',
+    laliga_temporada: '{liga} {temporada}',
     ascenso_directo: 'Direct Promotion',
     playoff_ascenso: 'Promotion Playoff',
     champions: 'Champions',
     europa: 'Europa',
     conference: 'Conference',
     descenso: 'Relegation to 1ª RFEF',
-    temporada_actual: '2026/27 Season - Second Div.',
-    laliga_hypermotion: 'LaLiga Hypermotion',
+    temporada_actual: '{temporada} Season - {division}',
+    laliga_hypermotion: '{liga}',
 
     // ============================================
     // HERO MATCH (NEW)
@@ -929,7 +929,7 @@ const translations = {
     calendario_en_casa: 'Home',
     calendario_fuera: 'Away',
     laliga_ea_sports: 'LaLiga EA Sports',
-    calendario_subtitulo: 'All Real Oviedo matches · Second Division',
+    calendario_subtitulo: 'All Real Oviedo matches · {division}',
 
     ver_alineacion: 'View lineup',
     cal_ver_partido: 'View match',
@@ -1054,7 +1054,7 @@ const translations = {
       'Players, coaches, matches, titles, stadiums, history and derbies: everything on the site, in one place',
     palmares_subtitulo: 'Every official title won by Real Oviedo',
     estadios_subtitulo:
-      'Addresses of the Second Division stadiums and our Cup opponents, for your away trips',
+      'Addresses of the {division} stadiums and our Cup opponents, for your away trips',
     ovsp_subtitulo:
       'Players and coaches who have worn both shirts: Real Oviedo and Real Sporting de Gijón',
     busc_titulo_nacional: 'National title',
@@ -1092,7 +1092,7 @@ const translations = {
     // ============================================
     clasificacion_titulo: 'Standings',
     clasificacion_subtitulo:
-      'Matchday by matchday tracking · Real Oviedo in First Division',
+      'Matchday by matchday tracking · Real Oviedo in {division}',
     tabla_clasificacion: 'League Table',
     champions_league: 'Champions League',
     europa_league: 'Europa League',
@@ -1240,8 +1240,25 @@ const translations = {
 let currentLang = localStorage.getItem('lang') || 'es';
 window.currentLang = currentLang;
 
+// Textos que dependen de la categoría actual: {division}, {liga} y
+// {temporada} se rellenan solos con lo que diga js/data-club.js
+// (CLUB_DATA.categoriaActual y CLUB_DATA.temporadaActual).
+function rellenarCategoria(texto) {
+  if (typeof texto !== 'string' || texto.indexOf('{') === -1) return texto;
+  const cd = typeof CLUB_DATA !== 'undefined' ? CLUB_DATA : window.CLUB_DATA || {};
+  const categoria = cd.categoriaActual || 'Segunda División';
+  const info = (cd.ligasPorCategoria || {})[categoria] || {};
+  const temporada = String(cd.temporadaActual || '').replace('-', '/');
+  return texto
+    .replace(/\{division\}/g, currentLang === 'en' && info.en ? info.en : categoria)
+    .replace(/\{liga\}/g, info.liga || categoria)
+    .replace(/\{temporada\}/g, temporada);
+}
+
 function t(key) {
-  return translations[currentLang][key] || translations['es'][key] || key;
+  return rellenarCategoria(
+    translations[currentLang][key] || translations['es'][key] || key,
+  );
 }
 
 function translatePosition(positionName) {
