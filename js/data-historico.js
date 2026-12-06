@@ -1929,4 +1929,61 @@ CLUB_DATA.temporadas['2006-07'] = {
   ],
 };
 
+// ===================================
+// TEMPORADA 2005/2006
+// ===================================
+CLUB_DATA.temporadas['2005-06'] = {
+  competicion: 'Segunda División B',
+  grupo: 'Grupo: 2',
+
+  
+  estadisticasEquipo: {
+    posicion: 7,
+    desglose: {
+      'Segunda División B': {
+        partidos:    38,
+        victorias:   14,
+        empates:     13,
+        derrotas:    11,
+        golesFavor:  37,
+        golesContra: 35,
+      },
+      'Copa del Rey (Juan Carlos I)': {
+        partidos:    3,
+        victorias:   2,
+        empates:     0,
+        derrotas:    1,
+        golesFavor:  4,
+        golesContra: 1,
+      },
+    },
+  },
+
+  jugadores: [
+
+    // PORTEROS
+    
+
+
+    
+    // DEFENSAS
+    
+
+
+    // CENTROCAMPISTAS
+    
+
+    
+    // DELANTEROS
+    
+
+  ],
+
+  // ENTRENADORES
+  cuerpoTecnico: [
+    
+  ],
+};
+
+
 window.CLUB_DATA = CLUB_DATA;
