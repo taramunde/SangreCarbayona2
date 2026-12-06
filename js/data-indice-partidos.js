@@ -27,7 +27,7 @@ const INDICE_PARTIDOS = {
   "2006-07|2007-01-07": "club-marino-de-luanco-real-oviedo-2007-01-07",
   "2006-07|2007-01-10": "racing-de-santander-b-real-oviedo-2007-01-10",
   "2006-07|2007-01-14": "real-oviedo-cultural-y-deportiva-leonesa-2007-01-14",
-  "2006-07|2007-01-20": "real-oviedo-logrones-cf-2007-01-20",
+  "2006-07|2007-01-21": "real-oviedo-logrones-cf-2007-01-21",
   "2006-07|2007-01-24": "real-oviedo-racing-de-santander-b-2007-01-24",
   "2006-07|2007-01-28": "cd-guijuelo-real-oviedo-2007-01-28",
   "2006-07|2007-02-04": "real-oviedo-zamora-cf-2007-02-04",
