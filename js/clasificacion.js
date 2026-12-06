@@ -1192,20 +1192,20 @@
     {
       equipo1: 'C.D. Castellón',
       equipo2: 'U.D. Almería',
-      goles1: null,
-      goles2: null,
+      goles1: 2,
+      goles2: 0,
     },
     {
       equipo1: 'R.C. Celta Fortuna',
       equipo2: 'R.C.D. Mallorca',
-      goles1: null,
-      goles2: null,
+      goles1: 0,
+      goles2: 1,
     },
     {
       equipo1: 'A.D. Ceuta F.C.',
       equipo2: 'Albacete Balompié',
-      goles1: null,
-      goles2: null,
+      goles1: 0,
+      goles2: 0,
     },
     {
       equipo1: 'Córdoba C.F.',
@@ -1234,8 +1234,8 @@
     {
       equipo1: 'Real Sporting de Gijón',
       equipo2: 'Granada C.F.',
-      goles1: null,
-      goles2: null,
+      goles1: 0,
+      goles2: 0,
     },
     {
       equipo1: 'C.D. Tenerife',
