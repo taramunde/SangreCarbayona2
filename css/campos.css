@@ -311,10 +311,121 @@
   min-width: 260px;
 }
 
+.cp-lista-cab h2 {
+  margin-right: auto;
+}
+
+.cp-lista-botones {
+  display: flex;
+  gap: 6px;
+}
+
+.cp-lista-botones button {
+  padding: 8px 12px;
+  border: 1px solid #cfd8e3;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--primary-color);
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.cp-lista-botones button:hover {
+  background: #f2f6fb;
+}
+
 .cp-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Desplegables por comunidad y provincia */
+.cp-grupo {
+  background: #fff;
+  border: 1px solid #e3e8ef;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.cp-grupo > summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+  padding: 12px 16px;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+
+.cp-grupo > summary::-webkit-details-marker {
+  display: none;
+}
+
+.cp-grupo > summary:hover {
+  background: #f6f9fc;
+}
+
+.cp-grupo-nombre {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.15rem;
+  color: var(--primary-color);
+  margin-right: auto;
+}
+
+.cp-grupo-datos {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.cp-grupo-datos .v { color: #1f9d55; font-weight: 600; }
+.cp-grupo-datos .e { color: #b58900; font-weight: 600; }
+.cp-grupo-datos .d { color: #d64545; font-weight: 600; }
+
+.cp-grupo-flecha {
+  color: var(--primary-color);
+  transition: transform 0.2s;
+}
+
+.cp-grupo[open] > summary .cp-grupo-flecha {
+  transform: rotate(180deg);
+}
+
+.cp-grupo[open] > summary {
+  border-bottom: 1px solid #e3e8ef;
+}
+
+.cp-grupo-cuerpo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+  background: #f8fafc;
+}
+
+.cp-subgrupo {
+  border-radius: 10px;
+}
+
+.cp-subgrupo > summary {
+  padding: 9px 14px;
+}
+
+.cp-subgrupo .cp-grupo-nombre {
+  font-size: 1rem;
+}
+
+.cp-subgrupo .cp-filas {
+  padding: 8px;
+  background: #f8fafc;
+}
+
+.cp-filas {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 10px;
+  gap: 8px;
 }
 
 .cp-fila {
@@ -382,8 +493,21 @@
   .cp-resumen {
     grid-template-columns: repeat(2, 1fr);
   }
-  .cp-lista {
+  .cp-filas {
     grid-template-columns: 1fr;
+  }
+  .cp-grupo-nombre {
+    width: 100%;
+  }
+  .cp-grupo > summary {
+    position: relative;
+    padding-right: 40px;
+  }
+  .cp-grupo-flecha {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    margin-top: -0.5em;
   }
   .cp-lista-cab input {
     min-width: 0;

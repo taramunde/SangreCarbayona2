@@ -71,6 +71,7 @@
         <div class="cp-filtros">
           <select id="camposTemporada" aria-label="Temporada"></select>
           <select id="camposCompeticion" aria-label="Competición"></select>
+          <select id="camposComunidad" aria-label="Comunidad"></select>
           <label class="cp-check">
             <input type="checkbox" id="camposTartiere" />
             Incluir el Tartiere
@@ -102,10 +103,14 @@
 
         <div class="cp-lista-cab">
           <h2>Campos</h2>
+          <div class="cp-lista-botones">
+            <button type="button" id="camposDesplegar"><i class="fas fa-angle-double-down"></i> Desplegar todo</button>
+            <button type="button" id="camposPlegar"><i class="fas fa-angle-double-up"></i> Plegar todo</button>
+          </div>
           <input
             type="search"
             id="camposBuscar"
-            placeholder="Buscar campo, ciudad o club…"
+            placeholder="Buscar campo, ciudad, provincia o club…"
             aria-label="Buscar campo, ciudad o club"
           />
         </div>

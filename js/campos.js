@@ -102,13 +102,26 @@
   let mapa = null;
   let capa = null;
   const marcadores = new Map(); // id campo → marcador
-  const filtro = { temporada: '', competicion: '', tartiere: false, texto: '' };
+  const filtro = { temporada: '', competicion: '', comunidad: '', tartiere: false, texto: '' };
+
+  // ── Provincia y comunidad de cada campo ───────────────
+  const SIN_PROVINCIA = 'Sin provincia';
+  function provinciaDe(idCampo) {
+    const c = window.CAMPOS_POR_ID[idCampo];
+    return (c && c.provincia) || SIN_PROVINCIA;
+  }
+  function comunidadDe(idCampo) {
+    const prov = provinciaDe(idCampo);
+    const tabla = (window.CLUB_DATA && CLUB_DATA.camposComunidades) || {};
+    return tabla[prov] || (prov === SIN_PROVINCIA ? 'Otros' : prov);
+  }
 
   function filtrados() {
     return TODOS.filter(
       (p) =>
         (!filtro.temporada || p.temporada === filtro.temporada) &&
         (!filtro.competicion || p.competicion === filtro.competicion) &&
+        (!filtro.comunidad || comunidadDe(p.campo) === filtro.comunidad) &&
         (filtro.tartiere || !p.esLocal),
     );
   }
@@ -353,40 +366,100 @@
     });
   }
 
+  // Grupos de la lista que están desplegados (se respeta al refiltrar).
+  const abiertos = new Set();
+
+  function htmlFila(g) {
+    const b = balance(g.partidos);
+    const ultimo = g.partidos[g.partidos.length - 1];
+    return (
+      `<button type="button" class="cp-fila" data-campo="${esc(g.id)}">` +
+      `<span class="cp-punto" style="background:${g.id === 'carlos-tartiere' ? '#1a365d' : colorBalance(b)}"></span>` +
+      `<span class="cp-fila-txt"><b>${esc(ultimo.nombreCampo)}</b>` +
+      `<small>${esc(g.campo.ciudad)} · ${esc(clubesDelCampo(g.partidos).join(', '))}</small></span>` +
+      `<span class="cp-fila-num">${g.partidos.length}<small>${b.v}V ${b.e}E ${b.d}D</small></span>` +
+      `</button>`
+    );
+  }
+
+  // Cabecera de un grupo: nombre, nº de campos, partidos y balance.
+  function htmlResumenGrupo(nombre, gs) {
+    const ps = gs.flatMap((g) => g.partidos);
+    const b = balance(ps);
+    return (
+      `<span class="cp-grupo-nombre">${esc(nombre)}</span>` +
+      `<span class="cp-grupo-datos">${gs.length} ${gs.length === 1 ? 'campo' : 'campos'} · ` +
+      `${ps.length} ${ps.length === 1 ? 'partido' : 'partidos'} · ` +
+      `<span class="v">${b.v}V</span> <span class="e">${b.e}E</span> <span class="d">${b.d}D</span></span>` +
+      `<i class="fas fa-chevron-down cp-grupo-flecha" aria-hidden="true"></i>`
+    );
+  }
+
+  // Agrupa por clave y ordena por nº de partidos (y luego por nombre).
+  function repartir(gs, claveDe) {
+    const m = new Map();
+    gs.forEach((g) => {
+      const k = claveDe(g.id);
+      if (!m.has(k)) m.set(k, []);
+      m.get(k).push(g);
+    });
+    const total = (lista) => lista.reduce((n, g) => n + g.partidos.length, 0);
+    return [...m.entries()].sort(
+      (a, b) => total(b[1]) - total(a[1]) || a[0].localeCompare(b[0], 'es'),
+    );
+  }
+
   function pintarLista(grupos) {
-    const t = filtro.texto
-      .normalize('NFD')
-      .replace(/[̀-ͯ]/g, '')
-      .toLowerCase();
     const norm = (s) =>
       String(s || '')
         .normalize('NFD')
         .replace(/[̀-ͯ]/g, '')
         .toLowerCase();
+    const t = norm(filtro.texto);
     const visibles = grupos.filter(
       (g) =>
         !t ||
         norm(g.campo.ciudad).includes(t) ||
+        norm(provinciaDe(g.id)).includes(t) ||
+        norm(comunidadDe(g.id)).includes(t) ||
         nombresHistoricos(g.campo).some((n) => norm(n).includes(t)) ||
         clubesDelCampo(g.partidos).some((n) => norm(n).includes(t)),
     );
     const lista = document.getElementById('camposLista');
-    lista.innerHTML = visibles.length
-      ? visibles
-          .map((g) => {
-            const b = balance(g.partidos);
-            const ultimo = g.partidos[g.partidos.length - 1];
-            return (
-              `<button type="button" class="cp-fila" data-campo="${esc(g.id)}">` +
-              `<span class="cp-punto" style="background:${g.id === 'carlos-tartiere' ? '#1a365d' : colorBalance(b)}"></span>` +
-              `<span class="cp-fila-txt"><b>${esc(ultimo.nombreCampo)}</b>` +
-              `<small>${esc(g.campo.ciudad)} · ${esc(clubesDelCampo(g.partidos).join(', '))}</small></span>` +
-              `<span class="cp-fila-num">${g.partidos.length}<small>${b.v}V ${b.e}E ${b.d}D</small></span>` +
-              `</button>`
-            );
-          })
-          .join('')
-      : '<p class="cp-vacio">No hay campos con esos filtros.</p>';
+    if (!visibles.length) {
+      lista.innerHTML = '<p class="cp-vacio">No hay campos con esos filtros.</p>';
+      return;
+    }
+    // Buscando, o con una sola comunidad elegida, se despliega todo lo que sale.
+    const todoAbierto = !!t || !!filtro.comunidad;
+    const abierto = (k) => (todoAbierto || abiertos.has(k) ? ' open' : '');
+    lista.innerHTML = repartir(visibles, comunidadDe)
+      .map(([com, gsCom]) => {
+        const provincias = repartir(gsCom, provinciaDe);
+        // Comunidades de una sola provincia (Asturias, Cantabria…):
+        // los campos van directamente, sin otro desplegable dentro.
+        const dentro =
+          provincias.length === 1
+            ? `<div class="cp-filas">${gsCom.map(htmlFila).join('')}</div>`
+            : provincias
+                .map(([prov, gsProv]) => {
+                  const k = `${com}|${prov}`;
+                  return (
+                    `<details class="cp-grupo cp-subgrupo" data-clave="${esc(k)}"${abierto(k)}>` +
+                    `<summary>${htmlResumenGrupo(prov, gsProv)}</summary>` +
+                    `<div class="cp-filas">${gsProv.map(htmlFila).join('')}</div>` +
+                    `</details>`
+                  );
+                })
+                .join('');
+        return (
+          `<details class="cp-grupo" data-clave="${esc(com)}"${abierto(com)}>` +
+          `<summary>${htmlResumenGrupo(com, gsCom)}</summary>` +
+          `<div class="cp-grupo-cuerpo">${dentro}</div>` +
+          `</details>`
+        );
+      })
+      .join('');
   }
 
   function pintarResumen(lista, grupos) {
@@ -420,6 +493,37 @@
     selC.innerHTML =
       '<option value="">Todas las competiciones</option>' +
       comps.map((c) => `<option value="${esc(c)}">${esc(c)}</option>`).join('');
+    const selCom = document.getElementById('camposComunidad');
+    const comunidades = [...new Set(TODOS.map((p) => comunidadDe(p.campo)))].sort((a, b) => a.localeCompare(b, 'es'));
+    selCom.innerHTML =
+      '<option value="">Todas las comunidades</option>' +
+      comunidades.map((c) => `<option value="${esc(c)}">${esc(c)}</option>`).join('');
+    selCom.addEventListener('change', () => {
+      filtro.comunidad = selCom.value;
+      actualizar();
+      encuadrar();
+    });
+    // Recordar qué grupos de la lista están desplegados.
+    document.getElementById('camposLista').addEventListener(
+      'toggle',
+      (e) => {
+        const d = e.target;
+        if (!d.matches || !d.matches('details.cp-grupo')) return;
+        if (filtro.texto || filtro.comunidad) return; // ahí se despliega todo solo
+        if (d.open) abiertos.add(d.dataset.clave);
+        else abiertos.delete(d.dataset.clave);
+      },
+      true,
+    );
+    const plegarTodo = (abrir) => {
+      document.querySelectorAll('#camposLista details.cp-grupo').forEach((d) => {
+        d.open = abrir;
+        if (abrir) abiertos.add(d.dataset.clave);
+        else abiertos.delete(d.dataset.clave);
+      });
+    };
+    document.getElementById('camposDesplegar').addEventListener('click', () => plegarTodo(true));
+    document.getElementById('camposPlegar').addEventListener('click', () => plegarTodo(false));
     selT.addEventListener('change', () => {
       filtro.temporada = selT.value;
       actualizar();
@@ -454,13 +558,17 @@
   }
 
   // Encuadre: los campos de la península (Canarias tiene su botón).
+  // Con una comunidad elegida, todos sus campos (Canarias incluida).
   function encuadrar() {
     if (!mapa) return;
-    const puntos = [];
+    const todos = [];
+    const peninsula = [];
     marcadores.forEach((m) => {
       const ll = m.getLatLng();
-      if (ll.lat > 34) puntos.push(ll);
+      todos.push(ll);
+      if (ll.lat > 34) peninsula.push(ll);
     });
+    const puntos = filtro.comunidad || !peninsula.length ? todos : peninsula;
     if (puntos.length) mapa.fitBounds(L.latLngBounds(puntos).pad(0.08), { maxZoom: 11 });
   }
 
