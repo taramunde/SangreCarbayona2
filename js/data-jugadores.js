@@ -9078,7 +9078,7 @@ CLUB_DATA.jugadoresMaestro = {
     posicionCorta: 'DL',
     altura: 1.81,
     nacionalidad: ['Española'],
-    lugarNacimiento: 'Avilés',
+    lugarNacimiento: 'Oviedo',
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '1986-07-06',
     imagen: 'https://i.postimg.cc/k5544mHB/Juan-Valdes-PNG.webp',
@@ -10653,7 +10653,8 @@ CLUB_DATA.entrenadorMaestro = {
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '1965-10-02',
     imagen: 'img/entrenadores/DiazGalan.webp',
-  },
+  },
+
   'antonio-rivas-martinez': {
     nombre: 'Antonio',
     apellidos: 'Rivas Martínez',
