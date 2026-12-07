@@ -549,9 +549,9 @@ const translations = {
     juego_quiz_titulo: 'Quiz Carbayón',
     juego_quiz_desc:
       'Demuestra tus conocimientos sobre la historia del Real Oviedo.',
-    juego_puzzle_titulo: 'Puzzle Carbayón',
+    juego_puzzle_titulo: 'Puzzles Carbayones',
     juego_puzzle_desc:
-      'Completa los rompecabezas con imágenes históricas del Real Oviedo.',
+      'Puzzle clásico o deslizante con el Tartiere, Buenavista, leyendas y las plantillas de cada temporada.',
     juego_autodefinido_titulo: 'Autodefinido Carbayón',
     juego_autodefinido_desc:
       'Pon a prueba lo que sabes del Real Oviedo con este crucigrama autodefinido.',
@@ -1162,9 +1162,9 @@ const translations = {
     destacado: 'Featured',
     juego_quiz_titulo: 'Quiz Carbayón',
     juego_quiz_desc: "Test your knowledge of Real Oviedo's history.",
-    juego_puzzle_titulo: 'Puzzle Carbayón',
+    juego_puzzle_titulo: 'Carbayón Puzzles',
     juego_puzzle_desc:
-      'Complete the jigsaw puzzles with historic Real Oviedo images.',
+      "Jigsaw or sliding puzzle with the Tartiere, Buenavista, legends and every season's squad.",
     juego_autodefinido_titulo: 'Autodefinido Carbayón',
     juego_autodefinido_desc:
       'Put your Real Oviedo knowledge to the test with this crossword.',

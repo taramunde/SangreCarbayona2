@@ -189,8 +189,8 @@ const CLUB_DATA = {
     },
     {
       id: 'puzzle',
-      titulo: 'Puzzle Carbayón',
-      descripcion: 'Completa los rompecabezas con imágenes históricas del Real Oviedo.',
+      titulo: 'Puzzles Carbayones',
+      descripcion: 'Puzzle clásico o deslizante con el Tartiere, Buenavista, leyendas y las plantillas de cada temporada.',
       imagen: 'img/varios/PuzzleRealOviedo.webp',
       enlace: 'juegos/puzzlecarbayon.html',
       esEspecial: true,

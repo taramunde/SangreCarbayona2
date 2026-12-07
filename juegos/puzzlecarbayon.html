@@ -4,8 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/webp" href="../img/varios/LogoSangreCarbayona.webp" />
-    <title>Puzzle Carbayón | Sangre Carbayona</title>
+    <title>Puzzles Carbayones | Sangre Carbayona</title>
 
+<<<<<<< Updated upstream
     <!-- Rutas relativas subiendo un nivel con ../ -->
     <link rel="stylesheet" href="../css/styles.css?nocache=20261207v14" />
     <link
@@ -13,8 +14,12 @@
       href="../css/equipo-styles.css?nocache=20261207v14"
     />
     <link rel="stylesheet" href="../css/puzzle.css?nocache=20261207v14" />
+=======
+    <link rel="stylesheet" href="../css/styles.css?nocache=20261207v13" />
+    <link rel="stylesheet" href="../css/equipo-styles.css?nocache=20261207v13" />
+    <link rel="stylesheet" href="../css/puzzle.css?nocache=20261207v13" />
+>>>>>>> Stashed changes
 
-    <!-- Fuentes y FontAwesome -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -28,12 +33,12 @@
 
     <meta
       name="description"
-      content="Recompón las imágenes del Real Oviedo en este puzzle interactivo. ¡Demuestra que eres Carbayón!"
+      content="Puzzles del Real Oviedo: puzzle clásico y puzzle deslizante con el Carlos Tartiere, Buenavista, leyendas y las plantillas de cada temporada."
     />
-    <meta property="og:title" content="Puzzle Carbayón | Sangre Carbayona" />
+    <meta property="og:title" content="Puzzles Carbayones | Sangre Carbayona" />
     <meta
       property="og:description"
-      content="Recompón las imágenes del Real Oviedo en este puzzle interactivo. ¡Demuestra que eres Carbayón!"
+      content="Puzzle clásico y puzzle deslizante con imágenes del Real Oviedo. ¡Demuestra que eres Carbayón!"
     />
     <meta
       property="og:image"
@@ -43,142 +48,131 @@
     <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body>
-    <!-- Header Principal Dinámico -->
     <header class="main-header" id="header-placeholder"></header>
 
     <section class="page-header">
       <div class="page-header-bg">
-        <img
-          src="https://picsum.photos/seed/stadium-games/1920/400"
-          alt="Fondo"
-        />
+        <img src="../img/varios/EstadioBuenavista.webp" alt="Estadio de Buenavista" />
       </div>
       <div class="container">
         <div class="breadcrumb">
-          <!-- Rutas corregidas con ../ -->
           <a href="../index.html">Inicio</a><span>/</span>
           <a href="../juegos.html">Juegos</a><span>/</span>
-          <span class="current">Puzzle Carbayón</span>
+          <span class="current">Puzzles</span>
         </div>
-        <h1 class="page-title">Puzzle Carbayón</h1>
+        <h1 class="page-title">Puzzles Carbayones</h1>
       </div>
     </section>
 
-    <!-- ZONA DEL JUEGO -->
     <section class="puzzle-section">
       <div class="puzzle-container">
-        <div class="puzzle-dashboard">
-          <div>
-            <h2 id="levelTitle" style="margin: 0; color: var(--primary-color)">
-              Cargando...
-            </h2>
-            <p
-              id="diffLabel"
-              style="margin: 5px 0 0 0; font-size: 0.9em; color: #666"
-            ></p>
-          </div>
-          <div class="puzzle-controls">
-            <select id="levelSelect"></select>
-            <select id="diffSelect">
-              <option value="easy">Fácil</option>
-              <option value="medium" selected>Medio</option>
-              <option value="hard">Difícil</option>
-              <option value="legend">Leyenda</option>
-            </select>
-            <button id="previewBtn">
-              <i class="fas fa-eye"></i> Ver Imagen
-            </button>
-            <button id="restartBtn">
-              <i class="fas fa-redo"></i> Reiniciar
-            </button>
-          </div>
-          <div class="puzzle-stats">
-            <span
-              ><i class="fas fa-clock"></i> <span id="time">00:00</span></span
-            >
-            <span
-              ><i class="fas fa-chart-line"></i>
-              <span id="progress">0%</span></span
-            >
-            <span
-              ><i class="fas fa-puzzle-piece"></i>
-              <span id="placedCount">0/0</span></span
-            >
-          </div>
-        </div>
-
-        <div id="boardWrap">
-          <div id="board"></div>
-          <div id="previewOverlay">
-            <img id="previewImg" alt="Vista previa del rompecabezas" />
-          </div>
-        </div>
-
-        <div id="trayWrap">
-          <button id="trayLeft" class="tray-btn">
-            <i class="fas fa-chevron-left"></i>
+        <!-- 1. Modo -->
+        <div class="pz-modos" role="group" aria-label="Tipo de puzzle">
+          <button type="button" data-modo="clasico">
+            <i class="fas fa-puzzle-piece"></i>
+            <span><b>Puzzle clásico</b><small>Encaja las piezas</small></span>
           </button>
-          <div id="tray"></div>
-          <button id="trayRight" class="tray-btn">
-            <i class="fas fa-chevron-right"></i>
+          <button type="button" data-modo="deslizante">
+            <i class="fas fa-th"></i>
+            <span><b>Puzzle deslizante</b><small>Ordena las fichas</small></span>
           </button>
         </div>
-        <div
-          id="trayCount"
-          style="
-            text-align: center;
-            margin-top: 10px;
-            font-weight: 600;
-            color: #555;
-          "
-        ></div>
+
+        <!-- 2. Imagen y dificultad -->
+        <div class="pz-panel" id="pzElegir">
+          <div class="pz-panel-cab">
+            <h2>Imagen</h2>
+            <button type="button" class="pz-azar" id="pzAzar">
+              <i class="fas fa-dice"></i> Al azar
+            </button>
+          </div>
+          <div class="pz-filtros">
+            <div class="pz-chips" id="pzCategorias"></div>
+            <input type="search" id="pzBuscar" placeholder="Buscar jugador, campo, temporada…" aria-label="Buscar imagen" />
+          </div>
+          <div class="pz-galeria" id="pzGaleria"></div>
+          <p class="pz-vacio" id="pzVacio" hidden>No hay ninguna imagen con ese nombre.</p>
+          <div class="pz-panel-cab pz-dif-cab">
+            <h2>Dificultad</h2>
+          </div>
+          <div class="pz-dificultad" id="pzDificultad" role="group" aria-label="Dificultad"></div>
+        </div>
+
+        <!-- 3. Partida -->
+        <div class="pz-juego" id="pzJuego">
+          <div class="puzzle-dashboard">
+            <div class="pz-info">
+              <h2 id="pzTitulo">Cargando…</h2>
+              <p id="pzSubtitulo"></p>
+            </div>
+            <div class="puzzle-stats">
+              <span title="Tiempo"><i class="fas fa-clock"></i> <b id="statTiempo">00:00</b></span>
+              <span id="statExtra"></span>
+              <span title="Tu mejor marca en esta imagen y dificultad"
+                ><i class="fas fa-trophy"></i> <b id="statRecord">—</b></span
+              >
+            </div>
+            <div class="puzzle-controls">
+              <button type="button" id="previewBtn"><i class="fas fa-eye"></i> Ver imagen</button>
+              <button type="button" id="restartBtn"><i class="fas fa-random"></i> Mezclar de nuevo</button>
+            </div>
+            <div class="pz-barra"><div id="statBarra"></div></div>
+            <p class="pz-ayuda" id="pzAyuda"></p>
+          </div>
+
+          <!-- Clásico -->
+          <div id="zonaClasico">
+            <div id="boardWrap">
+              <div id="board"></div>
+            </div>
+            <div id="trayWrap">
+              <button type="button" id="trayLeft" class="tray-btn" aria-label="Anterior">
+                <i class="fas fa-chevron-left"></i>
+              </button>
+              <div id="tray"></div>
+              <button type="button" id="trayRight" class="tray-btn" aria-label="Siguiente">
+                <i class="fas fa-chevron-right"></i>
+              </button>
+            </div>
+            <div id="trayCount"></div>
+          </div>
+
+          <!-- Deslizante -->
+          <div id="zonaDeslizante" hidden>
+            <div class="sl-wrap">
+              <div class="sl-tablero" id="slideBoard"></div>
+            </div>
+            <label class="sl-opcion">
+              <input type="checkbox" id="slideNumeros" /> Mostrar números en las fichas
+            </label>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- Modal de Victoria -->
+    <!-- Ver imagen -->
+    <div id="previewModal" class="modal-overlay hidden" title="Pulsa para cerrar">
+      <img id="previewImg" alt="" />
+      <p class="pz-cerrar">Pulsa en cualquier sitio para volver al puzzle</p>
+    </div>
+
+    <!-- Victoria -->
     <div id="puzzleWinModal" class="modal-overlay hidden">
       <div class="modal-content">
-        <h2>¡Felicidades Carbayón!</h2>
-        <p>Has completado el puzzle con éxito.</p>
-        <img id="winThumb" alt="Rompecabezas completado" />
-        <div
-          id="winStats"
-          style="font-size: 1.1rem; font-weight: 600; margin-bottom: 20px"
-        ></div>
-        <div style="display: flex; gap: 10px; justify-content: center">
-          <button
-            id="closeWinBtn"
-            style="
-              padding: 12px 24px;
-              border-radius: 30px;
-              border: 2px solid #ddd;
-              background: white;
-              font-weight: bold;
-              cursor: pointer;
-            "
-          >
-            Cerrar
-          </button>
-          <button
-            id="nextBtn"
-            style="
-              padding: 12px 24px;
-              border-radius: 30px;
-              border: none;
-              background: var(--primary-color, #001a6e);
-              color: white;
-              font-weight: bold;
-              cursor: pointer;
-            "
-          >
-            Siguiente Nivel →
-          </button>
+        <h2>¡Enhorabuena, Carbayón!</h2>
+        <p id="winTitulo"></p>
+        <p id="winRecord" class="pz-record" hidden><i class="fas fa-trophy"></i> ¡Nuevo récord!</p>
+        <img id="winThumb" alt="" />
+        <div id="winStats" class="pz-win-stats"></div>
+        <div class="pz-win-botones">
+          <button type="button" id="closeWinBtn" class="pz-btn-sec">Cerrar</button>
+          <button type="button" id="otraBtn" class="pz-btn-sec">Elegir otra</button>
+          <button type="button" id="nextBtn" class="pz-btn"><i class="fas fa-dice"></i> Otra al azar</button>
         </div>
       </div>
     </div>
     <canvas id="puzzleConfetti"></canvas>
 
-    <!-- Compartir página -->
     <div class="container">
       <div class="page-share">
         <p data-i18n="compartir_pagina">Comparte esta página</p>
@@ -186,9 +180,9 @@
       </div>
     </div>
 
-    <!-- Footer -->
     <footer class="main-footer" id="footer-placeholder"></footer>
 
+<<<<<<< Updated upstream
     <!-- Scripts con ../ y nocache -->
     <script src="../js/i18n.js?nocache=20261207v14"></script>
     <script src="../js/seo.js?nocache=20261207v14"></script>
@@ -202,10 +196,30 @@
     <script src="../js/script.js?nocache=20261207v14"></script>
     <script src="../js/compartir-pagina.js?nocache=20261207v14"></script>
     <script src="../js/main.js?nocache=20261207v14"></script>
+=======
+    <script src="../js/i18n.js?nocache=20261207v13"></script>
+    <script src="../js/seo.js?nocache=20261207v13"></script>
+    <script src="../js/data-club.js?nocache=20261207v13"></script>
+    <script src="../js/data-jugadores.js?nocache=20261207v13"></script>
+    <script src="../js/busqueda.js?nocache=20261207v13"></script>
+    <script src="../js/data-temporada-actual.js?nocache=20261207v13"></script>
+    <script src="../js/data-historico.js?nocache=20261207v13"></script>
+    <script src="../js/data-utils.js?nocache=20261207v13"></script>
+    <script src="../js/data-imagenes-puzzle.js?nocache=20261207v13"></script>
+    <script src="../js/app.js?nocache=20261207v13"></script>
+    <script src="../js/script.js?nocache=20261207v13"></script>
+    <script src="../js/compartir-pagina.js?nocache=20261207v13"></script>
+    <script src="../js/main.js?nocache=20261207v13"></script>
+>>>>>>> Stashed changes
 
-    <!-- Importamos el juego saliendo a la raíz y entrando a js/puzzle -->
+    <!-- Los imports de dentro de js/puzzle/ llevan su propio ?nocache=…
+         (si cambias game.js, deslizante.js o config.js, súbelo allí). -->
     <script type="module">
+<<<<<<< Updated upstream
       import { init } from '../js/puzzle/game.js?nocache=20261207v14';
+=======
+      import { init } from '../js/puzzle/app.js?nocache=20261207v13';
+>>>>>>> Stashed changes
       init();
     </script>
   </body>

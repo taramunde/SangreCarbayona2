@@ -1,42 +1,31 @@
-import { LEVELS, DIFFICULTIES } from './config.js?nocache=12';
-import { makePiecePath, createPieceSVG } from './jigsaw.js?nocache=10';
-import { launchConfetti } from './confetti.js?nocache=10';
+// ===================================
+// PUZZLE CLÁSICO (piezas con pestañas)
+// Lo maneja js/puzzle/app.js: iniciarClasico() con la imagen y la
+// dificultad elegidas; avisa del tiempo/progreso y de la victoria con
+// los callbacks que recibe.
+// ===================================
+import { DIFFICULTIES } from './config.js?nocache=20261207p1';
+import { createPieceSVG } from './jigsaw.js?nocache=20261207p1';
 
 const $ = (s) => document.querySelector(s);
 
 const TRAY_SCALE = 0.52;
 
-let state = {
-  levelIdx: 0,
+const state = {
+  imagen: null,
   diffKey: 'medium',
   boardW: 800,
   boardH: 528,
   pieces: [],
   won: false,
+  activo: false,
 };
+let cb = { onStats: () => {}, onWin: () => {} };
 
-const boardWrap = $('#boardWrap');
-const board = $('#board');
-const tray = $('#tray');
-const trayCount = $('#trayCount');
-const timeEl = $('#time');
-const progressEl = $('#progress');
-const previewOverlay = $('#previewOverlay');
-const previewImg = $('#previewImg');
-const winModal = $('#puzzleWinModal');
-const winStats = $('#winStats');
-const confettiCanvas = $('#puzzleConfetti');
-
+let boardWrap, board, tray, trayCount;
 let timer = null;
 let seconds = 0;
-
-function formatTime(s) {
-  const m = Math.floor(s / 60)
-    .toString()
-    .padStart(2, '0');
-  const sec = (s % 60).toString().padStart(2, '0');
-  return `${m}:${sec}`;
-}
+let preparado = false;
 
 function measureBoard() {
   const diff = DIFFICULTIES[state.diffKey] || DIFFICULTIES.medium;
@@ -81,8 +70,6 @@ function buildLevel() {
   clearInterval(timer);
   seconds = 0;
   state.won = false;
-  timeEl.textContent = formatTime(0);
-  const level = LEVELS[state.levelIdx];
 
   measureBoard();
 
@@ -118,25 +105,36 @@ function buildLevel() {
     }
   }
 
-  state.pieces.sort(() => Math.random() - 0.5);
+  // Mezcla de verdad (Fisher-Yates).
+  for (let i = state.pieces.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [state.pieces[i], state.pieces[j]] = [state.pieces[j], state.pieces[i]];
+  }
   render();
   startTimer();
-  previewImg.src = level.img;
-  previewImg.alt = `Vista previa: ${level.title}`;
-  $('#levelTitle').textContent = level.title;
-  $('#diffLabel').textContent = `${diff.label} · ${diff.count} piezas`;
+}
+
+function avisarStats() {
+  const placed = state.pieces.filter((p) => p.location === 'placed').length;
+  const total = state.pieces.length;
+  cb.onStats({
+    segundos: seconds,
+    extra: `${placed}/${total} piezas`,
+    progreso: total ? Math.round((placed / total) * 100) : 0,
+  });
 }
 
 function startTimer() {
+  avisarStats();
   timer = setInterval(() => {
     seconds++;
-    timeEl.textContent = formatTime(seconds);
+    avisarStats();
   }, 1000);
 }
 
 function render() {
-  const level = LEVELS[state.levelIdx];
-  const { diff, pw, ph, tabSize } = currentGeom();
+  const img = state.imagen.img;
+  const { pw, ph, tabSize } = currentGeom();
 
   board.innerHTML = '';
   tray.innerHTML = '';
@@ -173,7 +171,7 @@ function render() {
       tabSize,
       boardW: state.boardW,
       boardH: state.boardH,
-      imgSrc: level.img,
+      imgSrc: img,
       scale: 1,
       isTray: false,
     });
@@ -188,7 +186,9 @@ function render() {
   }
 
   const trayPieces = state.pieces.filter((p) => p.location === 'tray');
-  trayCount.textContent = `${trayPieces.length} piezas`;
+  trayCount.textContent = trayPieces.length
+    ? `${trayPieces.length} piezas por colocar · arrástralas al tablero`
+    : '';
 
   for (const p of trayPieces) {
     const wrapper = document.createElement('div');
@@ -206,7 +206,7 @@ function render() {
       tabSize,
       boardW: state.boardW,
       boardH: state.boardH,
-      imgSrc: level.img,
+      imgSrc: img,
       scale: TRAY_SCALE,
       isTray: true,
     });
@@ -217,23 +217,27 @@ function render() {
     tray.appendChild(wrapper);
   }
 
+  avisarStats();
+
   const placed = state.pieces.filter((p) => p.location === 'placed').length;
   const total = state.pieces.length;
-  const prog = total ? Math.round((placed / total) * 100) : 0;
-  progressEl.textContent = `${prog}%`;
-  $('#placedCount').textContent = `${placed}/${total}`;
-
   if (total > 0 && placed === total && !state.won) {
     state.won = true;
-    onWin();
+    clearInterval(timer);
+    const diff = DIFFICULTIES[state.diffKey];
+    cb.onWin({
+      segundos: seconds,
+      detalle: `${diff.label} · ${diff.count} piezas`,
+      clave: `clasico|${state.imagen.id}|${state.diffKey}`,
+    });
   }
 }
 
 function onPointerDown(e, p, { fromTray }) {
   e.stopPropagation();
   e.preventDefault();
-  const level = LEVELS[state.levelIdx];
-  const { diff, pw, ph, tabSize } = currentGeom();
+  const img = state.imagen.img;
+  const { pw, ph, tabSize } = currentGeom();
 
   const groupPieces = state.pieces.filter((x) => x.group === p.group);
   const rect = e.currentTarget.getBoundingClientRect();
@@ -268,7 +272,7 @@ function onPointerDown(e, p, { fromTray }) {
       tabSize,
       boardW: state.boardW,
       boardH: state.boardH,
-      imgSrc: level.img,
+      imgSrc: img,
       scale: 1,
       isTray: false,
     });
@@ -310,12 +314,8 @@ function onPointerDown(e, p, { fromTray }) {
         ghostTop < boardRect.bottom + margin;
 
       if (overBoard) {
-        // Se puede soltar una pieza bastante más allá del borde del tablero
-        // (por el margen de tolerancia de arriba) que lo que #boardWrap
-        // deja ver (tiene overflow:hidden). Sin este límite, una pieza
-        // "aceptada" como válida podía acabar dibujada fuera del recuadro
-        // visible: seguía contando como pieza suelta pendiente, pero no
-        // había forma de verla ni de volver a cogerla.
+        // Una pieza soltada justo fuera del borde se queda dentro del
+        // recuadro visible (si no, no habría forma de volver a cogerla).
         const clampX = (valor) => Math.max(0, Math.min(valor, state.boardW - pw));
         const clampY = (valor) => Math.max(0, Math.min(valor, state.boardH - ph));
 
@@ -327,7 +327,6 @@ function onPointerDown(e, p, { fromTray }) {
 
         let merged = false;
         for (let gp of groupPieces) {
-          // Ahora podemos pegarnos incluso a las piezas que ya están ancladas al tablero
           const others = state.pieces.filter(
             (x) =>
               x.group !== gp.group &&
@@ -355,7 +354,6 @@ function onPointerDown(e, p, { fromTray }) {
                 const oldGroup = other.group;
                 const newGroup = gp.group;
 
-                // Si la otra pieza ya está anclada, anclamos todo nuestro grupo al tablero
                 if (other.location === 'placed') {
                   state.pieces
                     .filter((x) => x.group === newGroup || x.group === oldGroup)
@@ -364,7 +362,6 @@ function onPointerDown(e, p, { fromTray }) {
                       x.location = 'placed';
                     });
                 } else {
-                  // Si ambas flotan, las juntamos
                   state.pieces
                     .filter((x) => x.group === oldGroup)
                     .forEach((x) => {
@@ -373,7 +370,6 @@ function onPointerDown(e, p, { fromTray }) {
                       x.y = clampY(gp.y + (x.r - gp.r) * ph);
                     });
 
-                  // COMPROBACIÓN DE VICTORIA AUTOMÁTICA FLOTANTE
                   const totalInGroup = state.pieces.filter(
                     (x) => x.group === newGroup,
                   ).length;
@@ -400,110 +396,83 @@ function onPointerDown(e, p, { fromTray }) {
   document.addEventListener('pointerup', up);
 }
 
-function onWin() {
-  clearInterval(timer);
-  launchConfetti(confettiCanvas);
-  const level = LEVELS[state.levelIdx];
-  const diff = DIFFICULTIES[state.diffKey];
-  winStats.innerHTML = `${level.title} • ${diff.label} (${diff.count})<br><span class="pill">TIEMPO ${formatTime(seconds)}</span>`;
-  const winThumb = $('#winThumb');
-  winThumb.src = level.img;
-  winThumb.alt = `Rompecabezas completado: ${level.title}`;
-  winModal.classList.remove('hidden');
-}
+// Listeners de la bandeja: una sola vez.
+function preparar() {
+  if (preparado) return;
+  preparado = true;
+  boardWrap = $('#boardWrap');
+  board = $('#board');
+  tray = $('#tray');
+  trayCount = $('#trayCount');
 
-export function init() {
-  $('#diffSelect').addEventListener('change', (e) => {
-    state.diffKey = e.target.value;
-    localStorage.setItem('carb_diff', state.diffKey);
-    buildLevel();
-  });
-  $('#levelSelect').addEventListener('change', (e) => {
-    state.levelIdx = parseInt(e.target.value);
-    localStorage.setItem('carb_level', state.levelIdx);
-    buildLevel();
-  });
-  $('#previewBtn').addEventListener('click', () =>
-    previewOverlay.classList.toggle('on'),
+  $('#trayLeft')?.addEventListener('click', () =>
+    tray.scrollBy({ left: -320, behavior: 'smooth' }),
   );
-  $('#restartBtn').addEventListener('click', () => buildLevel());
-  $('#nextBtn').addEventListener('click', () => {
-    winModal.classList.add('hidden');
-    state.levelIdx = (state.levelIdx + 1) % LEVELS.length;
-    $('#levelSelect').value = state.levelIdx;
-    localStorage.setItem('carb_level', state.levelIdx);
-    buildLevel();
-  });
-  $('#closeWinBtn').addEventListener('click', () =>
-    winModal.classList.add('hidden'),
-  );
-
-  const trayEl = $('#tray');
-  const leftBtn = $('#trayLeft');
-  const rightBtn = $('#trayRight');
-
-  leftBtn?.addEventListener('click', () =>
-    trayEl.scrollBy({ left: -320, behavior: 'smooth' }),
-  );
-  rightBtn?.addEventListener('click', () =>
-    trayEl.scrollBy({ left: 320, behavior: 'smooth' }),
+  $('#trayRight')?.addEventListener('click', () =>
+    tray.scrollBy({ left: 320, behavior: 'smooth' }),
   );
 
   let isDown = false,
     startX,
     scrollLeft;
-  trayEl.addEventListener('pointerdown', (e) => {
+  tray.addEventListener('pointerdown', (e) => {
     if (e.target.closest('.piece')) return;
     isDown = true;
-    trayEl.classList.add('dragging');
-    startX = e.pageX - trayEl.offsetLeft;
-    scrollLeft = trayEl.scrollLeft;
+    tray.classList.add('dragging');
+    startX = e.pageX - tray.offsetLeft;
+    scrollLeft = tray.scrollLeft;
   });
-  trayEl.addEventListener('pointermove', (e) => {
+  tray.addEventListener('pointermove', (e) => {
     if (!isDown) return;
     e.preventDefault();
-    const x = e.pageX - trayEl.offsetLeft;
-    const walk = (x - startX) * 1.6;
-    trayEl.scrollLeft = scrollLeft - walk;
+    const x = e.pageX - tray.offsetLeft;
+    tray.scrollLeft = scrollLeft - (x - startX) * 1.6;
   });
-  trayEl.addEventListener('pointerup', () => {
+  const soltar = () => {
     isDown = false;
-    trayEl.classList.remove('dragging');
-  });
-  trayEl.addEventListener('pointerleave', () => {
-    isDown = false;
-    trayEl.classList.remove('dragging');
-  });
-
-  trayEl.addEventListener(
+    tray.classList.remove('dragging');
+  };
+  tray.addEventListener('pointerup', soltar);
+  tray.addEventListener('pointerleave', soltar);
+  tray.addEventListener(
     'wheel',
     (e) => {
       if (Math.abs(e.deltaX) < Math.abs(e.deltaY)) {
         e.preventDefault();
-        trayEl.scrollLeft += e.deltaY;
+        tray.scrollLeft += e.deltaY;
       }
     },
     { passive: false },
   );
 
-  const levelSel = $('#levelSelect');
-  LEVELS.forEach((lv, i) => {
-    const opt = document.createElement('option');
-    opt.value = i;
-    opt.textContent = lv.title;
-    levelSel.appendChild(opt);
-  });
-  const savedDiff = localStorage.getItem('carb_diff');
-  const savedLevel = localStorage.getItem('carb_level');
-  if (savedDiff && DIFFICULTIES[savedDiff]) state.diffKey = savedDiff;
-  if (savedLevel) state.levelIdx = parseInt(savedLevel) || 0;
-  $('#diffSelect').value = state.diffKey;
-  levelSel.value = state.levelIdx;
-
+  let espera = null;
   window.addEventListener('resize', () => {
-    measureBoard();
-    render();
+    if (!state.activo) return;
+    clearTimeout(espera);
+    espera = setTimeout(() => {
+      // Al cambiar el tamaño, las piezas sueltas se escalan con el tablero.
+      const antesW = state.boardW;
+      const antesH = state.boardH;
+      measureBoard();
+      state.pieces.forEach((p) => {
+        p.x = (p.x * state.boardW) / antesW;
+        p.y = (p.y * state.boardH) / antesH;
+      });
+      render();
+    }, 150);
   });
+}
 
+export function iniciarClasico({ imagen, diffKey, onStats, onWin }) {
+  preparar();
+  state.imagen = imagen;
+  state.diffKey = DIFFICULTIES[diffKey] ? diffKey : 'medium';
+  state.activo = true;
+  cb = { onStats, onWin };
   buildLevel();
+}
+
+export function detenerClasico() {
+  state.activo = false;
+  clearInterval(timer);
 }

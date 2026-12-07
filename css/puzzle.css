@@ -1,27 +1,335 @@
-/* Motor del Puzzle - Estilos integrados */
+/* ===================================
+   PUZZLES CARBAYONES (juegos/puzzlecarbayon.html)
+   Modo (clásico / deslizante) · galería · dificultad · partida
+   =================================== */
+
 .puzzle-container {
   max-width: 1000px;
   margin: 40px auto;
   padding: 0 20px;
 }
+
+/* ── Modo ───────────────────────────────────── */
+.pz-modos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.pz-modos button {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 20px;
+  border: 2px solid #e3e8ef;
+  border-radius: 14px;
+  background: #fff;
+  color: var(--primary-color, #001a6e);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.2s;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.pz-modos button i {
+  font-size: 1.8rem;
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #eef2f8;
+  flex: none;
+}
+
+.pz-modos b {
+  display: block;
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.pz-modos small {
+  color: #667;
+}
+
+.pz-modos button:hover {
+  border-color: var(--secondary-color, #fdb913);
+}
+
+.pz-modos button.activo {
+  background: var(--primary-color, #001a6e);
+  border-color: var(--primary-color, #001a6e);
+  color: #fff;
+}
+
+.pz-modos button.activo i {
+  background: var(--secondary-color, #fdb913);
+  color: var(--primary-color, #001a6e);
+}
+
+.pz-modos button.activo small {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* ── Panel imagen + dificultad ─────────────────── */
+.pz-panel {
+  background: #fff;
+  border-radius: 14px;
+  padding: 18px 20px 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  margin-bottom: 20px;
+  scroll-margin-top: 90px;
+}
+
+.pz-panel-cab {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.pz-panel-cab h2 {
+  font-family: 'Oswald', sans-serif;
+  color: var(--primary-color, #001a6e);
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.pz-dif-cab {
+  margin-top: 18px;
+}
+
+.pz-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.pz-chips button {
+  border: 1px solid #d5dce6;
+  background: #fff;
+  color: #445;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.pz-chips button.activo {
+  background: var(--primary-color, #001a6e);
+  border-color: var(--primary-color, #001a6e);
+  color: #fff;
+}
+
+.pz-azar {
+  border: none;
+  background: var(--secondary-color, #fdb913);
+  color: var(--primary-color, #001a6e);
+  font: inherit;
+  font-weight: 700;
+  padding: 8px 16px;
+  border-radius: 22px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+  transition: 0.15s;
+}
+
+.pz-azar:hover {
+  transform: rotate(-3deg) scale(1.04);
+}
+
+.pz-filtros {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.pz-filtros input {
+  flex: 0 1 280px;
+  padding: 8px 12px;
+  border: 1px solid #cfd8e3;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.pz-chips small {
+  opacity: 0.65;
+  font-size: 0.78rem;
+}
+
+.pz-vacio {
+  text-align: center;
+  color: #777;
+  margin: 10px 0;
+}
+
+.pz-galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 12px;
+  max-height: 340px;
+  overflow-y: auto;
+  padding: 4px 6px 6px 2px;
+}
+
+.pz-galeria::-webkit-scrollbar {
+  width: 8px;
+}
+
+.pz-galeria::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+.pz-img {
+  padding: 0;
+  border: 3px solid transparent;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #f0f3f8;
+  cursor: pointer;
+  transition: 0.15s;
+  font: inherit;
+}
+
+.pz-img img {
+  display: block;
+  width: 100%;
+  height: 90px;
+  object-fit: cover;
+}
+
+/* Recortes de jugadores/entrenadores: sobre azul, sin cortarles la cabeza */
+.pz-img.con-fondo img {
+  object-fit: contain;
+  object-position: center bottom;
+  background: radial-gradient(circle at 50% 40%, #2b5fb4, #0a1f5c);
+}
+
+.pz-img span {
+  display: block;
+  padding: 5px 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #334;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pz-img:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.pz-img.activo {
+  border-color: var(--secondary-color, #fdb913);
+  background: var(--primary-color, #001a6e);
+}
+
+.pz-img.activo span {
+  color: #fff;
+}
+
+.pz-dificultad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.pz-dificultad button {
+  padding: 10px 8px;
+  border: 2px solid #e3e8ef;
+  border-radius: 10px;
+  background: #fff;
+  color: var(--primary-color, #001a6e);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.15s;
+}
+
+.pz-dificultad small {
+  display: block;
+  font-weight: 400;
+  font-size: 0.8rem;
+  color: #778;
+}
+
+.pz-dificultad button.activo {
+  background: var(--secondary-color, #fdb913);
+  border-color: var(--secondary-color, #fdb913);
+}
+
+.pz-dificultad button.activo small {
+  color: var(--primary-color, #001a6e);
+}
+
+/* ── Barra de la partida ───────────────────────── */
+.pz-juego {
+  scroll-margin-top: 90px;
+}
+
 .puzzle-dashboard {
   display: flex;
   flex-wrap: wrap;
-  gap: 15px;
+  gap: 12px 20px;
   justify-content: space-between;
   align-items: center;
   background: #fff;
-  padding: 20px;
-  border-radius: 12px;
+  padding: 18px 20px;
+  border-radius: 14px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
   margin-bottom: 20px;
 }
+
+.pz-info h2 {
+  margin: 0;
+  font-family: 'Oswald', sans-serif;
+  color: var(--primary-color, #001a6e);
+  font-size: 1.4rem;
+}
+
+.pz-info p {
+  margin: 3px 0 0;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.puzzle-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  font-weight: 600;
+  color: #555;
+}
+
+.puzzle-stats i {
+  color: var(--secondary-color, #fdb913);
+}
+
+.puzzle-stats b {
+  color: var(--primary-color, #001a6e);
+}
+
 .puzzle-controls {
   display: flex;
   gap: 10px;
   flex-wrap: wrap;
 }
-.puzzle-controls select,
+
 .puzzle-controls button {
   padding: 10px 15px;
   border-radius: 8px;
@@ -33,16 +341,35 @@
   cursor: pointer;
   transition: 0.2s;
 }
+
 .puzzle-controls button:hover {
-  opacity: 0.9;
-}
-.puzzle-stats {
-  display: flex;
-  gap: 20px;
-  font-weight: 600;
-  color: #555;
+  background: var(--secondary-color, #fdb913);
+  color: var(--primary-color, #001a6e);
 }
 
+.pz-barra {
+  flex-basis: 100%;
+  height: 6px;
+  background: #e8edf4;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.pz-barra div {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, var(--primary-color, #001a6e), var(--secondary-color, #fdb913));
+  transition: width 0.3s;
+}
+
+.pz-ayuda {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 0.88rem;
+  color: #777;
+}
+
+/* ── Puzzle clásico ────────────────────────────── */
 #boardWrap {
   background-color: #f0f4ff;
   border: 2px dashed #cbd5e1;
@@ -56,29 +383,30 @@
 
 #board {
   position: relative;
-  margin: 20px auto; /* ESTA ES LA CLAVE: 20px de espacio arriba y abajo */
-
+  margin: 20px auto;
   outline: 3px dashed #fdb913;
   outline-offset: 4px;
   background-color: rgba(253, 185, 19, 0.08);
   box-shadow: inset 0 0 20px rgba(253, 185, 19, 0.15);
   border-radius: 4px;
-  touch-action: pinch-zoom; /* Bloquea el scroll/arrastre táctil normal (para no interferir al mover piezas), pero permite pellizcar para hacer zoom */
+  touch-action: pinch-zoom;
 }
 
 .piece {
   cursor: grab;
   filter: drop-shadow(2px 4px 6px rgba(0, 0, 0, 0.3));
   transition: transform 0.1s;
-  touch-action: pinch-zoom; /* Evita que la pantalla se mueva al arrastrar, pero permite hacer zoom con dos dedos */
-  user-select: none; /* NUEVO: Evita que se seleccione como texto sin querer */
-  -webkit-user-select: none; /* Para Safari en iPhone */
+  touch-action: pinch-zoom;
+  user-select: none;
+  -webkit-user-select: none;
 }
+
 .piece:active {
   cursor: grabbing;
   transform: scale(1.05);
   z-index: 99 !important;
 }
+
 .piece.placed {
   cursor: default;
   filter: drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.1));
@@ -94,6 +422,7 @@
   border-radius: 12px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
 }
+
 #tray {
   display: flex;
   gap: 15px;
@@ -105,15 +434,18 @@
   scroll-behavior: smooth;
   touch-action: pinch-zoom;
 }
+
 #tray::-webkit-scrollbar {
   height: 8px;
 }
+
 #tray::-webkit-scrollbar-thumb {
   background: #cbd5e1;
   border-radius: 4px;
 }
+
 .tray-btn {
-  background: var(--secondary-color, #ffcc00);
+  background: var(--secondary-color, #fdb913);
   color: #001a6e;
   border: none;
   width: 45px;
@@ -126,30 +458,117 @@
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
 
-#previewOverlay {
-  position: absolute;
-  inset: 0;
-  background: rgba(255, 255, 255, 0.8);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  z-index: 10;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.2s;
-  backdrop-filter: blur(3px);
-}
-#previewOverlay.on {
-  opacity: 1;
-}
-#previewImg {
-  max-width: 90%;
-  max-height: 90%;
-  border-radius: 8px;
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+#trayCount {
+  text-align: center;
+  margin-top: 10px;
+  font-weight: 600;
+  color: #555;
 }
 
-/* Modal de Victoria */
+/* ── Puzzle deslizante ─────────────────────────── */
+.sl-wrap {
+  background: #f0f4ff;
+  border: 2px dashed #cbd5e1;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.sl-tablero {
+  --n: 4;
+  position: relative;
+  width: min(560px, 100%);
+  aspect-ratio: 1;
+  margin: 0 auto;
+  background: rgba(0, 26, 110, 0.12);
+  border-radius: 8px;
+  box-shadow: inset 0 0 12px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  touch-action: manipulation;
+}
+
+.sl-tablero.cargando {
+  background: #e3e8f0 url('../img/varios/LogoSangreCarbayona.webp') center / 80px no-repeat;
+  opacity: 0.7;
+}
+
+.sl-ficha {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: calc(100% / var(--n));
+  height: calc(100% / var(--n));
+  padding: 0;
+  border: 1px solid rgba(0, 0, 0, 0.35);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.35);
+  background-repeat: no-repeat;
+  cursor: pointer;
+  transition: transform 0.18s ease;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.sl-ficha:hover {
+  filter: brightness(1.08);
+}
+
+.sl-ficha:focus-visible {
+  outline: 3px solid var(--secondary-color, #fdb913);
+  outline-offset: -3px;
+  z-index: 2;
+}
+
+.sl-hueco {
+  visibility: hidden;
+  opacity: 0;
+  cursor: default;
+}
+
+.sl-num {
+  display: none;
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  min-width: 22px;
+  padding: 1px 5px;
+  border-radius: 6px;
+  background: rgba(0, 26, 110, 0.85);
+  color: #fff;
+  font: 700 0.8rem/1.4 'Oswald', sans-serif;
+  text-align: center;
+}
+
+.sl-tablero.con-numeros .sl-num {
+  display: block;
+}
+
+/* Resuelto: aparece la ficha que faltaba y desaparecen las juntas */
+.sl-tablero.resuelto .sl-ficha {
+  border-color: transparent;
+  box-shadow: none;
+  cursor: default;
+}
+
+.sl-tablero.resuelto .sl-hueco {
+  visibility: visible;
+  opacity: 1;
+  transition: opacity 0.5s 0.2s;
+}
+
+.sl-tablero.resuelto .sl-num {
+  display: none;
+}
+
+.sl-opcion {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+  color: #555;
+  cursor: pointer;
+}
+
+/* ── Ventanas ──────────────────────────────────── */
 .modal-overlay {
   position: fixed;
   inset: 0;
@@ -162,34 +581,84 @@
   color: white;
   backdrop-filter: blur(5px);
 }
+
+#previewModal {
+  cursor: zoom-out;
+  padding: 20px;
+}
+
+#previewImg {
+  max-width: min(1000px, 100%);
+  max-height: 80vh;
+  border-radius: 10px;
+  border: 4px solid var(--secondary-color, #fdb913);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.pz-cerrar {
+  margin-top: 12px;
+  opacity: 0.8;
+}
+
 .modal-content {
   background: white;
   color: #333;
-  padding: 30px; /* Reducimos un pelín el margen interior para ganar espacio */
+  padding: 30px;
   border-radius: 20px;
   text-align: center;
-  max-width: 500px;
+  max-width: 520px;
   width: 90%;
   box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
-
-  /* LA MAGIA DEL SCROLL */
-  max-height: 90vh; /* La ventana nunca será más alta que el 90% de tu pantalla */
-  overflow-y: auto; /* Si el contenido no cabe, aparece una barra de scroll */
+  max-height: 90vh;
+  overflow-y: auto;
 }
+
 .modal-content h2 {
   color: var(--primary-color, #001a6e);
+  font-family: 'Oswald', sans-serif;
   font-size: 2rem;
-  margin-bottom: 20px;
+  margin: 0 0 6px;
 }
+
+#winTitulo {
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+
 .modal-content img {
   max-width: 100%;
-  max-height: 40vh; /* La imagen no ocupará más del 40% de la altura de la pantalla */
-  object-fit: contain; /* Ajusta la imagen sin deformarla */
+  max-height: 36vh;
+  object-fit: contain;
   border-radius: 12px;
-  margin-bottom: 20px;
-  border: 4px solid var(--secondary-color, #ffcc00);
+  margin-bottom: 16px;
+  border: 4px solid var(--secondary-color, #fdb913);
 }
-.pill {
+
+.pz-record {
+  display: inline-block;
+  background: var(--secondary-color, #fdb913);
+  color: var(--primary-color, #001a6e);
+  font-weight: 700;
+  padding: 4px 14px;
+  border-radius: 20px;
+  margin: 0 0 12px;
+}
+
+.pz-win-stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.pz-win-stats > span:first-child {
+  flex-basis: 100%;
+  color: #555;
+}
+
+.pz-pill {
   display: inline-block;
   background: var(--primary-color, #001a6e);
   color: white;
@@ -197,14 +666,65 @@
   border-radius: 20px;
   font-weight: 600;
   font-size: 0.9rem;
-  margin-top: 10px;
 }
+
+.pz-win-botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.pz-btn,
+.pz-btn-sec {
+  padding: 11px 20px;
+  border-radius: 30px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pz-btn {
+  border: none;
+  background: var(--primary-color, #001a6e);
+  color: #fff;
+}
+
+.pz-btn-sec {
+  border: 2px solid #ddd;
+  background: #fff;
+  color: #333;
+}
+
 .hidden {
   display: none !important;
 }
+
 #puzzleConfetti {
   position: fixed;
   inset: 0;
   pointer-events: none;
   z-index: 1001;
+}
+
+@media (max-width: 640px) {
+  .pz-modos {
+    grid-template-columns: 1fr;
+  }
+  .pz-dificultad {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .pz-galeria {
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    max-height: 300px;
+  }
+  .pz-img img {
+    height: 70px;
+  }
+  .pz-filtros input {
+    flex-basis: 100%;
+  }
+  .sl-wrap {
+    padding: 10px;
+  }
 }

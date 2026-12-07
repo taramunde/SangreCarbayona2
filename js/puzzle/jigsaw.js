@@ -125,7 +125,7 @@ export function createPieceSVG({
   image.setAttribute('y', imgY + '');
   image.setAttribute('width', imgW + '');
   image.setAttribute('height', imgH + '');
-  image.setAttribute('preserveAspectRatio', 'none');
+  image.setAttribute('preserveAspectRatio', 'xMidYMid slice');
   g.appendChild(image);
   svg.appendChild(g);
 
