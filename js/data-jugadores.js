@@ -9078,7 +9078,7 @@ CLUB_DATA.jugadoresMaestro = {
     posicionCorta: 'DL',
     altura: 1.81,
     nacionalidad: ['Española'],
-    lugarNacimiento: 'Oviedo',
+    lugarNacimiento: 'Avilés',
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '1986-07-06',
     imagen: 'https://i.postimg.cc/k5544mHB/Juan-Valdes-PNG.webp',
