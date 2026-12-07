@@ -5860,7 +5860,7 @@
     "lastmod": "2026-12-01"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/jugadores.html": {
-    "hash": "824071f00ac2545fd46e07350ac300af779bbebb",
+    "hash": "27d5ffb46fb020805a80d875885fa3b4ccb7012b",
     "lastmod": "2026-12-07"
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/entrenador-francisco-jose-carrasco-hidalgo.html": {
@@ -6529,6 +6529,10 @@
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/miguel-angel-moralejo-perez.html": {
     "hash": "c612ab566ca5b714e35f07f5a4293052a55dc7ff",
+    "lastmod": "2026-12-07"
+  },
+  "https://taramunde.github.io/SangreCarbayona2/fichas/dario-galan-alonso.html": {
+    "hash": "8f05bc3aefc40f560258ba856da716f4250daa35",
     "lastmod": "2026-12-07"
   }
 }
