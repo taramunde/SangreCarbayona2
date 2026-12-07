@@ -9,10 +9,10 @@
 // puede ir directo a una con la galería o el buscador, o con un enlace:
 //   puzzlecarbayon.html?modo=deslizante&img=campos-buenavista&dif=easy
 // ===================================
-import { IMAGENES, DIFFICULTIES, DESLIZANTE } from './config.js?nocache=20261207p1';
-import { iniciarClasico, detenerClasico } from './game.js?nocache=20261207p1';
-import { iniciarDeslizante, detenerDeslizante } from './deslizante.js?nocache=20261207p1';
-import { launchConfetti } from './confetti.js?nocache=20261207p1';
+import { IMAGENES, DIFFICULTIES, DESLIZANTE } from './config.js?nocache=20261207p2';
+import { iniciarClasico, detenerClasico, pistaClasico } from './game.js?nocache=20261207p2';
+import { iniciarDeslizante, detenerDeslizante, pistaDeslizante } from './deslizante.js?nocache=20261207p2';
+import { launchConfetti } from './confetti.js?nocache=20261207p2';
 
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
@@ -58,7 +58,20 @@ const st = {
   dif: params.get('dif') || ui.dif || 'easy',
   categoria: 'Todas',
   busca: '',
+  ayudas: 0, // ayudas pedidas en la partida actual (con ayudas no hay récord)
 };
+
+function pintarAyudas() {
+  $('#statAyudas').hidden = st.ayudas === 0;
+  $('#statAyudasN').textContent = st.ayudas;
+}
+
+function pedirAyuda() {
+  const ok = st.modo === 'clasico' ? pistaClasico() : pistaDeslizante();
+  if (!ok) return;
+  st.ayudas++;
+  pintarAyudas();
+}
 
 // Imágenes que se ven con el filtro de categoría y el buscador.
 const norm = (t) => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -179,10 +192,12 @@ function onStats({ segundos, extra, progreso }) {
 function onWin({ segundos, movimientos, detalle, clave }) {
   const records = leer(RECORDS, {});
   const antes = records[clave];
+  const ayudas = st.ayudas;
   // Récord: menos tiempo (y, en el deslizante, también se guarda el
   // mínimo de movimientos por separado).
-  const nuevoTiempo = !antes || segundos < antes.segundos;
-  const nuevosMov = movimientos != null && (!antes || antes.movimientos == null || movimientos < antes.movimientos);
+  // Con ayudas no cuenta para récord.
+  const nuevoTiempo = !ayudas && (!antes || segundos < antes.segundos);
+  const nuevosMov = !ayudas && movimientos != null && (!antes || antes.movimientos == null || movimientos < antes.movimientos);
   if (nuevoTiempo || nuevosMov) {
     records[clave] = {
       segundos: nuevoTiempo ? segundos : antes.segundos,
@@ -199,7 +214,11 @@ function onWin({ segundos, movimientos, detalle, clave }) {
   $('#winStats').innerHTML =
     `<span>${MODOS[st.modo].nombre} · ${detalle}</span>` +
     `<span class="pz-pill"><i class="fas fa-clock"></i> ${formatoTiempo(segundos)}</span>` +
-    (movimientos != null ? `<span class="pz-pill"><i class="fas fa-arrows-alt"></i> ${movimientos} movimientos</span>` : '');
+    (movimientos != null ? `<span class="pz-pill"><i class="fas fa-arrows-alt"></i> ${movimientos} movimientos</span>` : '') +
+    (ayudas
+      ? `<span class="pz-pill pz-pill-ayuda"><i class="fas fa-life-ring"></i> Necesitaste ${ayudas} ayuda${ayudas === 1 ? '' : 's'}</span>` +
+        `<small class="pz-sin-record">Con ayudas no cuenta para récord. ¡La próxima, sin ayuda!</small>`
+      : `<span class="pz-pill pz-pill-limpio"><i class="fas fa-medal"></i> Sin ayudas</span>`);
   $('#winRecord').hidden = !(antes && (nuevoTiempo || nuevosMov));
   setTimeout(() => {
     $('#puzzleWinModal').classList.remove('hidden');
@@ -215,6 +234,8 @@ async function empezar() {
   const modo = MODOS[st.modo];
   if (!modo.difs[st.dif]) st.dif = 'easy';
   const img = imagenActual();
+  st.ayudas = 0;
+  pintarAyudas();
 
   // Cabecera de la partida
   $('#pzTitulo').textContent = img.titulo;
@@ -304,6 +325,7 @@ export function init() {
   });
 
   $('#restartBtn').addEventListener('click', empezar);
+  $('#pistaBtn').addEventListener('click', pedirAyuda);
   $('#pzAzar').addEventListener('click', () => {
     st.imagenId = imagenAlAzar();
     empezar();

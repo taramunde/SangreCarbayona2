@@ -4,8 +4,8 @@
 // dificultad elegidas; avisa del tiempo/progreso y de la victoria con
 // los callbacks que recibe.
 // ===================================
-import { DIFFICULTIES } from './config.js?nocache=20261207p1';
-import { createPieceSVG } from './jigsaw.js?nocache=20261207p1';
+import { DIFFICULTIES } from './config.js?nocache=20261207p2';
+import { createPieceSVG } from './jigsaw.js?nocache=20261207p2';
 
 const $ = (s) => document.querySelector(s);
 
@@ -461,6 +461,58 @@ function preparar() {
       render();
     }, 150);
   });
+}
+
+// AYUDA: hace parpadear una pieza que encaja junto a las ya colocadas
+// (o una esquina si aún no hay ninguna) y el sitio del tablero donde va.
+// Dura hasta el siguiente movimiento. Devuelve true si ha enseñado algo.
+export function pistaClasico() {
+  if (!state.activo || state.won) return false;
+  // Si la ayuda anterior sigue a la vista, no se cuenta otra.
+  if (board.querySelector('.pz-pista-destino')) return false;
+  const diff = DIFFICULTIES[state.diffKey];
+  const enSitio = new Set(
+    state.pieces.filter((p) => p.location === 'placed').map((p) => p.id),
+  );
+  const pendientes = state.pieces.filter((p) => p.location !== 'placed');
+  if (!pendientes.length) return false;
+  const tocaColocada = (p) =>
+    [[-1, 0], [1, 0], [0, -1], [0, 1]].some(([dr, dc]) => enSitio.has(`${p.r + dr}-${p.c + dc}`));
+  const esquina = (p) => (p.r === 0 || p.r === diff.rows - 1) && (p.c === 0 || p.c === diff.cols - 1);
+  const borde = (p) => p.r === 0 || p.r === diff.rows - 1 || p.c === 0 || p.c === diff.cols - 1;
+  // En el orden de la bandeja, para que la primera sea la más a mano.
+  const enOrden = [...pendientes].sort(
+    (a, b) => (a.location === 'tray' ? 0 : 1) - (b.location === 'tray' ? 0 : 1),
+  );
+  const pieza =
+    enOrden.find(tocaColocada) || enOrden.find(esquina) || enOrden.find(borde) || enOrden[0];
+
+  quitarPista();
+  const el = (pieza.location === 'tray' ? tray : board).querySelector(`.piece[data-id="${pieza.id}"]`);
+  if (el) {
+    el.classList.add('pz-pista');
+    if (pieza.location === 'tray') {
+      tray.scrollTo({
+        left: el.offsetLeft - tray.clientWidth / 2 + el.offsetWidth / 2,
+        behavior: 'smooth',
+      });
+    }
+  }
+  const { pw, ph } = currentGeom();
+  const destino = document.createElement('div');
+  destino.className = 'pz-pista-destino';
+  destino.style.left = pieza.c * pw + 'px';
+  destino.style.top = pieza.r * ph + 'px';
+  destino.style.width = pw + 'px';
+  destino.style.height = ph + 'px';
+  destino.innerHTML = '<i class="fas fa-crosshairs"></i>';
+  board.appendChild(destino);
+  return true;
+}
+
+function quitarPista() {
+  document.querySelectorAll('.pz-pista').forEach((e) => e.classList.remove('pz-pista'));
+  document.querySelectorAll('.pz-pista-destino').forEach((e) => e.remove());
 }
 
 export function iniciarClasico({ imagen, diffKey, onStats, onWin }) {

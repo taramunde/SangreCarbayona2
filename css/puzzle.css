@@ -728,3 +728,119 @@
     padding: 10px;
   }
 }
+
+/* ── Ayudas ("Pedir ayuda") ────────────────────── */
+.puzzle-controls .pz-pista-btn {
+  background: var(--secondary-color, #fdb913);
+  color: var(--primary-color, #001a6e);
+}
+
+.puzzle-controls .pz-pista-btn:hover {
+  background: var(--primary-color, #001a6e);
+  color: white;
+}
+
+.pz-ayudas[hidden] {
+  display: none !important;
+}
+
+.pz-ayudas,
+.pz-ayudas b {
+  color: #c0392b !important;
+}
+
+@keyframes pz-parpadeo {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.25;
+  }
+}
+
+/* Clásico: la pieza brilla y su sitio en el tablero parpadea */
+.piece.pz-pista {
+  filter: drop-shadow(0 0 6px #fdb913) drop-shadow(0 0 12px #fdb913);
+  animation: pz-latido 0.8s ease-in-out infinite;
+  z-index: 20 !important;
+}
+
+@keyframes pz-latido {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.12);
+  }
+}
+
+.pz-pista-destino {
+  position: absolute;
+  z-index: 3;
+  pointer-events: none;
+  border: 3px solid #fdb913;
+  background: rgba(253, 185, 19, 0.35);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary-color, #001a6e);
+  font-size: 1.3rem;
+  animation: pz-parpadeo 0.8s ease-in-out infinite;
+}
+
+/* Deslizante: la ficha parpadea con una flecha hacia el hueco */
+.sl-ficha.sl-pista {
+  z-index: 3;
+  box-shadow: inset 0 0 0 4px #fdb913;
+}
+
+.sl-flecha {
+  display: none;
+}
+
+.sl-ficha.sl-pista .sl-flecha {
+  display: flex;
+  position: absolute;
+  inset: 0;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 26, 110, 0.35);
+  animation: pz-parpadeo 0.7s ease-in-out infinite;
+}
+
+.sl-ficha.sl-pista .sl-flecha::before {
+  font-family: 'Font Awesome 6 Free', 'Font Awesome 5 Free', 'FontAwesome';
+  font-weight: 900;
+  font-size: clamp(1.2rem, 5vw, 2.6rem);
+  color: #fdb913;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+.sl-ficha[data-flecha='izq'] .sl-flecha::before {
+  content: '\f060';
+}
+.sl-ficha[data-flecha='der'] .sl-flecha::before {
+  content: '\f061';
+}
+.sl-ficha[data-flecha='arriba'] .sl-flecha::before {
+  content: '\f062';
+}
+.sl-ficha[data-flecha='abajo'] .sl-flecha::before {
+  content: '\f063';
+}
+
+.pz-pill-ayuda {
+  background: #c0392b;
+}
+
+.pz-pill-limpio {
+  background: #1e8449;
+}
+
+.pz-sin-record {
+  flex-basis: 100%;
+  color: #777;
+}

@@ -7,10 +7,13 @@
 //   - flechas del teclado,
 //   - mezcla siempre resoluble (se mezcla moviendo fichas de verdad),
 //   - la imagen se recorta en cuadrado por el centro (no se deforma),
-//   - números opcionales en las fichas como ayuda.
+//   - números opcionales en las fichas como ayuda,
+//   - ayudas a petición: parpadea la ficha que conviene mover, con una
+//     flecha hacia el hueco (ver pistaDeslizante y solver.js).
 // Lo maneja js/puzzle/app.js con iniciarDeslizante().
 // ===================================
-import { DESLIZANTE } from './config.js?nocache=20261207p1';
+import { DESLIZANTE } from './config.js?nocache=20261207p2';
+import { resolver } from './solver.js?nocache=20261207p2';
 
 const $ = (s) => document.querySelector(s);
 
@@ -141,6 +144,7 @@ function comprobar() {
 function jugar(casilla) {
   if (st.resuelto || !st.activo) return;
   if (moverDesde(casilla)) {
+    quitarPista();
     arrancarReloj();
     avisar();
     comprobar();
@@ -184,7 +188,7 @@ function dibujar() {
     el.style.backgroundImage = `url("${st.fondo}")`;
     el.style.backgroundSize = `${st.n * 100}% ${st.n * 100}%`;
     el.style.backgroundPosition = `${(c / (st.n - 1)) * 100}% ${(r / (st.n - 1)) * 100}%`;
-    el.innerHTML = `<span class="sl-num">${f + 1}</span>`;
+    el.innerHTML = `<span class="sl-num">${f + 1}</span><span class="sl-flecha" aria-hidden="true"></span>`;
     el.setAttribute('aria-label', f === hueco() ? 'Hueco' : `Ficha ${f + 1}`);
     if (f === hueco()) el.tabIndex = -1;
     el.addEventListener('click', () => jugar(st.pos[f]));
@@ -219,6 +223,46 @@ function preparar() {
   );
 }
 
+// ── Ayudas ─────────────────────────────────────────
+// El plan para resolver se calcula una vez y se reutiliza mientras el
+// jugador siga las ayudas; si mueve otra cosa, se recalcula.
+let plan = null; // { pasos, i, esperado }
+
+const claveTablero = () => st.pos.join(',');
+
+function quitarPista() {
+  fichas.forEach((el) => {
+    el.classList.remove('sl-pista');
+    delete el.dataset.flecha;
+  });
+}
+
+export function pistaDeslizante() {
+  if (!st.activo || st.resuelto || !fichas.length) return false;
+  // Si la ayuda anterior sigue a la vista, no se cuenta otra.
+  if (fichas.some((el) => el.classList.contains('sl-pista'))) return false;
+  if (!plan || plan.esperado !== claveTablero() || plan.i >= plan.pasos.length) {
+    const t = new Array(st.n * st.n);
+    st.pos.forEach((casilla, ficha) => (t[casilla] = ficha));
+    plan = { pasos: resolver(t, st.n), i: 0, esperado: '' };
+  }
+  const destino = plan.pasos[plan.i++];
+  if (destino == null) return false;
+  const h = st.pos[hueco()];
+  const ficha = fichaEn(destino);
+  // Cómo quedará el tablero si sigue la ayuda (para reutilizar el plan).
+  const pos = st.pos.slice();
+  pos[ficha] = h;
+  pos[hueco()] = destino;
+  plan.esperado = pos.join(',');
+
+  quitarPista();
+  const el = fichas[ficha];
+  el.dataset.flecha = destino - h === 1 ? 'izq' : destino - h === -1 ? 'der' : destino > h ? 'arriba' : 'abajo';
+  el.classList.add('sl-pista');
+  return true;
+}
+
 export async function iniciarDeslizante({ imagen, diffKey, onStats, onWin }) {
   preparar();
   clearInterval(timer);
@@ -232,6 +276,7 @@ export async function iniciarDeslizante({ imagen, diffKey, onStats, onWin }) {
   st.resuelto = false;
   st.activo = true;
   st.pos = Array.from({ length: st.n * st.n }, (_, i) => i);
+  plan = null;
   const carga = ++cargaActual;
   tablero.classList.add('cargando');
   const fondo = await recortarCuadrado(imagen.img);
