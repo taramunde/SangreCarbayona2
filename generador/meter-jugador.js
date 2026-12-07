@@ -25,7 +25,13 @@
    Uso:
      npm run meter-jugador -- "archivo.txt"            → solo enseña lo que haría
      npm run meter-jugador -- "archivo.txt" --aplicar  → lo mete de verdad
-   Se pueden pasar varios txt seguidos.
+   Un txt puede llevar varios jugadores pegados uno detrás de otro, y
+   se pueden pasar varios txt. Si alguno tiene errores, con --aplicar
+   no se mete NINGUNO (todo o nada).
+
+   `npm run subir` lo hace solo con excel/jugador.txt: si tiene algo,
+   mete los jugadores y, si todo va bien, deja el archivo vacío; si hay
+   errores, para la subida sin cambiar nada.
    =================================== */
 
 const fs = require('fs');
@@ -105,17 +111,23 @@ const D = cargarDatos();
 let L = fs.readFileSync(HISTORICO, 'utf8').split('\n');
 let hayErrores = false;
 
+// Cada txt puede llevar uno o varios jugadores seguidos ({...}, {...}, ...).
+const jugadores = [];
 for (const archivo of archivos) {
-  console.log(`\n── ${archivo}`);
   const txt = fs.readFileSync(archivo, 'utf8').trim().replace(/,\s*$/, '');
-  let j;
+  if (!txt) continue;
   try {
-    j = vm.runInNewContext('(' + txt + ')');
+    vm.runInNewContext('[' + txt + ']').forEach((j) => jugadores.push(j));
   } catch (e) {
-    console.log('  ✖ No se entiende el txt:', e.message);
+    console.log(`\n── ${archivo}\n  ✖ No se entiende el txt: ${e.message}`);
+    console.log('  (¿falta o sobra alguna llave o coma al pegar?)');
     hayErrores = true;
-    continue;
   }
+}
+if (!jugadores.length && !hayErrores) console.log('No hay ningún jugador en el txt.');
+
+for (const j of jugadores) {
+  console.log(`\n── ${j.codigo || j.id || '(sin código)'}`);
   const errores = [];
   const avisos = [];
   const cod = j.codigo || j.id;
@@ -130,6 +142,7 @@ for (const archivo of archivos) {
   if (!temp) errores.push(`la temporada ${tid} no existe en el histórico`);
   if (tid === D.temporadaActualId) errores.push('es la temporada actual: este script es solo para el histórico');
   if (temp && temp.jugadores.some((x) => x.id === cod)) errores.push(`ya está en la temporada ${tid}`);
+  if (jugadores.filter((x) => (x.codigo || x.id) === cod).length > 1) errores.push('está repetido en el txt');
   const ref = temp ? referencias(temp) : new Map();
 
   const vistas = new Set();
@@ -220,10 +233,13 @@ for (const archivo of archivos) {
   console.log(`  ✔ ${APLICAR ? 'Metido' : 'Se metería'} en ${seccion} de ${tid}`);
 }
 
-if (APLICAR) {
+if (APLICAR && hayErrores) {
+  // Todo o nada: si algún jugador falla no se guarda ninguno.
+  console.log('\n✖ Hay errores: no se ha metido NINGÚN jugador. Corrige el txt y vuelve a probar.');
+} else if (APLICAR && jugadores.length) {
   fs.writeFileSync(HISTORICO, L.join('\n'));
-  console.log('\nGuardado js/data-historico.js');
-} else {
+  console.log(`\nGuardado js/data-historico.js (${jugadores.length} jugador${jugadores.length > 1 ? 'es' : ''})`);
+} else if (!APLICAR) {
   console.log('\nSolo revisión: no se ha cambiado nada. Para meterlo de verdad, añade --aplicar.');
 }
 if (hayErrores) process.exitCode = 1;

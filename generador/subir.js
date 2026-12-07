@@ -4,6 +4,8 @@
  *
  * 1. Descarga primero lo nuevo de GitHub (commits de la Action de
  *    nocache u otras subidas), apartando un momento tus cambios sin subir.
+ * 1b. Si excel/jugador.txt tiene jugadores, los mete en el histórico
+ *    (ver meter-jugador.js); si hay errores, para sin subir nada.
  * 2. Si has cambiado el borrador de la zona privada
  *    (privado-fuente/contenido.html), te pide el PIN y lo cifra en
  *    js/data-privado.js (ver cifrar-privado.js). Si no, no pregunta nada.
@@ -22,6 +24,7 @@
  */
 
 const { execSync } = require('child_process');
+const fs = require('fs');
 const path = require('path');
 const { cifrarSiHaceFalta } = require('./cifrar-privado');
 const { ordenarArchivo } = require('./ordenar-jugadores');
@@ -102,6 +105,26 @@ function resolverRebase() {
   parar('No se ha podido terminar el rebase automáticamente.');
 }
 
+const TXT_JUGADORES = path.join(RAIZ, 'excel', 'jugador.txt');
+
+function meterJugadoresDelTxt() {
+  if (!fs.existsSync(TXT_JUGADORES)) return;
+  if (!fs.readFileSync(TXT_JUGADORES, 'utf8').trim()) return;
+  console.log('\n▶ Metiendo los jugadores de excel/jugador.txt…');
+  try {
+    run('node generador/meter-jugador.js "excel/jugador.txt" --aplicar');
+  } catch (e) {
+    parar(
+      'Hay algo mal en excel/jugador.txt (mira arriba las líneas con ✖).\n' +
+        '  No se ha metido ningún jugador ni se ha subido nada.\n' +
+        '  Corrígelo en el txt y vuelve a hacer npm run subir.',
+    );
+  }
+  // Metidos: se vacía el txt para no volver a meterlos la próxima vez.
+  fs.writeFileSync(TXT_JUGADORES, '');
+  console.log('  ✔ excel/jugador.txt vaciado.');
+}
+
 async function main() {
   // 1. Ponerse al día con GitHub antes de generar nada.
   console.log('▶ Descargando lo nuevo de GitHub…');
@@ -113,6 +136,10 @@ async function main() {
           'sin subir chocan con los de GitHub?). Pide ayuda antes de seguir.',
       );
   }
+
+  // 1b. Jugadores pegados en excel/jugador.txt: se meten en el histórico
+  //     (ver meter-jugador.js). Si algo está mal, se para sin subir nada.
+  meterJugadoresDelTxt();
 
   // 2. Zona privada: cifrar si el borrador ha cambiado.
   try {
