@@ -1186,8 +1186,8 @@
     {
       equipo1: 'Burgos C.F.',
       equipo2: 'Cádiz C.F.',
-      goles1: null,
-      goles2: null,
+      goles1: 4,
+      goles2: 3,
     },
     {
       equipo1: 'C.D. Castellón',
