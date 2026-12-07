@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pablo Lusarreta Zabalza – Central del Real Oviedo | Sangre Carbayona</title>
+
+    <!-- Rutas ajustadas con ../ para salir de la carpeta fichas -->
+    <link
+      rel="icon"
+      type="image/webp"
+      href="../img/varios/LogoSangreCarbayona.webp"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/ficha-jugador-styles.css" />
+    <link rel="stylesheet" href="../css/partidos.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Ajuste uniforme de fotos de jugadores -->
+    <style>
+      .player-main-photo,
+      .squad-image img,
+      .player-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 20%;
+        transform: scale(1.08);
+        filter: brightness(1.08) contrast(0.95); /* compensa el oscurecimiento visual por scale + sombras */
+      }
+
+      /* Para la ficha individual - altura fija */
+      .player-photo-wrapper {
+        height: 450px;
+        overflow: hidden;
+      }
+
+      .player-main-photo {
+        height: 100%;
+      }
+    </style>
+
+    <!-- ============================================================
+         META OPEN GRAPH — URLs ABSOLUTAS para WhatsApp / Telegram
+         ============================================================ -->
+    <meta
+      name="description"
+      content="Pablo Lusarreta Zabalza, central del Real Oviedo (2005/06): 36 partidos, 2 goles. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta property="og:title" content="Pablo Lusarreta Zabalza - Real Oviedo" />
+    <meta
+      property="og:description"
+      content="Pablo Lusarreta Zabalza, central del Real Oviedo (2005/06): 36 partidos, 2 goles. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta property="og:image" content="https://i.postimg.cc/sXBvTmjK/Lusarreta-PNG.webp" />
+    <meta property="og:image:alt" content="Foto de Pablo Lusarreta Zabalza - Real Oviedo" />
+    <meta
+      property="og:url"
+      content="https://taramunde.github.io/SangreCarbayona2/fichas/pablo-lusarreta-zabalza.html"
+    />
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Sangre Carbayona" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Pablo Lusarreta Zabalza - Real Oviedo" />
+    <meta
+      name="twitter:description"
+      content="Pablo Lusarreta Zabalza, central del Real Oviedo (2005/06): 36 partidos, 2 goles. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta name="twitter:image" content="https://i.postimg.cc/sXBvTmjK/Lusarreta-PNG.webp" />
+
+    <!-- ============================================================
+         CANONICAL: las fichas históricas con sufijo de temporada
+         (ej: alvaro-lemos-2024-25.html) tienen el mismo contenido que
+         la ficha sin sufijo del mismo jugador. Sin esta etiqueta,
+         Google las trataría como contenido duplicado. https://taramunde.github.io/SangreCarbayona2/fichas/pablo-lusarreta-zabalza.html
+         siempre apunta a la versión sin sufijo, tanto si esta página
+         ES esa versión canónica como si es una variante histórica.
+         ============================================================ -->
+    <link rel="canonical" href="https://taramunde.github.io/SangreCarbayona2/fichas/pablo-lusarreta-zabalza.html" />
+
+    <!-- Datos estructurados (JSON-LD) para resultados enriquecidos
+         de Google al buscar el nombre del jugador. El objeto completo
+         lo construye generador/generar.js (ver construirJsonLdPersona),
+         para poder omitir con seguridad los campos que no tengamos
+         confirmados en vez de dejarlos vacíos o inventados. -->
+    <script type="application/ld+json">
+      {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Pablo Lusarreta Zabalza",
+  "url": "https://taramunde.github.io/SangreCarbayona2/fichas/pablo-lusarreta-zabalza.html",
+  "image": "https://i.postimg.cc/sXBvTmjK/Lusarreta-PNG.webp",
+  "jobTitle": "Central",
+  "birthDate": "1976-09-04",
+  "height": "1.88 m",
+  "nationality": "Española",
+  "birthPlace": {
+    "@type": "Place",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Pamplona",
+      "addressRegion": "Navarra"
+    }
+  },
+  "memberOf": {
+    "@type": "SportsTeam",
+    "name": "Real Oviedo",
+    "sport": "Fútbol"
+  }
+}
+    </script>
+
+    <link rel="preconnect" href="https://i.postimg.cc/sXBvTmjK/Lusarreta-PNG.webp" />
+
+    <!-- Datos inyectados para que app.js funcione -->
+    <script>
+      window.PLAYER_DATA_STATIC = {
+        id: 'pablo-lusarreta-zabalza',
+        season: '2005-06',
+        nombre: 'Pablo Lusarreta Zabalza',
+        imagen: 'https://i.postimg.cc/sXBvTmjK/Lusarreta-PNG.webp',
+        posicion: 'Central',
+        codigo: 'pablo-lusarreta-zabalza',
+      };
+    </script>
+  </head>
+  <body>
+    <!-- Título real en el HTML servido, para que los buscadores lo vean
+         sin depender de que se ejecute el JavaScript: app.js reemplaza
+         todo el contenedor de la foto/nombre por su cuenta, así que aquí
+         no puede vivir el <h1> visible normal — se oculta visualmente
+         con .sr-only (sigue siendo legible por lectores de pantalla y
+         buscadores). -->
+    <h1 class="sr-only">
+      Pablo Lusarreta Zabalza — Ficha del Real Oviedo | Sangre Carbayona
+    </h1>
+
+    <!-- Header (Rutas con ../) -->
+    <header class="main-header" id="header-placeholder"></header>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+      <div class="search-container">
+        <form class="search-form">
+          <input
+            type="text"
+            data-i18n="buscar"
+            placeholder="Buscar en la web..."
+            aria-label="Buscar en la web"
+          />
+          <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <button class="close-search" id="closeSearch">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Player Hero -->
+    <section class="player-hero">
+      <div class="player-hero-bg"><div class="bg-pattern"></div></div>
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="../index.html" data-i18n="nav_inicio">Inicio</a
+          ><span>/</span> <a href="#" data-i18n="nav_equipo">Equipo</a><span>/</span>
+          <a href="../primer-equipo.html" data-i18n="nav_primer_equipo"
+            >Primer Equipo</a
+          ><span>/</span>
+          <span class="current">Pablo Lusarreta Zabalza</span>
+        </div>
+        <div class="player-hero-content" id="fichaJugadorContent"></div>
+      </div>
+    </section>
+
+    <!-- Stats Tabs -->
+    <section class="player-stats-section">
+      <div class="container">
+        <div class="stats-tabs">
+          <button
+            class="stats-tab active"
+            data-tab="Overview"
+            data-i18n="rendimiento"
+          >
+            Resumen
+          </button>
+          <button class="stats-tab" data-tab="Matches" data-i18n="partidos">
+            Partidos
+          </button>
+          <button class="stats-tab" data-tab="Career" data-i18n="historial">
+            Trayectoria
+          </button>
+        </div>
+        <div class="tab-content active" id="tabOverview"></div>
+        <div class="tab-content" id="tabMatches"></div>
+        <div class="tab-content" id="tabCareer"></div>
+      </div>
+    </section>
+
+    <!-- Lista ESTÁTICA de partidos (la escribe generador/generar.js a
+         partir de los datos). Está en el HTML servido para que Google la
+         lea sin ejecutar JavaScript y siga los enlaces a /partidos/. -->
+    <!-- Resumen ESTÁTICO en texto (lo escribe generador/generar.js).
+         Es contenido visible en el HTML servido: sin él, Google solo ve
+         una página casi vacía hasta ejecutar el JavaScript y suele
+         dejarla como "rastreada, actualmente sin indexar". -->
+    <section class="ficha-resumen-estatico">
+      <div class="container">
+        <div class="ficha-resumen-caja">
+          <h2><span data-en="Pablo Lusarreta Zabalza at Real Oviedo">Pablo Lusarreta Zabalza en el Real Oviedo</span></h2>
+          <p><span data-en="<strong>Pablo Lusarreta Zabalza</strong>, known as <strong>Lusarreta</strong>, was part of Real Oviedo's squad as centre back in the 2005/06 season. With the club: 36 matches, 2 goals. Born in Pamplona (Navarra) on September 4, 1976."><strong>Pablo Lusarreta Zabalza</strong>, conocido como <strong>Lusarreta</strong>, formó parte de la plantilla del Real Oviedo como central en la temporada 2005/06. Con el club suma 36 partidos, 2 goles. Nació en Pamplona (Navarra) el 4 de septiembre de 1976.</span></p>
+          <p class="ficha-resumen-enlaces"><a href="../partidos/jugadores.html"><span data-en="All players and managers from A to Z">Todos los jugadores y entrenadores de la A a la Z</span></a> · <a href="../partidos/index.html"><span data-en="Real Oviedo results">Resultados del Real Oviedo</span></a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ficha-partidos-estaticos">
+      <div class="container">
+        <details>
+          <summary><span data-en="Matches by Pablo Lusarreta Zabalza with Real Oviedo (36)">Partidos de Pablo Lusarreta Zabalza con el Real Oviedo (36)</span></summary>
+          <ul>
+          <li><small data-en="28 May 2006">28 may 2006</small><a href="../partidos/real-union-club-real-oviedo-2006-05-28.html">Real Unión Club 1-1 Real Oviedo</a></li>
+          <li><small data-en="21 May 2006">21 may 2006</small><a href="../partidos/real-oviedo-club-portugalete-2006-05-21.html">Real Oviedo 1-0 Club Portugalete</a></li>
+          <li><small data-en="14 May 2006">14 may 2006</small><a href="../partidos/real-valladolid-b-real-oviedo-2006-05-14.html">Real Valladolid B 0-1 Real Oviedo</a></li>
+          <li><small data-en="7 May 2006">7 may 2006</small><a href="../partidos/real-oviedo-amurrio-club-2006-05-07.html">Real Oviedo 2-2 Amurrio Club</a></li>
+          <li><small data-en="30 Apr 2006">30 abr 2006</small><a href="../partidos/athletic-club-b-real-oviedo-2006-04-30.html">Athletic Club B 3-1 Real Oviedo</a></li>
+          <li><small data-en="23 Apr 2006">23 abr 2006</small><a href="../partidos/real-sociedad-b-real-oviedo-2006-04-23.html">Real Sociedad B 2-3 Real Oviedo</a></li>
+          <li><small data-en="16 Apr 2006">16 abr 2006</small><a href="../partidos/real-oviedo-burgos-cf-2006-04-16.html">Real Oviedo 0-1 Burgos C.F.</a></li>
+          <li><small data-en="8 Apr 2006">8 abr 2006</small><a href="../partidos/cultural-y-deportiva-leonesa-real-oviedo-2006-04-08.html">Cultural y Deportiva Leonesa 0-0 Real Oviedo</a></li>
+          <li><small data-en="1 Apr 2006">1 abr 2006</small><a href="../partidos/real-oviedo-ud-salamanca-2006-04-01.html">Real Oviedo 1-1 U.D. Salamanca</a></li>
+          <li><small data-en="25 Mar 2006">25 mar 2006</small><a href="../partidos/zalla-uc-real-oviedo-2006-03-25.html">Zalla U.C. 1-2 Real Oviedo</a></li>
+          <li><small data-en="12 Mar 2006">12 mar 2006</small><a href="../partidos/scd-durango-real-oviedo-2006-03-12.html">S.C.D. Durango 1-0 Real Oviedo</a></li>
+          <li><small data-en="5 Mar 2006">5 mar 2006</small><a href="../partidos/real-oviedo-barakaldo-cf-2006-03-05.html">Real Oviedo 2-1 Barakaldo C.F.</a></li>
+          <li><small data-en="25 Feb 2006">25 feb 2006</small><a href="../partidos/deportivo-alaves-b-real-oviedo-2006-02-25.html">Deportivo Alavés B 0-0 Real Oviedo</a></li>
+          <li><small data-en="18 Feb 2006">18 feb 2006</small><a href="../partidos/real-oviedo-club-marino-de-luanco-2006-02-18.html">Real Oviedo 0-1 Club Marino de Luanco</a></li>
+          <li><small data-en="4 Feb 2006">4 feb 2006</small><a href="../partidos/real-oviedo-sd-ponferradina-2006-02-04.html">Real Oviedo 0-1 S.D. Ponferradina</a></li>
+          <li><small data-en="22 Jan 2006">22 ene 2006</small><a href="../partidos/real-oviedo-racing-de-santander-b-2006-01-22.html">Real Oviedo 0-0 Racing de Santander B</a></li>
+          <li><small data-en="15 Jan 2006">15 ene 2006</small><a href="../partidos/real-oviedo-real-union-club-2006-01-15.html">Real Oviedo 3-1 Real Unión Club</a></li>
+          <li><small data-en="8 Jan 2006">8 ene 2006</small><a href="../partidos/club-portugalete-real-oviedo-2006-01-08.html">Club Portugalete 0-3 Real Oviedo</a></li>
+          <li><small data-en="10 Dec 2005">10 dic 2005</small><a href="../partidos/amurrio-club-real-oviedo-2005-12-10.html">Amurrio Club 0-1 Real Oviedo</a></li>
+          <li><small data-en="4 Dec 2005">4 dic 2005</small><a href="../partidos/real-oviedo-athletic-club-b-2005-12-04.html">Real Oviedo 2-2 Athletic Club B</a></li>
+          <li><small data-en="27 Nov 2005">27 nov 2005</small><a href="../partidos/real-oviedo-real-sociedad-b-2005-11-27.html">Real Oviedo 1-2 Real Sociedad B</a></li>
+          <li><small data-en="20 Nov 2005">20 nov 2005</small><a href="../partidos/burgos-cf-real-oviedo-2005-11-20.html">Burgos C.F. 1-1 Real Oviedo</a></li>
+          <li><small data-en="13 Nov 2005">13 nov 2005</small><a href="../partidos/real-oviedo-cultural-y-deportiva-leonesa-2005-11-13.html">Real Oviedo 0-0 Cultural y Deportiva Leonesa</a></li>
+          <li><small data-en="6 Nov 2005">6 nov 2005</small><a href="../partidos/ud-salamanca-real-oviedo-2005-11-06.html">U.D. Salamanca 1-0 Real Oviedo</a></li>
+          <li><small data-en="30 Oct 2005">30 oct 2005</small><a href="../partidos/real-oviedo-zalla-uc-2005-10-30.html">Real Oviedo 1-0 Zalla U.C.</a></li>
+          <li><small data-en="22 Oct 2005">22 oct 2005</small><a href="../partidos/sd-lemona-real-oviedo-2005-10-22.html">S.D. Lemona 0-0 Real Oviedo</a></li>
+          <li><small data-en="16 Oct 2005">16 oct 2005</small><a href="../partidos/real-oviedo-scd-durango-2005-10-16.html">Real Oviedo 3-1 S.C.D. Durango</a></li>
+          <li><small data-en="9 Oct 2005">9 oct 2005</small><a href="../partidos/barakaldo-cf-real-oviedo-2005-10-09.html">Barakaldo C.F. 1-0 Real Oviedo</a></li>
+          <li><small data-en="2 Oct 2005">2 oct 2005</small><a href="../partidos/real-oviedo-deportivo-alaves-b-2005-10-02.html">Real Oviedo 1-2 Deportivo Alavés B</a></li>
+          <li><small data-en="24 Sep 2005">24 sep 2005</small><a href="../partidos/club-marino-de-luanco-real-oviedo-2005-09-24.html">Club Marino de Luanco 0-0 Real Oviedo</a></li>
+          <li><small data-en="18 Sep 2005">18 sep 2005</small><a href="../partidos/real-oviedo-cf-palencia-2005-09-18.html">Real Oviedo 2-1 C.F. Palencia</a></li>
+          <li><small data-en="15 Sep 2005">15 sep 2005</small><a href="../partidos/rayo-vallecano-real-oviedo-2005-09-15.html">Rayo Vallecano 1-0 Real Oviedo</a></li>
+          <li><small data-en="10 Sep 2005">10 sep 2005</small><a href="../partidos/sd-ponferradina-real-oviedo-2005-09-10.html">S.D. Ponferradina 1-1 Real Oviedo</a></li>
+          <li><small data-en="4 Sep 2005">4 sep 2005</small><a href="../partidos/real-oviedo-zamora-cf-2005-09-04.html">Real Oviedo 1-0 Zamora C.F.</a></li>
+          <li><small data-en="27 Aug 2005">27 ago 2005</small><a href="../partidos/racing-de-santander-b-real-oviedo-2005-08-27.html">Racing de Santander B 4-0 Real Oviedo</a></li>
+          <li><small data-en="21 Aug 2005">21 ago 2005</small><a href="../partidos/real-oviedo-um-escobedo-2005-08-21.html">Real Oviedo 2-0 U.M. Escobedo</a></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer" id="footer-placeholder"></footer>
+
+    <!-- Scripts (Rutas con ../) -->
+    <script src="../js/i18n.js?nocache=20261207v8"></script>
+    <script src="../js/data-club.js?nocache=20261207v8"></script>
+    <script src="../js/data-jugadores.js?nocache=20261207v8"></script>
+    <script src="../js/busqueda.js?nocache=20261207v8"></script>
+    <script src="../js/data-temporada-actual.js?nocache=20261207v8"></script>
+    <script src="../js/data-historico.js?nocache=20261207v8"></script>
+    <script src="../js/data-utils.js?nocache=20261207v8"></script>
+    <script src="../js/data-indice-partidos.js?nocache=20261207v8"></script>
+    <script src="../js/data-resumenes.js?nocache=20261207v8"></script>
+    <script src="../js/app.js?nocache=20261207v8"></script>
+    <script src="../js/script.js?nocache=20261207v8"></script>
+    <script src="../js/main.js?nocache=20261207v8"></script>
+  </body>
+</html>

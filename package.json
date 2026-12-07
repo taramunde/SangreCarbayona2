@@ -15,7 +15,8 @@
     "plantilla-partidos": "node generador/crear-plantilla-partidos.js",
     "importar-partidos": "node generador/importar-partidos.js",
     "previa-partido": "node generador/generar-previa-partido.js",
-    "privado": "node generador/cifrar-privado.js"
+    "privado": "node generador/cifrar-privado.js",
+    "meter-jugador": "node generador/meter-jugador.js"
   },
   "author": "Taramunde",
   "license": "ISC",
