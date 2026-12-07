@@ -107,6 +107,19 @@ function resolverRebase() {
   parar('No se ha podido terminar el rebase automáticamente.');
 }
 
+// Archivos cambiados (sin subir) que tienen marcas de conflicto de git.
+function archivosConMarcasDeConflicto() {
+  const cambiados = run('git status --porcelain', { silencio: true })
+    .split('\n')
+    .map((l) => l.slice(3).trim().replace(/^"|"$/g, ''))
+    .filter((f) => f && /\.(html|js|css|json|md|txt|xml)$/i.test(f));
+  return cambiados.filter((f) => {
+    const abs = path.join(RAIZ, f);
+    if (!fs.existsSync(abs) || fs.statSync(abs).isDirectory()) return false;
+    return /^(<{7} |>{7} )/m.test(fs.readFileSync(abs, 'utf8'));
+  });
+}
+
 const TXT_JUGADORES = path.join(RAIZ, 'excel', 'jugador.txt');
 
 function meterJugadoresDelTxt() {
@@ -137,6 +150,18 @@ async function main() {
         'No se pudo descargar lo nuevo de GitHub (¿sin conexión, o tus cambios ' +
           'sin subir chocan con los de GitHub?). Pide ayuda antes de seguir.',
       );
+  }
+  // Si al volver a poner tus cambios (autostash) chocaron con los de
+  // GitHub, git deja marcas <<<<<<< ======= >>>>>>> dentro del archivo
+  // y NO falla: hay que pararlo aquí para no subir una página rota.
+  const conMarcas = archivosConMarcasDeConflicto();
+  if (conMarcas.length) {
+    parar(
+      'Tus cambios chocan con lo que había en GitHub en:\n  ' +
+        conMarcas.join('\n  ') +
+        '\nEsos archivos tienen marcas <<<<<<< / >>>>>>> y no se ha subido nada.' +
+        '\nPide ayuda para juntarlos antes de volver a subir.',
+    );
   }
 
   // 1b. Jugadores pegados en excel/jugador.txt: se meten en el histórico
