@@ -150,7 +150,7 @@ window.PENAS = [
 
   // ─────────────── ASTURIAS · RESTO ───────────────
   { codigo: 'pena-azul-castrillon', nombre: 'Peña Azul Castrillón', oficial: true, federada: true, ...PENAS_AST, municipio: 'Castrillón', localidad: 'Piedras Blancas', direccion: 'C/ Nalón, 2', telefono: '626 616 958', email: 'azulcastrillon@gmail.com', fuente: 'club' },
-  { codigo: 'pena-azul-sonso-colunga', nombre: 'Peña Azul Sonso Colunga', oficial: true, federada: true, ...PENAS_AST, municipio: 'Colunga', fuente: 'club', direccion: 'C/ Reconquista, 15', telefono: '637 313 485', email: 'azul_sonso@colunga.org' },
+  { codigo: 'pena-azul-sonso-colunga', nombre: 'Peña Azul Sonso Colunga', oficial: true, federada: true, ...PENAS_AST, municipio: 'Colunga', fuente: 'club', direccion: 'C/ Reconquista, 15', telefono: '637 313 485', email: 'azul_sonso@colunga.org', lat: 43.48472, lng: -5.27115 },
   { codigo: 'pena-oviedista-occidente', nombre: 'Peña Oviedista Occidente', oficial: true, federada: true, ...PENAS_AST, municipio: 'El Franco', localidad: 'La Caridad', direccion: 'Avda. Enrique Valentín Iglesias', telefono: '661 767 667', email: 'oviedistaoccidente@gmail.com', fuente: 'club' },
   { codigo: 'pena-azul-juan-manuel', nombre: 'Peña Azul Juan Manuel', oficial: true, federada: true, ...PENAS_AST, municipio: 'Gijón', direccion: 'Avda. de la Constitución, 11, 4º B', telefono: '626 980 828', email: 'pa_juanmanuel@hotmail.com', fuente: 'club' },
   { codigo: 'pena-azul-moscona', nombre: 'Peña Azul Moscona', oficial: true, federada: true, ...PENAS_AST, municipio: 'Grado', direccion: 'C/ Marqueses de la Vega de Anzo, 6', email: 'azulmoscona@gmail.com', fundada: 1986, fuente: 'club' },
