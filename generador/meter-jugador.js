@@ -156,7 +156,23 @@ for (const j of jugadores) {
   const avisos = [];
   const cod = j.codigo || j.id;
   const maestro = D.jugadoresMaestro[cod];
-  if (!maestro) errores.push(`"${cod}" no tiene ficha en js/data-jugadores.js (mételo antes con la plantilla)`);
+  if (!maestro) {
+    // ¿Se parece a alguno que sí existe? (p. ej. falta "jose-" delante, o
+    // se ha cambiado el nombre). Se comparan las partes del código.
+    const partes = String(cod).split('-');
+    const parecidos = Object.keys(D.jugadoresMaestro)
+      .map((k) => ({ k, n: k.split('-').filter((p) => partes.includes(p)).length }))
+      .filter((x) => x.n >= Math.min(2, partes.length))
+      .sort((a, b) => b.n - a.n)
+      .slice(0, 3)
+      .map((x) => x.k);
+    errores.push(
+      `"${cod}" no tiene ficha en js/data-jugadores.js` +
+        (parecidos.length
+          ? ` — ¿es ${parecidos.map((p) => `"${p}"`).join(' o ')}? Pon ese código en id y codigo del txt.`
+          : ' (mételo antes con la plantilla)'),
+    );
+  }
   const partidos = (j.partidos || []).slice().sort((a, b) => a.fecha.localeCompare(b.fecha));
   if (!partidos.length) errores.push('no trae partidos');
   const temps = [...new Set(partidos.map((p) => temporadaDe(p.fecha)))];
