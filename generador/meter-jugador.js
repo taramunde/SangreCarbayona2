@@ -59,6 +59,30 @@ const SECCION = {
   Delantero: 'DELANTEROS',
 };
 
+// Sección (// DEFENSAS, // CENTROCAMPISTAS…) donde va el jugador. Manda la
+// posición que trae el txt ("Mediocentro", "Extremo Izquierdo"…): se mira
+// en qué sección está esa misma posición en el resto del histórico. Si no
+// aparece, se usa la posición de esa temporada en data-jugadores
+// (posiciones por años) y, si no, la general de su ficha.
+function seccionDe(posTxt, maestro, tid) {
+  if (posTxt) {
+    const cuenta = {};
+    let actual = null;
+    for (const l of fs.readFileSync(HISTORICO, 'utf8').split(/\r?\n/)) {
+      const c = l.trim().match(/^\/\/ (PORTEROS|DEFENSAS|CENTROCAMPISTAS|DELANTEROS)\b/);
+      if (c) actual = c[1];
+      else if (/^\s*\],/.test(l)) actual = null;
+      const m = actual && l.match(/posicion: "([^"]*)"/);
+      if (m && m[1] === posTxt) cuenta[actual] = (cuenta[actual] || 0) + 1;
+    }
+    const mejor = Object.entries(cuenta).sort((x, y) => y[1] - x[1])[0];
+    if (mejor) return mejor[0];
+  }
+  const anio = parseInt(tid, 10);
+  const porAnio = (maestro.posiciones || []).find((p) => p.desde <= anio && anio < p.hasta);
+  return SECCION[(porAnio || maestro).posicion] || SECCION[maestro.posicion];
+}
+
 function cargarDatos() {
   const ctx = { window: {}, console, localStorage: { getItem: () => 'es' } };
   vm.createContext(ctx);
@@ -213,7 +237,7 @@ for (const j of jugadores) {
 
   const ini = L.findIndex((l) => l.startsWith(`CLUB_DATA.temporadas['${tid}']`));
   const fin = L.findIndex((l, k) => k > ini && l.startsWith('};'));
-  const seccion = SECCION[maestro.posicion];
+  const seccion = seccionDe(j.posicion, maestro, tid);
   const sec = L.findIndex((l, k) => k > ini && k < fin && l.trim() === '// ' + seccion);
   if (sec < 0) {
     console.log(`  ✖ No encuentro la sección // ${seccion} en ${tid}`);
