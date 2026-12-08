@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/webp"
+      href="img/varios/LogoSangreCarbayona.webp"
+    />
+    <title>Peñas del Real Oviedo | Sangre Carbayona</title>
+    <meta
+      name="description"
+      content="Peñas del Real Oviedo, oficiales y no oficiales, por comunidad, provincia y municipio: sede, dirección, cómo llegar con Google Maps, teléfono y contacto."
+    />
+    <link rel="stylesheet" href="css/styles.css?nocache=20261208v4" />
+    <link rel="stylesheet" href="css/legal.css?nocache=20261208v4" />
+    <link rel="stylesheet" href="css/penas.css?nocache=20261208v4" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Meta Tags para Compartir -->
+    <meta property="og:title" content="Peñas del Real Oviedo | Sangre Carbayona" />
+    <meta
+      property="og:description"
+      content="Todas las peñas oviedistas por comunidad, provincia y municipio: sede, dirección, cómo llegar y contacto."
+    />
+    <meta
+      property="og:image"
+      content="https://i.postimg.cc/tgL8SLYy/Sangre-Carbayona-C-D-Oviedo-Stadium-Ovetense.webp"
+    />
+    <meta
+      property="og:url"
+      content="https://taramunde.github.io/SangreCarbayona2/penas.html"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <header class="main-header" id="header-placeholder"></header>
+    <div class="search-overlay" id="searchOverlay">
+      <div class="search-container">
+        <form class="search-form">
+          <input
+            type="text"
+            data-i18n="buscar"
+            placeholder="Buscar en la web..."
+            aria-label="Buscar en la web"
+          />
+          <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <button class="close-search" id="closeSearch">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+    </div>
+    <section class="page-header">
+      <div class="page-header-bg pn-cabecera">
+        <img
+          src="img/varios/EstadioBuenavista.webp"
+          alt="Afición del Real Oviedo"
+        />
+      </div>
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html" data-i18n="nav_inicio">Inicio</a><span>/</span>
+          <span class="current" data-i18n="nav_penas">Peñas</span>
+        </div>
+        <h1 class="page-title" data-i18n="nav_penas">Peñas</h1>
+        <p class="page-subtitle">
+          Dónde juntarse a ver al Real Oviedo, en Asturias y en el mundo
+        </p>
+      </div>
+    </section>
+
+    <section class="penas-section">
+      <div class="container" id="penasApp">
+        <div class="pn-resumen" id="penasResumen"></div>
+
+        <div class="pn-filtros">
+          <select id="penasTipo" aria-label="Tipo de peña">
+            <option value="">Todas las peñas</option>
+            <option value="oficial">Solo oficiales</option>
+            <option value="federada">Solo federadas (APARO)</option>
+            <option value="no-oficial">Solo no oficiales</option>
+          </select>
+          <select id="penasPais" aria-label="País"></select>
+          <select id="penasComunidad" aria-label="Comunidad"></select>
+          <select id="penasProvincia" aria-label="Provincia"></select>
+          <select id="penasMunicipio" aria-label="Municipio"></select>
+        </div>
+
+        <div class="pn-mapa-wrap">
+          <div id="penasMapa" class="pn-mapa"></div>
+          <div class="pn-mapa-botones">
+            <button type="button" id="penasVerAsturias">Asturias</button>
+            <button type="button" id="penasVerEspana">España</button>
+            <button type="button" id="penasVerMundo">Mundo</button>
+          </div>
+          <div class="pn-leyenda">
+            <span><i class="pn-l-ofi"></i>Oficial</span>
+            <span><i class="pn-l-nof"></i>No oficial</span>
+            <span class="pn-leyenda-nota">≈ sin dirección exacta: el punto va al centro del municipio</span>
+          </div>
+        </div>
+
+        <div class="pn-lista-cab">
+          <h2>Peñas</h2>
+          <div class="pn-lista-botones">
+            <button type="button" id="penasDesplegar"><i class="fas fa-angle-double-down"></i> Desplegar todo</button>
+            <button type="button" id="penasPlegar"><i class="fas fa-angle-double-up"></i> Plegar todo</button>
+          </div>
+          <input
+            type="search"
+            id="penasBuscar"
+            placeholder="Buscar peña, bar, calle o municipio…"
+            aria-label="Buscar peña"
+          />
+        </div>
+        <div class="pn-lista" id="penasLista"></div>
+
+        <p class="pn-aviso">
+          <i class="fas fa-circle-info"></i>
+          <span>
+            <b>Oficial</b>: reconocida por el Real Oviedo.
+            <b>Federada</b>: asociada a la APARO (Asociación de Peñas Azules
+            del Real Oviedo). Los datos salen de los listados públicos del club,
+            de la Fundación Real Oviedo y de LaLiga, y pueden haber cambiado:
+            si tu peña falta o algo no cuadra, avísanos.
+          </span>
+        </p>
+      </div>
+    </section>
+
+    <!-- Compartir página -->
+    <div class="container">
+      <div class="page-share">
+        <p data-i18n="compartir_pagina">Comparte esta página</p>
+        <div class="page-share-buttons" id="pageShareButtons"></div>
+      </div>
+    </div>
+
+    <footer class="main-footer" id="footer-placeholder"></footer>
+
+    <script src="js/data-club.js?nocache=20261208v4"></script>
+    <script src="js/data-jugadores.js?nocache=20261208v4"></script>
+    <script src="js/data-temporada-actual.js?nocache=20261208v4"></script>
+    <script src="js/data-historico.js?nocache=20261208v4"></script>
+    <script src="js/data-utils.js?nocache=20261208v4"></script>
+    <script src="js/data-penas.js?nocache=20261208v4"></script>
+    <script src="js/busqueda.js?nocache=20261208v4"></script>
+    <script src="js/i18n.js?nocache=20261208v4"></script>
+    <script src="js/seo.js?nocache=20261208v4"></script>
+    <script src="js/main.js?nocache=20261208v4"></script>
+    <script src="js/script.js?nocache=20261208v4"></script>
+    <script src="js/penas.js?nocache=20261208v4"></script>
+    <script src="js/compartir-pagina.js?nocache=20261208v4"></script>
+  </body>
+</html>

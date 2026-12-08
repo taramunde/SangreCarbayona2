@@ -43,6 +43,7 @@ cambiar los valores.
 20. [Goles en propia puerta y goles sin autor](#20-goles-en-propia-puerta-y-goles-sin-autor)
 21. [Precedentes contra el rival](#21-precedentes-contra-el-rival)
 22. [Revisar que cada partido diga lo mismo en todas las fichas](#22-revisar-que-cada-partido-diga-lo-mismo-en-todas-las-fichas)
+23. [Peñas](#23-peñas)
 
 ---
 
@@ -978,3 +979,34 @@ seguro lo corrige solo y lo dudoso lo enseña, pero no para la subida.
 > realidad cuando todas las copias coinciden en el error (p. ej. todas
 > con "Previa Regional"). Eso hay que comprobarlo contra RSSSF o
 > realoviedo.info.
+
+---
+
+## 23. Peñas
+
+Página **`penas.html`** (menú Club → Peñas). Los datos están en
+**`js/data-penas.js`**, un bloque por peña. Para añadir una, copia un
+bloque parecido y cambia los valores; lo que no sepas, déjalo fuera.
+
+- **Dónde sale**: se agrupa sola por comunidad → provincia → municipio
+  (y las de fuera de España por país). Basta con rellenar bien `pais`,
+  `comunidad`, `provincia`, `municipio` y, si es un pueblo dentro del
+  concejo, `localidad` (p. ej. municipio `Siero`, localidad `Lugones`).
+  Siempre en castellano.
+- **Oficial o no**: `oficial: true` si el club la reconoce;
+  `oficial: false` si se llama peña oviedista pero no es oficial.
+  `federada: true` si está en la APARO.
+- **Logo**: mete la imagen en `img/penas/` con el mismo nombre que el
+  `codigo` de la peña y extensión `.webp` (p. ej.
+  `img/penas/pena-azul-olivares.webp`). Sale sola; mientras no esté, se
+  ve un escudo azul con las iniciales.
+- **Cómo llegar**: el botón abre Google Maps con la sede + dirección +
+  localidad. No hace falta poner ningún enlace.
+- **Mapa**: si pones `lat` y `lng` (en Google Maps, clic derecho sobre el
+  bar → copiar las coordenadas) el punto va al sitio exacto. Si no, va al
+  centro del municipio (marcado como aproximado). Si la peña está en un
+  municipio nuevo que aún no sale en el mapa, añade sus coordenadas en
+  `COORDS_LUGARES_PENAS`, al principio del mismo archivo.
+- Se puede enlazar a un municipio con `penas.html?municipio=Gijón` y a
+  una peña concreta con `penas.html#pena-{codigo}`.
+

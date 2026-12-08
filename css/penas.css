@@ -1,0 +1,448 @@
+/* penas.html: peñas del Real Oviedo
+   (la cabecera de página viene de legal.css) */
+
+.pn-cabecera::after {
+  background:
+    linear-gradient(90deg, rgba(10, 27, 58, 0.9) 0%, rgba(10, 27, 58, 0.65) 50%, rgba(0, 26, 110, 0.35) 100%),
+    linear-gradient(0deg, rgba(10, 27, 58, 0.75) 0%, rgba(10, 27, 58, 0) 60%);
+}
+
+.penas-section {
+  padding: 40px 0 30px;
+}
+
+/* Resumen */
+.pn-resumen {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.pn-dato {
+  background: #fff;
+  border: 1px solid #e3e8ef;
+  border-radius: 12px;
+  padding: 14px 10px;
+  text-align: center;
+}
+.pn-dato b {
+  display: block;
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.9rem;
+  color: var(--primary-color, #003da5);
+  line-height: 1.1;
+}
+.pn-dato span {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+/* Filtros */
+.pn-filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.pn-filtros select,
+.pn-lista-cab input {
+  flex: 1 1 170px;
+  padding: 10px 12px;
+  border: 1px solid #cfd8e3;
+  border-radius: 10px;
+  background: #fff;
+  font: inherit;
+  font-size: 0.95rem;
+}
+.pn-filtros select:disabled {
+  opacity: 0.5;
+}
+
+/* Mapa */
+.pn-mapa-wrap {
+  position: relative;
+  margin-bottom: 28px;
+}
+.pn-mapa {
+  height: 440px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #e3e8ef;
+  z-index: 0;
+}
+.pn-mapa-botones {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 500;
+  display: flex;
+  gap: 6px;
+}
+.pn-mapa-botones button {
+  background: #fff;
+  border: 1px solid #cfd8e3;
+  border-radius: 8px;
+  padding: 6px 10px;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+  color: var(--primary-color, #003da5);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+.pn-mapa-botones button:hover {
+  background: #f0f4fa;
+}
+.pn-leyenda {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: #555;
+  align-items: center;
+}
+.pn-leyenda i {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 6px;
+  vertical-align: -1px;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 1px #bbb;
+}
+.pn-l-ofi {
+  background: #003da5;
+}
+.pn-l-nof {
+  background: #e0a800;
+}
+.pn-leyenda-nota {
+  color: #888;
+}
+.pn-popup h3 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.05rem;
+  color: var(--primary-color, #003da5);
+  margin: 0 0 4px;
+}
+.leaflet-popup-content .pn-popup p {
+  margin: 3px 0;
+}
+.pn-aprox {
+  color: #888;
+  font-size: 0.8rem;
+}
+
+/* Cabecera de la lista */
+.pn-lista-cab {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin-bottom: 14px;
+}
+.pn-lista-cab h2 {
+  font-family: 'Oswald', sans-serif;
+  color: var(--primary-color, #003da5);
+  margin: 0;
+}
+.pn-lista-botones {
+  display: flex;
+  gap: 6px;
+}
+.pn-lista-botones button {
+  background: #fff;
+  border: 1px solid #cfd8e3;
+  border-radius: 8px;
+  padding: 7px 10px;
+  font: inherit;
+  font-size: 0.85rem;
+  color: var(--primary-color, #003da5);
+  cursor: pointer;
+}
+.pn-lista-botones button:hover {
+  background: #f0f4fa;
+}
+
+/* Desplegables por comunidad / provincia / municipio */
+.pn-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.pn-grupo {
+  background: #fff;
+  border: 1px solid #e3e8ef;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.pn-grupo > summary {
+  display: flex;
+  align-items: center;
+  gap: 4px 12px;
+  padding: 12px 16px;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+.pn-grupo > summary::-webkit-details-marker {
+  display: none;
+}
+.pn-grupo > summary:hover {
+  background: #f6f9fc;
+}
+.pn-grupo-nombre {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.15rem;
+  color: var(--primary-color, #003da5);
+  margin-right: auto;
+}
+.pn-grupo-nombre small {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 0.85rem;
+  color: #777;
+}
+.pn-grupo-datos {
+  font-size: 0.85rem;
+  color: #666;
+  white-space: nowrap;
+}
+.pn-grupo-flecha {
+  color: var(--primary-color, #003da5);
+  transition: transform 0.2s;
+}
+.pn-grupo[open] > summary .pn-grupo-flecha {
+  transform: rotate(180deg);
+}
+.pn-grupo[open] > summary {
+  border-bottom: 1px solid #e3e8ef;
+}
+.pn-grupo-cuerpo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+  background: #f8fafc;
+}
+.pn-subgrupo {
+  border-radius: 10px;
+}
+.pn-subgrupo > summary {
+  padding: 9px 14px;
+}
+.pn-subgrupo .pn-grupo-nombre {
+  font-size: 1rem;
+}
+.pn-municipio .pn-grupo-nombre i {
+  color: var(--secondary-color, #fdb913);
+  margin-right: 4px;
+}
+
+/* Tarjetas */
+.pn-tarjetas {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  padding: 10px;
+  background: #f8fafc;
+}
+.pn-tarjeta {
+  position: relative;
+  background: #fff;
+  border: 1px solid #e3e8ef;
+  border-left: 4px solid var(--primary-color, #003da5);
+  border-radius: 10px;
+  padding: 14px 14px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: box-shadow 0.2s;
+}
+.pn-tarjeta.pn-no-oficial {
+  border-left-color: #e0a800;
+}
+.pn-tarjeta.pn-resaltada {
+  box-shadow: 0 0 0 3px var(--secondary-color, #fdb913);
+}
+.pn-tarjeta-cab {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.pn-tarjeta h3 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.1rem;
+  line-height: 1.2;
+  color: #1a2b4a;
+  margin: 0 0 5px;
+}
+
+/* Escudo: logo de la peña o, si no hay, sus iniciales */
+.pn-escudo {
+  position: relative;
+  flex: none;
+  width: 64px;
+  height: 64px;
+  border-radius: 12px;
+  background: linear-gradient(160deg, #0a4fc4, #002a73);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+.pn-escudo::before {
+  content: attr(data-ini);
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
+  font-size: 1.45rem;
+  color: var(--secondary-color, #fdb913);
+  letter-spacing: 1px;
+}
+.pn-escudo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #fff;
+}
+
+.pn-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.pn-tag {
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+.pn-tag-ofi {
+  background: #e6eefb;
+  color: #003da5;
+}
+.pn-tag-nof {
+  background: #fff4d6;
+  color: #8a6400;
+}
+.pn-tag-fed {
+  background: #003da5;
+  color: #fff;
+}
+.pn-tag-nofed {
+  background: #f0f0f0;
+  color: #666;
+}
+
+.pn-datos {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.92rem;
+  color: #333;
+}
+.pn-datos li {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  word-break: break-word;
+}
+.pn-datos i {
+  width: 16px;
+  text-align: center;
+  color: var(--primary-color, #003da5);
+  flex: none;
+}
+.pn-datos a {
+  color: var(--primary-color, #003da5);
+}
+.pn-extra {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #666;
+}
+.pn-botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 2px;
+}
+.pn-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 11px;
+  border-radius: 8px;
+  border: 1px solid #cfd8e3;
+  background: #fff;
+  color: var(--primary-color, #003da5);
+  font: inherit;
+  font-size: 0.85rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+.pn-btn:hover {
+  background: #f0f4fa;
+}
+.pn-btn-maps {
+  background: var(--primary-color, #003da5);
+  border-color: var(--primary-color, #003da5);
+  color: #fff;
+}
+.pn-btn-maps:hover {
+  background: #002e7d;
+}
+.pn-fuente {
+  position: absolute;
+  right: 12px;
+  bottom: 10px;
+  font-size: 0.72rem;
+  color: #999;
+}
+
+.pn-vacio {
+  text-align: center;
+  color: #777;
+  padding: 20px;
+}
+.pn-aviso {
+  display: flex;
+  gap: 10px;
+  margin-top: 22px;
+  font-size: 0.88rem;
+  color: #555;
+  background: #f4f7fb;
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+.pn-aviso i {
+  color: var(--primary-color, #003da5);
+  margin-top: 3px;
+}
+
+@media (max-width: 900px) {
+  .pn-resumen {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .pn-tarjetas {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 560px) {
+  .pn-resumen {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .pn-mapa {
+    height: 340px;
+  }
+  .pn-fuente {
+    position: static;
+    align-self: flex-end;
+  }
+}
