@@ -4093,7 +4093,7 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/yYPJLkhJ/Alaniz-PNG.webp',
   },
 
-  'alberto-hernandez-alvarez': {
+  'luis-alberto-hernandez-alvarez': {
     nombre: 'Luis Alberto',
     apellidos: 'Hernández Álvarez',
     nombreCompleto: 'Luis Alberto Hernández Álvarez',
