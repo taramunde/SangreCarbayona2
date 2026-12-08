@@ -102,6 +102,14 @@
         <div class="pn-mapa-wrap">
           <div id="penasMapa" class="pn-mapa"></div>
           <div class="pn-mapa-botones">
+            <div class="pn-capas" role="group" aria-label="Tipo de mapa">
+              <button type="button" class="pn-capa-btn activo" data-capa="normal" aria-pressed="true">
+                <i class="fas fa-map"></i> Mapa
+              </button>
+              <button type="button" class="pn-capa-btn" data-capa="satelite" aria-pressed="false">
+                <i class="fas fa-satellite"></i> Satélite
+              </button>
+            </div>
             <button type="button" id="penasVerAsturias">Asturias</button>
             <button type="button" id="penasVerEspana">España</button>
             <button type="button" id="penasVerMundo">Mundo</button>

@@ -92,6 +92,29 @@
 .pn-mapa-botones button:hover {
   background: #f0f4fa;
 }
+.pn-mapa-botones {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  max-width: calc(100% - 60px);
+}
+.pn-capas {
+  display: flex;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+.pn-mapa-botones .pn-capas button {
+  border-radius: 0;
+  box-shadow: none;
+}
+.pn-mapa-botones .pn-capas button + button {
+  border-left: none;
+}
+.pn-mapa-botones .pn-capas button.activo {
+  background: var(--primary-color, #003da5);
+  border-color: var(--primary-color, #003da5);
+  color: #fff;
+}
 .pn-leyenda {
   display: flex;
   flex-wrap: wrap;

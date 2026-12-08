@@ -441,6 +441,54 @@
     }
   }
 
+  // ── Capas del mapa: normal / satélite (como en campos.html) ──
+  const CLAVE_CAPA = 'sc-penas-capa';
+  let capasBase = null;
+
+  function crearCapasBase() {
+    const normal = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+    });
+    // Satélite de Esri (gratis, sin clave) + nombres de lugares encima
+    const satelite = L.layerGroup([
+      L.tileLayer(
+        'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+        { maxZoom: 19, attribution: 'Imágenes &copy; Esri, Maxar, Earthstar Geographics' },
+      ),
+      L.tileLayer(
+        'https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',
+        { maxZoom: 19 },
+      ),
+    ]);
+    return { normal, satelite };
+  }
+
+  function ponerCapa(tipo) {
+    if (!mapa || !capasBase) return;
+    if (!capasBase[tipo]) tipo = 'normal';
+    Object.values(capasBase).forEach((c) => mapa.removeLayer(c));
+    capasBase[tipo].addTo(mapa);
+    document.querySelectorAll('.pn-capa-btn').forEach((b) => {
+      const activo = b.dataset.capa === tipo;
+      b.classList.toggle('activo', activo);
+      b.setAttribute('aria-pressed', activo ? 'true' : 'false');
+    });
+    try {
+      localStorage.setItem(CLAVE_CAPA, tipo);
+    } catch (e) {
+      /* sin almacenamiento: da igual */
+    }
+  }
+
+  function capaGuardada() {
+    try {
+      return localStorage.getItem(CLAVE_CAPA) || 'normal';
+    } catch (e) {
+      return 'normal';
+    }
+  }
+
   const VISTAS = {
     asturias: [[43.0, -7.2], [43.7, -4.5]],
     espana: [[35.8, -9.6], [44.0, 4.4]],
@@ -451,11 +499,11 @@
     cargarLeaflet()
       .then(() => {
         mapa = L.map('penasMapa', { scrollWheelZoom: false });
-        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-          maxZoom: 19,
-          attribution:
-            '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
-        }).addTo(mapa);
+        capasBase = crearCapasBase();
+        ponerCapa(capaGuardada());
+        document.querySelectorAll('.pn-capa-btn').forEach((b) =>
+          b.addEventListener('click', () => ponerCapa(b.dataset.capa)),
+        );
         capaPuntos = L.layerGroup().addTo(mapa);
         mapa.fitBounds(VISTAS.asturias);
         pintarMapa(filtradas(), false);
