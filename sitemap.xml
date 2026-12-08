@@ -223,6 +223,30 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/fichas/ismael-ruiz-salmon.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/fichas/antonio-gonzalez-rodriguez.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/fichas/alejandro-moran-santamaria.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/fichas/miguel-perez-cuesta.html</loc>
+    <lastmod>2026-09-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://taramunde.github.io/SangreCarbayona2/fichas/gaston-fernando-pezzuti.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
@@ -325,12 +349,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://taramunde.github.io/SangreCarbayona2/fichas/miguel-perez-cuesta.html</loc>
-    <lastmod>2026-09-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://taramunde.github.io/SangreCarbayona2/fichas/jacobo-campos-pineiro.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
@@ -344,12 +362,6 @@
   </url>
   <url>
     <loc>https://taramunde.github.io/SangreCarbayona2/fichas/miguel-angel-garcia-suarez.html</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://taramunde.github.io/SangreCarbayona2/fichas/alejandro-moran-santamaria.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -4154,7 +4166,7 @@
   </url>
   <url>
     <loc>https://taramunde.github.io/SangreCarbayona2/partidos/amurrio-club-real-oviedo-2005-12-10.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
