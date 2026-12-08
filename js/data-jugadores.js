@@ -8411,8 +8411,8 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'img/jugadores/ChrisRamos.webp',
   },
 
-  'dario-aliaga-ballesteros': {
-    nombre: 'Darío',
+  'jose-dario-aliaga-ballesteros': {
+    nombre: 'José Darío',
     apellidos: 'Aliaga Ballesteros',
     nombreCompleto: 'Darío Aliaga Ballesteros',
     apodo: 'Darío',
