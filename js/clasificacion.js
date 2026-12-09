@@ -1210,8 +1210,8 @@
     {
       equipo1: 'Córdoba C.F.',
       equipo2: 'U.D. Las Palmas',
-      goles1: null,
-      goles2: null,
+      goles1: 4,
+      goles2: 1,
     },
     {
       equipo1: 'Girona F.C.',
