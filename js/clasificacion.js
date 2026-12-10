@@ -893,8 +893,8 @@
     {
       equipo1: 'F.C. Andorra',
       equipo2: 'R.C.D. Mallorca',
-      goles1: null,
-      goles2: null,
+      goles1: 1,
+      goles2: 0,
     },
     {
       equipo1: 'Burgos C.F.',
@@ -914,8 +914,8 @@
     {
       equipo1: 'C.D. Castellón',
       equipo2: 'S.D. Eibar',
-      goles1: null,
-      goles2: null,
+      goles1: 2,
+      goles2: 0,
     },
     {
       equipo1: 'Córdoba C.F.',
@@ -932,8 +932,8 @@
     {
       equipo1: 'Granada C.F.',
       equipo2: 'C.D. Tenerife',
-      goles1: null,
-      goles2: null,
+      goles1: 0,
+      goles2: 2,
     },
     {
       equipo1: 'C.D. Leganés',
