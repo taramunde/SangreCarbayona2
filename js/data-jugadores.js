@@ -8414,7 +8414,7 @@ CLUB_DATA.jugadoresMaestro = {
   'jose-dario-aliaga-ballesteros': {
     nombre: 'José Darío',
     apellidos: 'Aliaga Ballesteros',
-    nombreCompleto: 'Darío Aliaga Ballesteros',
+    nombreCompleto: 'José Darío Aliaga Ballesteros',
     apodo: 'Darío',
     posicion: 'Delantero',
     posicionCorta: 'DL',
