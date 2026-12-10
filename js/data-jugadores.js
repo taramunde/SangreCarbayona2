@@ -939,6 +939,21 @@ CLUB_DATA.jugadoresMaestro = {
     },
   },
 
+  'roberto-gomez-lopez': {
+    nombre: 'Roberto',
+    apellidos: 'Gómez López',
+    nombreCompleto: 'Roberto Gómez López',
+    apodo: 'Roberto',
+    posicion: 'Portero',
+    posicionCorta: 'PO',
+    altura: 1.82,
+    nacionalidad: ['Neerlandesa', 'Española'],
+    lugarNacimiento: 'Róterdam',
+    provinciaNacimiento: 'Holanda Meridional',
+    fechaNacimiento: '1980-08-07',
+    imagen: 'https://i.postimg.cc/J7YYh7zY/Roberto-G-mez-PNG.png',
+  },
+
   'roberto-perez-blanco': {
     nombre: 'Roberto',
     apellidos: 'Pérez Blanco',
@@ -1042,6 +1057,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Lagos',
     fechaNacimiento: '2002-10-14',
     imagen: 'https://i.postimg.cc/tRh7g2TQ/Victor-Egboh-PNG.webp',
+  },
+
+  'jonathan-roman-perez': {
+    nombre: 'Jonathan',
+    apellidos: 'Román Pérez',
+    nombreCompleto: 'Jonathan Román Pérez',
+    apodo: 'Yoyo',
+    posicion: 'Portero',
+    posicionCorta: 'PO',
+    altura: 1.85,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Oviedo',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1984-12-09',
+    imagen: 'https://i.postimg.cc/DwzzBhcn/Yoyo-PNG.webp',
   },
 
   // ── DEFENSAS ──────────────────────────────────────────────
@@ -2892,6 +2922,36 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'img/jugadores/Luengo.webp',
   },
 
+  'luis-miguel-diaz-garcia': {
+    nombre: 'Luis Miguel',
+    apellidos: 'Díaz García',
+    nombreCompleto: 'Luis Miguel Díaz García',
+    apodo: 'Luis',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: null,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Oviedo',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1986-03-01',
+    imagen: 'https://i.postimg.cc/t4MC650f/Luis-PNG.png',
+  },
+
+  'luis-miguel-areda-figueirido': {
+    nombre: 'Luis Miguel',
+    apellidos: 'Areda Figueirido',
+    nombreCompleto: 'Luis Miguel Areda Figueirido',
+    apodo: 'Luismi',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: 1.84,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Vigo',
+    provinciaNacimiento: 'Pontevedra',
+    fechaNacimiento: '1974-11-04',
+    imagen: 'https://i.postimg.cc/qBWm0nLk/Luismi-PNG.png',
+  },
+
   'pablo-lusarreta-zabalza': {
     nombre: 'Pablo',
     apellidos: 'Lusarreta Zabalza',
@@ -2905,6 +2965,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Navarra',
     fechaNacimiento: '1976-09-04',
     imagen: 'https://i.postimg.cc/sXBvTmjK/Lusarreta-PNG.webp',
+  },
+
+  'manuel-aparicio-lopez': {
+    nombre: 'Manuel',
+    apellidos: 'Aparicio López',
+    nombreCompleto: 'Manuel Aparicio López',
+    apodo: 'Manolo',
+    posicion: 'Defensa',
+    posicionCorta: 'LD',
+    altura: 1.79,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Cardo',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1981-02-10',
+    imagen: 'https://i.postimg.cc/DZq2t3Wk/Manolo-Aparicio-PNG.png',
   },
 
   'martin-maximiliano-mantovani': {
@@ -3707,6 +3782,54 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/zfG7pyyp/Ugarte-PNG.webp',
   },
 
+  'roberto-urizar-solaguren': {
+    nombre: 'Roberto',
+    apellidos: 'Urízar Solaguren',
+    nombreCompleto: 'Roberto Urízar Solaguren',
+    apodo: 'Urízar',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: 1.78,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Durango',
+    provinciaNacimiento: 'Vizcaya',
+    fechaNacimiento: '1974-04-17',
+    imagen: 'https://i.postimg.cc/K8NQnP8R/Urizar-PNG.webp',
+    seleccion: {
+      pais: 'España',
+      bandera: 'https://flagcdn.com/16x12/es.webp',
+      datos: [
+        {
+          categoria: 'U18',
+          partidos: 7,
+          goles: 0,
+          asistencias: 0,
+          minutos: 521,
+          amarillas: 0,
+          rojas: 0,
+        },
+        {
+          categoria: 'U17',
+          partidos: 7,
+          goles: 0,
+          asistencias: 0,
+          minutos: 535,
+          amarillas: 0,
+          rojas: 0,
+        },
+        {
+          categoria: 'U16',
+          partidos: 9,
+          goles: 0,
+          asistencias: 0,
+          minutos: 635,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
+  },
+
   'martin-nahuel-valentini': {
     nombre: 'Martín Nahuel',
     apellidos: 'Valentini',
@@ -4273,6 +4396,21 @@ CLUB_DATA.jugadoresMaestro = {
     },
   },
 
+  'alberto-ballester-bernabeu': {
+    nombre: 'Alberto',
+    apellidos: 'Ballester Bernabéu',
+    nombreCompleto: 'Alberto Ballester Bernabéu',
+    apodo: 'Ballester',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MI',
+    altura: 1.71,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Ibi',
+    provinciaNacimiento: 'Alicante',
+    fechaNacimiento: '1985-06-12',
+    imagen: 'https://i.postimg.cc/wTGzxzgf/Ballester-PNG.webp',
+  },
+
   'belarmino-neila-garcia': {
     nombre: 'Belarmino',
     apellidos: 'Neila García',
@@ -4286,6 +4424,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '1993-11-02',
     imagen: 'https://i.ibb.co/xq4sc74m/Belar-PNG.webp',
+  },
+
+  'benjamin-rodriguez-nebreda': {
+    nombre: 'Benjamín',
+    apellidos: 'Rodríguez Nebreda',
+    nombreCompleto: 'Benjamín Rodríguez Nebreda',
+    apodo: 'Benjamín',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: 1.87,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Barcelona',
+    provinciaNacimiento: 'Barcelona',
+    fechaNacimiento: '1980-07-31',
+    imagen: 'https://i.postimg.cc/Xq1RvKSG/Benjamin-PNG.webp',
   },
 
   'borja-dominguez-dominguez': {
@@ -6094,6 +6247,21 @@ CLUB_DATA.jugadoresMaestro = {
         },
       ],
     },
+  },
+
+  'jorge-suarez-alvarez': {
+    nombre: 'Jorge',
+    apellidos: 'Suárez Álvarez',
+    nombreCompleto: 'Jorge Suárez Álvarez',
+    apodo: 'Jito',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: null,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Oviedo',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1986-07-13',
+    imagen: 'https://i.postimg.cc/G3yVCQ7R/Jito.webp',
   },
 
   'jon-carrera-fernandez': {
@@ -7982,6 +8150,36 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.ibb.co/jcBnNB5/Alain-PNG.webp',
   },
 
+  'aitor-aldeondo-sarasa': {
+    nombre: 'Aitor',
+    apellidos: 'Aldeondo Sarasa',
+    nombreCompleto: 'Aitor Aldeondo Sarasa',
+    apodo: 'Aldeondo',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: 1.71,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Andosilla',
+    provinciaNacimiento: 'Navarra',
+    fechaNacimiento: '1975-01-25',
+    imagen: 'https://i.postimg.cc/pXknCqKb/Aldeondo-PNG.webp',
+    seleccion: {
+      pais: 'España',
+      bandera: 'https://flagcdn.com/16x12/es.webp',
+      datos: [
+        {
+          categoria: 'U19',
+          partidos: 7,
+          goles: 3,
+          asistencias: 0,
+          minutos: 533,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
+  },
+
   'alexandre-zurawski': {
     nombre: 'Alexandre',
     apellidos: 'Zurawski',
@@ -9084,6 +9282,36 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/k5544mHB/Juan-Valdes-PNG.webp',
   },
 
+  'juan-antonio-gonzalez-crespo': {
+    nombre: 'Juan Antonio',
+    apellidos: 'González Crespo',
+    nombreCompleto: 'Juan Antonio González Crespo',
+    apodo: 'Juanchi González',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: 1.78,
+    nacionalidad: ['Uruguaya'],
+    lugarNacimiento: 'Montevideo',
+    provinciaNacimiento: 'Montevideo',
+    fechaNacimiento: '1972-05-27',
+    imagen: 'https://i.postimg.cc/vBJH36ZV/Juanchi-Gonzalez-PNG.webp',
+    seleccion: {
+      pais: 'Uruguay',
+      bandera: 'https://flagcdn.com/16x12/uy.webp',
+      datos: [
+        {
+          categoria: 'Absoluta',
+          partidos: 4,
+          goles: 0,
+          asistencias: 0,
+          minutos: 251,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
+  },
+
   'francisco-de-borja-lacasa-sancho': {
     nombre: 'Francisco de Borja',
     apellidos: 'Lacasa Sancho',
@@ -9591,6 +9819,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Barranquilla',
     fechaNacimiento: '1992-10-21',
     imagen: 'https://i.postimg.cc/rmmtvWTZ/Olmes-Garcia-PNG.webp',
+  },
+
+  'omar-cibeira-romero': {
+    nombre: 'Omar',
+    apellidos: 'Cibeira Romero',
+    nombreCompleto: 'Omar Cibeira Romero',
+    apodo: 'Omar',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: 1.79,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Riaño',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1983-11-14',
+    imagen: 'https://i.postimg.cc/pT6nxTXW/Omar-(Cibeira)-PNG.webp',
   },
 
   'alfredo-ortuno-martinez': {
