@@ -209,6 +209,7 @@ CLUB_DATA.camposClubes = {
   'C.D. Llanes': 'san-jose-llanes',
   'C.D. Universidad de Oviedo': 'san-gregorio',
   'Astur C.F.': 'hermanos-llana',
+  'Oviedo A.C.F.': 'hermanos-llana',
   'C.D. Covadonga': 'alvarez-rabanal',
   'C.D. Tuilla': 'el-candin',
   'Candás C.F.': 'la-mata-candas',
