@@ -2027,6 +2027,13 @@ CLUB_DATA.temporadas['2004-05'] = {
   
   estadisticasEquipo: {
     posicion: 1,
+    // Temporada que se está metiendo jornada a jornada: mientras no estén
+    // los 52 partidos (38 Liga + 4 Fase de Ascenso + 2 Copa del Rey +
+    // 8 Copa R.F.E.F.), la web respeta este desglose oficial en vez de
+    // calcularlo con los pocos partidos metidos (ver autoCalcularStatsEquipo
+    // en js/app.js). Al llegar a 52 se calcula solo.
+    enProgreso: true,
+    partidosEsperados: 52,
     desglose: {
       'Tercera División': {
         partidos:    38,
