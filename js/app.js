@@ -1423,13 +1423,35 @@ const App = {
       return;
     }
 
+    // Datos de la temporada de la página (se recuerdan para poder volver a
+    // ella al elegir "Todas las temporadas" en la pestaña de partidos).
+    this._fichaJugadorId = jugadorId;
+    this._fichaSeasonBase = seasonId;
+    this._fichaSeasonCabecera = seasonId;
+    this.renderFichaCabecera(jugador, seasonId, true);
+    this.renderFichaOverview(jugador);
+    this.renderFichaMatches(jugador, seasonId, 'all', 'all', 'all');
+    this.renderFichaCareerHistory(jugador, seasonId);
+  },
+
+  // ============================================================
+  // CABECERA DE LA FICHA DE JUGADOR (foto, dorsal, posición, datos y
+  // estadísticas de una temporada). Se vuelve a pintar sola cuando en la
+  // pestaña de partidos se elige otra temporada en la que estuvo.
+  // ============================================================
+  renderFichaCabecera: function (jugador, seasonId, actualizarPagina) {
+    const container = document.getElementById('fichaJugadorContent');
+    if (!container) return;
+
     // LLAMADA AL AUTOCÁLCULO:
     autoCalcularStatsJugador(jugador);
 
+    if (actualizarPagina) {
     document.title = `${jugador.nombreCompleto} | ${CLUB_DATA.club.nombreCorto} - Sangre Carbayona`;
     this.updateMetaTags(jugador);
     const breadcrumb = document.querySelector('.breadcrumb .current');
     if (breadcrumb) breadcrumb.textContent = jugador.nombreCompleto;
+    }
     const esTemporadaActual = seasonId === CLUB_DATA.temporadaActual;
     const haFallecido = jugador.fallecido === true;
     const fechaFallecimiento = jugador.fechaFallecimiento || null;
@@ -1535,9 +1557,22 @@ const App = {
                     </div>
                 </div>
             </div>`;
-    this.renderFichaOverview(jugador);
-    this.renderFichaMatches(jugador, seasonId, 'all', 'all', 'all');
-    this.renderFichaCareerHistory(jugador, seasonId);
+  },
+
+  // Al cambiar la temporada en la pestaña de partidos: si el jugador
+  // estuvo en esa temporada, la cabecera pasa a mostrar sus datos de
+  // entonces; con "Todas las temporadas" vuelve a la de la página.
+  actualizarCabeceraFichaTemporada: function (temporadaElegida) {
+    if (!this._fichaJugadorId) return;
+    const destino =
+      !temporadaElegida || temporadaElegida === 'all'
+        ? this._fichaSeasonBase
+        : temporadaElegida;
+    if (!destino || destino === this._fichaSeasonCabecera) return;
+    const jugadorTemp = getJugadorById(this._fichaJugadorId, destino);
+    if (!jugadorTemp) return;
+    this._fichaSeasonCabecera = destino;
+    this.renderFichaCabecera(jugadorTemp, destino, false);
   },
 
   // ============================================================
@@ -3187,6 +3222,7 @@ const App = {
           compActiva,
           tipoActivo,
         );
+        this.actualizarCabeceraFichaTemporada(e.target.value);
       });
     }
 
