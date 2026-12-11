@@ -8,6 +8,7 @@ const INDICE_PARTIDOS = {
   "2004-05|2004-09-19": "real-oviedo-cd-mosconia-2004-09-19",
   "2004-05|2004-09-26": "club-hispano-de-castrillon-real-oviedo-2004-09-26",
   "2004-05|2004-10-03": "real-oviedo-oviedo-acf-2004-10-03",
+  "2004-05|2004-10-09": "sd-navarro-cf-real-oviedo-2004-10-09",
   "2005-06|2005-08-14": "um-escobedo-real-oviedo-2005-08-14",
   "2005-06|2005-08-21": "real-oviedo-um-escobedo-2005-08-21",
   "2005-06|2005-08-27": "racing-de-santander-b-real-oviedo-2005-08-27",
