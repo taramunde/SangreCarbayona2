@@ -173,6 +173,12 @@ const CLUB_DATA = {
       fotoPosition: 'center 30%',
       actual: false,
     },
+    {
+      id: '2004-05',
+      nombre: '2004/05',
+      fotoPosition: 'center 30%',
+      actual: false,
+    },
   ],
 
   // ===================================
@@ -190,7 +196,8 @@ const CLUB_DATA = {
     {
       id: 'puzzle',
       titulo: 'Puzzles Carbayones',
-      descripcion: 'Puzzle clásico o deslizante con el Tartiere, Buenavista, leyendas y las plantillas de cada temporada.',
+      descripcion:
+        'Puzzle clásico o deslizante con el Tartiere, Buenavista, leyendas y las plantillas de cada temporada.',
       imagen: 'img/varios/PuzzleRealOviedo.webp',
       enlace: 'juegos/puzzlecarbayon.html',
       esEspecial: true,
@@ -219,5 +226,4 @@ CLUB_DATA.ligasPorCategoria = {
 
 // Nombre de la liga actual (lo usan clasificación, portada, fichas…).
 CLUB_DATA.competicionActual =
-  (CLUB_DATA.ligasPorCategoria[CLUB_DATA.categoriaActual] || {}).liga ||
-  CLUB_DATA.categoriaActual;
+  (CLUB_DATA.ligasPorCategoria[CLUB_DATA.categoriaActual] || {}).liga || CLUB_DATA.categoriaActual;
