@@ -47,6 +47,12 @@
 
 CLUB_DATA.equiposHistoricos = [
   {
+    nombre: 'Astur C.F.',
+    nota: 'Entre 2003 y 2007 se llamó Oviedo Astur C.F. (Oviedo A.C.F.) y vistió de azul y blanco, con el apoyo del Ayuntamiento de Oviedo. En 2007 recuperó su nombre y colores de siempre.',
+    notaEn: 'Between 2003 and 2007 it was called Oviedo Astur C.F. (Oviedo A.C.F.) and played in blue and white, backed by Oviedo City Council. In 2007 it went back to its traditional name and colours.',
+    otrosNombres: [{ nombre: 'Oviedo A.C.F.', desde: '2003-04', hasta: '2006-07' }],
+  },
+  {
     nombre: 'Real Sporting de Gijón',
     otrosNombres: ['Real Gijón', 'Sporting de Gijón', 'Sporting Gijonés'],
   },
