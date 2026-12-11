@@ -2,6 +2,7 @@
 // "temporada|fecha" → página del partido en /partidos/.
 // prettier-ignore
 const INDICE_PARTIDOS = {
+  "2004-05|2004-08-28": "cd-lealtad-de-villaviciosa-real-oviedo-2004-08-28",
   "2005-06|2005-08-14": "um-escobedo-real-oviedo-2005-08-14",
   "2005-06|2005-08-21": "real-oviedo-um-escobedo-2005-08-21",
   "2005-06|2005-08-27": "racing-de-santander-b-real-oviedo-2005-08-27",

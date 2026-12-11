@@ -2066,21 +2066,27 @@ CLUB_DATA.temporadas['2004-05'] = {
   jugadores: [
 
     // PORTEROS
-    
-    
+    { id: "rafael-antonio-ponzo-garcia", codigo: "rafael-antonio-ponzo-garcia", dorsal: 1, posicion: "Portero", enClubDesde: "2003", contratoHasta: "2006", stats: {}, partidos: [ { id: 1, jornada: 1, competicion: "Tercera División", fecha: "2004-08-28", local: "C.D. Lealtad de Villaviciosa", visitante: "Real Oviedo", golesLocal: 0, golesVisitante: 2, resultado: "V", minutos: 90, goles: 0, asistencias: 0, amarilla: false, roja: false }, ] }, 
 
-
-    
     // DEFENSAS
-    
-    
+    { id: "borja-sanchez-luque", codigo: "borja-sanchez-luque", dorsal: 3, posicion: "Lateral Izquierdo", enClubDesde: "2004", contratoHasta: "2006", stats: {}, partidos: [ { id: 1, jornada: 1, competicion: "Tercera División", fecha: "2004-08-28", local: "C.D. Lealtad de Villaviciosa", visitante: "Real Oviedo", golesLocal: 0, golesVisitante: 2, resultado: "V", minutos: 90, goles: 0, asistencias: 0, amarilla: false, roja: false }, ] }, 
+    { id: "paul-folgueras-fende", codigo: "paul-folgueras-fende", dorsal: 4, posicion: "Central", enClubDesde: "1998", contratoHasta: "2006", stats: {}, partidos: [ { id: 1, jornada: 1, competicion: "Tercera División", fecha: "2004-08-28", local: "C.D. Lealtad de Villaviciosa", visitante: "Real Oviedo", golesLocal: 0, golesVisitante: 2, resultado: "V", minutos: 7, goles: 0, asistencias: 0, amarilla: false, roja: false }, ] }, 
+    { id: "roberto-urizar-solaguren", codigo: "roberto-urizar-solaguren", dorsal: 5, posicion: "Central", enClubDesde: "2004", contratoHasta: "2005", stats: {}, partidos: [ { id: 1, jornada: 1, competicion: "Tercera División", fecha: "2004-08-28", local: "C.D. Lealtad de Villaviciosa", visitante: "Real Oviedo", golesLocal: 0, golesVisitante: 2, resultado: "V", minutos: 90, goles: 1, asistencias: 0, amarilla: true, roja: false }, ] }, 
+    { id: "ignacio-fradejas-garcia", codigo: "ignacio-fradejas-garcia", dorsal: 17, posicion: "Lateral Derecho", enClubDesde: "2004", contratoHasta: "2006", stats: {}, partidos: [ { id: 1, jornada: 1, competicion: "Tercera División", fecha: "2004-08-28", local: "C.D. Lealtad de Villaviciosa", visitante: "Real Oviedo", golesLocal: 0, golesVisitante: 2, resultado: "V", minutos: 90, goles: 0, asistencias: 0, amarilla: false, roja: false }, ] }, 
+    { id: "luis-miguel-areda-figueirido", codigo: "luis-miguel-areda-figueirido", dorsal: 20, posicion: "Central", enClubDesde: "2004", contratoHasta: "2005", stats: {}, partidos: [ { id: 1, jornada: 1, competicion: "Tercera División", fecha: "2004-08-28", local: "C.D. Lealtad de Villaviciosa", visitante: "Real Oviedo", golesLocal: 0, golesVisitante: 2, resultado: "V", minutos: 90, goles: 1, asistencias: 0, amarilla: false, roja: false }, ] }, 
 
     // CENTROCAMPISTAS
-    
+    { id: "benjamin-rodriguez-nebreda", codigo: "benjamin-rodriguez-nebreda", dorsal: 6, posicion: "Medio Izquierdo", enClubDesde: "2004", contratoHasta: "2005", stats: {}, partidos: [ { id: 1, jornada: 1, competicion: "Tercera División", fecha: "2004-08-28", local: "C.D. Lealtad de Villaviciosa", visitante: "Real Oviedo", golesLocal: 0, golesVisitante: 2, resultado: "V", minutos: 83, goles: 0, asistencias: 0, amarilla: true, roja: false }, ] }, 
+    { id: "alejandro-martinez-diaz", codigo: "alejandro-martinez-diaz", dorsal: 7, posicion: "Interior Derecho", enClubDesde: "1999", contratoHasta: "2006", stats: {}, partidos: [ { id: 1, jornada: 1, competicion: "Tercera División", fecha: "2004-08-28", local: "C.D. Lealtad de Villaviciosa", visitante: "Real Oviedo", golesLocal: 0, golesVisitante: 2, resultado: "V", minutos: 20, goles: 0, asistencias: 0, amarilla: false, roja: false }, ] }, 
+    { id: "yeray-ortega-guarda", codigo: "yeray-ortega-guarda", dorsal: 8, posicion: "Interior Izquierdo", enClubDesde: "2004", contratoHasta: "2006", stats: {}, partidos: [ { id: 1, jornada: 1, competicion: "Tercera División", fecha: "2004-08-28", local: "C.D. Lealtad de Villaviciosa", visitante: "Real Oviedo", golesLocal: 0, golesVisitante: 2, resultado: "V", minutos: 90, goles: 0, asistencias: 0, amarilla: false, roja: false }, ] }, 
+    { id: "alejandro-moran-santamaria", codigo: "alejandro-moran-santamaria", dorsal: 16, posicion: "Mediocentro Defensivo", enClubDesde: "2004", contratoHasta: "2007", stats: {}, partidos: [ { id: 1, jornada: 1, competicion: "Tercera División", fecha: "2004-08-28", local: "C.D. Lealtad de Villaviciosa", visitante: "Real Oviedo", golesLocal: 0, golesVisitante: 2, resultado: "V", minutos: 90, goles: 0, asistencias: 0, amarilla: true, roja: false }, ] }, 
+    { id: "ruben-fernandez-rodriguez", codigo: "ruben-fernandez-rodriguez", dorsal: 19, posicion: "Medio Derecho", enClubDesde: "2004", contratoHasta: "2006", stats: {}, partidos: [ { id: 1, jornada: 1, competicion: "Tercera División", fecha: "2004-08-28", local: "C.D. Lealtad de Villaviciosa", visitante: "Real Oviedo", golesLocal: 0, golesVisitante: 2, resultado: "V", minutos: 90, goles: 0, asistencias: 0, amarilla: false, roja: false }, ] }, 
+    { id: "jon-carrera-fernandez", codigo: "jon-carrera-fernandez", dorsal: 21, posicion: "Mediocentro", enClubDesde: "2003", contratoHasta: "2008", stats: {}, partidos: [ { id: 1, jornada: 1, competicion: "Tercera División", fecha: "2004-08-28", local: "C.D. Lealtad de Villaviciosa", visitante: "Real Oviedo", golesLocal: 0, golesVisitante: 2, resultado: "V", minutos: 70, goles: 0, asistencias: 0, amarilla: false, roja: false }, ] }, 
 
     // DELANTEROS
-    
-    
+    { id: "jose-dario-aliaga-ballesteros", codigo: "jose-dario-aliaga-ballesteros", dorsal: 11, posicion: "Delantero Centro", enClubDesde: "2004", contratoHasta: "2006", stats: {}, partidos: [ { id: 1, jornada: 1, competicion: "Tercera División", fecha: "2004-08-28", local: "C.D. Lealtad de Villaviciosa", visitante: "Real Oviedo", golesLocal: 0, golesVisitante: 2, resultado: "V", minutos: 4, goles: 0, asistencias: 0, amarilla: false, roja: false }, ] }, 
+    { id: "juan-antonio-gonzalez-crespo", codigo: "juan-antonio-gonzalez-crespo", dorsal: 18, posicion: "Delantero Centro", enClubDesde: "2004", contratoHasta: "2005", stats: {}, partidos: [ { id: 1, jornada: 1, competicion: "Tercera División", fecha: "2004-08-28", local: "C.D. Lealtad de Villaviciosa", visitante: "Real Oviedo", golesLocal: 0, golesVisitante: 2, resultado: "V", minutos: 86, goles: 0, asistencias: 0, amarilla: false, roja: false }, ] }, 
+
   ],
 
   // ENTRENADORES
