@@ -885,7 +885,7 @@ window.IMAGENES_PUZZLE = [
  },
  {
   "id": "entrenadores-raulgonzalez",
-  "titulo": "Raúl González Blanco",
+  "titulo": "Raúl González",
   "categoria": "Entrenadores",
   "img": "img/entrenadores/RaulGonzalez.webp",
   "fondo": true
