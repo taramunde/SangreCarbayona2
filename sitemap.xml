@@ -3337,6 +3337,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-sd-noja.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-ribadesella-cf.html</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
@@ -3344,6 +3350,12 @@
   </url>
   <url>
     <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-cd-san-martin.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-cd-calahorra.html</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -3829,12 +3841,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-sd-noja.html</loc>
-    <lastmod>2026-10-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-haro-deportivo.html</loc>
     <lastmod>2026-10-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -4315,6 +4321,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-sd-noja-2005-01-06.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://taramunde.github.io/SangreCarbayona2/partidos/ribadesella-cf-real-oviedo-2005-01-09.html</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>yearly</changefreq>
@@ -4322,6 +4334,12 @@
   </url>
   <url>
     <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-cd-san-martin-2005-01-16.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/sd-noja-real-oviedo-2005-01-19.html</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -4339,7 +4357,19 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/cd-calahorra-real-oviedo-2005-02-02.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-andes-cf-2005-02-06.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-cd-calahorra-2005-02-09.html</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>

@@ -73,6 +73,7 @@ del paso 2 va en `CLUB_DATA.camposExcepciones`, con la fecha del partido.
 | laalbericia | Instalaciones Nando Yosu (La Albericia) | Santander |
 | elmalecon | Estadio El Malecón | Torrelavega |
 | lacaseta | Campo La Caseta | Noja |
+| laplanilla | La Planilla | Calahorra |
 | santaanatanos | Campo Santa Ana | Tanos (Torrelavega) |
 | riazor | Estadio Abanca-Riazor | A Coruña |
 | balaidos | Estadio Abanca-Balaídos | Vigo |
