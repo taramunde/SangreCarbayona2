@@ -59,7 +59,7 @@ const NOTICIAS_DATA = [
     titulo: 'El Real Oviedo de Raúl coge aire: victoria agónica ante la Real Sociedad B (2-1).',
     descripcion:
       'El conjunto azul rompe su mala racha en el Tartiere con goles de Carlos Fernández y Chaira, aunque la expulsión de Carlos Domínguez empaña el tramo final del enfrentamiento.',
-    imagen: '',
+    imagen: 'img/varios/J18LNE.webp',
     fecha: '12 diciembre 2026',
   },
   {
