@@ -56,7 +56,8 @@ const NOTICIAS_DATA = [
   {
     medio: 'lanuevaespana',
     url: 'https://www.lne.es/real-oviedo/2026/12/12/real-oviedo-raul-coge-aire-137426137.html',
-    titulo: 'El Real Oviedo de Raúl coge aire: victoria agónica ante la Real Sociedad B (2-1).',
+    titulo:
+      'El Real Oviedo de Raúl coge aire: victoria agónica ante la Real Sociedad B (2-1).',
     descripcion:
       'El conjunto azul rompe su mala racha en el Tartiere con goles de Carlos Fernández y Chaira, aunque la expulsión de Carlos Domínguez empaña el tramo final del enfrentamiento.',
     imagen: 'img/varios/J18LNE.webp',
@@ -64,8 +65,9 @@ const NOTICIAS_DATA = [
   },
   {
     medio: 'elcomercio',
-    url: 'https://www.elcomercio.es/real-oviedo/raul-suma-primera-victoria-real-oviedo-via-20261212213044-nt.html',
-    titulo: 'Raúl suma la primera victoria para el Real Oviedo por la vía del sufrimiento.',
+    url: 'https://www.elcomercio.es/real-oviedo/raul-suma-primera-victoria-real-oviedo-via-20261212210728-nt.html',
+    titulo:
+      'Raúl suma la primera victoria para el Real Oviedo por la vía del sufrimiento.',
     descripcion:
       'Victoria trabajada. El Real Oviedo, a pesar mostrar cierta mejoría, acabó pidiendo la hora para celebrar el primer triunfo desde la llegada del técnico.',
     imagen: 'img/varios/J18EC.webp',
