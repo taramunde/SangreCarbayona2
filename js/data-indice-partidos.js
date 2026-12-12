@@ -40,6 +40,7 @@ const INDICE_PARTIDOS = {
   "2004-05|2005-03-20": "real-oviedo-up-de-langreo-2005-03-20",
   "2004-05|2005-03-23": "benidorm-cf-real-oviedo-2005-03-23",
   "2004-05|2005-03-27": "real-titanico-de-laviana-real-oviedo-2005-03-27",
+  "2004-05|2005-03-31": "real-oviedo-benidorm-cf-2005-03-31",
   "2004-05|2005-04-03": "real-oviedo-u-ceares-2005-04-03",
   "2004-05|2005-04-09": "real-sporting-de-gijon-b-real-oviedo-2005-04-09",
   "2004-05|2005-04-17": "real-oviedo-caudal-deportivo-2005-04-17",
