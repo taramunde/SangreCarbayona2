@@ -76,7 +76,7 @@ const NOTICIAS_DATA = [
     url: 'https://killerasturias.com/cronicas/la-cronica-el-oviedo-de-raul-por-fin-respira-en-el-tartiere',
     titulo: 'La Crónica: El Oviedo de Raúl por fin respira en el Tartiere.',
     descripcion: 'Raúl González aprobó su primera final en el Real Oviedo.',
-    imagen: '',
+    imagen: 'img/varios/J18KA.webp',
     fecha: '12 diciembre 2026',
   },
 ];
