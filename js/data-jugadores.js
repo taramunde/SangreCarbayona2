@@ -10601,7 +10601,7 @@ CLUB_DATA.entrenadorMaestro = {
     nombre: 'Raúl',
     apellidos: 'González Blanco',
     nombreCompleto: 'Raúl González Blanco',
-    apodo: 'Raúl González Blanco',
+    apodo: 'Raúl González',
     cargo: 'Entrenador Principal',
     cargoCorto: 'ENT',
     nacionalidad: ['Española'],
