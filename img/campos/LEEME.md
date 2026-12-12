@@ -68,7 +68,7 @@ del paso 2 va en `CLUB_DATA.camposExcepciones`, con la fecha del partido.
 | camporibadesella | Campo de Oreyana | Ribadesella |
 | sergiosanchezberron | Campo Sergio Sánchez | El Berrón (Siero) |
 | elfloran | Estadio El Florán | Sotrondio (San Martín del Rey Aurelio) |
-| lastolvas | Campo de Las Tolvas | Pola de Laviana |
+| lestolvas | Estadio Les Tolvas | Pola de Laviana |
 | elsardinero | Campos de Sport de El Sardinero | Santander |
 | laalbericia | Instalaciones Nando Yosu (La Albericia) | Santander |
 | elmalecon | Estadio El Malecón | Torrelavega |
