@@ -55,12 +55,12 @@ const NOTICIAS_DATA = [
   },
   {
     medio: 'lanuevaespana',
-    url: 'https://www.lne.es/real-oviedo/2026/12/05/oviedo-sigue-caida-libre-derrota-137223117.html',
-    titulo: 'El Oviedo sigue en caída libre: derrota dolorosa en Andorra (1-0).',
+    url: 'https://www.lne.es/real-oviedo/2026/12/12/real-oviedo-raul-coge-aire-137426137.html',
+    titulo: 'El Real Oviedo de Raúl coge aire: victoria agónica ante la Real Sociedad B (2-1).',
     descripcion:
-      'Los de Raúl, superados en intensidad y juego, solo reaccionan en el tramo final y caen con merecimiento para agrandar la herida.',
-    imagen: 'img/varios/J17LNE.webp',
-    fecha: '5 diciembre 2026',
+      'El conjunto azul rompe su mala racha en el Tartiere con goles de Carlos Fernández y Chaira, aunque la expulsión de Carlos Domínguez empaña el tramo final del enfrentamiento.',
+    imagen: '',
+    fecha: '12 diciembre 2026',
   },
   {
     medio: 'elcomercio',
