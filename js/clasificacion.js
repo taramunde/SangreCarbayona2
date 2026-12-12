@@ -1290,8 +1290,8 @@
     {
       equipo1: 'U.D. Las Palmas',
       equipo2: 'R.C. Celta Fortuna',
-      goles1: null,
-      goles2: null,
+      goles1: 1,
+      goles2: 1,
     },
     {
       equipo1: 'R.C.D. Mallorca',
