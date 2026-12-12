@@ -65,7 +65,8 @@ del paso 2 va en `CLUB_DATA.camposExcepciones`, con la fecha del partido.
 | vegadeanzo | Estadio Marqués de la Vega de Anzo | Grado |
 | campoolloniego | Campo del Nalón C.F. | Olloniego (Oviedo) |
 | laxungueira | Campo La Xungueira | Tapia de Casariego |
-| camporibadesella | Campo Municipal de Ribadesella | Ribadesella |
+| camporibadesella | Campo de Oreyana | Ribadesella |
+| sergiosanchezberron | Campo Sergio Sánchez | El Berrón (Siero) |
 | elsardinero | Campos de Sport de El Sardinero | Santander |
 | laalbericia | Instalaciones Nando Yosu (La Albericia) | Santander |
 | elmalecon | Estadio El Malecón | Torrelavega |
