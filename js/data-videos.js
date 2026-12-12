@@ -132,4 +132,11 @@ CLUB_DATA.videos = [
     fecha: '2026-12-05',
     videoId: 'X6GN_8i-qIQ',
   },
+  {
+    id: 19,
+    jornada: 18,
+    titulo: 'Real Oviedo Vs Real Sociedad B',
+    fecha: '2026-12-12',
+    videoId: '2qNdSMiCdBg',
+  },
 ];
