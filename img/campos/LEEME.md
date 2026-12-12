@@ -89,6 +89,7 @@ del paso 2 va en `CLUB_DATA.camposExcepciones`, con la fecha del partido.
 | anexoszorrilla | Anexos del José Zorrilla | Valladolid |
 | reinodeleon | Estadio Reino de León | León |
 | eltoralin | Estadio El Toralín | Ponferrada |
+| dehesadesanjuan | Campo La Dehesa de San Juan | Fuentesnuevas (Ponferrada) |
 | laeragudina | Estadio La Eragudina | Astorga |
 | anduva | Estadio Municipal de Anduva | Miranda de Ebro |
 | elplantio | Estadio Municipal de El Plantío | Burgos |
