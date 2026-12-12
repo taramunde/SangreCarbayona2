@@ -1248,14 +1248,14 @@
     {
       equipo1: 'U.D. Almería',
       equipo2: 'Albacete Balompié',
-      goles1: null,
-      goles2: null,
+      goles1: 3,
+      goles2: 3,
     },
     {
       equipo1: 'Cádiz C.F.',
       equipo2: 'C.E. Sabadell',
-      goles1: null,
-      goles2: null,
+      goles1: 2,
+      goles2: 2,
     },
     {
       equipo1: 'Córdoba C.F.',
@@ -1284,8 +1284,8 @@
     {
       equipo1: 'C.D. Leganés',
       equipo2: 'A.D. Ceuta F.C.',
-      goles1: null,
-      goles2: null,
+      goles1: 3,
+      goles2: 3,
     },
     {
       equipo1: 'U.D. Las Palmas',
