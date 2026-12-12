@@ -46,12 +46,12 @@ const MEDIOS_CONFIG = {
 const NOTICIAS_DATA = [
   {
     medio: 'lavozdeasturias',
-    url: 'https://www.lavozdeasturias.es/noticia/azulcarbayon/2026/12/05/real-oviedo-diluye-andorra/00031796494758548519664.htm',
-    titulo: 'El Real Oviedo se diluye en Andorra.',
+    url: 'https://www.lavozdeasturias.es/noticia/azulcarbayon/2026/12/12/real-oviedo-salva-vida-diciembre/00031797100036556748350.htm',
+    titulo: 'El Real Oviedo salva una vida en diciembre.',
     descripcion:
-      'Los azules vuelven a jugar otro partido nefasto y caen con merecimiento ante un rival que es penúltimo y llevaba casi dos meses sin ganar.',
-    imagen: 'img/varios/J17LVA.webp',
-    fecha: '5 diciembre 2026',
+      'Los azules consiguieron el primer triunfo con Raúl a los mandos en un encuentro en el que fueron superiores a la Real Sociedad B (2-1) y en el que acabaron sufriendo. Primer gol de Carlos Fernández, lesionado Costas y expulsado Carlos Domínguez.',
+    imagen: '',
+    fecha: '12 diciembre 2026',
   },
   {
     medio: 'lanuevaespana',
