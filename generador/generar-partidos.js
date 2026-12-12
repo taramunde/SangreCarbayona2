@@ -1158,7 +1158,7 @@ function nombreParaOrdenar(nombre) {
             var input = document.getElementById('filtroRivales');
             if (!input) return;
             var norm = function (t) {
-              return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+              return t.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\\s+/g, ' ').trim();
             };
             input.addEventListener('input', function () {
               var q = norm(input.value);
@@ -1316,7 +1316,7 @@ function nombreParaOrdenar(nombre) {
             var input = document.getElementById('filtroRivales');
             if (!input) return;
             var norm = function (t) {
-              return t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+              return t.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\\s+/g, ' ').trim();
             };
             input.addEventListener('input', function () {
               var q = norm(input.value);
