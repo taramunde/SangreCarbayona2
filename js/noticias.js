@@ -64,12 +64,12 @@ const NOTICIAS_DATA = [
   },
   {
     medio: 'elcomercio',
-    url: 'https://www.elcomercio.es/real-oviedo/directo-andorra-real-oviedo-goles-resumen-clasificacion-20261205171159-di.html',
-    titulo: 'Final del partido: Andorra 1-0 Real Oviedo.',
+    url: 'https://www.elcomercio.es/real-oviedo/raul-suma-primera-victoria-real-oviedo-via-20261212213044-nt.html',
+    titulo: 'Raúl suma la primera victoria para el Real Oviedo por la vía del sufrimiento.',
     descripcion:
-      'Nuevo paso en falso a domicilio ante el Andorra, decidido por un gol de Hugo López.',
-    imagen: 'img/varios/J17EC.webp',
-    fecha: '5 diciembre 2026',
+      'Victoria trabajada. El Real Oviedo, a pesar mostrar cierta mejoría, acabó pidiendo la hora para celebrar el primer triunfo desde la llegada del técnico.',
+    imagen: '',
+    fecha: '12 diciembre 2026',
   },
   {
     medio: 'killerasturias',
