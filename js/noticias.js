@@ -68,7 +68,7 @@ const NOTICIAS_DATA = [
     titulo: 'Raúl suma la primera victoria para el Real Oviedo por la vía del sufrimiento.',
     descripcion:
       'Victoria trabajada. El Real Oviedo, a pesar mostrar cierta mejoría, acabó pidiendo la hora para celebrar el primer triunfo desde la llegada del técnico.',
-    imagen: '',
+    imagen: 'img/varios/J18EC.webp',
     fecha: '12 diciembre 2026',
   },
   {
