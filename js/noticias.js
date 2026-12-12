@@ -50,7 +50,7 @@ const NOTICIAS_DATA = [
     titulo: 'El Real Oviedo salva una vida en diciembre.',
     descripcion:
       'Los azules consiguieron el primer triunfo con Raúl a los mandos en un encuentro en el que fueron superiores a la Real Sociedad B (2-1) y en el que acabaron sufriendo. Primer gol de Carlos Fernández, lesionado Costas y expulsado Carlos Domínguez.',
-    imagen: '',
+    imagen: 'img/varios/J18LVA.webp',
     fecha: '12 diciembre 2026',
   },
   {
