@@ -2114,5 +2114,72 @@ CLUB_DATA.temporadas['2004-05'] = {
 };
 
 
+// ===================================
+// TEMPORADA 2003/04
+// ===================================
+CLUB_DATA.temporadas['2003-04'] = {
+  competicion: 'Tercera División',
+  grupo: 'Grupo: 2',
+
+  estadisticasEquipo: {
+    posicion: 1,
+    // Campeón del grupo con 84 puntos: hizo 90 en el campo, pero se le
+    // restaron 6 por una sanción impuesta a instancias de la FIFA (deudas
+    // con el RAD de Belgrado). En la Promoción de Ascenso a Segunda B cayó
+    // en la 2ª eliminatoria ante el At. Arteixo por el valor doble de los
+    // goles fuera (1-0 y 3-2).
+    // Temporada todavía sin jugadores: mientras no estén los 43 partidos
+    // (38 Liga + 4 Fase de Ascenso + 1 Copa del Rey), la web respeta este
+    // desglose oficial en vez de calcularlo con los pocos partidos metidos
+    // (ver autoCalcularStatsEquipo en js/app.js). Al llegar a 43 se
+    // calcula solo.
+    enProgreso: true,
+    partidosEsperados: 43,
+    desglose: {
+      'Tercera División': {
+        partidos:    38,
+        victorias:   27,
+        empates:     9,
+        derrotas:    2,
+        golesFavor:  70,
+        golesContra: 17,
+      },
+      'Fase de Ascenso': {
+        partidos:    4,
+        victorias:   2,
+        empates:     1,
+        derrotas:    1,
+        golesFavor:  5,
+        golesContra: 4,
+      },
+      'Copa del Rey (Juan Carlos I)': {
+        partidos:    1,
+        victorias:   0,
+        empates:     0,
+        derrotas:    1,
+        golesFavor:  1,
+        golesContra: 2,
+      },
+    },
+  },
+
+  jugadores: [
+
+    // PORTEROS
+
+    // DEFENSAS
+
+    // CENTROCAMPISTAS
+
+    // DELANTEROS
+
+  ],
+
+  // ENTRENADORES
+  cuerpoTecnico: [
+  ],
+};
+
+
 
 window.CLUB_DATA = CLUB_DATA;
