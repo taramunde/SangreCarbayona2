@@ -68,13 +68,6 @@
   background: #fff;
 }
 
-.cp-check {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  cursor: pointer;
-}
-
 .cp-mapa-wrap {
   position: relative;
   margin-bottom: 30px;

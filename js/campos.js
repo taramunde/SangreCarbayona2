@@ -102,7 +102,7 @@
   let mapa = null;
   let capa = null;
   const marcadores = new Map(); // id campo → marcador
-  const filtro = { temporada: '', competicion: '', comunidad: '', tartiere: false, texto: '' };
+  const filtro = { temporada: '', competicion: '', comunidad: '', texto: '' };
 
   // ── Provincia y comunidad de cada campo ───────────────
   const SIN_PROVINCIA = 'Sin provincia';
@@ -121,8 +121,7 @@
       (p) =>
         (!filtro.temporada || p.temporada === filtro.temporada) &&
         (!filtro.competicion || p.competicion === filtro.competicion) &&
-        (!filtro.comunidad || comunidadDe(p.campo) === filtro.comunidad) &&
-        (filtro.tartiere || !p.esLocal),
+        (!filtro.comunidad || comunidadDe(p.campo) === filtro.comunidad),
     );
   }
 
@@ -533,10 +532,6 @@
       filtro.competicion = selC.value;
       actualizar();
       encuadrar();
-    });
-    document.getElementById('camposTartiere').addEventListener('change', (e) => {
-      filtro.tartiere = e.target.checked;
-      actualizar();
     });
     document.getElementById('camposBuscar').addEventListener('input', (e) => {
       filtro.texto = e.target.value.trim();
