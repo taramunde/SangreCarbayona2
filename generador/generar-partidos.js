@@ -1260,11 +1260,11 @@ function nombreParaOrdenar(nombre) {
     });
   });
 
-  // Se ordena por el nombre con el que se conoce al jugador (apodo)
+  // Se ordena por el nombre con el que se conoce al jugador (apodo).
+  // Siempre se muestra el apodo arriba y el nombre completo debajo
+  // (salvo que el apodo sea igual que el nombre completo).
   const lista = [...personas.entries()].map(([slug, x]) => {
-    const visible = x.apodo && !x.nombre.toLowerCase().startsWith(x.apodo.toLowerCase())
-      ? x.apodo
-      : x.nombre;
+    const visible = (x.apodo || '').trim() || x.nombre;
     const orden = normalizar(visible).replace(/-/g, ' ');
     const letra = /^[a-z]/.test(orden) ? orden[0].toUpperCase() : '#';
     return { slug, ...x, visible, orden, letra };
