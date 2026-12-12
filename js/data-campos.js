@@ -340,7 +340,7 @@ CLUB_DATA.camposClubes = {
   'Villarreal C.F. B': 'mini-estadi-villarreal',
   'Elche C.F.': 'martinez-valero',
   'C.D. Eldense': 'pepico-amat',
-  'Benidorm C.D.': 'foietes',
+  'Benidorm C.F.': 'foietes',
   'C.D. Castellón': 'castalia',
   'F.C. Cartagena': 'cartagonova',
   'Real Murcia': 'nueva-condomina',

@@ -1568,7 +1568,7 @@
     "lastmod": "2026-12-12"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/index.html": {
-    "hash": "a739669bad6133147a278448839f219cf508a045",
+    "hash": "44d146ae6818a1e00a61fa5569d65e6c1ca0e4ca",
     "lastmod": "2026-12-12"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/temporada-2010-11.html": {
@@ -4896,7 +4896,7 @@
     "lastmod": "2026-10-23"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/rivales.html": {
-    "hash": "e8a675aad1013e7dfd1eb0cd48b935e0fd9e2f5a",
+    "hash": "0db4bffa003768baa3c834458feb3da9cf0f0cbd",
     "lastmod": "2026-12-12"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/ud-almeria-real-oviedo-2026-10-24.html": {
@@ -6584,7 +6584,7 @@
     "lastmod": "2026-12-08"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/temporada-2004-05.html": {
-    "hash": "fcbe33b31badab5645355c38fa3491a443dbfbdf",
+    "hash": "5586b63d515f534c1e501f75150390f0be663e10",
     "lastmod": "2026-12-12"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/um-escobedo-real-oviedo-2005-08-14-2.html": {
@@ -6752,19 +6752,19 @@
     "lastmod": "2026-12-11"
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/roberto-urizar-solaguren.html": {
-    "hash": "27beb035ee37d54f2cd3ea3189b95c35b9e15f93",
+    "hash": "756e1bec000b895ccc0e2febe180bb4894a6b1d2",
     "lastmod": "2026-12-12"
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/luis-miguel-areda-figueirido.html": {
-    "hash": "2885df221cf483975a810bc4a9b5fa09d3c8c98f",
+    "hash": "c50b3b61213b987b34139e0fcd0a6395e154a07e",
     "lastmod": "2026-12-12"
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/benjamin-rodriguez-nebreda.html": {
-    "hash": "5d809d5c1c2d4258b467277753c10767f5159bf0",
+    "hash": "d44a9a8f13ad4deec6011a18d84504c0f2079fa6",
     "lastmod": "2026-12-12"
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/juan-antonio-gonzalez-crespo.html": {
-    "hash": "d38b19ed46f013be5fa77a4998f79bc81bd96e08",
+    "hash": "4226084d5213dc11774187d6740ca0047a3e3982",
     "lastmod": "2026-12-12"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/cd-lealtad-de-villaviciosa-real-oviedo-2004-08-28.html": {
@@ -6780,7 +6780,7 @@
     "lastmod": "2026-12-12"
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/aitor-aldeondo-sarasa.html": {
-    "hash": "178a3ad1e70312effb9afad1236f545a2f203966",
+    "hash": "e5ab96f6cb7eae2a82ee94e750100e4b3e1a4514",
     "lastmod": "2026-12-12"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-gijon-industrial-2004-09-05.html": {
@@ -7017,6 +7017,14 @@
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/benidorm-cd-real-oviedo-2005-03-23.html": {
     "hash": "f2b9645c44aa49c6beea3d867f06343f55f7f453",
+    "lastmod": "2026-12-12"
+  },
+  "https://taramunde.github.io/SangreCarbayona2/partidos/rival-benidorm-cf.html": {
+    "hash": "cf5db43cc449399e378d0c5cb6958b6fed17c75b",
+    "lastmod": "2026-12-12"
+  },
+  "https://taramunde.github.io/SangreCarbayona2/partidos/benidorm-cf-real-oviedo-2005-03-23.html": {
+    "hash": "cc203b009a5906969df4ca7d351d715af29481da",
     "lastmod": "2026-12-12"
   }
 }
