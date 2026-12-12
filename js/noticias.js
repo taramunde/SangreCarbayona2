@@ -73,12 +73,11 @@ const NOTICIAS_DATA = [
   },
   {
     medio: 'killerasturias',
-    url: 'https://killerasturias.com/cronicas/la-cronica-el-oviedo-de-raul-desperdicia-otra-bala-en-andorra',
-    titulo: 'La Crónica: El Oviedo de Raúl desperdicia otra bala en Andorra.',
-    descripcion:
-      'El conjunto carbayón vuelve a perder una gran oportunidad de estrenar las victorias con el técnico madrileño y suma una nueva derrota ante el penúltimo clasificado.',
-    imagen: 'img/varios/J17KA.webp',
-    fecha: '5 diciembre 2026',
+    url: 'https://killerasturias.com/cronicas/la-cronica-el-oviedo-de-raul-por-fin-respira-en-el-tartiere',
+    titulo: 'La Crónica: El Oviedo de Raúl por fin respira en el Tartiere.',
+    descripcion: 'Raúl González aprobó su primera final en el Real Oviedo.',
+    imagen: '',
+    fecha: '12 diciembre 2026',
   },
 ];
 
