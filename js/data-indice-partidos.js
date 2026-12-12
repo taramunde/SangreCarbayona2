@@ -3,7 +3,9 @@
 // prettier-ignore
 const INDICE_PARTIDOS = {
   "2004-05|2004-08-28": "cd-lealtad-de-villaviciosa-real-oviedo-2004-08-28",
+  "2004-05|2004-09-01": "real-oviedo-amurrio-club-2004-09-01",
   "2004-05|2004-09-05": "real-oviedo-gijon-industrial-2004-09-05",
+  "2004-05|2004-09-08": "amurrio-club-real-oviedo-2004-09-08",
   "2004-05|2004-09-12": "andes-cf-real-oviedo-2004-09-12",
   "2004-05|2004-09-19": "real-oviedo-cd-mosconia-2004-09-19",
   "2004-05|2004-09-26": "club-hispano-de-castrillon-real-oviedo-2004-09-26",
