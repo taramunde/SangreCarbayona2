@@ -1260,14 +1260,14 @@
     {
       equipo1: 'Córdoba C.F.',
       equipo2: 'C.D. Castellón',
-      goles1: null,
-      goles2: null,
+      goles1: 1,
+      goles2: 4,
     },
     {
       equipo1: 'S.D. Eibar',
       equipo2: 'Real Sporting de Gijón',
-      goles1: null,
-      goles2: null,
+      goles1: 0,
+      goles2: 0,
     },
     {
       equipo1: 'C.D. Eldense',
@@ -1278,8 +1278,8 @@
     {
       equipo1: 'Granada C.F.',
       equipo2: 'Girona F.C.',
-      goles1: null,
-      goles2: null,
+      goles1: 0,
+      goles2: 0,
     },
     {
       equipo1: 'C.D. Leganés',
@@ -1296,8 +1296,8 @@
     {
       equipo1: 'R.C.D. Mallorca',
       equipo2: 'Burgos C.F.',
-      goles1: null,
-      goles2: null,
+      goles1: 1,
+      goles2: 0,
     },
     {
       equipo1: 'Real Oviedo',
@@ -1311,8 +1311,8 @@
     {
       equipo1: 'Real Valladolid',
       equipo2: 'C.D. Tenerife',
-      goles1: null,
-      goles2: null,
+      goles1: 2,
+      goles2: 1,
     },
 
     // Jornada 19 (20/12/2026)
