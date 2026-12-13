@@ -70,8 +70,9 @@ const norm = (s) =>
 const codigoDe = (texto) =>
   norm(texto).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 
-// Países conocidos → código de bandera (flagcdn), sacados de los datos.
-const BANDERAS = {};
+// Países conocidos → código de bandera (flagcdn), sacados de los datos
+// (más algunos que aún no tiene ningún jugador).
+const BANDERAS = { 'guinea ecuatorial': 'gq' };
 [...Object.values(MJ), ...Object.values(ME)].forEach((d) =>
   [d.seleccion, ...(d.otrasSelecciones || []), d.seleccionComoEntrenador]
     .filter(Boolean)

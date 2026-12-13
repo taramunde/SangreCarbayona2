@@ -1166,6 +1166,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'img/jugadores/Aisar.webp',
   },
 
+  'juan-manuel-fernandez-alaez': {
+    nombre: 'Juan Manuel',
+    apellidos: 'Fernández Aláez',
+    nombreCompleto: 'Juan Manuel Fernández Aláez',
+    apodo: 'Aláez',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: 1.81,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Matallana de Torío',
+    provinciaNacimiento: 'León',
+    fechaNacimiento: '1972-03-29',
+    imagen: 'https://i.postimg.cc/nrJ3k17j/Al-ez-PNG.png',
+  },
+
   'oswaldo-alanis-pantoja': {
     nombre: 'Oswaldo',
     apellidos: 'Alanís Pantoja',
@@ -2997,6 +3012,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.ibb.co/ZqdHS4d/Mantovani-PNG.webp',
   },
 
+  'manuel-casal-garrido': {
+    nombre: 'Manuel',
+    apellidos: 'Casal Garrido',
+    nombreCompleto: 'Manuel Casal Garrido',
+    apodo: 'Manu',
+    posicion: 'Defensa',
+    posicionCorta: 'LI',
+    altura: 1.82,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Malpica de Bergantiños',
+    provinciaNacimiento: 'La Coruña',
+    fechaNacimiento: '1980-02-27',
+    imagen: 'https://i.postimg.cc/mgyVQnGD/Manu-PNG.png',
+  },
+
   'marco-esteban-fernandez': {
     nombre: 'Marco',
     apellidos: 'Esteban Fernández',
@@ -3040,6 +3070,36 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Madrid',
     fechaNacimiento: '1999-01-25',
     imagen: 'https://i.postimg.cc/LsWsgPtP/Mario-Hernandez-PNG.webp',
+  },
+
+  'juan-andres-merino-barrero': {
+    nombre: 'Juan Andrés',
+    apellidos: 'Merino Barrero',
+    nombreCompleto: 'Juan Andrés Merino Barrero',
+    apodo: 'Merino',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: 1.8,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Guareña',
+    provinciaNacimiento: 'Badajoz',
+    fechaNacimiento: '1980-05-07',
+    imagen: 'https://i.postimg.cc/nhQwM4WJ/Merino-PNG.png',
+    seleccion: {
+      pais: 'España',
+      bandera: 'https://flagcdn.com/16x12/es.webp',
+      datos: [
+        {
+          categoria: 'U15',
+          partidos: 6,
+          goles: 0,
+          asistencias: 0,
+          minutos: 0,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
   },
 
   'miguel-juan-llambrich': {
@@ -4351,6 +4411,23 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'img/jugadores/Anibal.webp',
   },
 
+  'armando-barbon-rodriguez': {
+    nombre: 'Armando',
+    apellidos: 'Barbón Rodríguez',
+    nombreCompleto: 'Armando Barbón Rodríguez',
+    apodo: 'Armando Barbón',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MI',
+    altura: null,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Quintanas',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1984-07-26',
+    imagen: 'https://i.postimg.cc/Hn9kV3qT/Armando-Barb-n-2-PNG.png',
+    fallecido: true,
+    fechaFallecimiento: '2003-11-08',
+  },
+
   'armando-invernon-menendez': {
     nombre: 'Armando',
     apellidos: 'Invernón Menéndez',
@@ -5407,6 +5484,36 @@ CLUB_DATA.jugadoresMaestro = {
     },
   },
 
+  'francisco-cuetara-fernandez': {
+    nombre: 'Francisco',
+    apellidos: 'Cuétara Fernández',
+    nombreCompleto: 'Francisco Cuétara Fernández',
+    apodo: 'Fran Cuétara',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MCO',
+    altura: 1.8,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Cangas del Narcea',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1980-07-24',
+    imagen: 'https://i.postimg.cc/Hx7t2DPy/Fran-Cu-tara-2-PNG.png',
+  },
+
+  'francisco-manuel-sosa-salas': {
+    nombre: 'Francisco Manuel',
+    apellidos: 'Sosa Salas',
+    nombreCompleto: 'Francisco Manuel Sosa Salas',
+    apodo: 'Fran Sosa',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MI',
+    altura: 1.83,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Sevilla',
+    provinciaNacimiento: 'Sevilla',
+    fechaNacimiento: '1980-02-02',
+    imagen: 'https://i.postimg.cc/7LtVFRhT/Fran-Sosa-PNG.png',
+  },
+
   'david-generelo-miranda': {
     nombre: 'David',
     apellidos: 'Generelo Miranda',
@@ -5435,6 +5542,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Vizcaya',
     fechaNacimiento: '2002-05-23',
     imagen: 'img/jugadores/Goti.webp',
+  },
+
+  'jonathan-martin-golpe': {
+    nombre: 'Jonathan',
+    apellidos: 'Martín Golpe',
+    nombreCompleto: 'Jonathan Martín Golpe',
+    apodo: 'Granada',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MCO',
+    altura: 1.81,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Llodio',
+    provinciaNacimiento: 'Álava',
+    fechaNacimiento: '1980-04-09',
+    imagen: 'https://i.postimg.cc/wv9YFMfH/Granada-PNG.png',
   },
 
   'guillermo-sanchez-pinin': {
@@ -6410,6 +6532,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/Pr4gNjhs/Jorge-Ortiz-PNG.webp',
   },
 
+  'jorge-polanco-blanco': {
+    nombre: 'Jorge',
+    apellidos: 'Polanco Blanco',
+    nombreCompleto: 'Jorge Polanco Blanco',
+    apodo: 'Jorge Polanco',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MI',
+    altura: 1.81,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Suances',
+    provinciaNacimiento: 'Cantabria',
+    fechaNacimiento: '1981-01-24',
+    imagen: 'https://i.postimg.cc/VsBRLYPC/Jorge_Polanco_PNG.png',
+  },
+
   'jorge-valiente-garcia': {
     nombre: 'Jorge',
     apellidos: 'Valiente García',
@@ -6483,6 +6620,38 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '1977-02-20',
     imagen: 'https://i.postimg.cc/Y0xs415f/Juan-Luis-PNG.webp',
+  },
+
+  'david-alvarez-aguirre': {
+    nombre: 'David',
+    apellidos: 'Álvarez Aguirre',
+    nombreCompleto: 'David Álvarez Aguirre',
+    apodo: 'Kily',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MD',
+    altura: 1.72,
+    nacionalidad: ['Española', 'Ecuatoguineana'],
+    lugarNacimiento: 'Avilés',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1984-02-05',
+    imagen: 'https://i.postimg.cc/L6LbcG43/Kily-PNG.png',
+    otrasSelecciones: [
+      {
+        pais: 'Guinea Ecuatorial',
+        bandera: 'https://flagcdn.com/16x12/gq.webp',
+        datos: [
+          {
+            categoria: 'Absoluta',
+            partidos: 13,
+            goles: 1,
+            asistencias: 0,
+            minutos: 1047,
+            amarillas: 4,
+            rojas: 1,
+          },
+        ],
+      },
+    ],
   },
 
   'koba-lein-koindredi': {
@@ -10104,6 +10273,21 @@ CLUB_DATA.jugadoresMaestro = {
         },
       ],
     },
+  },
+
+  'emilio-antonio-recaman-carracedo': {
+    nombre: 'Emilio Antonio',
+    apellidos: 'Recamán Carracedo',
+    nombreCompleto: 'Emilio Antonio Recamán Carracedo',
+    apodo: 'Recamán',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: 1.82,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Ponferrada',
+    provinciaNacimiento: 'León',
+    fechaNacimiento: '1981-06-24',
+    imagen: 'https://i.postimg.cc/0Nn0XcKt/Recam%C3%A1n_PNG.png',
   },
 
   'rodrigo-rios-lozano': {
