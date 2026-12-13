@@ -6228,6 +6228,30 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '1986-03-21',
     imagen: 'https://i.postimg.cc/Dz1CDMrb/Jairo-PNG.png',
+    seleccion: {
+      pais: 'España',
+      bandera: 'https://flagcdn.com/16x12/es.webp',
+      datos: [
+        {
+          categoria: 'U17',
+          partidos: 2,
+          goles: 0,
+          asistencias: 0,
+          minutos: 83,
+          amarillas: 0,
+          rojas: 0,
+        },
+        {
+          categoria: 'U16',
+          partidos: 5,
+          goles: 1,
+          asistencias: 0,
+          minutos: 237,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
   },
 
   'alejandro-martinez-diaz': {
