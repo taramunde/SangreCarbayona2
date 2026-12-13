@@ -147,6 +147,7 @@ const RONDAS = [
   'Segunda Ronda (Ida)',
   'Segunda Ronda (Vuelta)',
   'Tercera Ronda',
+  'Treintaidosavos de Final',
   'Dieciseisavos de Final',
   'Dieciseisavos de Final (Ida)',
   'Dieciseisavos de Final (Vuelta)',

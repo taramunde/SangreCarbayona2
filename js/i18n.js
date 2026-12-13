@@ -191,6 +191,7 @@ const translations = {
     derbi_alineacion_local: 'Alineación local',
     derbi_alineacion_visitante: 'Alineación visitante',
     copa_ronda_octavos_de_final: 'Octavos de Final',
+    copa_ronda_treintaidosavos_de_final: 'Treintaidosavos de Final',
     copa_ronda_final_unica: 'Final',
     // Comodines para rondas a doble partido sin clave propia (translateRonda)
     ronda_ida: 'Ida',
@@ -811,6 +812,7 @@ const translations = {
     derbi_alineacion_local: 'Home line-up',
     derbi_alineacion_visitante: 'Away line-up',
     copa_ronda_octavos_de_final: 'Round of 16',
+    copa_ronda_treintaidosavos_de_final: 'Round of 64',
     copa_ronda_final_unica: 'Final',
     // Fallbacks for two-legged rounds with no key of their own (translateRonda)
     ronda_ida: '1st Leg',

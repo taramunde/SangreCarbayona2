@@ -37,6 +37,15 @@
 /* global CLUB_DATA */
 
 CLUB_DATA.golesEnPropia = [
+  // ── 2003/04 ───────────────────────────────────────────────
+  {
+    fecha: '2004-01-04',
+    jugador: 'Tuero',
+    equipo: 'C.D. Universidad de Oviedo',
+    minuto: 17,
+    fuente: 'https://www.bdfutbol.com/es/c/partido.html?id=1031&l=Oviedo&v=Universidad+de+Oviedo&d=04%2F01%2F2004',
+  },
+
   // ── 2008/09 ───────────────────────────────────────────────
   {
     fecha: '2008-08-26',
