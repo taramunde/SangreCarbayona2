@@ -72,7 +72,13 @@ const codigoDe = (texto) =>
 
 // Países conocidos → código de bandera (flagcdn), sacados de los datos
 // (más algunos que aún no tiene ningún jugador).
-const BANDERAS = { 'guinea ecuatorial': 'gq' };
+// El valor es el código de flagcdn o, si no existe allí, la URL completa de la imagen.
+const BANDERAS = {
+  'guinea ecuatorial': 'gq',
+  'costa de marfil': 'ci',
+  rusia: 'ru',
+  'u.r.s.s.': 'https://upload.wikimedia.org/wikipedia/commons/a/a9/Flag_of_the_Soviet_Union.svg',
+};
 [...Object.values(MJ), ...Object.values(ME)].forEach((d) =>
   [d.seleccion, ...(d.otrasSelecciones || []), d.seleccionComoEntrenador]
     .filter(Boolean)
@@ -127,7 +133,7 @@ function construirPersona(f, tipo) {
   if (!nombre) problemas.push('falta el nombre');
   if (!apellidos) problemas.push('faltan los apellidos');
   if (!apodo) problemas.push('falta el apodo');
-  const nac = [texto(f['Nacionalidad 1']), texto(f['Nacionalidad 2'])].filter(Boolean);
+  const nac = [texto(f['Nacionalidad 1']), texto(f['Nacionalidad 2']), texto(f['Nacionalidad 3'])].filter(Boolean);
   if (!nac.length) problemas.push('falta la nacionalidad');
 
   const d = {
@@ -212,7 +218,7 @@ function bloquesSeleccion(filasSel, conjunto, entrenador) {
     porApodo[k] = porApodo[k] || {
       destino,
       tipo,
-      bloque: { pais, bandera: `https://flagcdn.com/16x12/${cod}.webp`, datos: [] },
+      bloque: { pais, bandera: cod.startsWith('http') ? cod : `https://flagcdn.com/16x12/${cod}.webp`, datos: [] },
     };
     const n = (c) => numero(f[c]) || 0;
     porApodo[k].bloque.datos.push(
@@ -227,6 +233,15 @@ function bloquesSeleccion(filasSel, conjunto, entrenador) {
       if (destino.d.seleccion) problemas.push(`${destino.apodo}: dos selecciones "Principal"; la segunda va como "Otra"`);
       else destino.d.seleccion = bloque;
     } else (destino.d.otrasSelecciones = destino.d.otrasSelecciones || []).push(bloque);
+  });
+  // Sin ninguna «Principal»: la primera «Otra» pasa a ser la principal (la web la necesita).
+  new Set(Object.values(porApodo).map((x) => x.destino)).forEach((destino) => {
+    const d = destino.d;
+    if (!entrenador && !d.seleccion && d.otrasSelecciones && d.otrasSelecciones.length) {
+      d.seleccion = d.otrasSelecciones.shift();
+      if (!d.otrasSelecciones.length) delete d.otrasSelecciones;
+      problemas.push(`${destino.apodo}: ninguna selección «Principal»; pongo como principal ${d.seleccion.pais}`);
+    }
   });
   return problemas;
 }

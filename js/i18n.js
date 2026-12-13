@@ -2126,6 +2126,8 @@ const geoTranslations = {
       serbia: 'Serbia',
       suiza: 'Suiza',
       ucraniana: 'Ucraniana',
+      rusa: 'Rusa',
+      sovietica: 'Soviética',
       yibutiana: 'Yibutiana',
     },
     en: {
@@ -2187,6 +2189,8 @@ const geoTranslations = {
       serbia: 'Serbian',
       suiza: 'Swiss',
       ucraniana: 'Ukrainian',
+      rusa: 'Russian',
+      sovietica: 'Soviet',
       yibutiana: 'Djiboutian',
     },
   },
