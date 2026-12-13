@@ -146,6 +146,12 @@ window.IMAGENES_PUZZLE = [
   "img": "img/temporadas/2003-04.webp"
  },
  {
+  "id": "plantillas-2002-03",
+  "titulo": "Plantilla 2002/03",
+  "categoria": "Plantillas",
+  "img": "img/temporadas/2002-03.webp"
+ },
+ {
   "id": "campos-carlostartiere",
   "titulo": "Estadio Carlos Tartiere",
   "categoria": "Campos",
