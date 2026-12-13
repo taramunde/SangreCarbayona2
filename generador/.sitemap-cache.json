@@ -5860,7 +5860,7 @@
     "lastmod": "2026-12-01"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/jugadores.html": {
-    "hash": "591f498a34e4b9aaaea171507400eb730a566056",
+    "hash": "cf5a37b2e98ee24605f1a6fd91b67128042dd2e7",
     "lastmod": "2026-12-13"
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/entrenador-francisco-jose-carrasco-hidalgo.html": {
@@ -7329,6 +7329,10 @@
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-club-atletico-de-madrid-b-2013-04-07.html": {
     "hash": "c42fe4ba0e1ae67c4634111b8bf4d699f13eb966",
+    "lastmod": "2026-12-13"
+  },
+  "https://taramunde.github.io/SangreCarbayona2/fichas/jairo-alvarez-gutierrez.html": {
+    "hash": "6ef5908d03cba50d68e7914f1af9e7c6a9daa996",
     "lastmod": "2026-12-13"
   }
 }
