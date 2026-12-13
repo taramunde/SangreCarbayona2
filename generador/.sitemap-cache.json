@@ -1568,7 +1568,7 @@
     "lastmod": "2026-12-13"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/index.html": {
-    "hash": "6a9c60862bf9ddac12b271d89a04ec074809bb5e",
+    "hash": "af38aae9c46c9d735404cb3999a08cdf54b0c120",
     "lastmod": "2026-12-13"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/temporada-2010-11.html": {
@@ -4896,7 +4896,7 @@
     "lastmod": "2026-10-23"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/rivales.html": {
-    "hash": "6dc334dff44662c066cc8975ca9411a717ad2f9f",
+    "hash": "c3efebf418b669c020bdc091e96b798caaf70720",
     "lastmod": "2026-12-13"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/ud-almeria-real-oviedo-2026-10-24.html": {
@@ -7040,11 +7040,11 @@
     "lastmod": "2026-12-13"
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/juan-manuel-fernandez-alaez.html": {
-    "hash": "f5610a9e734287fe8d0a54c470f6b4b79e7eb922",
+    "hash": "ae6fb4ea6036533aee4d8e5f3c9d9aa8c177b1fe",
     "lastmod": "2026-12-13"
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/manuel-casal-garrido.html": {
-    "hash": "6eacd18d266e10d1f1c1e85f834e8dd4bb82d96b",
+    "hash": "6edbbc172294164ea1c68539c98bf20f91865065",
     "lastmod": "2026-12-13"
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/juan-andres-merino-barrero.html": {
@@ -7060,7 +7060,7 @@
     "lastmod": "2026-12-13"
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/jonathan-martin-golpe.html": {
-    "hash": "91374fd902a42e6146c971627e0738e59e98e1f2",
+    "hash": "bc4e0d81a6c185fd9f058df1fc90c909e57a9cde",
     "lastmod": "2026-12-13"
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/francisco-cuetara-fernandez.html": {
@@ -7068,11 +7068,11 @@
     "lastmod": "2026-12-13"
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/francisco-manuel-sosa-salas.html": {
-    "hash": "c763e506ce4e83d416b83ad9564b6c522286f106",
+    "hash": "6f8a63ce743fc1a8dda4dbb6af5251beeda0eae7",
     "lastmod": "2026-12-13"
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/jorge-polanco-blanco.html": {
-    "hash": "fa10abace41c4788cf45acec612cb81b2faefb80",
+    "hash": "c994ab0cbb508d078c1d3aa487418015320be8e2",
     "lastmod": "2026-12-13"
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/armando-barbon-rodriguez.html": {
@@ -7080,7 +7080,7 @@
     "lastmod": "2026-12-13"
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/emilio-antonio-recaman-carracedo.html": {
-    "hash": "4c29d84864cec7342db64f270c76f311b1647002",
+    "hash": "14e6f83eac6fc52ab4d8da4477dac437c01ab578",
     "lastmod": "2026-12-13"
   },
   "https://taramunde.github.io/SangreCarbayona2/fichas/omar-cibeira-romero.html": {
@@ -7088,7 +7088,7 @@
     "lastmod": "2026-12-13"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/temporada-2003-04.html": {
-    "hash": "eb4c2715c94a4f51d0e8628645144a766036ffc0",
+    "hash": "c542148541276a71174a9641a83626afd88f0d59",
     "lastmod": "2026-12-13"
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/rival-pumarin-cf.html": {
@@ -7277,6 +7277,18 @@
   },
   "https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-atletico-arteixo-2004-06-26.html": {
     "hash": "29d18625bb747306193daa64e73abb07c6349a8e",
+    "lastmod": "2026-12-13"
+  },
+  "https://taramunde.github.io/SangreCarbayona2/partidos/rival-club-atletico-arteixo.html": {
+    "hash": "9dd87104bcbe3032a3d49bfc7c56b487b234a2db",
+    "lastmod": "2026-12-13"
+  },
+  "https://taramunde.github.io/SangreCarbayona2/partidos/club-atletico-arteixo-real-oviedo-2004-06-19.html": {
+    "hash": "e0abccbea0833b3665422738678c730acd33cccd",
+    "lastmod": "2026-12-13"
+  },
+  "https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-club-atletico-arteixo-2004-06-26.html": {
+    "hash": "dd6d27419b91a9ef2c650a74e64e8875fdd56d11",
     "lastmod": "2026-12-13"
   }
 }
