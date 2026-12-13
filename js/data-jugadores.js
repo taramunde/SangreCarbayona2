@@ -6215,6 +6215,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/XYnnDLN3/Jaime-PNG.webp',
   },
 
+  'jairo-alvarez-gutierrez': {
+    nombre: 'Jairo',
+    apellidos: 'Álvarez Gutiérrez',
+    nombreCompleto: 'Jairo Álvarez Gutiérrez',
+    apodo: 'Jairo',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MCO',
+    altura: 1.8,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Avilés',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1986-03-21',
+    imagen: 'https://i.postimg.cc/Dz1CDMrb/Jairo-PNG.png',
+  },
+
   'alejandro-martinez-diaz': {
     nombre: 'Alejandro',
     apellidos: 'Martínez Díaz',
