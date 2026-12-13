@@ -124,8 +124,8 @@ CLUB_DATA.equiposHistoricos = [
   },
   {
     nombre: 'Atlético Madrileño',
-    nota: 'Filial del Atlético de Madrid. Se llamó Atlético de Madrid B entre 1991 y 2025, cuando recuperó su nombre histórico de Atlético Madrileño.',
-    notaEn: 'Atlético de Madrid reserve team. It was called Atlético de Madrid B from 1991 to 2025, when it went back to its historic name, Atlético Madrileño.',
-    otrosNombres: ['Atlético de Madrid B'],
+    nota: 'Filial del Atlético de Madrid. Se llamó Club Atlético de Madrid B entre 1991 y 2025, cuando recuperó su nombre histórico de Atlético Madrileño.',
+    notaEn: 'Atlético de Madrid reserve team. It was called Club Atlético de Madrid B from 1991 to 2025, when it went back to its historic name, Atlético Madrileño.',
+    otrosNombres: ['Club Atlético de Madrid B'],
   },
 ];

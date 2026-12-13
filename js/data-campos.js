@@ -297,7 +297,7 @@ CLUB_DATA.camposClubes = {
   'Real Madrid Castilla': 'alfredo-di-stefano',
   'Real Madrid C': 'alfredo-di-stefano',
   'Club Atlético de Madrid': 'metropolitano',
-  'Atlético de Madrid B': 'cerro-del-espino',
+  'Club Atlético de Madrid B': 'cerro-del-espino',
   'C.F. Rayo Majadahonda': 'cerro-del-espino',
   'Rayo Vallecano': 'vallecas',
   'Rayo Vallecano B': 'cd-rayo',
