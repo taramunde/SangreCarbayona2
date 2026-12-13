@@ -31,7 +31,7 @@ CLUB_DATA.escudos = {
   'A.D. Ceuta F.C.': 'img/escudos/Ceuta.webp',
   'Albacete Balompié': 'img/escudos/Albacete.webp',
   'Athletic Club': 'img/escudos/AthleticClub.webp',
-  'Atlético de Madrid': 'img/escudos/AtleticodeMadrid.webp',
+  'Club Atlético de Madrid': 'img/escudos/AtleticodeMadrid.webp',
   'Burgos C.F.': 'img/escudos/Burgos.webp',
   'C.A. Osasuna': 'img/escudos/Osasuna.webp',
   'C.D. Castellón': 'img/escudos/Castellon.webp',
@@ -146,5 +146,5 @@ CLUB_DATA.filiales = {
   'R.C. Celta Fortuna': 'R.C. Celta de Vigo',
   'Sporting Atlético': 'Real Sporting de Gijón',
   'Rayo Cantabria': 'Racing de Santander',
-  'Atlético Madrileño': 'Atlético de Madrid',
+  'Atlético Madrileño': 'Club Atlético de Madrid',
 };

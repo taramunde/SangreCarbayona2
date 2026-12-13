@@ -174,7 +174,7 @@
     depor: 'R.C. Deportivo de La Coruña',
     deportivo: 'R.C. Deportivo de La Coruña',
     barca: 'F.C. Barcelona',
-    atleti: 'Atlético de Madrid',
+    atleti: 'Club Atlético de Madrid',
     nastic: 'Gimnàstic de Tarragona',
     sporting: 'Real Sporting de Gijón',
     alaves: 'Deportivo Alavés',

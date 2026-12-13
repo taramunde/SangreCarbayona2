@@ -108,7 +108,7 @@ CLUB_DATA.primeraDivisionHistorico = {
           },
           {
             local: 'R.C.D. Espanyol',
-            visitante: 'Atlético de Madrid',
+            visitante: 'Club Atlético de Madrid',
             golesLocal: 2,
             golesVisitante: 1,
             estado: 'finalizado',
@@ -163,7 +163,7 @@ CLUB_DATA.primeraDivisionHistorico = {
             ],
           },
           {
-            local: 'Atlético de Madrid',
+            local: 'Club Atlético de Madrid',
             visitante: 'Elche C.F.',
             golesLocal: 1,
             golesVisitante: 1,
@@ -285,7 +285,7 @@ CLUB_DATA.primeraDivisionHistorico = {
           },
           {
             local: 'Deportivo Alavés',
-            visitante: 'Atlético de Madrid',
+            visitante: 'Club Atlético de Madrid',
             golesLocal: 1,
             golesVisitante: 1,
             estado: 'finalizado',

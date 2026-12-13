@@ -65,7 +65,7 @@ CLUB_DATA.equiposHistoricos = [
     otrosNombres: ['Atlético de Bilbao', 'Athletic de Bilbao'],
   },
   {
-    nombre: 'Atlético de Madrid',
+    nombre: 'Club Atlético de Madrid',
     otrosNombres: ['Atlético Aviación', 'Athletic de Madrid'],
   },
   // ── Real Avilés ─────────────────────────────────────────────
