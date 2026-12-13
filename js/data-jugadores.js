@@ -2933,7 +2933,7 @@ CLUB_DATA.jugadoresMaestro = {
     nacionalidad: ['Española'],
     lugarNacimiento: 'Oviedo',
     provinciaNacimiento: 'Asturias',
-    fechaNacimiento: '1986-03-01',
+    fechaNacimiento: '1986-03-11',
     imagen: 'https://i.postimg.cc/t4MC650f/Luis-PNG.png',
   },
 
