@@ -2204,5 +2204,51 @@ CLUB_DATA.temporadas['2003-04'] = {
 };
 
 
+// ===================================
+// TEMPORADA 2002/03
+// ===================================
+CLUB_DATA.temporadas['2002-03'] = {
+  // 21º en Segunda División con 40 puntos (casa: 4G 7E 10P, 20-32;
+  // fuera: 5G 6E 10P, 17-27). Tras el descenso deportivo a Segunda B
+  // llegaría otro de carácter administrativo a Tercera División al no
+  // retirar los integrantes de la plantilla las denuncias por impagos.
+  // Copa del Rey: 1/32 Compostela 0-1 Real Oviedo (Rubén Suárez),
+  // 1/16 Real Oviedo 0-4 Real Madrid.
+  competicion: 'Segunda División',
+  grupo: 'null',
+
+  estadisticasEquipo: {
+    posicion: 21,
+    desglose: {
+      'Segunda División': {
+        partidos:    42,
+        victorias:   9,
+        empates:     13,
+        derrotas:    20,
+        golesFavor:  37,
+        golesContra: 59,
+      },
+      'Copa del Rey (Juan Carlos I)': {
+        partidos:    2,
+        victorias:   1,
+        empates:     0,
+        derrotas:    1,
+        golesFavor:  1,
+        golesContra: 4,
+      },
+    },
+  },
+
+  jugadores: [
+
+  ],
+
+  // ENTRENADORES
+  cuerpoTecnico: [
+
+  ],
+};
+
+
 
 window.CLUB_DATA = CLUB_DATA;
