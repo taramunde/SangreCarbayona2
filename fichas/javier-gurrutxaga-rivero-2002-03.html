@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Javier Gurrutxaga Rivero – Central del Real Oviedo | Sangre Carbayona</title>
+
+    <!-- Rutas ajustadas con ../ para salir de la carpeta fichas -->
+    <link
+      rel="icon"
+      type="image/webp"
+      href="../img/varios/LogoSangreCarbayona.webp"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/ficha-jugador-styles.css" />
+    <link rel="stylesheet" href="../css/partidos.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Ajuste uniforme de fotos de jugadores -->
+    <style>
+      .player-main-photo,
+      .squad-image img,
+      .player-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 20%;
+        transform: scale(1.08);
+        filter: brightness(1.08) contrast(0.95); /* compensa el oscurecimiento visual por scale + sombras */
+      }
+
+      /* Para la ficha individual - altura fija */
+      .player-photo-wrapper {
+        height: 450px;
+        overflow: hidden;
+      }
+
+      .player-main-photo {
+        height: 100%;
+      }
+    </style>
+
+    <!-- ============================================================
+         META OPEN GRAPH — URLs ABSOLUTAS para WhatsApp / Telegram
+         ============================================================ -->
+    <meta
+      name="description"
+      content="Javier Gurrutxaga Rivero, central del Real Oviedo (2002/03): 25 partidos. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta property="og:title" content="Javier Gurrutxaga Rivero - Real Oviedo" />
+    <meta
+      property="og:description"
+      content="Javier Gurrutxaga Rivero, central del Real Oviedo (2002/03): 25 partidos. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta property="og:image" content="https://i.postimg.cc/j5b8BrYS/Gurrutxaga-PNG.png" />
+    <meta property="og:image:alt" content="Foto de Javier Gurrutxaga Rivero - Real Oviedo" />
+    <meta
+      property="og:url"
+      content="https://taramunde.github.io/SangreCarbayona2/fichas/javier-gurrutxaga-rivero.html"
+    />
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Sangre Carbayona" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Javier Gurrutxaga Rivero - Real Oviedo" />
+    <meta
+      name="twitter:description"
+      content="Javier Gurrutxaga Rivero, central del Real Oviedo (2002/03): 25 partidos. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta name="twitter:image" content="https://i.postimg.cc/j5b8BrYS/Gurrutxaga-PNG.png" />
+
+    <!-- ============================================================
+         CANONICAL: las fichas históricas con sufijo de temporada
+         (ej: alvaro-lemos-2024-25.html) tienen el mismo contenido que
+         la ficha sin sufijo del mismo jugador. Sin esta etiqueta,
+         Google las trataría como contenido duplicado. https://taramunde.github.io/SangreCarbayona2/fichas/javier-gurrutxaga-rivero.html
+         siempre apunta a la versión sin sufijo, tanto si esta página
+         ES esa versión canónica como si es una variante histórica.
+         ============================================================ -->
+    <link rel="canonical" href="https://taramunde.github.io/SangreCarbayona2/fichas/javier-gurrutxaga-rivero.html" />
+
+    <!-- Datos estructurados (JSON-LD) para resultados enriquecidos
+         de Google al buscar el nombre del jugador. El objeto completo
+         lo construye generador/generar.js (ver construirJsonLdPersona),
+         para poder omitir con seguridad los campos que no tengamos
+         confirmados en vez de dejarlos vacíos o inventados. -->
+    <script type="application/ld+json">
+      {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Javier Gurrutxaga Rivero",
+  "url": "https://taramunde.github.io/SangreCarbayona2/fichas/javier-gurrutxaga-rivero.html",
+  "image": "https://i.postimg.cc/j5b8BrYS/Gurrutxaga-PNG.png",
+  "jobTitle": "Central",
+  "birthDate": "1975-06-13",
+  "height": "1.83 m",
+  "nationality": "Española",
+  "birthPlace": {
+    "@type": "Place",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Elgóibar",
+      "addressRegion": "Guipúzcoa"
+    }
+  },
+  "memberOf": {
+    "@type": "SportsTeam",
+    "name": "Real Oviedo",
+    "sport": "Fútbol"
+  }
+}
+    </script>
+
+    <link rel="preconnect" href="https://i.postimg.cc/j5b8BrYS/Gurrutxaga-PNG.png" />
+
+    <!-- Datos inyectados para que app.js funcione -->
+    <script>
+      window.PLAYER_DATA_STATIC = {
+        id: 'javier-gurrutxaga-rivero',
+        season: '2002-03',
+        nombre: 'Javier Gurrutxaga Rivero',
+        imagen: 'https://i.postimg.cc/j5b8BrYS/Gurrutxaga-PNG.png',
+        posicion: 'Central',
+        codigo: 'javier-gurrutxaga-rivero-2002-03',
+      };
+    </script>
+  </head>
+  <body>
+    <!-- Título real en el HTML servido, para que los buscadores lo vean
+         sin depender de que se ejecute el JavaScript: app.js reemplaza
+         todo el contenedor de la foto/nombre por su cuenta, así que aquí
+         no puede vivir el <h1> visible normal — se oculta visualmente
+         con .sr-only (sigue siendo legible por lectores de pantalla y
+         buscadores). -->
+    <h1 class="sr-only">
+      Javier Gurrutxaga Rivero — Ficha del Real Oviedo | Sangre Carbayona
+    </h1>
+
+    <!-- Header (Rutas con ../) -->
+    <header class="main-header" id="header-placeholder"></header>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+      <div class="search-container">
+        <form class="search-form">
+          <input
+            type="text"
+            data-i18n="buscar"
+            placeholder="Buscar en la web..."
+            aria-label="Buscar en la web"
+          />
+          <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <button class="close-search" id="closeSearch">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Player Hero -->
+    <section class="player-hero">
+      <div class="player-hero-bg"><div class="bg-pattern"></div></div>
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="../index.html" data-i18n="nav_inicio">Inicio</a
+          ><span>/</span> <a href="#" data-i18n="nav_equipo">Equipo</a><span>/</span>
+          <a href="../primer-equipo.html" data-i18n="nav_primer_equipo"
+            >Primer Equipo</a
+          ><span>/</span>
+          <span class="current">Javier Gurrutxaga Rivero</span>
+        </div>
+        <div class="player-hero-content" id="fichaJugadorContent"></div>
+      </div>
+    </section>
+
+    <!-- Stats Tabs -->
+    <section class="player-stats-section">
+      <div class="container">
+        <div class="stats-tabs">
+          <button
+            class="stats-tab active"
+            data-tab="Overview"
+            data-i18n="rendimiento"
+          >
+            Resumen
+          </button>
+          <button class="stats-tab" data-tab="Matches" data-i18n="partidos">
+            Partidos
+          </button>
+          <button class="stats-tab" data-tab="Career" data-i18n="historial">
+            Trayectoria
+          </button>
+        </div>
+        <div class="tab-content active" id="tabOverview"></div>
+        <div class="tab-content" id="tabMatches"></div>
+        <div class="tab-content" id="tabCareer"></div>
+      </div>
+    </section>
+
+    <!-- Lista ESTÁTICA de partidos (la escribe generador/generar.js a
+         partir de los datos). Está en el HTML servido para que Google la
+         lea sin ejecutar JavaScript y siga los enlaces a /partidos/. -->
+    <!-- Resumen ESTÁTICO en texto (lo escribe generador/generar.js).
+         Es contenido visible en el HTML servido: sin él, Google solo ve
+         una página casi vacía hasta ejecutar el JavaScript y suele
+         dejarla como "rastreada, actualmente sin indexar". -->
+    <section class="ficha-resumen-estatico">
+      <div class="container">
+        <div class="ficha-resumen-caja">
+          <h2><span data-en="Javier Gurrutxaga Rivero at Real Oviedo">Javier Gurrutxaga Rivero en el Real Oviedo</span></h2>
+          <p><span data-en="<strong>Javier Gurrutxaga Rivero</strong>, known as <strong>Gurrutxaga</strong>, was part of Real Oviedo's squad as centre back in the 2002/03 season. With the club: 25 matches. Born in Elgóibar (Guipúzcoa) on June 13, 1975."><strong>Javier Gurrutxaga Rivero</strong>, conocido como <strong>Gurrutxaga</strong>, formó parte de la plantilla del Real Oviedo como central en la temporada 2002/03. Con el club suma 25 partidos. Nació en Elgóibar (Guipúzcoa) el 13 de junio de 1975.</span></p>
+          <p class="ficha-resumen-enlaces"><a href="../partidos/jugadores.html"><span data-en="All players and managers from A to Z">Todos los jugadores y entrenadores de la A a la Z</span></a> · <a href="../partidos/index.html"><span data-en="Real Oviedo results">Resultados del Real Oviedo</span></a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ficha-partidos-estaticos">
+      <div class="container">
+        <details>
+          <summary><span data-en="Matches by Javier Gurrutxaga Rivero with Real Oviedo (25)">Partidos de Javier Gurrutxaga Rivero con el Real Oviedo (25)</span></summary>
+          <ul>
+          <li><small data-en="28 Jun 2003">28 jun 2003</small><a href="../partidos/real-oviedo-levante-ud-2003-06-28.html">Real Oviedo 1-2 Levante U.D.</a></li>
+          <li><small data-en="21 Jun 2003">21 jun 2003</small><a href="../partidos/cordoba-cf-real-oviedo-2003-06-21.html">Córdoba C.F. 1-0 Real Oviedo</a></li>
+          <li><small data-en="30 Mar 2003">30 mar 2003</small><a href="../partidos/ud-almeria-real-oviedo-2003-03-30.html">U.D. Almería 1-1 Real Oviedo</a></li>
+          <li><small data-en="2 Mar 2003">2 mar 2003</small><a href="../partidos/real-oviedo-sd-compostela-2003-03-02.html">Real Oviedo 1-1 S.D. Compostela</a></li>
+          <li><small data-en="23 Feb 2003">23 feb 2003</small><a href="../partidos/racing-de-ferrol-real-oviedo-2003-02-23.html">Racing de Ferrol 1-1 Real Oviedo</a></li>
+          <li><small data-en="9 Feb 2003">9 feb 2003</small><a href="../partidos/real-murcia-real-oviedo-2003-02-09.html">Real Murcia 0-1 Real Oviedo</a></li>
+          <li><small data-en="11 Jan 2003">11 ene 2003</small><a href="../partidos/real-oviedo-polideportivo-ejido-2003-01-11.html">Real Oviedo 0-3 Polideportivo Ejido</a></li>
+          <li><small data-en="21 Dec 2002">21 dic 2002</small><a href="../partidos/real-oviedo-cd-leganes-2002-12-21.html">Real Oviedo 1-1 C.D. Leganés</a></li>
+          <li><small data-en="15 Dec 2002">15 dic 2002</small><a href="../partidos/real-sporting-de-gijon-real-oviedo-2002-12-15.html">Real Sporting de Gijón 1-0 Real Oviedo</a></li>
+          <li><small data-en="7 Dec 2002">7 dic 2002</small><a href="../partidos/real-oviedo-xerez-cd-2002-12-07.html">Real Oviedo 1-2 Xerez C.D.</a></li>
+          <li><small data-en="1 Dec 2002">1 dic 2002</small><a href="../partidos/elche-cf-real-oviedo-2002-12-01.html">Elche C.F. 2-1 Real Oviedo</a></li>
+          <li><small data-en="24 Nov 2002">24 nov 2002</small><a href="../partidos/real-oviedo-cd-numancia-2002-11-24.html">Real Oviedo 1-1 C.D. Numancia</a></li>
+          <li><small data-en="17 Nov 2002">17 nov 2002</small><a href="../partidos/cd-badajoz-real-oviedo-2002-11-17.html">C.D. Badajoz 0-1 Real Oviedo</a></li>
+          <li><small data-en="10 Nov 2002">10 nov 2002</small><a href="../partidos/real-oviedo-terrassa-fc-2002-11-10.html">Real Oviedo 2-2 Terrassa F.C.</a></li>
+          <li><small data-en="6 Nov 2002">6 nov 2002</small><a href="../partidos/real-oviedo-real-madrid-2002-11-06.html">Real Oviedo 0-4 Real Madrid</a></li>
+          <li><small data-en="2 Nov 2002">2 nov 2002</small><a href="../partidos/sd-eibar-real-oviedo-2002-11-02.html">S.D. Eibar 2-1 Real Oviedo</a></li>
+          <li><small data-en="27 Oct 2002">27 oct 2002</small><a href="../partidos/real-oviedo-ud-almeria-2002-10-27.html">Real Oviedo 1-1 U.D. Almería</a></li>
+          <li><small data-en="20 Oct 2002">20 oct 2002</small><a href="../partidos/real-zaragoza-real-oviedo-2002-10-20.html">Real Zaragoza 3-1 Real Oviedo</a></li>
+          <li><small data-en="13 Oct 2002">13 oct 2002</small><a href="../partidos/real-oviedo-getafe-cf-2002-10-13.html">Real Oviedo 3-4 Getafe C.F.</a></li>
+          <li><small data-en="5 Oct 2002">5 oct 2002</small><a href="../partidos/ud-las-palmas-real-oviedo-2002-10-05.html">U.D. Las Palmas 2-0 Real Oviedo</a></li>
+          <li><small data-en="28 Sep 2002">28 sep 2002</small><a href="../partidos/sd-compostela-real-oviedo-2002-09-28.html">S.D. Compostela 0-1 Real Oviedo</a></li>
+          <li><small data-en="21 Sep 2002">21 sep 2002</small><a href="../partidos/real-oviedo-racing-de-ferrol-2002-09-21.html">Real Oviedo 1-2 Racing de Ferrol</a></li>
+          <li><small data-en="14 Sep 2002">14 sep 2002</small><a href="../partidos/cd-tenerife-real-oviedo-2002-09-14.html">C.D. Tenerife 1-1 Real Oviedo</a></li>
+          <li><small data-en="10 Sep 2002">10 sep 2002</small><a href="../partidos/sd-compostela-real-oviedo-2002-09-10.html">S.D. Compostela 0-1 Real Oviedo</a></li>
+          <li><small data-en="1 Sep 2002">1 sep 2002</small><a href="../partidos/real-oviedo-real-murcia-2002-09-01.html">Real Oviedo 0-1 Real Murcia</a></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer" id="footer-placeholder"></footer>
+
+    <!-- Scripts (Rutas con ../) -->
+    <script src="../js/i18n.js?nocache=20261214v2"></script>
+    <script src="../js/data-club.js?nocache=20261214v2"></script>
+    <script src="../js/data-jugadores.js?nocache=20261214v2"></script>
+    <script src="../js/busqueda.js?nocache=20261214v2"></script>
+    <script src="../js/data-temporada-actual.js?nocache=20261214v2"></script>
+    <script src="../js/data-historico.js?nocache=20261214v2"></script>
+    <script src="../js/data-utils.js?nocache=20261214v2"></script>
+    <script src="../js/data-indice-partidos.js?nocache=20261214v2"></script>
+    <script src="../js/data-resumenes.js?nocache=20261214v2"></script>
+    <script src="../js/app.js?nocache=20261214v2"></script>
+    <script src="../js/script.js?nocache=20261214v2"></script>
+    <script src="../js/main.js?nocache=20261214v2"></script>
+  </body>
+</html>

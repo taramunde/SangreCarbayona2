@@ -37,6 +37,29 @@
 /* global CLUB_DATA */
 
 CLUB_DATA.golesEnPropia = [
+  // ── 2002/03 ───────────────────────────────────────────────
+  {
+    fecha: '2002-11-10',
+    jugador: 'Rubén',
+    equipo: 'Terrassa F.C.',
+    minuto: 7,
+    fuente: 'https://www.bdfutbol.com/es/p/p.php?id=110206',
+  },
+  {
+    fecha: '2003-03-02',
+    jugador: 'Vojvoda',
+    equipo: 'S.D. Compostela',
+    minuto: 72,
+    fuente: 'https://www.bdfutbol.com/es/p/p.php?id=110369',
+  },
+  {
+    fecha: '2003-04-12',
+    jugador: 'Jubera',
+    equipo: 'Terrassa F.C.',
+    minuto: 74,
+    fuente: 'https://www.bdfutbol.com/es/p/p.php?id=110431',
+  },
+
   // ── 2003/04 ───────────────────────────────────────────────
   {
     fecha: '2004-01-04',
@@ -44,6 +67,15 @@ CLUB_DATA.golesEnPropia = [
     equipo: 'C.D. Universidad de Oviedo',
     minuto: 17,
     fuente: 'https://www.bdfutbol.com/es/c/partido.html?id=1031&l=Oviedo&v=Universidad+de+Oviedo&d=04%2F01%2F2004',
+  },
+
+  // ── 2004/05 ───────────────────────────────────────────────
+  {
+    fecha: '2005-04-24',
+    jugador: 'Chus',
+    equipo: 'Real Avilés Industrial C.F.',
+    minuto: 79,
+    fuente: 'ficha del partido (Tercera División, jornada 33)',
   },
 
   // ── 2008/09 ───────────────────────────────────────────────

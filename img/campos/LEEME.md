@@ -189,3 +189,9 @@ del paso 2 va en `CLUB_DATA.camposExcepciones`, con la fecha del partido.
 | municipalvecindario | Estadio Municipal de Vecindario | Vecindario |
 | campoulpgc | Campo de la Universidad de Las Palmas | Las Palmas de Gran Canaria |
 | ciudaddeportivalanzarote | Ciudad Deportiva de Lanzarote | Arrecife |
+| estadioinsular | Estadio Insular | Las Palmas de Gran Canaria |
+| juanrojas | Estadio Juan Rojas | Almería |
+| olimpicterrassa | Estadi Olímpic de Terrassa | Terrassa |
+| nuevovivero | Estadio Nuevo Vivero | Badajoz |
+| chapin | Estadio Municipal de Chapín | Jerez de la Frontera |
+| santodomingoejido | Estadio Municipal de Santo Domingo | El Ejido |

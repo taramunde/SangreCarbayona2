@@ -200,6 +200,12 @@ CLUB_DATA.campos = [
   { id: 'municipal-vecindario', nombres: [{ nombre: "Estadio Municipal de Vecindario" }], ciudad: 'Vecindario', provincia: 'Las Palmas', lat: 27.84815, lon: -15.44817, aprox: true },
   { id: 'campo-ulpgc', nombres: [{ nombre: "Campo de la Universidad de Las Palmas" }], ciudad: 'Las Palmas de Gran Canaria', provincia: 'Las Palmas', lat: 28.12887, lon: -15.4349, aprox: true },
   { id: 'ciudad-deportiva-lanzarote', nombres: [{ nombre: "Ciudad Deportiva de Lanzarote" }], ciudad: 'Arrecife', provincia: 'Las Palmas', lat: 28.9725, lon: -13.561 },
+  { id: 'estadio-insular', nombres: [{ nombre: "Estadio Insular" }], ciudad: 'Las Palmas de Gran Canaria', provincia: 'Las Palmas', lat: 28.1194, lon: -15.4247, aprox: true },
+  { id: 'juan-rojas', nombres: [{ nombre: "Estadio Juan Rojas" }], ciudad: 'Almería', provincia: 'Almería', lat: 36.8467, lon: -2.4453, aprox: true },
+  { id: 'olimpic-terrassa', nombres: [{ nombre: "Estadi Olímpic de Terrassa" }], ciudad: 'Terrassa', provincia: 'Barcelona', lat: 41.5517, lon: 2.0156, aprox: true },
+  { id: 'nuevo-vivero', nombres: [{ nombre: "Estadio Nuevo Vivero" }], ciudad: 'Badajoz', provincia: 'Badajoz', lat: 38.8606, lon: -6.9894, aprox: true },
+  { id: 'chapin', nombres: [{ nombre: "Estadio Municipal de Chapín" }], ciudad: 'Jerez de la Frontera', provincia: 'Cádiz', lat: 36.6926, lon: -6.1206, aprox: true },
+  { id: 'santo-domingo-ejido', nombres: [{ nombre: "Estadio Municipal de Santo Domingo" }], ciudad: 'El Ejido', provincia: 'Almería', lat: 36.7742, lon: -2.8117, aprox: true },
 ];
 
 CLUB_DATA.camposClubes = {
@@ -208,6 +214,10 @@ CLUB_DATA.camposClubes = {
   'Real Sporting de Gijón B': 'mareo',
   'Real Avilés C.F.': 'roman-suarez-puerta',
   'Real Avilés Industrial C.F.': 'roman-suarez-puerta',
+  'Terrassa F.C.': 'olimpic-terrassa',
+  'C.D. Badajoz': 'nuevo-vivero',
+  'Xerez C.D.': 'chapin',
+  'Polideportivo Ejido': 'santo-domingo-ejido',
   'U.P. de Langreo': 'ganzabal',
   'Caudal Deportivo': 'hermanos-antuna',
   'Club Marino de Luanco': 'miramar',
@@ -344,7 +354,7 @@ CLUB_DATA.camposClubes = {
   'Benidorm C.F.': 'foietes',
   'C.D. Castellón': 'castalia',
   'F.C. Cartagena': 'cartagonova',
-  'Real Murcia': 'nueva-condomina',
+  'Real Murcia': [{ campo: 'la-condomina', hasta: '2006-10-10' }, { campo: 'nueva-condomina', desde: '2006-10-11' }],
   'U.C.A.M. Murcia': 'la-condomina',
   'Lorca F.C.': 'artes-carrasco',
   'C.F. Atlético Ciudad': 'artes-carrasco',
@@ -353,7 +363,7 @@ CLUB_DATA.camposClubes = {
   'Cádiz CF': 'carranza',
   'Córdoba C.F.': 'nuevo-arcangel',
   'Granada C.F.': 'los-carmenes',
-  'U.D. Almería': 'juegos-mediterraneos',
+  'U.D. Almería': [{ campo: 'juan-rojas', hasta: '2004-06-30' }, { campo: 'juegos-mediterraneos', desde: '2004-07-01' }],
   'Málaga C.F.': 'la-rosaleda',
   'Sevilla F.C.': 'sanchez-pizjuan',
   'Sevilla Atlético': 'jesus-navas',
@@ -361,7 +371,7 @@ CLUB_DATA.camposClubes = {
   'A.D. Ceuta F.C.': 'alfonso-murube',
   'C.D. Tenerife': 'heliodoro',
   'C.D. Tenerife B': 'campo-tenerife-b',
-  'U.D. Las Palmas': 'gran-canaria',
+  'U.D. Las Palmas': [{ campo: 'estadio-insular', hasta: '2003-06-30' }, { campo: 'gran-canaria', desde: '2003-07-01' }],
   'U.D. Vecindario': 'municipal-vecindario',
   'Universidad de Las Palmas de Gran Canaria C.F.': 'campo-ulpgc',
   'U.D. Lanzarote': 'ciudad-deportiva-lanzarote',
@@ -393,6 +403,7 @@ CLUB_DATA.camposComunidades = {
 };
 
 CLUB_DATA.camposExcepciones = {
+  '2003-06-28': { campo: 'roman-suarez-puerta', nota: 'El Tartiere estaba clausurado tras la avalancha del derbi de mayo de 2003; el Oviedo jugó en Avilés.' },
   '2021-10-17': { campo: 'anoeta', nota: 'La Real Sociedad B jugaba en Anoeta sus partidos de Segunda.' },
   '2016-05-07': { campo: 'palamos', nota: 'El Llagostera jugaba en Palamós sus partidos de Segunda.' },
   '2018-10-14': { campo: 'metropolitano', nota: 'El Rayo Majadahonda jugó en el Metropolitano la primera vuelta de 2018/19.' },
