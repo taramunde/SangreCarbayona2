@@ -6322,7 +6322,7 @@ CLUB_DATA.jugadoresMaestro = {
     lugarNacimiento: 'Oviedo',
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '1981-10-02',
-    imagen: 'https://i.postimg.cc/D0nBjxwh/Hernan-PNG.png',
+    imagen: 'img/jugadores/Hernan.webp',
   },
 
   'pablo-hervias-ruiz': {
@@ -6718,7 +6718,7 @@ CLUB_DATA.jugadoresMaestro = {
     lugarNacimiento: 'Avilés',
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '1980-04-20',
-    imagen: 'https://i.postimg.cc/Wz84sfjj/Ivan-Miranda-PNG.webp',
+    imagen: 'img/jugadores/IvanMiranda.webp',
   },
 
   'ivan-rubio-caudin': {

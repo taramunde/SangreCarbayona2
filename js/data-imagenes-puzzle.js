@@ -504,6 +504,13 @@ window.IMAGENES_PUZZLE = [
   "fondo": true
  },
  {
+  "id": "jugadores-hernan",
+  "titulo": "Hernán",
+  "categoria": "Jugadores",
+  "img": "img/jugadores/Hernan.webp",
+  "fondo": true
+ },
+ {
   "id": "jugadores-isfan",
   "titulo": "Ișfan",
   "categoria": "Jugadores",
@@ -522,6 +529,13 @@ window.IMAGENES_PUZZLE = [
   "titulo": "Iván Cosío",
   "categoria": "Jugadores",
   "img": "img/jugadores/IvanCosio.webp",
+  "fondo": true
+ },
+ {
+  "id": "jugadores-ivanmiranda",
+  "titulo": "Iván Miranda",
+  "categoria": "Jugadores",
+  "img": "img/jugadores/IvanMiranda.webp",
   "fondo": true
  },
  {
