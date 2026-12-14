@@ -57,7 +57,7 @@ del paso 2 va en `CLUB_DATA.camposExcepciones`, con la fecha del partido.
 | elbayu | Estadio El Bayu | Pola de Siero |
 | alejandroortea | Campo Alejandro Ortea | Noreña |
 | elferrota | Campo de El Ferrota | Castrillón |
-| campocudillero | Campo del C.D. Cudillero | Cudillero |
+| campocudillero | Estadio La Roja | Cudillero |
 | campocolloto | Campo de la S.D. Colloto | Colloto (Siero) |
 | tabiella | Campo de Tabiella | Avilés |
 | lacruzceares | Campo de La Cruz | Ceares (Gijón) |

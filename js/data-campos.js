@@ -67,7 +67,7 @@ CLUB_DATA.campos = [
   { id: 'el-bayu', nombres: [{ nombre: "Estadio El Bayu" }], ciudad: 'Pola de Siero', provincia: 'Asturias', lat: 43.38407, lon: -5.66025 },
   { id: 'alejandro-ortea', nombres: [{ nombre: "Campo Alejandro Ortea" }], ciudad: 'Noreña', provincia: 'Asturias', lat: 43.39203, lon: -5.70433 },
   { id: 'campo-castrillon', nombres: [{ nombre: "Campo de El Ferrota" }], ciudad: 'Castrillón', provincia: 'Asturias', lat: 43.55719, lon: -5.97753 },
-  { id: 'campo-cudillero', nombres: [{ nombre: "Campo del C.D. Cudillero" }], ciudad: 'Cudillero', provincia: 'Asturias', lat: 43.56156, lon: -6.1641, aprox: true },
+  { id: 'campo-cudillero', nombres: [{ nombre: "Estadio La Roja" }], ciudad: 'Cudillero', provincia: 'Asturias', lat: 43.561546, lon: -6.164156 },
   { id: 'campo-colloto', nombres: [{ nombre: "Campo de la S.D. Colloto" }], ciudad: 'Colloto (Siero)', provincia: 'Asturias', lat: 43.37949, lon: -5.79207, aprox: true },
   { id: 'campo-navarro', nombres: [{ nombre: "Campo de Tabiella" }], ciudad: 'Avilés', provincia: 'Asturias', lat: 43.5702, lon: -5.8928 },
   { id: 'la-cruz-ceares', nombres: [{ nombre: "Campo de La Cruz" }], ciudad: 'Ceares (Gijón)', provincia: 'Asturias', lat: 43.53038, lon: -5.65529, aprox: true },
@@ -236,6 +236,7 @@ CLUB_DATA.camposClubes = {
   'Condal C.F.': 'alejandro-ortea',
   'Club Hispano de Castrillón': 'campo-castrillon',
   'C.D. Cudillero': 'campo-cudillero',
+  'C.D. Marino de Cudillero': 'campo-cudillero', // nombre del club desde 2014
   'S.D. Colloto': 'campo-colloto',
   'S.D. Navarro C.F.': 'campo-navarro',
   'U. Ceares': 'la-cruz-ceares',
