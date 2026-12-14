@@ -217,7 +217,7 @@ CLUB_DATA.camposClubes = {
   'Terrassa F.C.': 'olimpic-terrassa',
   'C.D. Badajoz': 'nuevo-vivero',
   'Xerez C.D.': 'chapin',
-  'Polideportivo Ejido': 'santo-domingo-ejido',
+  'Club Polideportivo Ejido': 'santo-domingo-ejido',
   'U.P. de Langreo': 'ganzabal',
   'Caudal Deportivo': 'hermanos-antuna',
   'Club Marino de Luanco': 'miramar',
