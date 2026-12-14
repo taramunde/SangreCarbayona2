@@ -644,6 +644,13 @@ window.IMAGENES_PUZZLE = [
   "fondo": true
  },
  {
+  "id": "jugadores-manel",
+  "titulo": "Manel",
+  "categoria": "Jugadores",
+  "img": "img/jugadores/Manel.webp",
+  "fondo": true
+ },
+ {
   "id": "jugadores-marcoesteban",
   "titulo": "Marco Esteban",
   "categoria": "Jugadores",

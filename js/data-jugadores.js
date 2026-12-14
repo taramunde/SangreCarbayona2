@@ -7562,7 +7562,7 @@ CLUB_DATA.jugadoresMaestro = {
     lugarNacimiento: 'Avilés',
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '1971-01-07',
-    imagen: 'https://i.postimg.cc/3rVWL2q9/Manel-PNG.png',
+    imagen: 'img/jugadores/Manel.webp',
   },
 
   'miguel-angel-prendes-perez': {
