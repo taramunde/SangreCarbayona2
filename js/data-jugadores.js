@@ -3300,7 +3300,8 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/jdW06y9v/Martinovic-PNG.png',
     seleccion: {
       pais: 'Yugoslavia',
-      bandera: 'https://upload.wikimedia.org/wikipedia/commons/3/3e/Flag_of_Serbia_and_Montenegro_%281992%E2%80%932006%29.svg',
+      bandera:
+        'https://upload.wikimedia.org/wikipedia/commons/3/3e/Flag_of_Serbia_and_Montenegro_%281992%E2%80%932006%29.svg',
       datos: [
         {
           categoria: 'U21',
@@ -5902,7 +5903,7 @@ CLUB_DATA.jugadoresMaestro = {
     lugarNacimiento: 'Barcelona',
     provinciaNacimiento: 'Barcelona',
     fechaNacimiento: '1965-10-20',
-    imagen: 'https://i.postimg.cc/5y06VqMp/Vicente_Engonga_PNG.png',
+    imagen: 'img/jugadores/Engonga.webp',
     seleccion: {
       pais: 'España',
       bandera: 'https://flagcdn.com/16x12/es.webp',

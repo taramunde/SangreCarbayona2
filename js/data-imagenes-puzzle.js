@@ -399,6 +399,13 @@ window.IMAGENES_PUZZLE = [
   "fondo": true
  },
  {
+  "id": "jugadores-engonga",
+  "titulo": "Engonga",
+  "categoria": "Jugadores",
+  "img": "img/jugadores/Engonga.webp",
+  "fondo": true
+ },
+ {
   "id": "jugadores-enzocazorla",
   "titulo": "Enzo Cazorla",
   "categoria": "Jugadores",
