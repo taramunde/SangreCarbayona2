@@ -162,6 +162,15 @@
     return [...new Set(ps.map((p) => (p.esLocal ? OVIEDO : p.local)))];
   }
 
+  // Enlace de Google Maps para llegar al campo. Con coordenadas exactas se
+  // va al punto; si son aproximadas, se busca por nombre y localidad.
+  function urlComoLlegar(c, nombre) {
+    const destino = c.aprox
+      ? [nombre, c.ciudad, c.provincia].filter(Boolean).join(', ')
+      : `${c.lat},${c.lon}`;
+    return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(destino)}`;
+  }
+
   function htmlPopup(g) {
     const c = g.campo;
     const b = balance(g.partidos);
@@ -186,6 +195,8 @@
       (antes.length ? `<p class="cp-antes">También: ${esc(antes.join(' / '))}</p>` : '') +
       `</div></div>` +
       `<p class="cp-lugar"><i class="fas fa-map-marker-alt"></i> ${esc(c.ciudad)}${c.aprox ? ' <span class="cp-aprox" title="Ubicación aproximada">≈</span>' : ''}</p>` +
+      `<p class="cp-llegar"><a href="${esc(urlComoLlegar(c, titulo))}" target="_blank" rel="noopener">` +
+      `<i class="fas fa-route"></i> Cómo llegar</a></p>` +
       `<p class="cp-club">${esc(clubesDelCampo(g.partidos).join(', '))}</p>` +
       `<p class="cp-balance"><b>${g.partidos.length}</b> ${g.partidos.length === 1 ? 'partido' : 'partidos'} · ` +
       `<span class="v">${b.v}V</span> <span class="e">${b.e}E</span> <span class="d">${b.d}D</span></p>` +
@@ -330,6 +341,52 @@
 
   // En pantallas estrechas la ventana es más pequeña y se aparta de
   // los botones de arriba (Mapa/Satélite, Península, Canarias).
+  // Con la ficha de un campo abierta, el zoom (rueda, doble clic, botones
+  // + / − y pellizco en el móvil) se hace sobre ese campo, para que no se
+  // pierda de vista al acercarse.
+  function fijarZoomEnCampo() {
+    let ancla = null; // posición del campo con la ficha abierta
+    let antes = null; // dónde estaba en pantalla al empezar el pellizco
+    // Dedos sobre el mapa (en captura, para saberlo antes que Leaflet).
+    const dedos = new Set();
+    const cont = mapa.getContainer();
+    const pellizcando = () => dedos.size > 1;
+    cont.addEventListener('pointerdown', (e) => {
+      if (e.pointerType === 'touch') dedos.add(e.pointerId);
+    }, true);
+    ['pointerup', 'pointercancel'].forEach((t) =>
+      cont.addEventListener(t, (e) => dedos.delete(e.pointerId), true),
+    );
+    cont.addEventListener('touchstart', (e) => {
+      if (e.touches.length > 1) dedos.add('t2');
+    }, { capture: true, passive: true });
+    cont.addEventListener('touchend', (e) => {
+      if (!e.touches.length) dedos.clear();
+    }, { capture: true, passive: true });
+    mapa.on('popupopen', (e) => {
+      ancla = e.popup.getLatLng();
+    });
+    mapa.on('popupclose', () => {
+      ancla = null;
+    });
+    // Rueda y doble clic usan setZoomAround; los botones, setZoom.
+    const zoomAround = mapa.setZoomAround.bind(mapa);
+    const zoomNormal = mapa.setZoom.bind(mapa);
+    mapa.setZoomAround = (punto, zoom, opciones) => zoomAround(ancla || punto, zoom, opciones);
+    mapa.setZoom = (zoom, opciones) => (ancla ? zoomAround(ancla, zoom, opciones) : zoomNormal(zoom, opciones));
+    // El pellizco no pasa por ahí: al terminar, se recoloca el campo donde estaba.
+    mapa.on('zoomstart', () => {
+      antes = ancla && pellizcando() ? mapa.latLngToContainerPoint(ancla) : null;
+    });
+    mapa.on('zoomend', () => {
+      if (!ancla || !antes) return;
+      const ahora = mapa.latLngToContainerPoint(ancla);
+      const dif = ahora.subtract(antes);
+      if (Math.abs(dif.x) > 2 || Math.abs(dif.y) > 2) mapa.panBy(dif, { animate: false });
+      antes = null;
+    });
+  }
+
   function opcionesPopup() {
     const ancho = document.getElementById('camposMapa').clientWidth || 400;
     const movil = ancho < 560;
@@ -585,6 +642,7 @@
         b.addEventListener('click', () => ponerCapa(b.dataset.capa)),
       );
       mapa.on('popupopen', (e) => ponerFotoEnPopup(e.popup));
+      fijarZoomEnCampo();
       document.getElementById('camposMapa').addEventListener('click', (e) => {
         const f = e.target.closest('.cp-foto');
         if (f) abrirFoto(f.dataset.foto, f.dataset.nombre);
