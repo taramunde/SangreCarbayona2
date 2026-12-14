@@ -10703,7 +10703,7 @@ CLUB_DATA.jugadoresMaestro = {
     lugarNacimiento: 'Jaca',
     provinciaNacimiento: 'Huesca',
     fechaNacimiento: '1981-08-01',
-    imagen: 'https://i.postimg.cc/s2zY0v1b/Nacho-Calvillo-PNG.webp',
+    imagen: 'img/jugadores/NachoCalvillo.webp',
   },
 
   'ignacio-garcia-rodriguez': {
@@ -11255,7 +11255,7 @@ CLUB_DATA.jugadoresMaestro = {
     lugarNacimiento: 'Gijón',
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '1975-11-18',
-    imagen: 'https://i.postimg.cc/x8S8bK6W/Rub-n-Su-rez-PNG.png',
+    imagen: 'img/jugadores/RubenSuarez.webp',
   },
 
   'daniel-sandoval-fernandez': {

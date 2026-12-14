@@ -686,6 +686,13 @@ window.IMAGENES_PUZZLE = [
   "fondo": true
  },
  {
+  "id": "jugadores-nachocalvillo",
+  "titulo": "Nacho Calvillo",
+  "categoria": "Jugadores",
+  "img": "img/jugadores/NachoCalvillo.webp",
+  "fondo": true
+ },
+ {
   "id": "jugadores-nachogarcia",
   "titulo": "Nacho García",
   "categoria": "Jugadores",
@@ -767,6 +774,13 @@ window.IMAGENES_PUZZLE = [
   "titulo": "Rubén Fernández",
   "categoria": "Jugadores",
   "img": "img/jugadores/RubenFernandez.webp",
+  "fondo": true
+ },
+ {
+  "id": "jugadores-rubensuarez",
+  "titulo": "Rubén Suárez",
+  "categoria": "Jugadores",
+  "img": "img/jugadores/RubenSuarez.webp",
   "fondo": true
  },
  {
