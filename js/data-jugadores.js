@@ -9951,7 +9951,7 @@ CLUB_DATA.jugadoresMaestro = {
     lugarNacimiento: 'Gijón',
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '1980-02-04',
-    imagen: 'https://i.postimg.cc/W4ChsRgp/Geni-PNG.png',
+    imagen: 'img/jugadores/Geni.webp',
   },
 
   'ibrahima-balde': {
@@ -10377,7 +10377,7 @@ CLUB_DATA.jugadoresMaestro = {
     lugarNacimiento: 'Vigo',
     provinciaNacimiento: 'Pontevedra',
     fechaNacimiento: '1976-10-25',
-    imagen: 'https://i.postimg.cc/50btQD87/Losada_PNG.png',
+    imagen: 'img/jugadores/Losada.webp',
   },
 
   'manuel-adolfo-busto-loza': {
@@ -10841,7 +10841,7 @@ CLUB_DATA.jugadoresMaestro = {
     lugarNacimiento: 'Oviedo',
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '1972-04-02',
-    imagen: 'https://i.postimg.cc/pL0m15dF/Oli-PNG.png',
+    imagen: 'img/jugadores/Oli.webp',
     seleccion: {
       pais: 'España',
       bandera: 'https://flagcdn.com/16x12/es.webp',

@@ -455,6 +455,13 @@ window.IMAGENES_PUZZLE = [
   "fondo": true
  },
  {
+  "id": "jugadores-geni",
+  "titulo": "Geni",
+  "categoria": "Jugadores",
+  "img": "img/jugadores/Geni.png",
+  "fondo": true
+ },
+ {
   "id": "jugadores-gorkagiralt",
   "titulo": "Gorka Giralt",
   "categoria": "Jugadores",
@@ -616,6 +623,13 @@ window.IMAGENES_PUZZLE = [
   "fondo": true
  },
  {
+  "id": "jugadores-losada",
+  "titulo": "Losada",
+  "categoria": "Jugadores",
+  "img": "img/jugadores/Losada.png",
+  "fondo": true
+ },
+ {
   "id": "jugadores-lucas",
   "titulo": "Lucas",
   "categoria": "Jugadores",
@@ -718,6 +732,13 @@ window.IMAGENES_PUZZLE = [
   "titulo": "Nico",
   "categoria": "Jugadores",
   "img": "img/jugadores/Nico.webp",
+  "fondo": true
+ },
+ {
+  "id": "jugadores-oli",
+  "titulo": "Oli",
+  "categoria": "Jugadores",
+  "img": "img/jugadores/Oli.png",
   "fondo": true
  },
  {
