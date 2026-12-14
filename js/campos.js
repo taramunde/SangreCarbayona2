@@ -195,7 +195,10 @@
       (antes.length ? `<p class="cp-antes">También: ${esc(antes.join(' / '))}</p>` : '') +
       `</div></div>` +
       `<p class="cp-lugar"><i class="fas fa-map-marker-alt"></i> ${esc(c.ciudad)}${c.aprox ? ' <span class="cp-aprox" title="Ubicación aproximada">≈</span>' : ''}` +
-      `${c.desaparecido ? ' <span class="cp-desaparecido">· Ya no existe</span>' : ''}</p>` +
+      `</p>` +
+      (c.desaparecido
+        ? `<p class="cp-desaparecido"><i class="fas fa-history"></i> Aquí estuvo este campo; hoy ya no existe.</p>`
+        : '') +
       (c.desaparecido ? '' : `<p class="cp-llegar"><a href="${esc(urlComoLlegar(c, titulo))}" target="_blank" rel="noopener">` +
       `<i class="fas fa-route"></i> Cómo llegar</a></p>`) +
       `<p class="cp-club">${esc(clubesDelCampo(g.partidos).join(', '))}</p>` +
@@ -411,12 +414,14 @@
       const radio = esTartiere ? 11 : 6 + Math.round(8 * Math.sqrt(Math.min(n, max) / max));
       const m = L.circleMarker([c.lat, c.lon], {
         radius: radio,
-        color: esTartiere ? '#0f2340' : '#ffffff',
+        // Campo desaparecido: gris y con el borde discontinuo.
+        color: esTartiere ? '#0f2340' : c.desaparecido ? '#4a4f57' : '#ffffff',
+        dashArray: c.desaparecido ? '3 3' : null,
         weight: esTartiere ? 3 : 1.5,
-        fillColor: esTartiere ? '#1a365d' : colorBalance(balance(g.partidos)),
+        fillColor: esTartiere ? '#1a365d' : c.desaparecido ? '#9aa0a8' : colorBalance(balance(g.partidos)),
         fillOpacity: 0.9,
       })
-        .bindTooltip(`${c.nombreActual || c.nombre} · ${n}`, { direction: 'top' })
+        .bindTooltip(`${c.nombreActual || c.nombre}${c.desaparecido ? ' (ya no existe)' : ''} · ${n}`, { direction: 'top' })
         .bindPopup(htmlPopup(g), opcionesPopup());
       m.addTo(capa);
       marcadores.set(g.id, m);
