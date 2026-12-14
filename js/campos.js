@@ -194,9 +194,10 @@
       `<div class="cp-cab-txt"><h3>${esc(titulo)}</h3>` +
       (antes.length ? `<p class="cp-antes">También: ${esc(antes.join(' / '))}</p>` : '') +
       `</div></div>` +
-      `<p class="cp-lugar"><i class="fas fa-map-marker-alt"></i> ${esc(c.ciudad)}${c.aprox ? ' <span class="cp-aprox" title="Ubicación aproximada">≈</span>' : ''}</p>` +
-      `<p class="cp-llegar"><a href="${esc(urlComoLlegar(c, titulo))}" target="_blank" rel="noopener">` +
-      `<i class="fas fa-route"></i> Cómo llegar</a></p>` +
+      `<p class="cp-lugar"><i class="fas fa-map-marker-alt"></i> ${esc(c.ciudad)}${c.aprox ? ' <span class="cp-aprox" title="Ubicación aproximada">≈</span>' : ''}` +
+      `${c.desaparecido ? ' <span class="cp-desaparecido">· Ya no existe</span>' : ''}</p>` +
+      (c.desaparecido ? '' : `<p class="cp-llegar"><a href="${esc(urlComoLlegar(c, titulo))}" target="_blank" rel="noopener">` +
+      `<i class="fas fa-route"></i> Cómo llegar</a></p>`) +
       `<p class="cp-club">${esc(clubesDelCampo(g.partidos).join(', '))}</p>` +
       `<p class="cp-balance"><b>${g.partidos.length}</b> ${g.partidos.length === 1 ? 'partido' : 'partidos'} · ` +
       `<span class="v">${b.v}V</span> <span class="e">${b.e}E</span> <span class="d">${b.d}D</span></p>` +

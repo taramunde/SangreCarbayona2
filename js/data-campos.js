@@ -43,6 +43,8 @@
    UBICACIÓN
      lat/lon del campo (OpenStreetMap / Wikipedia). "aprox: true" =
      solo se conoce la localidad, no el punto exacto del campo.
+     "desaparecido: true" = el campo ya no existe (sale "Ya no existe" y
+     no se ofrece el botón «Cómo llegar»).
    =================================== */
 
 /* global CLUB_DATA */
@@ -74,15 +76,15 @@ CLUB_DATA.campos = [
   { id: 'vega-de-anzo', nombres: [{ nombre: "Estadio Marqués de la Vega de Anzo" }], ciudad: 'Grado', provincia: 'Asturias', lat: 43.38989, lon: -6.01017 },
   { id: 'campo-olloniego', nombres: [{ nombre: "Campo del Nalón C.F." }], ciudad: 'Olloniego (Oviedo)', provincia: 'Asturias', lat: 43.29878, lon: -5.82882, aprox: true },
   { id: 'la-xungueira', nombres: [{ nombre: "Campo La Xungueira" }], ciudad: 'Tapia de Casariego', provincia: 'Asturias', lat: 43.565492, lon: -6.940656 },
-  { id: 'campo-ribadesella', nombres: [{ nombre: "Campo de Oreyana" }], ciudad: 'Ribadesella', provincia: 'Asturias', lat: 43.44566, lon: -5.08355, aprox: true },
-  { id: 'sergio-sanchez-berron', nombres: [{ nombre: "Campo Sergio Sánchez" }], ciudad: 'El Berrón (Siero)', provincia: 'Asturias', lat: 43.3864, lon: -5.7271, aprox: true },
-  { id: 'el-floran', nombres: [{ nombre: "Estadio El Florán" }], ciudad: 'Sotrondio (San Martín del Rey Aurelio)', provincia: 'Asturias', lat: 43.2853, lon: -5.6231, aprox: true },
-  { id: 'les-tolvas', nombres: [{ nombre: "Estadio Les Tolvas" }], ciudad: 'Pola de Laviana', provincia: 'Asturias', lat: 43.2447, lon: -5.5636, aprox: true },
+  { id: 'campo-ribadesella', nombres: [{ nombre: "Campo de Oreyana" }], ciudad: 'Ribadesella', provincia: 'Asturias', lat: 43.45796, lon: -5.047601 },
+  { id: 'sergio-sanchez-berron', nombres: [{ nombre: "Campo Sergio Sánchez" }], ciudad: 'El Berrón (Siero)', provincia: 'Asturias', lat: 43.38187, lon: -5.69584 },
+  { id: 'el-floran', nombres: [{ nombre: "Estadio El Florán" }], ciudad: 'Sotrondio (San Martín del Rey Aurelio)', provincia: 'Asturias', lat: 43.275399, lon: -5.5951 },
+  { id: 'les-tolvas', nombres: [{ nombre: "Estadio Les Tolvas" }], ciudad: 'Pola de Laviana', provincia: 'Asturias', lat: 43.251987, lon: -5.56751 },
   { id: 'el-sardinero', nombres: [{ nombre: "Campos de Sport de El Sardinero" }], ciudad: 'Santander', provincia: 'Cantabria', lat: 43.47669, lon: -3.79157 },
   { id: 'la-albericia', nombres: [{ nombre: "Instalaciones Nando Yosu (La Albericia)" }], ciudad: 'Santander', provincia: 'Cantabria', lat: 43.46238, lon: -3.84885 },
   { id: 'el-malecon', nombres: [{ nombre: "Estadio El Malecón" }], ciudad: 'Torrelavega', provincia: 'Cantabria', lat: 43.35045, lon: -4.06278 },
   { id: 'la-caseta', nombres: [{ nombre: "Campo La Caseta" }], ciudad: 'Noja', provincia: 'Cantabria', lat: 43.48133, lon: -3.52101, aprox: true },
-  { id: 'la-planilla', nombres: [{ nombre: "La Planilla" }], ciudad: 'Calahorra', provincia: 'La Rioja', lat: 42.3050, lon: -1.9650, aprox: true },
+  { id: 'la-planilla', nombres: [{ nombre: "La Planilla" }], ciudad: 'Calahorra', provincia: 'La Rioja', lat: 42.30354, lon: -1.97536 },
   { id: 'santa-ana-tanos', nombres: [{ nombre: "Campo Santa Ana" }], ciudad: 'Tanos (Torrelavega)', provincia: 'Cantabria', lat: 43.33246, lon: -4.0438, aprox: true },
   { id: 'riazor', nombres: [{ nombre: "Estadio Abanca-Riazor" }], ciudad: 'La Coruña', provincia: 'La Coruña', lat: 43.36872, lon: -8.41751 },
   { id: 'balaidos', nombres: [{ nombre: "Estadio Abanca-Balaídos" }], ciudad: 'Vigo', provincia: 'Pontevedra', lat: 42.21281, lon: -8.73929 },
@@ -99,7 +101,7 @@ CLUB_DATA.campos = [
   { id: 'anexos-zorrilla', nombres: [{ nombre: "Anexos del José Zorrilla" }], ciudad: 'Valladolid', provincia: 'Valladolid', lat: 41.6455, lon: -4.759, aprox: true },
   { id: 'reino-de-leon', nombres: [{ nombre: "Estadio Reino de León" }], ciudad: 'León', provincia: 'León', lat: 42.58734, lon: -5.57691 },
   { id: 'el-toralin', nombres: [{ nombre: "Estadio El Toralín" }], ciudad: 'Ponferrada', provincia: 'León', lat: 42.55759, lon: -6.59941 },
-  { id: 'dehesa-de-san-juan', nombres: [{ nombre: "Campo La Dehesa de San Juan" }], ciudad: 'Fuentesnuevas (Ponferrada)', provincia: 'León', lat: 42.5640, lon: -6.6360, aprox: true },
+  { id: 'dehesa-de-san-juan', nombres: [{ nombre: "Campo La Dehesa de San Juan" }], ciudad: 'Fuentesnuevas (Ponferrada)', provincia: 'León', lat: 42.568383, lon: -6.64102, desaparecido: true },
   { id: 'la-eragudina', nombres: [{ nombre: "Estadio La Eragudina" }], ciudad: 'Astorga', provincia: 'León', lat: 42.45117, lon: -6.05783 },
   { id: 'anduva', nombres: [{ nombre: "Estadio Municipal de Anduva" }], ciudad: 'Miranda de Ebro', provincia: 'Burgos', lat: 42.68083, lon: -2.93556 },
   { id: 'el-plantio', nombres: [{ nombre: "Estadio Municipal de El Plantío" }], ciudad: 'Burgos', provincia: 'Burgos', lat: 42.34436, lon: -3.68089 },
@@ -200,12 +202,12 @@ CLUB_DATA.campos = [
   { id: 'municipal-vecindario', nombres: [{ nombre: "Estadio Municipal de Vecindario" }], ciudad: 'Vecindario', provincia: 'Las Palmas', lat: 27.84815, lon: -15.44817, aprox: true },
   { id: 'campo-ulpgc', nombres: [{ nombre: "Campo de la Universidad de Las Palmas" }], ciudad: 'Las Palmas de Gran Canaria', provincia: 'Las Palmas', lat: 28.12887, lon: -15.4349, aprox: true },
   { id: 'ciudad-deportiva-lanzarote', nombres: [{ nombre: "Ciudad Deportiva de Lanzarote" }], ciudad: 'Arrecife', provincia: 'Las Palmas', lat: 28.9725, lon: -13.561 },
-  { id: 'estadio-insular', nombres: [{ nombre: "Estadio Insular" }], ciudad: 'Las Palmas de Gran Canaria', provincia: 'Las Palmas', lat: 28.1194, lon: -15.4247, aprox: true },
-  { id: 'juan-rojas', nombres: [{ nombre: "Estadio Juan Rojas" }], ciudad: 'Almería', provincia: 'Almería', lat: 36.8467, lon: -2.4453, aprox: true },
-  { id: 'olimpic-terrassa', nombres: [{ nombre: "Estadi Olímpic de Terrassa" }], ciudad: 'Terrassa', provincia: 'Barcelona', lat: 41.5517, lon: 2.0156, aprox: true },
-  { id: 'nuevo-vivero', nombres: [{ nombre: "Estadio Nuevo Vivero" }], ciudad: 'Badajoz', provincia: 'Badajoz', lat: 38.8606, lon: -6.9894, aprox: true },
-  { id: 'chapin', nombres: [{ nombre: "Estadio Municipal de Chapín" }], ciudad: 'Jerez de la Frontera', provincia: 'Cádiz', lat: 36.6926, lon: -6.1206, aprox: true },
-  { id: 'santo-domingo-ejido', nombres: [{ nombre: "Estadio Municipal de Santo Domingo" }], ciudad: 'El Ejido', provincia: 'Almería', lat: 36.7742, lon: -2.8117, aprox: true },
+  { id: 'estadio-insular', nombres: [{ nombre: "Estadio Insular" }], ciudad: 'Las Palmas de Gran Canaria', provincia: 'Las Palmas', lat: 28.128978, lon: -15.433814 },
+  { id: 'juan-rojas', nombres: [{ nombre: "Estadio Juan Rojas" }], ciudad: 'Almería', provincia: 'Almería', lat: 36.86208, lon: -2.44542 },
+  { id: 'olimpic-terrassa', nombres: [{ nombre: "Estadi Olímpic de Terrassa" }], ciudad: 'Terrassa', provincia: 'Barcelona', lat: 41.576133, lon: 2.011142 },
+  { id: 'nuevo-vivero', nombres: [{ nombre: "Estadio Nuevo Vivero" }], ciudad: 'Badajoz', provincia: 'Badajoz', lat: 38.858922, lon: -7.005886 },
+  { id: 'chapin', nombres: [{ nombre: "Estadio Municipal de Chapín" }], ciudad: 'Jerez de la Frontera', provincia: 'Cádiz', lat: 36.689167, lon: -6.120278 },
+  { id: 'santo-domingo-ejido', nombres: [{ nombre: "Estadio Municipal de Santo Domingo" }], ciudad: 'El Ejido', provincia: 'Almería', lat: 36.764189, lon: -2.800494 },
 ];
 
 CLUB_DATA.camposClubes = {
