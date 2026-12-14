@@ -458,7 +458,7 @@ window.IMAGENES_PUZZLE = [
   "id": "jugadores-geni",
   "titulo": "Geni",
   "categoria": "Jugadores",
-  "img": "img/jugadores/Geni.png",
+  "img": "img/jugadores/Geni.webp",
   "fondo": true
  },
  {
@@ -626,7 +626,7 @@ window.IMAGENES_PUZZLE = [
   "id": "jugadores-losada",
   "titulo": "Losada",
   "categoria": "Jugadores",
-  "img": "img/jugadores/Losada.png",
+  "img": "img/jugadores/Losada.webp",
   "fondo": true
  },
  {
@@ -738,7 +738,7 @@ window.IMAGENES_PUZZLE = [
   "id": "jugadores-oli",
   "titulo": "Oli",
   "categoria": "Jugadores",
-  "img": "img/jugadores/Oli.png",
+  "img": "img/jugadores/Oli.webp",
   "fondo": true
  },
  {
