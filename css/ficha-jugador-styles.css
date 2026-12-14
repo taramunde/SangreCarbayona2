@@ -61,7 +61,8 @@
   border-radius: 20px;
   overflow: hidden;
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
-  height: 450px; /* altura fija: la foto siempre ocupa lo mismo independientemente de su resolución */
+  aspect-ratio: 7 / 9; /* misma forma vertical en PC y móvil (350×450) */
+  max-width: 350px;
 }
 
 .player-main-photo {
@@ -1077,7 +1078,6 @@
   .player-photo-wrapper {
     max-width: 350px;
     margin: 0 auto;
-    height: 400px; /* altura ligeramente reducida en tablet */
   }
 
   .player-social-links {
@@ -1141,10 +1141,6 @@
 
   .season-stats-grid {
     grid-template-columns: 1fr 1fr;
-  }
-
-  .player-photo-wrapper {
-    height: 320px; /* altura reducida en móvil pequeño */
   }
 
   .player-number-large {
