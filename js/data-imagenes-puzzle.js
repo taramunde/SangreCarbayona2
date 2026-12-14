@@ -392,6 +392,13 @@ window.IMAGENES_PUZZLE = [
   "fondo": true
  },
  {
+  "id": "jugadores-dorronsoro",
+  "titulo": "Dorronsoro",
+  "categoria": "Jugadores",
+  "img": "img/jugadores/Dorronsoro.webp",
+  "fondo": true
+ },
+ {
   "id": "jugadores-ejaria",
   "titulo": "Ejaria",
   "categoria": "Jugadores",

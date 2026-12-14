@@ -318,7 +318,7 @@ CLUB_DATA.jugadoresMaestro = {
     lugarNacimiento: 'Torrelavega',
     provinciaNacimiento: 'Cantabria',
     fechaNacimiento: '1977-05-12',
-    imagen: 'https://i.postimg.cc/7h1h9StD/Dorronsoro-PNG.png',
+    imagen: 'img/jugadores/Dorronsoro.webp',
   },
 
   'eneko-loinaz-valle': {
