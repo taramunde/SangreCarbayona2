@@ -78,6 +78,28 @@ CLUB_DATA.golesEnPropia = [
     fuente: 'ficha del partido (Tercera División, jornada 33)',
   },
 
+  // ── 2006/07 ───────────────────────────────────────────────
+  {
+    fecha: '2006-11-05',
+    jugador: 'Cuerda',
+    equipo: 'Real Valladolid B',
+    fuente: 'https://realoviedo.info/06-07.html',
+  },
+
+  // ── 2007/08 ───────────────────────────────────────────────
+  {
+    fecha: '2007-09-23',
+    jugador: 'Valero',
+    equipo: 'Real Avilés Industrial C.F.',
+    fuente: 'https://realoviedo.info/07-08.html',
+  },
+  {
+    fecha: '2008-03-19',
+    jugador: 'Tito',
+    equipo: 'C.D. Llanes',
+    fuente: 'https://realoviedo.info/07-08.html',
+  },
+
   // ── 2008/09 ───────────────────────────────────────────────
   {
     fecha: '2008-08-26',
