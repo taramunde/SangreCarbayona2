@@ -4233,6 +4233,13 @@ function aplicarAjuste(img) {
 
   const ratio = img.naturalWidth / img.naturalHeight;
 
+  // Tarjetas de plantilla: sin zoom y ancladas arriba para no cortar la cabeza
+  if (img.closest('.squad-image')) {
+    img.style.objectPosition = ratio > 1.3 ? 'center 25%' : 'center top';
+    img.style.transform = '';
+    return;
+  }
+
   if (ratio < 0.6) {
     img.style.objectPosition = 'center 20%';
     img.style.transform = 'scale(1.1)';
