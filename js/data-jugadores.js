@@ -1107,6 +1107,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.ibb.co/ks21hG7y/Samu-Franganillo.webp',
   },
 
+  'sergio-segura-alvaro': {
+    nombre: 'Sergio',
+    apellidos: 'Segura Álvaro',
+    nombreCompleto: 'Sergio Segura Álvaro',
+    apodo: 'Segura',
+    posicion: 'Portero',
+    posicionCorta: 'PO',
+    altura: 1.84,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Madrid',
+    provinciaNacimiento: 'Madrid',
+    fechaNacimiento: '1978-02-01',
+    imagen: 'https://i.postimg.cc/kGN6ZNcH/Segura-PNG.png',
+  },
+
   'bartolome-nadal-mesquida': {
     nombre: 'Bartolomé',
     apellidos: 'Nadal Mesquida',
@@ -1560,6 +1575,36 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Cantabria',
     fechaNacimiento: '1985-10-15',
     imagen: 'https://i.postimg.cc/0NDQTjR1/Bolano-PNG.webp',
+  },
+
+  'sergio-boris-gonzalez-monteagudo': {
+    nombre: 'Sergio Boris',
+    apellidos: 'González Monteagudo',
+    nombreCompleto: 'Sergio Boris González Monteagudo',
+    apodo: 'Boris',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: 1.82,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Avilés',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1980-08-26',
+    imagen: 'https://i.postimg.cc/rsVcH8Dd/Boris-PNG.png',
+    seleccion: {
+      pais: 'España',
+      bandera: 'https://flagcdn.com/16x12/es.webp',
+      datos: [
+        {
+          categoria: 'U21',
+          partidos: 7,
+          goles: 0,
+          asistencias: 0,
+          minutos: 335,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
   },
 
   'borja-sanchez-luque': {
@@ -3584,6 +3629,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.ibb.co/MkzqFCSJ/scar-PNG.webp',
   },
 
+  'oscar-alvarez-sanjuan': {
+    nombre: 'Óscar',
+    apellidos: 'Álvarez Sanjuán',
+    nombreCompleto: 'Óscar Álvarez Sanjuán',
+    apodo: 'Óscar Álvarez',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: 1.82,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Barcelona',
+    provinciaNacimiento: 'Barcelona',
+    fechaNacimiento: '1977-06-09',
+    imagen: 'https://i.postimg.cc/9frvPBLx/scar-lvarez-PNG.png',
+  },
+
   'oscar-gil-oses': {
     nombre: 'Óscar',
     apellidos: 'Gil Osés',
@@ -3720,6 +3780,21 @@ CLUB_DATA.jugadoresMaestro = {
         },
       ],
     },
+  },
+
+  'pablo-suarez-alvarez': {
+    nombre: 'Pablo',
+    apellidos: 'Suárez Álvarez',
+    nombreCompleto: 'Pablo Suárez Álvarez',
+    apodo: 'Pablo Suárez',
+    posicion: 'Defensa',
+    posicionCorta: 'LD',
+    altura: 1.84,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Oviedo',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1979-09-16',
+    imagen: 'https://i.postimg.cc/V6Bm4SkQ/Pablo-Su-rez-PNG.png',
   },
 
   'jose-antonio-pardo-lucas': {
@@ -4212,6 +4287,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '1994-05-18',
     imagen: 'https://i.ibb.co/zV72h6qF/Sinchi-PNG.webp',
+  },
+
+  'tomas-sanchez-martinez': {
+    nombre: 'Tomás',
+    apellidos: 'Sánchez Martínez',
+    nombreCompleto: 'Tomás Sánchez Martínez',
+    apodo: 'Tomás',
+    posicion: 'Defensa',
+    posicionCorta: 'LD',
+    altura: 1.88,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Langreo',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1978-05-12',
+    imagen: 'https://i.postimg.cc/x1wQ2GkV/Tom-s-PNG.png',
   },
 
   'adrian-trabanco-ordiales': {
@@ -7849,6 +7939,53 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/8C1sMDfR/Nacho-Matador-(2)-PNG.webp',
   },
 
+  'albert-nadj': {
+    nombre: 'Albert',
+    apellidos: 'Nadj',
+    nombreCompleto: 'Albert Nadj',
+    apodo: 'Nadj',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: 1.74,
+    nacionalidad: ['Yugoslava', 'Serbia'],
+    lugarNacimiento: 'Zemun',
+    provinciaNacimiento: 'Serbia',
+    fechaNacimiento: '1974-10-24',
+    imagen: 'https://i.postimg.cc/J00ZmtxM/Albert-Nadj-PNG.png',
+    seleccion: {
+      pais: 'Yugoslavia',
+      bandera: 'https://upload.wikimedia.org/wikipedia/commons/3/3e/Flag_of_Serbia_and_Montenegro_%281992%E2%80%932006%29.svg',
+      datos: [
+        {
+          categoria: 'Absoluta',
+          partidos: 34,
+          goles: 3,
+          asistencias: 0,
+          minutos: 2015,
+          amarillas: 6,
+          rojas: 1,
+        },
+      ],
+    },
+    otrasSelecciones: [
+      {
+        pais: 'Serbia',
+        bandera: 'https://flagcdn.com/16x12/rs.webp',
+        datos: [
+          {
+            categoria: 'Absoluta',
+            partidos: 10,
+            goles: 0,
+            asistencias: 1,
+            minutos: 705,
+            amarillas: 5,
+            rojas: 0,
+          },
+        ],
+      },
+    ],
+  },
+
   'matias-nahuel-leiva-esquivel': {
     nombre: 'Matías Nahuel',
     apellidos: 'Leiva Esquivel',
@@ -8442,6 +8579,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/rpxXVtwg/Ruben-Garcia-PNG.webp',
   },
 
+  'ruben-reyes-diaz': {
+    nombre: 'Rubén',
+    apellidos: 'Reyes Díaz',
+    nombreCompleto: 'Rubén Reyes Díaz',
+    apodo: 'Rubén Reyes',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MI',
+    altura: 1.86,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Gijón',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1979-01-05',
+    imagen: 'https://i.ibb.co/QvLmy4D/Rub-n-Reyes-PNG.png',
+  },
+
   'salvador-gonzalez-rivas': {
     nombre: 'Salvador',
     apellidos: 'González Rivas',
@@ -8801,6 +8953,36 @@ CLUB_DATA.jugadoresMaestro = {
           goles: 0,
           asistencias: 0,
           minutos: 92,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
+  },
+
+  'dorde-tomic': {
+    nombre: 'Đorđe',
+    apellidos: 'Tomić',
+    nombreCompleto: 'Đorđe Tomić',
+    apodo: 'Tomić',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: 1.8,
+    nacionalidad: ['Yugoslava', 'Serbia'],
+    lugarNacimiento: 'Zemun',
+    provinciaNacimiento: 'Serbia',
+    fechaNacimiento: '1972-11-11',
+    imagen: 'https://i.postimg.cc/Wzy5MGKD/Tomic-PNG.png',
+    seleccion: {
+      pais: 'Yugoslavia',
+      bandera: 'https://upload.wikimedia.org/wikipedia/commons/3/3e/Flag_of_Serbia_and_Montenegro_%281992%E2%80%932006%29.svg',
+      datos: [
+        {
+          categoria: 'Absoluta',
+          partidos: 1,
+          goles: 0,
+          asistencias: 0,
+          minutos: 15,
           amarillas: 0,
           rojas: 0,
         },
@@ -9632,6 +9814,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.ibb.co/PfCW0sz/David-Gonz-lez-PNG.webp',
   },
 
+  'david-lago-rodriguez': {
+    nombre: 'David',
+    apellidos: 'Lago Rodríguez',
+    nombreCompleto: 'David Lago Rodríguez',
+    apodo: 'David Lago',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: 1.8,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Mieres',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1979-10-26',
+    imagen: 'https://i.postimg.cc/25fg9q0J/David-Lago.webp',
+  },
+
   'oscar-de-la-hera-suarez': {
     nombre: 'Óscar',
     apellidos: 'de La Hera Suárez',
@@ -9838,6 +10035,45 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Río Grande del Sur',
     fechaNacimiento: '1980-01-15',
     imagen: 'https://i.postimg.cc/Kzn58BwG/Fabinho-PNG.webp',
+  },
+
+  'fabio-pinto': {
+    nombre: 'Fabio',
+    apellidos: 'Pinto',
+    nombreCompleto: 'Fabio Pinto',
+    apodo: 'Fabio Pinto',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: 1.82,
+    nacionalidad: ['Brasileña'],
+    lugarNacimiento: 'Itajaí',
+    provinciaNacimiento: 'Santa Catarina',
+    fechaNacimiento: '1980-10-09',
+    imagen: 'https://i.ibb.co/8KcVHPc/Fabio-Pinto-PNG.png',
+    seleccion: {
+      pais: 'Brasil',
+      bandera: 'https://flagcdn.com/16x12/br.webp',
+      datos: [
+        {
+          categoria: 'U20',
+          partidos: 1,
+          goles: 0,
+          asistencias: 0,
+          minutos: 80,
+          amarillas: 0,
+          rojas: 0,
+        },
+        {
+          categoria: 'U17',
+          partidos: 6,
+          goles: 4,
+          asistencias: 1,
+          minutos: 521,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
   },
 
   'federico-sebastian-vinas-barboza': {
@@ -10598,6 +10834,54 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/sD8KKjYR/Moises-PNG.webp',
   },
 
+  'peter-moller-nielsen': {
+    nombre: 'Peter',
+    apellidos: 'Möller-Nielsen',
+    nombreCompleto: 'Peter Möller-Nielsen',
+    apodo: 'Möller',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: 1.9,
+    nacionalidad: ['Danesa'],
+    lugarNacimiento: 'Frederikshavn',
+    provinciaNacimiento: 'Nordjylland',
+    fechaNacimiento: '1972-03-23',
+    imagen: 'https://i.postimg.cc/tRsSmgB9/Moller_PNG.png',
+    seleccion: {
+      pais: 'Dinamarca',
+      bandera: 'https://flagcdn.com/16x12/dk.webp',
+      datos: [
+        {
+          categoria: 'Absoluta',
+          partidos: 20,
+          goles: 5,
+          asistencias: 0,
+          minutos: 987,
+          amarillas: 0,
+          rojas: 0,
+        },
+        {
+          categoria: 'U23',
+          partidos: 3,
+          goles: 0,
+          asistencias: 0,
+          minutos: 163,
+          amarillas: 0,
+          rojas: 0,
+        },
+        {
+          categoria: 'U21',
+          partidos: 4,
+          goles: 2,
+          asistencias: 0,
+          minutos: 347,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
+  },
+
   'jose-luis-morales-nogales': {
     nombre: 'José Luis',
     apellidos: 'Morales Nogales',
@@ -11271,6 +11555,54 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '1998-02-16',
     imagen: 'https://i.postimg.cc/Wb3BDy4d/Sandoval-PNG.webp',
+  },
+
+  'sergio-santamaria-gonzalez': {
+    nombre: 'Sergio',
+    apellidos: 'Santamaría González',
+    nombreCompleto: 'Sergio Santamaría González',
+    apodo: 'Santamaría',
+    posicion: 'Delantero',
+    posicionCorta: 'ED',
+    altura: 1.78,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Málaga',
+    provinciaNacimiento: 'Málaga',
+    fechaNacimiento: '1980-07-16',
+    imagen: 'https://i.postimg.cc/Dwg5g0K6/Santamar-a-PNG.png',
+    seleccion: {
+      pais: 'España',
+      bandera: 'https://flagcdn.com/16x12/es.webp',
+      datos: [
+        {
+          categoria: 'U21',
+          partidos: 1,
+          goles: 0,
+          asistencias: 0,
+          minutos: 44,
+          amarillas: 0,
+          rojas: 0,
+        },
+        {
+          categoria: 'U18',
+          partidos: 8,
+          goles: 1,
+          asistencias: 0,
+          minutos: 390,
+          amarillas: 0,
+          rojas: 0,
+        },
+        {
+          categoria: 'U17',
+          partidos: 9,
+          goles: 2,
+          asistencias: 0,
+          minutos: 642,
+          amarillas: 1,
+          rojas: 0,
+        },
+      ],
+    },
   },
 
   'santiago-miguelez-sanchez': {

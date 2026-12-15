@@ -63,6 +63,7 @@ const ME = ctx.CLUB_DATA.entrenadorMaestro || {};
 
 const norm = (s) =>
   String(s ?? '')
+    .replace(/[Đđ]/g, 'd') // Đorđe → dorde (la Đ no se descompone con NFD)
     .normalize('NFD')
     .replace(/[̀-ͯ]/g, '')
     .toLowerCase()
@@ -77,6 +78,7 @@ const BANDERAS = {
   'guinea ecuatorial': 'gq',
   'costa de marfil': 'ci',
   rusia: 'ru',
+  dinamarca: 'dk',
   'u.r.s.s.': 'https://upload.wikimedia.org/wikipedia/commons/a/a9/Flag_of_the_Soviet_Union.svg',
   // Yugoslavia: bandera de la R.F. de Yugoslavia (1992-2003), la de los jugadores de esta época.
   yugoslavia: 'https://upload.wikimedia.org/wikipedia/commons/3/3e/Flag_of_Serbia_and_Montenegro_%281992%E2%80%932006%29.svg',
