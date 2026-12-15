@@ -595,6 +595,13 @@ window.IMAGENES_PUZZLE = [
   "fondo": true
  },
  {
+  "id": "jugadores-jonathan",
+  "titulo": "Jonathan",
+  "categoria": "Jugadores",
+  "img": "img/jugadores/Jonathan.webp",
+  "fondo": true
+ },
+ {
   "id": "jugadores-juancruz",
   "titulo": "Juan Cruz",
   "categoria": "Jugadores",

@@ -522,7 +522,7 @@ CLUB_DATA.jugadoresMaestro = {
     lugarNacimiento: 'Riaño',
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '1981-04-16',
-    imagen: 'https://i.postimg.cc/VLBtdKn0/Jonathan-PNG-Alineaci-n.png',
+    imagen: 'img/jugadores/Jonathan.webp',
     seleccion: {
       pais: 'España',
       bandera: 'https://flagcdn.com/16x12/es.webp',
