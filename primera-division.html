@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/webp" href="img/varios/LogoSangreCarbayona.webp" />
-    <title data-i18n="primera_div_titulo">
+    <title>
       Primera División | Sangre Carbayona
     </title>
     <link rel="stylesheet" href="css/styles.css?nocache=20261215v10" />
@@ -24,12 +24,12 @@
 
     <meta
       name="description"
-      content="Histórico de partidos de Primera División del Real Oviedo."
+      content="Histórico de partidos del Real Oviedo por competición: Primera, Segunda, Segunda B, Tercera, Copa del Rey y Copa de la R.F.E.F."
     />
     <meta property="og:title" content="Primera División - Sangre Carbayona" />
     <meta
       property="og:description"
-      content="Histórico de partidos de Primera División del Real Oviedo"
+      content="Histórico de partidos del Real Oviedo por competición y temporada"
     />
     <meta
       property="og:image"
@@ -71,11 +71,11 @@
           <a href="index.html" data-i18n="nav_inicio">Inicio</a><span>/</span>
           <a href="#" data-i18n="nav_competiciones">Competiciones</a
           ><span>/</span>
-          <span class="current" data-i18n="primera_div_titulo"
+          <span class="current"
             >Primera División</span
           >
         </div>
-        <h1 class="page-title" data-i18n="primera_div_titulo">
+        <h1 class="page-title">
           Primera División
         </h1>
         <p class="page-subtitle" data-i18n="primera_div_subtitulo">
@@ -87,6 +87,11 @@
     <!-- Contenido Principal -->
     <section class="primera-division-section">
       <div class="container">
+        <!-- Selector de Competición -->
+        <div class="competicion-tabs" id="competicionSelector">
+          <!-- Se genera dinámicamente desde JS -->
+        </div>
+
         <!-- Selector de Temporadas -->
         <div class="temporada-tabs" id="temporadaSelector">
           <!-- Se genera dinámicamente desde JS -->
@@ -194,6 +199,7 @@
     <script src="js/busqueda.js?nocache=20261215v10"></script>
     <script src="js/data-temporada-actual.js?nocache=20261215v10"></script>
     <script src="js/data-historico.js?nocache=20261215v10"></script>
+    <script src="js/data-goles-propia.js?nocache=20261215v10"></script>
     <script src="js/data-primera-division.js?nocache=20261215v10"></script>
     <script src="js/data-utils.js?nocache=20261215v10"></script>
     <script src="js/season-selector.js?nocache=20261215v10"></script>

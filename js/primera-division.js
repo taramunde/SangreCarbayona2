@@ -163,74 +163,201 @@ document.addEventListener('DOMContentLoaded', function () {
     return coincidencia ? `img/escudos/${coincidencia}.webp` : null;
   }
 
-  // DEBUG temporal
-  console.log('soloOviedo:', document.getElementById('soloOviedo'));
-  console.log('filtroRival:', document.getElementById('filtroRival'));
-  console.log('filtroResultado:', document.getElementById('filtroResultado'));
-  console.log('btnExpandir:', document.getElementById('expandirTodas'));
-  console.log('btnColapsar:', document.getElementById('colapsarTodas'));
+  // ── Competiciones ─────────────────────────────────────
+  // Los partidos del Oviedo salen de data-historico (CLUB_DATA.temporadas):
+  // resultado y goleadores del Oviedo (sin minuto). Si una temporada tiene
+  // datos completos a mano (data-primera-division.js: jornada entera,
+  // goles del rival, minutos...), esas jornadas sustituyen a las generadas.
+  //   - Primera División: CLUB_DATA.primeraDivisionHistorico[temporada]
+  //   - Resto: CLUB_DATA.historicoCompeticiones[idCompeticion][temporada]
+  const COMPETICIONES = [
+    { id: 'primera', nombre: 'Primera División', es: (c) => c === 'Primera División' },
+    { id: 'segunda', nombre: 'Segunda División', es: (c) => c === 'Segunda División' },
+    { id: 'segunda-b', nombre: 'Segunda División B', es: (c) => c === 'Segunda División B' },
+    { id: 'tercera', nombre: 'Tercera División', es: (c) => c === 'Tercera División' },
+    { id: 'copa-del-rey', nombre: 'Copa del Rey', copa: true, es: (c) => c.startsWith('Copa del Rey') },
+    { id: 'copa-rfef', nombre: 'Copa de la R.F.E.F.', copa: true, es: (c) => c.startsWith('Copa de la R.F.E.F.') },
+  ];
+  const MESES = ['ENE', 'FEB', 'MAR', 'ABR', 'MAY', 'JUN', 'JUL', 'AGO', 'SEP', 'OCT', 'NOV', 'DIC'];
+  let competicionActiva = null;
+  let temporadasCompeticion = {}; // temporada -> { nombre, competicion, jornadas }
+
+  function datosManuales(comp) {
+    if (comp.id === 'primera') return CLUB_DATA.primeraDivisionHistorico || {};
+    return (CLUB_DATA.historicoCompeticiones || {})[comp.id] || {};
+  }
+
+  // Partidos del Oviedo de una competición, agrupados por temporada
+  function generarDesdeHistorico(comp) {
+    const porTemporada = {};
+    const maestro = CLUB_DATA.jugadoresMaestro || {};
+    const propias = CLUB_DATA.golesEnPropia || [];
+    Object.entries(CLUB_DATA.temporadas || {}).forEach(([tid, T]) => {
+      const partidos = {};
+      (T.jugadores || []).forEach((j) => {
+        const m = maestro[j.codigo] || {};
+        const portero = j.posicion === 'Portero' || m.posicion === 'Portero';
+        (j.partidos || []).forEach((p) => {
+          if (!p.competicion || !comp.es(p.competicion)) return;
+          const P = (partidos[p.fecha] = partidos[p.fecha] || { p, goles: [], maxMin: 0 });
+          P.maxMin = Math.max(P.maxMin, p.minutos || 0);
+          if (!portero) for (let i = 0; i < (p.goles || 0); i++) P.goles.push(m.apodo || j.codigo);
+        });
+      });
+      const lista = Object.values(partidos);
+      if (!lista.length) return;
+      const jornadas = {};
+      lista
+        .sort((a, b) => a.p.fecha.localeCompare(b.p.fecha))
+        .forEach(({ p, goles, maxMin }) => {
+          const lado = p.local === 'Real Oviedo' ? 'local' : 'visitante';
+          const goleadores = goles.map((jugador) => ({ jugador, minuto: '', equipo: lado }));
+          propias
+            .filter((g) => g.fecha === p.fecha)
+            .forEach((g) => {
+              for (let i = 0; i < (g.goles || 1); i++)
+                goleadores.push({ jugador: g.jugador, minuto: g.minuto ? g.minuto + "'" : '', equipo: lado, tipo: 'propia' });
+            });
+          const [, mm, dd] = p.fecha.split('-');
+          const clave = String(p.jornada);
+          jornadas[clave] = jornadas[clave] || { numero: p.jornada, fecha: `${+dd} ${MESES[+mm - 1]}`, _fecha: p.fecha, partidos: [] };
+          jornadas[clave].partidos.push({
+            local: p.local,
+            visitante: p.visitante,
+            golesLocal: p.golesLocal,
+            golesVisitante: p.golesVisitante,
+            estado: 'finalizado',
+            prorroga: maxMin > 90,
+            goleadores,
+          });
+        });
+      porTemporada[tid] = { nombre: tid.replace('-', '/'), competicion: comp.nombre, jornadas: Object.values(jornadas) };
+    });
+    return porTemporada;
+  }
+
+  // Une lo generado con lo metido a mano (la jornada manual sustituye a la generada)
+  function datosCompeticion(comp) {
+    const gen = generarDesdeHistorico(comp);
+    const man = datosManuales(comp);
+    const res = {};
+    new Set([...Object.keys(gen), ...Object.keys(man)]).forEach((tid) => {
+      const g = gen[tid] || { nombre: tid.replace('-', '/'), competicion: comp.nombre, jornadas: [] };
+      const m = man[tid];
+      let jornadas = g.jornadas.slice();
+      if (m && m.jornadas) {
+        m.jornadas.forEach((jm) => {
+          const i = jornadas.findIndex((jg) => String(jg.numero) === String(jm.numero));
+          const fechaGen = i >= 0 ? jornadas[i]._fecha : '';
+          if (i >= 0) jornadas[i] = { ...jm, _fecha: fechaGen };
+          else jornadas.push(jm);
+        });
+      }
+      jornadas.sort((a, b) => {
+        const na = typeof a.numero === 'number', nb = typeof b.numero === 'number';
+        if (na && nb) return a.numero - b.numero;
+        if (na !== nb) return na ? -1 : 1;
+        return (a._fecha || '').localeCompare(b._fecha || '');
+      });
+      res[tid] = { nombre: (m && m.nombre) || g.nombre, competicion: (m && m.competicion) || g.competicion, jornadas };
+    });
+    return res;
+  }
+
+  function leerParametro(nombre) {
+    return new URLSearchParams(location.search).get(nombre);
+  }
+
+  function actualizarUrl() {
+    const url = new URL(location.href);
+    url.searchParams.set('comp', competicionActiva.id);
+    if (temporadaActiva) url.searchParams.set('season', temporadaActiva);
+    history.replaceState(null, '', url);
+  }
+
+  function pintarCabecera(comp) {
+    const h1 = document.querySelector('.page-title');
+    const actual = document.querySelector('.breadcrumb .current');
+    if (h1) h1.textContent = comp.nombre;
+    if (actual) actual.textContent = comp.nombre;
+    document.title = `${comp.nombre} | Sangre Carbayona`;
+  }
+
+  function pintarSelectorCompeticion(disponibles) {
+    const cont = document.getElementById('competicionSelector');
+    if (!cont) return;
+    cont.innerHTML = disponibles
+      .map(
+        (c) =>
+          `<button type="button" class="competicion-tab${c.id === competicionActiva.id ? ' active' : ''}" data-comp="${c.id}">` +
+          `<i class="fas ${c.copa ? 'fa-trophy' : 'fa-list-ol'}"></i> ${c.nombre}</button>`,
+      )
+      .join('');
+    cont.querySelectorAll('.competicion-tab').forEach((b) =>
+      b.addEventListener('click', () => cambiarCompeticion(b.dataset.comp)),
+    );
+  }
 
   // Inicializar
   init();
 
   function init() {
-    // Verificar que existan los datos
-    if (!window.CLUB_DATA || !CLUB_DATA.primeraDivisionHistorico) {
-      console.error('No se encontraron datos de Primera División');
+    if (!window.CLUB_DATA) {
       jornadasContainer.innerHTML =
-        '<p style="text-align:center; padding:40px; color:#666;">Error: No hay datos disponibles. Asegúrate de añadir la estructura de datos en data.js</p>';
+        '<p style="text-align:center; padding:40px; color:#666;">No hay datos disponibles.</p>';
       return;
     }
+    const disponibles = COMPETICIONES.filter((c) => Object.keys(datosCompeticion(c)).length);
+    window._competicionesDisponibles = disponibles;
+    const pedida = disponibles.find((c) => c.id === leerParametro('comp'));
+    cambiarCompeticion((pedida || disponibles[0]).id, leerParametro('season'));
+    setupEventListeners();
+  }
 
-    // Cargar temporadas disponibles
-    // Ordenar por año de inicio de forma numérica (descendente = más reciente primero)
-    const temporadas = Object.keys(CLUB_DATA.primeraDivisionHistorico).sort(
-      (a, b) => {
-        return parseInt(b.split('-')[0]) - parseInt(a.split('-')[0]);
-      },
+  function cambiarCompeticion(id, temporadaPedida) {
+    const disponibles = window._competicionesDisponibles || COMPETICIONES;
+    competicionActiva = disponibles.find((c) => c.id === id) || disponibles[0];
+    temporadasCompeticion = datosCompeticion(competicionActiva);
+    pintarSelectorCompeticion(disponibles);
+    pintarCabecera(competicionActiva);
+
+    // Temporadas de más reciente a más antigua
+    const temporadas = Object.keys(temporadasCompeticion).sort(
+      (a, b) => parseInt(b.split('-')[0]) - parseInt(a.split('-')[0]),
     );
-    if (temporadas.length === 0) {
+    if (!temporadas.length) {
       jornadasContainer.innerHTML =
         '<p style="text-align:center; padding:40px; color:#666;">No hay temporadas registradas todavía.</p>';
       return;
     }
+    const ultima = temporadas[0];
+    const inicial = temporadas.includes(temporadaPedida) ? temporadaPedida : ultima;
 
-    // La temporada "actual" es siempre la más reciente disponible en los datos
-    const temporadaActualId = temporadas[0];
-
-    // Selector de temporadas: botón fijo con la más reciente + desplegable con el resto
     if (typeof SeasonSelector !== 'undefined') {
-      const seasonsParaSelector = temporadas.map((tempId) => ({
-        id: tempId,
-        nombre: CLUB_DATA.primeraDivisionHistorico[tempId].nombre || tempId,
-      }));
-      const ultimaBadgeText =
-        (typeof t === 'function' && t('ultima_badge')) || 'Última';
+      const ultimaBadgeText = (typeof t === 'function' && t('ultima_badge')) || 'Última';
       SeasonSelector.init(
         'temporadaSelector',
-        seasonsParaSelector,
-        temporadaActualId,
-        temporadaActualId,
+        temporadas.map((tid) => ({ id: tid, nombre: temporadasCompeticion[tid].nombre || tid })),
+        ultima,
+        inicial,
         cambiarTemporada,
         ultimaBadgeText,
       );
     }
-
-    // Cargar la temporada actual por defecto
-    cambiarTemporada(temporadaActualId);
-
-    // Event listeners
-    setupEventListeners();
+    // Al cambiar de competición se limpia el filtro de rival
+    if (filtroRival) filtroRival.value = 'todos';
+    cambiarTemporada(inicial);
   }
 
   function cambiarTemporada(temporadaId) {
     temporadaActiva = temporadaId;
-    datosTemporada = CLUB_DATA.primeraDivisionHistorico[temporadaId];
+    datosTemporada = temporadasCompeticion[temporadaId];
 
     // Sincronizar el estado visual del selector de temporadas
     if (typeof SeasonSelector !== 'undefined') {
       SeasonSelector.setActive(temporadaId);
     }
+    actualizarUrl();
 
     // Extraer rivales únicos para el filtro
     extraerRivales();
@@ -356,7 +483,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 <div class="jornada-header" onclick="toggleJornada(this)">
                     <div class="jornada-title">
                         <i class="fas fa-futbol"></i>
-                        Jornada ${jornada.numero}
+                        ${typeof jornada.numero === 'number' ? 'Jornada ' + jornada.numero : jornada.numero}
                         <span class="jornada-fecha">${jornada.fecha || ''}</span>
                     </div>
                     <i class="fas fa-chevron-down jornada-toggle"></i>
@@ -452,7 +579,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     <span class="estado-partido">
                         ${
                           partido.estado === 'finalizado'
-                            ? 'Finalizado'
+                            ? partido.prorroga ? 'Finalizado (prórroga)' : 'Finalizado'
                             : partido.estado === 'pendiente'
                               ? 'Pendiente'
                               : 'En juego'

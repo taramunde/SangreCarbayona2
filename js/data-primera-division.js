@@ -940,28 +940,4 @@ CLUB_DATA.primeraDivisionHistorico = {
       },
     ],
   },
-  '2001-02': {
-    nombre: '2001/02',
-    competicion: 'La Liga',
-    jornadas: [
-      {
-        numero: 1,
-        fecha: '25-27 AGO 2001',
-        partidos: [
-          {
-            local: 'Real Oviedo',
-            visitante: 'R.C. Celta de Vigo',
-            golesLocal: 1,
-            golesVisitante: 2,
-            estado: 'finalizado',
-            goleadores: [
-              { jugador: 'Oli', minuto: "34'", equipo: 'local' },
-              { jugador: 'Mostovoi', minuto: "12'", equipo: 'visitante' },
-              { jugador: 'Karpin', minuto: "78'", equipo: 'visitante' },
-            ],
-          },
-        ],
-      },
-    ],
-  },
 };
