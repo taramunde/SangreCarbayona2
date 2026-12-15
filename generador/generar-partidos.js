@@ -220,7 +220,7 @@ function quienPasaPenaltis(p) {
 }
 
 // Id de la competición en «Ligas y Copas» (primera-division.html?comp=),
-// o null si esa página no la tiene (Fase de Ascenso, etc.)
+// o null si esa página no la tiene (amistosos y similares)
 function idLigasYCopas(competicion) {
   const c = competicion || '';
   if (c === 'Primera División') return 'primera';
@@ -229,6 +229,7 @@ function idLigasYCopas(competicion) {
   if (c === 'Tercera División') return 'tercera';
   if (c.startsWith('Copa del Rey')) return 'copa-del-rey';
   if (c.startsWith('Copa de la R.F.E.F.')) return 'copa-rfef';
+  if (c === 'Fase de Ascenso') return 'fase-ascenso';
   return null;
 }
 

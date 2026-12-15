@@ -175,6 +175,7 @@ document.addEventListener('DOMContentLoaded', function () {
     { id: 'segunda', nombre: 'Segunda División', es: (c) => c === 'Segunda División' },
     { id: 'segunda-b', nombre: 'Segunda División B', es: (c) => c === 'Segunda División B' },
     { id: 'tercera', nombre: 'Tercera División', es: (c) => c === 'Tercera División' },
+    { id: 'fase-ascenso', nombre: 'Fase de Ascenso', icono: 'fa-arrow-trend-up', es: (c) => c === 'Fase de Ascenso' },
     { id: 'copa-del-rey', nombre: 'Copa del Rey', copa: true, es: (c) => c.startsWith('Copa del Rey') },
     { id: 'copa-rfef', nombre: 'Copa de la R.F.E.F.', copa: true, es: (c) => c.startsWith('Copa de la R.F.E.F.') },
   ];
@@ -228,6 +229,8 @@ document.addEventListener('DOMContentLoaded', function () {
             golesVisitante: p.golesVisitante,
             estado: 'finalizado',
             prorroga: maxMin > 90,
+            penaltisLocal: p.penaltisLocal,
+            penaltisVisitante: p.penaltisVisitante,
             _fecha: p.fecha,
             goleadores,
           });
@@ -300,7 +303,7 @@ document.addEventListener('DOMContentLoaded', function () {
       .map(
         (c) =>
           `<button type="button" class="competicion-tab${c.id === competicionActiva.id ? ' active' : ''}" data-comp="${c.id}">` +
-          `<i class="fas ${c.copa ? 'fa-trophy' : 'fa-list-ol'}"></i> ${c.nombre}</button>`,
+          `<i class="fas ${c.icono || (c.copa ? 'fa-trophy' : 'fa-list-ol')}"></i> ${c.nombre}</button>`,
       )
       .join('');
     cont.querySelectorAll('.competicion-tab').forEach((b) =>
@@ -578,6 +581,14 @@ document.addEventListener('DOMContentLoaded', function () {
     `;
   }
 
+  // «Finalizado», «Finalizado (prórroga)» o «Finalizado (prórroga, 3-0 pen.)»
+  function textoFinalizado(p) {
+    const extra = [];
+    if (p.prorroga) extra.push('prórroga');
+    if (p.penaltisLocal !== undefined && p.penaltisVisitante !== undefined) extra.push(`${p.penaltisLocal}-${p.penaltisVisitante} pen.`);
+    return extra.length ? `Finalizado (${extra.join(', ')})` : 'Finalizado';
+  }
+
   function renderPartido(partido) {
     const esOviedo =
       partido.local === 'Real Oviedo' || partido.visitante === 'Real Oviedo';
@@ -647,7 +658,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     <span class="estado-partido">
                         ${
                           partido.estado === 'finalizado'
-                            ? partido.prorroga ? 'Finalizado (prórroga)' : 'Finalizado'
+                            ? textoFinalizado(partido)
                             : partido.estado === 'pendiente'
                               ? 'Pendiente'
                               : 'En juego'

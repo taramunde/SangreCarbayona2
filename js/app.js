@@ -133,7 +133,7 @@ function enlaceTarjetaPartido(partido) {
 
 // Enlace a la jornada en «Ligas y Copas» (primera-division.html), que
 // baja hasta el partido y lo resalta. Solo competiciones que tiene esa
-// página (Fase de Ascenso, amistosos... se quedan sin él).
+// página (amistosos y similares se quedan sin él).
 function idCompeticionLigasYCopas(competicion) {
   const c = competicion || '';
   if (c === 'Primera División') return 'primera';
@@ -142,6 +142,7 @@ function idCompeticionLigasYCopas(competicion) {
   if (c === 'Tercera División') return 'tercera';
   if (c.startsWith('Copa del Rey')) return 'copa-del-rey';
   if (c.startsWith('Copa de la R.F.E.F.')) return 'copa-rfef';
+  if (c === 'Fase de Ascenso') return 'fase-ascenso';
   return null;
 }
 
