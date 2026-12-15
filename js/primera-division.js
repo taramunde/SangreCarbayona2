@@ -176,11 +176,23 @@ document.addEventListener('DOMContentLoaded', function () {
     { id: 'segunda-b', nombre: 'Segunda División B', es: (c) => c === 'Segunda División B' },
     { id: 'tercera', nombre: 'Tercera División', es: (c) => c === 'Tercera División' },
     { id: 'fase-ascenso', nombre: 'Fase de Ascenso', icono: 'fa-arrow-trend-up', es: (c) => c === 'Fase de Ascenso' },
-    { id: 'copa-del-rey', nombre: 'Copa del Rey', copa: true, es: (c) => c.startsWith('Copa del Rey') },
-    { id: 'copa-rfef', nombre: 'Copa de la R.F.E.F.', copa: true, es: (c) => c.startsWith('Copa de la R.F.E.F.') },
+    { id: 'copa-del-rey', nombre: 'Copa del Rey', clave: 'lyc_copa_del_rey', copa: true, es: (c) => c.startsWith('Copa del Rey') },
+    { id: 'copa-rfef', nombre: 'Copa de la R.F.E.F.', clave: 'lyc_copa_rfef', copa: true, es: (c) => c.startsWith('Copa de la R.F.E.F.') },
   ];
   const MESES = ['ENE', 'FEB', 'MAR', 'ABR', 'MAY', 'JUN', 'JUL', 'AGO', 'SEP', 'OCT', 'NOV', 'DIC'];
   let competicionActiva = null;
+
+  // ── Idioma ──
+  const tr = (clave, porDefecto) => {
+    const r = typeof t === 'function' ? t(clave) : clave;
+    return r && r !== clave ? r : porDefecto;
+  };
+  const enIngles = () => window.currentLang === 'en';
+  const nombreCompeticion = (c) => (c.clave ? tr(c.clave, c.nombre) : typeof translateCompeticion === 'function' ? translateCompeticion(c.nombre) : c.nombre);
+  const MESES_EN = { ENE: 'JAN', ABR: 'APR', AGO: 'AUG', DIC: 'DEC' };
+  const fechaJornada = (f) => (f && enIngles() ? f.replace(/[A-Z]{3}$/, (m) => MESES_EN[m] || m) : f || '');
+  const tituloJornada = (n) =>
+    typeof n === 'number' ? `${tr('jornada', 'Jornada')} ${n}` : typeof translateRonda === 'function' ? translateRonda(n) : n;
   let temporadasCompeticion = {}; // temporada -> { nombre, competicion, jornadas }
 
   function datosManuales(comp) {
@@ -220,7 +232,9 @@ document.addEventListener('DOMContentLoaded', function () {
                 goleadores.push({ jugador: g.jugador, minuto: g.minuto ? g.minuto + "'" : '', equipo: lado, tipo: 'propia' });
             });
           const [, mm, dd] = p.fecha.split('-');
-          const clave = String(p.jornada);
+          // Las rondas con nombre (no número) que se jugaron en varios días,
+          // como la Previa Regional de la Copa RFEF 2007-08, van una por partido
+          const clave = typeof p.jornada === 'number' ? String(p.jornada) : `${p.jornada}|${p.fecha}`;
           jornadas[clave] = jornadas[clave] || { numero: p.jornada, fecha: `${+dd} ${MESES[+mm - 1]}`, _fecha: p.fecha, partidos: [] };
           jornadas[clave].partidos.push({
             local: p.local,
@@ -291,9 +305,10 @@ document.addEventListener('DOMContentLoaded', function () {
   function pintarCabecera(comp) {
     const h1 = document.querySelector('.page-title');
     const actual = document.querySelector('.breadcrumb .current');
-    if (h1) h1.textContent = comp.nombre;
-    if (actual) actual.textContent = comp.nombre;
-    document.title = `${comp.nombre} | Sangre Carbayona`;
+    const nombre = nombreCompeticion(comp);
+    if (h1) h1.textContent = nombre;
+    if (actual) actual.textContent = nombre;
+    document.title = `${nombre} | Sangre Carbayona`;
   }
 
   function pintarSelectorCompeticion(disponibles) {
@@ -303,13 +318,25 @@ document.addEventListener('DOMContentLoaded', function () {
       .map(
         (c) =>
           `<button type="button" class="competicion-tab${c.id === competicionActiva.id ? ' active' : ''}" data-comp="${c.id}">` +
-          `<i class="fas ${c.icono || (c.copa ? 'fa-trophy' : 'fa-list-ol')}"></i> ${c.nombre}</button>`,
+          `<i class="fas ${c.icono || (c.copa ? 'fa-trophy' : 'fa-list-ol')}"></i> ${nombreCompeticion(c)}</button>`,
       )
       .join('');
     cont.querySelectorAll('.competicion-tab').forEach((b) =>
       b.addEventListener('click', () => cambiarCompeticion(b.dataset.comp)),
     );
   }
+
+  // Al cambiar de idioma (i18n.js → setLanguage) se vuelve a pintar todo
+  // sin perder la competición, la temporada ni el filtro de rival
+  window.renderLigasYCopas = function () {
+    if (!competicionActiva) return;
+    const rival = filtroRival ? filtroRival.value : 'todos';
+    cambiarCompeticion(competicionActiva.id, temporadaActiva);
+    if (filtroRival && [...filtroRival.options].some((o) => o.value === rival)) {
+      filtroRival.value = rival;
+      aplicarFiltros();
+    }
+  };
 
   // Inicializar
   init();
@@ -394,7 +421,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // Actualizar select de rivales
     const rivalActual = filtroRival.value;
-    let html = '<option value="todos">Todos los equipos</option>';
+    let html = `<option value="todos">${tr('todos_equipos', 'Todos los equipos')}</option>`;
     Array.from(todosLosRivales)
       .sort()
       .forEach((rival) => {
@@ -497,8 +524,8 @@ document.addEventListener('DOMContentLoaded', function () {
                 <div class="jornada-header" onclick="toggleJornada(this)">
                     <div class="jornada-title">
                         <i class="fas fa-futbol"></i>
-                        ${typeof jornada.numero === 'number' ? 'Jornada ' + jornada.numero : jornada.numero}
-                        <span class="jornada-fecha">${jornada.fecha || ''}</span>
+                        ${tituloJornada(jornada.numero)}
+                        <span class="jornada-fecha">${fechaJornada(jornada.fecha)}</span>
                     </div>
                     <i class="fas fa-chevron-down jornada-toggle"></i>
                 </div>
@@ -567,11 +594,11 @@ document.addEventListener('DOMContentLoaded', function () {
     if (g.tipo === 'penalti') {
       icono = 'fa-bullseye';
       claseTipo = 'gol-penalti';
-      etiqueta = '<span class="gol-tipo">(pen.)</span>';
+      etiqueta = `<span class="gol-tipo">(${tr('lyc_pen', 'pen.')})</span>`;
     } else if (g.tipo === 'propia') {
       icono = 'fa-rotate-left';
       claseTipo = 'gol-propia';
-      etiqueta = '<span class="gol-tipo">(p.p.)</span>';
+      etiqueta = `<span class="gol-tipo">(${tr('lyc_pp', 'p.p.')})</span>`;
     }
 
     return `
@@ -584,9 +611,11 @@ document.addEventListener('DOMContentLoaded', function () {
   // «Finalizado», «Finalizado (prórroga)» o «Finalizado (prórroga, 3-0 pen.)»
   function textoFinalizado(p) {
     const extra = [];
-    if (p.prorroga) extra.push('prórroga');
-    if (p.penaltisLocal !== undefined && p.penaltisVisitante !== undefined) extra.push(`${p.penaltisLocal}-${p.penaltisVisitante} pen.`);
-    return extra.length ? `Finalizado (${extra.join(', ')})` : 'Finalizado';
+    if (p.prorroga) extra.push(tr('lyc_prorroga', 'prórroga'));
+    if (p.penaltisLocal !== undefined && p.penaltisVisitante !== undefined)
+      extra.push(`${p.penaltisLocal}-${p.penaltisVisitante} ${tr('lyc_penaltis', 'pen.')}`);
+    const fin = tr('finalizado', 'Finalizado');
+    return extra.length ? `${fin} (${extra.join(', ')})` : fin;
   }
 
   function renderPartido(partido) {
@@ -641,7 +670,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const hrefPartido = esOviedo ? urlPartido(partido._fecha) : null;
     const idPartido = esOviedo && partido._fecha ? ` id="p-${partido._fecha}"` : '';
     const enlacePartido = hrefPartido
-      ? `<a class="ver-partido" href="${hrefPartido}"><i class="fas fa-list-ul"></i> Ver partido y alineación</a>`
+      ? `<a class="ver-partido" href="${hrefPartido}"><i class="fas fa-list-ul"></i> ${tr('lyc_ver_partido', 'Ver partido y alineación')}</a>`
       : '';
 
     return `
@@ -660,8 +689,8 @@ document.addEventListener('DOMContentLoaded', function () {
                           partido.estado === 'finalizado'
                             ? textoFinalizado(partido)
                             : partido.estado === 'pendiente'
-                              ? 'Pendiente'
-                              : 'En juego'
+                              ? tr('lyc_pendiente', 'Pendiente')
+                              : tr('lyc_en_juego', 'En juego')
                         }
                     </span>
                 </div>

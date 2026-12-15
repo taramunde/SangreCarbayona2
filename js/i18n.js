@@ -48,6 +48,16 @@ const translations = {
     current_badge: 'Actual',
     ultima_badge: 'Última',
     ver_jornada: 'Ver la jornada en Ligas y Copas',
+    lyc_copa_del_rey: 'Copa del Rey',
+    lyc_copa_rfef: 'Copa de la R.F.E.F.',
+    lyc_ver_partido: 'Ver partido y alineación',
+    lyc_prorroga: 'prórroga',
+    lyc_penaltis: 'pen.',
+    lyc_pen: 'pen.',
+    lyc_pp: 'p.p.',
+    lyc_pendiente: 'Pendiente',
+    lyc_en_juego: 'En juego',
+    copa_ronda_previa_regional: 'Previa Regional',
     mas_temporadas: 'Más temporadas',
     elegir_temporada: 'Elige una temporada',
     cerrar: 'Cerrar',
@@ -671,6 +681,16 @@ const translations = {
     ultima_badge: 'Latest',
     mas_temporadas: 'More seasons',
     ver_jornada: 'See the matchday in Leagues & Cups',
+    lyc_copa_del_rey: 'Copa del Rey (King\'s Cup)',
+    lyc_copa_rfef: 'RFEF Cup',
+    lyc_ver_partido: 'See match and line-up',
+    lyc_prorroga: 'a.e.t.',
+    lyc_penaltis: 'on pens.',
+    lyc_pen: 'pen.',
+    lyc_pp: 'o.g.',
+    lyc_pendiente: 'Scheduled',
+    lyc_en_juego: 'Live',
+    copa_ronda_previa_regional: 'Regional Qualifying Round',
     elegir_temporada: 'Choose a season',
     cerrar: 'Close',
     volver_temporada_actual: 'Back to current season',
@@ -1427,6 +1447,11 @@ function setLanguage(lang) {
   // Texto al compartir con el próximo partido (calendario y portada).
   if (typeof window.actualizarTextoCompartirPartido === 'function') {
     window.actualizarTextoCompartirPartido();
+  }
+
+  // Ligas y Copas (primera-division.html)
+  if (typeof window.renderLigasYCopas === 'function') {
+    window.renderLigasYCopas();
   }
 
   // Derbis (listado y fichas): tabla, resumen y alineaciones.
