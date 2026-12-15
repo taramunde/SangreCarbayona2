@@ -209,9 +209,9 @@ CLUB_DATA.campos = [
   { id: 'chapin', nombres: [{ nombre: "Estadio Municipal de Chapín" }], ciudad: 'Jerez de la Frontera', provincia: 'Cádiz', lat: 36.689167, lon: -6.120278 },
   { id: 'santo-domingo-ejido', nombres: [{ nombre: "Estadio Municipal de Santo Domingo" }], ciudad: 'El Ejido', provincia: 'Almería', lat: 36.764189, lon: -2.800494 },
   { id: 'vicente-calderon', nombres: [{ nombre: "Estadio Vicente Calderón" }], ciudad: 'Madrid', provincia: 'Madrid', lat: 40.40167, lon: -3.72056, desaparecido: true },
-  { id: 'colombino', nombres: [{ nombre: "Estadio Colombino" }], ciudad: 'Huelva', provincia: 'Huelva', lat: 37.2577, lon: -6.9402, aprox: true, desaparecido: true },
-  { id: 'nuevo-colombino', nombres: [{ nombre: "Estadio Nuevo Colombino" }], ciudad: 'Huelva', provincia: 'Huelva', lat: 37.2464, lon: -6.9543, aprox: true },
-  { id: 'nueva-victoria-jaen', nombres: [{ nombre: "Nuevo Estadio de La Victoria" }], ciudad: 'Jaén', provincia: 'Jaén', lat: 37.7899, lon: -3.8006, aprox: true },
+  { id: 'colombino', nombres: [{ nombre: "Estadio Colombino" }], ciudad: 'Huelva', provincia: 'Huelva', lat: 37.258855, lon: -6.93704, desaparecido: true },
+  { id: 'nuevo-colombino', nombres: [{ nombre: "Estadio Nuevo Colombino" }], ciudad: 'Huelva', provincia: 'Huelva', lat: 37.246389, lon: -6.954167 },
+  { id: 'nueva-victoria-jaen', nombres: [{ nombre: "Nuevo Estadio de La Victoria" }], ciudad: 'Jaén', provincia: 'Jaén', lat: 37.775417, lon: -3.7675 },
 ];
 
 CLUB_DATA.camposClubes = {
