@@ -61,7 +61,7 @@ CLUB_DATA.campos = [
   { id: 'san-jose-llanes', nombres: [{ nombre: "Estadio San José" }], ciudad: 'Llanes', provincia: 'Asturias', lat: 43.42099, lon: -4.76375 },
   { id: 'san-gregorio', nombres: [{ nombre: "Campo de San Gregorio" }], ciudad: 'Oviedo', provincia: 'Asturias', lat: 43.3549, lon: -5.85297 },
   { id: 'hermanos-llana', nombres: [{ nombre: "Estadio Hermanos Llana" }], ciudad: 'Oviedo', provincia: 'Asturias', lat: 43.36269, lon: -5.87042 },
-  { id: 'alvarez-rabanal', nombres: [{ nombre: "Campo Juan Antonio Álvarez Rabanal" }], ciudad: 'Oviedo', provincia: 'Asturias', lat: 43.3744, lon: -5.83146 },
+  { id: 'alvarez-rabanal', nombres: [{ nombre: "Campo Juan Antonio Álvarez Rabanal" }], ciudad: 'Oviedo', provincia: 'Asturias', lat: 43.378693, lon: -5.837081 },
   { id: 'el-candin', nombres: [{ nombre: "Campo El Candín" }], ciudad: 'Tuilla (Langreo)', provincia: 'Asturias', lat: 43.32639, lon: -5.64385 },
   { id: 'la-mata-candas', nombres: [{ nombre: "Estadio La Mata" }], ciudad: 'Candás', provincia: 'Asturias', lat: 43.58975, lon: -5.77618 },
   { id: 'el-bayu', nombres: [{ nombre: "Estadio El Bayu" }], ciudad: 'Pola de Siero', provincia: 'Asturias', lat: 43.38407, lon: -5.66025 },
