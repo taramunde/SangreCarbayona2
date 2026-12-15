@@ -219,6 +219,19 @@ function quienPasaPenaltis(p) {
   );
 }
 
+// Id de la competición en «Ligas y Copas» (primera-division.html?comp=),
+// o null si esa página no la tiene (Fase de Ascenso, etc.)
+function idLigasYCopas(competicion) {
+  const c = competicion || '';
+  if (c === 'Primera División') return 'primera';
+  if (c === 'Segunda División') return 'segunda';
+  if (c === 'Segunda División B') return 'segunda-b';
+  if (c === 'Tercera División') return 'tercera';
+  if (c.startsWith('Copa del Rey')) return 'copa-del-rey';
+  if (c.startsWith('Copa de la R.F.E.F.')) return 'copa-rfef';
+  return null;
+}
+
 function enlaceFicha(jugador, tid) {
   if (!jugador.tieneFicha) return e(jugador.nombre);
   return `<a href="../fichas/${e(jugador.codigo)}-${e(tid)}.html">${e(jugador.nombre)}</a>`;
@@ -737,6 +750,7 @@ partidos.forEach((p, i) => {
         <section class="bloque">
           <h2>${bi('Más partidos', 'More matches')}</h2>
           <ul class="lista-simple">
+            ${idLigasYCopas(p.competicion) ? `<li><a href="../primera-division.html?comp=${idLigasYCopas(p.competicion)}&amp;season=${e(p.tid)}#p-${e(p.fecha)}">${bi(`Ver la jornada en Ligas y Copas (${e(p.competicion)})`, `See the matchday in Leagues &amp; Cups (${e(competicionEn(p.competicion))})`)}</a></li>` : ''}
             <li><a href="${slugTemporada(p.tid)}.html">${bi(`Todos los partidos de la temporada ${e(temporadaNom)}`, `All matches of the ${e(temporadaNom)} season`)}</a></li>
             <li><a href="${slugRival(p.club)}.html">${bi(`Historial contra ${e(p.club)} (${nPartidosTxt(rival.partidos.length)})`, `Head-to-head vs ${e(p.club)} (${rival.partidos.length} ${rival.partidos.length === 1 ? 'match' : 'matches'})`)}</a></li>
           </ul>

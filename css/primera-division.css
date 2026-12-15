@@ -599,3 +599,43 @@
     font-size: 0.8rem;
   }
 }
+
+/* Enlaces del partido del Oviedo: a su página (alineación) y a las fichas
+   de los goleadores. Con #p-AAAA-MM-DD en la URL el partido sale resaltado. */
+.ver-partido {
+  width: 100%;
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+.ver-partido i {
+  margin-right: 6px;
+}
+
+.ver-partido:hover {
+  text-decoration: underline;
+}
+
+.gol-info a.gol-ficha {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px dotted currentColor;
+}
+
+.gol-info a.gol-ficha:hover {
+  color: var(--primary-color);
+}
+
+.partido-item.partido-destacado {
+  box-shadow: 0 0 0 3px var(--secondary-color) inset;
+  animation: partido-destacado 1.6s ease 2;
+}
+
+@keyframes partido-destacado {
+  50% {
+    background: rgba(255, 204, 0, 0.25);
+  }
+}

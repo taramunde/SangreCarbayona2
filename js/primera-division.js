@@ -201,7 +201,7 @@ document.addEventListener('DOMContentLoaded', function () {
           if (!p.competicion || !comp.es(p.competicion)) return;
           const P = (partidos[p.fecha] = partidos[p.fecha] || { p, goles: [], maxMin: 0 });
           P.maxMin = Math.max(P.maxMin, p.minutos || 0);
-          if (!portero) for (let i = 0; i < (p.goles || 0); i++) P.goles.push(m.apodo || j.codigo);
+          if (!portero) for (let i = 0; i < (p.goles || 0); i++) P.goles.push({ nombre: m.apodo || j.codigo, codigo: j.codigo });
         });
       });
       const lista = Object.values(partidos);
@@ -211,7 +211,7 @@ document.addEventListener('DOMContentLoaded', function () {
         .sort((a, b) => a.p.fecha.localeCompare(b.p.fecha))
         .forEach(({ p, goles, maxMin }) => {
           const lado = p.local === 'Real Oviedo' ? 'local' : 'visitante';
-          const goleadores = goles.map((jugador) => ({ jugador, minuto: '', equipo: lado }));
+          const goleadores = goles.map((g) => ({ jugador: g.nombre, codigo: g.codigo, minuto: '', equipo: lado }));
           propias
             .filter((g) => g.fecha === p.fecha)
             .forEach((g) => {
@@ -228,6 +228,7 @@ document.addEventListener('DOMContentLoaded', function () {
             golesVisitante: p.golesVisitante,
             estado: 'finalizado',
             prorroga: maxMin > 90,
+            _fecha: p.fecha,
             goleadores,
           });
         });
@@ -249,7 +250,16 @@ document.addEventListener('DOMContentLoaded', function () {
         m.jornadas.forEach((jm) => {
           const i = jornadas.findIndex((jg) => String(jg.numero) === String(jm.numero));
           const fechaGen = i >= 0 ? jornadas[i]._fecha : '';
-          if (i >= 0) jornadas[i] = { ...jm, _fecha: fechaGen };
+          // La fecha del partido del Oviedo sale de data-historico (sirve
+          // para enlazar con su página y con las fichas)
+          if (i >= 0)
+            jornadas[i] = {
+              ...jm,
+              _fecha: fechaGen,
+              partidos: (jm.partidos || []).map((pm) =>
+                pm.local === 'Real Oviedo' || pm.visitante === 'Real Oviedo' ? { ...pm, _fecha: fechaGen } : pm,
+              ),
+            };
           else jornadas.push(jm);
         });
       }
@@ -475,6 +485,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // Re-aplicar estado de colapsado/expandido
     updateToggleButtons();
+    irAlPartidoDelHash();
   }
 
   function renderJornada(jornada, partidos) {
@@ -495,6 +506,55 @@ document.addEventListener('DOMContentLoaded', function () {
         `;
   }
 
+  // ── Enlaces con las fichas y con la página de cada partido ──
+  function normNombre(t) {
+    return String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[Đđ]/g, 'd').toLowerCase().trim();
+  }
+
+  // Página del partido (partidos/{slug}.html) según js/data-indice-partidos.js
+  function urlPartido(fecha) {
+    if (typeof INDICE_PARTIDOS === 'undefined' || !fecha) return null;
+    const slug = INDICE_PARTIDOS[`${temporadaActiva}|${fecha}`];
+    return slug ? `partidos/${slug}.html` : null;
+  }
+
+  // Ficha del goleador del Oviedo en esa temporada (por código, o por apodo
+  // si el gol viene de data-primera-division.js)
+  function urlFichaGoleador(g) {
+    if (g.tipo === 'propia') return null;
+    const T = (CLUB_DATA.temporadas || {})[temporadaActiva];
+    if (!T) return null;
+    const maestro = CLUB_DATA.jugadoresMaestro || {};
+    let codigo = g.codigo;
+    if (!codigo) {
+      const n = normNombre(g.jugador);
+      const j = (T.jugadores || []).find((x) => {
+        const m = maestro[x.codigo] || {};
+        return normNombre(m.apodo) === n || normNombre(m.nombreCompleto) === n;
+      });
+      codigo = j && j.codigo;
+    }
+    const m = codigo && maestro[codigo];
+    if (!m || !(m.nombreCompleto || m.imagen)) return null;
+    return `fichas/${codigo}-${temporadaActiva}.html`;
+  }
+
+  // Si se llega con #p-AAAA-MM-DD (desde una ficha o la página del
+  // partido), se baja hasta ese partido y se resalta (solo la primera vez)
+  var hashAtendido = false;
+  function irAlPartidoDelHash() {
+    if (hashAtendido) return;
+    hashAtendido = true;
+    const m = /^#p-(\d{4}-\d{2}-\d{2})$/.exec(location.hash);
+    if (!m) return;
+    const el = document.getElementById('p-' + m[1]);
+    if (!el) return;
+    const seccion = el.closest('.jornada-section');
+    if (seccion) seccion.classList.remove('collapsed');
+    el.classList.add('partido-destacado');
+    setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'center' }), 150);
+  }
+
   // Icono, texto y clase CSS según el tipo de gol (normal, penalti o propia puerta)
   function renderGolInfo(g) {
     let icono = 'fa-futbol';
@@ -513,7 +573,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     return `
         <span class="gol-info ${claseTipo}">
-            <i class="fas ${icono}"></i> ${g.jugador} ${g.minuto} ${etiqueta}
+            <i class="fas ${icono}"></i> ${g._ficha ? `<a href="${g._ficha}" class="gol-ficha">${g.jugador}</a>` : g.jugador} ${g.minuto} ${etiqueta}
         </span>
     `;
   }
@@ -535,8 +595,10 @@ document.addEventListener('DOMContentLoaded', function () {
     // Renderizar goleadores
     let goleadoresHtml = '';
     if (partido.goleadores && partido.goleadores.length > 0) {
-      const golesL = partido.goleadores.filter((g) => g.equipo === 'local');
-      const golesV = partido.goleadores.filter((g) => g.equipo === 'visitante');
+      const ladoOviedo = partido.local === 'Real Oviedo' ? 'local' : 'visitante';
+      const conFicha = (g) => (esOviedo && g.equipo === ladoOviedo ? { ...g, _ficha: urlFichaGoleador(g) } : g);
+      const golesL = partido.goleadores.filter((g) => g.equipo === 'local').map(conFicha);
+      const golesV = partido.goleadores.filter((g) => g.equipo === 'visitante').map(conFicha);
 
       goleadoresHtml = '<div class="goleadores">';
 
@@ -565,8 +627,14 @@ document.addEventListener('DOMContentLoaded', function () {
       goleadoresHtml += '</div>';
     }
 
+    const hrefPartido = esOviedo ? urlPartido(partido._fecha) : null;
+    const idPartido = esOviedo && partido._fecha ? ` id="p-${partido._fecha}"` : '';
+    const enlacePartido = hrefPartido
+      ? `<a class="ver-partido" href="${hrefPartido}"><i class="fas fa-list-ul"></i> Ver partido y alineación</a>`
+      : '';
+
     return `
-            <div class="partido-item ${highlightClass}">
+            <div class="partido-item ${highlightClass}"${idPartido}>
                 <div class="equipo-local">
                     <span class="nombre-equipo">${partido.local}</span>
                     <img src="${escudoLocal}" alt="${partido.local}" class="escudo-equipo" 
@@ -592,6 +660,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     <span class="nombre-equipo">${partido.visitante}</span>
                 </div>
                 ${goleadoresHtml}
+                ${enlacePartido}
             </div>
         `;
   }

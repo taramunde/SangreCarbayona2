@@ -1777,3 +1777,28 @@
   color: #c4302b;
   margin-left: 6px;
 }
+
+/* Icono que lleva a la jornada en «Ligas y Copas»: por encima del
+   enlace invisible que cubre la tarjeta (.match-card-link, z-index 2) */
+.match-jornada-link {
+  position: relative;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  margin-left: 6px;
+  border-radius: 50%;
+  background: var(--primary-color, #0033a0);
+  color: #fff;
+  font-size: 0.7rem;
+  vertical-align: middle;
+  text-decoration: none;
+}
+
+.match-jornada-link:hover,
+.match-jornada-link:focus-visible {
+  background: #ffd700;
+  color: #0033a0;
+}

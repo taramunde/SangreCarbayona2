@@ -131,6 +131,29 @@ function enlaceTarjetaPartido(partido) {
   };
 }
 
+// Enlace a la jornada en «Ligas y Copas» (primera-division.html), que
+// baja hasta el partido y lo resalta. Solo competiciones que tiene esa
+// página (Fase de Ascenso, amistosos... se quedan sin él).
+function idCompeticionLigasYCopas(competicion) {
+  const c = competicion || '';
+  if (c === 'Primera División') return 'primera';
+  if (c === 'Segunda División') return 'segunda';
+  if (c === 'Segunda División B') return 'segunda-b';
+  if (c === 'Tercera División') return 'tercera';
+  if (c.startsWith('Copa del Rey')) return 'copa-del-rey';
+  if (c.startsWith('Copa de la R.F.E.F.')) return 'copa-rfef';
+  return null;
+}
+
+function enlaceLigasYCopas(partido) {
+  const comp = idCompeticionLigasYCopas(partido.competicion);
+  if (!comp || !partido._temporadaId || !partido.fecha) return '';
+  const prefijo = window.location.pathname.includes('/fichas/') ? '../' : '';
+  const href = `${prefijo}primera-division.html?comp=${comp}&season=${partido._temporadaId}#p-${partido.fecha}`;
+  const titulo = (typeof t === 'function' && t('ver_jornada')) || 'Ver la jornada';
+  return `<a class="match-jornada-link" href="${href}" title="${titulo}" aria-label="${titulo}"><i class="fas fa-list-ol"></i></a>`;
+}
+
 // Partidos antiguos con resumen en YouTube (js/data-resumenes.js):
 // icono ▶ en la tarjeta para saber cuáles tienen vídeo antes de entrar.
 let _fechasConResumen = null;
@@ -2109,7 +2132,7 @@ const App = {
           <div class="match-competition-info">
             <span class="competition-name">
               ${translateCompeticion(compNombre)} · ${jorTexto}
-              ${tempBadge}${iconoResumenVideo(partido)}
+              ${tempBadge}${iconoResumenVideo(partido)}${enlaceLigasYCopas(partido)}
             </span>
             <div class="match-teams-result">
               <span class="team-home">${partido.local}</span>
@@ -3165,7 +3188,7 @@ const App = {
             <div class="match-competition-info">
               <span class="competition-name">
                 ${translateCompeticion(compNombre)} · ${jorTexto}
-                ${tempBadge}${iconoResumenVideo(partido)}
+                ${tempBadge}${iconoResumenVideo(partido)}${enlaceLigasYCopas(partido)}
               </span>
               <div class="match-teams-result">
                 <span class="team-home">${partido.local}</span>
