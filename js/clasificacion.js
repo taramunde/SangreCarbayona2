@@ -1272,8 +1272,8 @@
     {
       equipo1: 'C.D. Eldense',
       equipo2: 'F.C. Andorra',
-      goles1: null,
-      goles2: null,
+      goles1: 1,
+      goles2: 2,
     },
     {
       equipo1: 'Granada C.F.',
