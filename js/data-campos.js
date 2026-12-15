@@ -208,6 +208,10 @@ CLUB_DATA.campos = [
   { id: 'nuevo-vivero', nombres: [{ nombre: "Estadio Nuevo Vivero" }], ciudad: 'Badajoz', provincia: 'Badajoz', lat: 38.858922, lon: -7.005886 },
   { id: 'chapin', nombres: [{ nombre: "Estadio Municipal de Chapín" }], ciudad: 'Jerez de la Frontera', provincia: 'Cádiz', lat: 36.689167, lon: -6.120278 },
   { id: 'santo-domingo-ejido', nombres: [{ nombre: "Estadio Municipal de Santo Domingo" }], ciudad: 'El Ejido', provincia: 'Almería', lat: 36.764189, lon: -2.800494 },
+  { id: 'vicente-calderon', nombres: [{ nombre: "Estadio Vicente Calderón" }], ciudad: 'Madrid', provincia: 'Madrid', lat: 40.40167, lon: -3.72056, desaparecido: true },
+  { id: 'colombino', nombres: [{ nombre: "Estadio Colombino" }], ciudad: 'Huelva', provincia: 'Huelva', lat: 37.2577, lon: -6.9402, aprox: true, desaparecido: true },
+  { id: 'nuevo-colombino', nombres: [{ nombre: "Estadio Nuevo Colombino" }], ciudad: 'Huelva', provincia: 'Huelva', lat: 37.2464, lon: -6.9543, aprox: true },
+  { id: 'nueva-victoria-jaen', nombres: [{ nombre: "Nuevo Estadio de La Victoria" }], ciudad: 'Jaén', provincia: 'Jaén', lat: 37.7899, lon: -3.8006, aprox: true },
 ];
 
 CLUB_DATA.camposClubes = {
@@ -309,7 +313,10 @@ CLUB_DATA.camposClubes = {
   'Real Madrid': 'bernabeu',
   'Real Madrid Castilla': 'alfredo-di-stefano',
   'Real Madrid C': 'alfredo-di-stefano',
-  'Club Atlético de Madrid': 'metropolitano',
+  'Club Atlético de Madrid': [{ campo: 'vicente-calderon', hasta: '2017-06-30' }, { campo: 'metropolitano', desde: '2017-07-01' }],
+  'C.F. Extremadura': 'francisco-de-la-hera',
+  'Real Jaén C.F.': 'nueva-victoria-jaen',
+  'R.C. Recreativo de Huelva': [{ campo: 'colombino', hasta: '2001-12-31' }, { campo: 'nuevo-colombino', desde: '2002-01-01' }],
   'Club Atlético de Madrid B': 'cerro-del-espino',
   'C.F. Rayo Majadahonda': 'cerro-del-espino',
   'Rayo Vallecano': 'vallecas',

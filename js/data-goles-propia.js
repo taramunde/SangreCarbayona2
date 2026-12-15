@@ -37,6 +37,15 @@
 /* global CLUB_DATA */
 
 CLUB_DATA.golesEnPropia = [
+  // ── 2001/02 ───────────────────────────────────────────────
+  {
+    fecha: '2001-09-16',
+    jugador: 'Quique',
+    equipo: 'Real Jaén C.F.',
+    minuto: 52,
+    fuente: 'https://www.bdfutbol.com/es/p/p.php?id=109640',
+  },
+
   // ── 2002/03 ───────────────────────────────────────────────
   {
     fecha: '2002-11-10',

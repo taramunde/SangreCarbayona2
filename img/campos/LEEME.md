@@ -195,3 +195,7 @@ del paso 2 va en `CLUB_DATA.camposExcepciones`, con la fecha del partido.
 | nuevovivero | Estadio Nuevo Vivero | Badajoz |
 | chapin | Estadio Municipal de Chapín | Jerez de la Frontera |
 | santodomingoejido | Estadio Municipal de Santo Domingo | El Ejido |
+| vicentecalderon | Estadio Vicente Calderón | Madrid |
+| colombino | Estadio Colombino | Huelva |
+| nuevocolombino | Estadio Nuevo Colombino | Huelva |
+| nuevavictoriajaen | Nuevo Estadio de La Victoria | Jaén |
