@@ -2299,4 +2299,49 @@ CLUB_DATA.temporadas['2002-03'] = {
 
 
 
+// ===================================
+// TEMPORADA 2001/02
+// ===================================
+CLUB_DATA.temporadas['2001-02'] = {
+  // 7º en Segunda División con 58 puntos (casa: 7G 10E 4P, 21-19;
+  // fuera: 6G 9E 6P, 20-21). Primera temporada en Segunda tras el
+  // descenso de 2001.
+  // Copa del Rey: 1/32 Real Sporting de Gijón 4-2 Real Oviedo
+  // (Óscar Álvarez y Geni).
+  competicion: 'Segunda División',
+  grupo: 'null',
+
+  estadisticasEquipo: {
+    posicion: 7,
+    desglose: {
+      'Segunda División': {
+        partidos:    42,
+        victorias:   13,
+        empates:     19,
+        derrotas:    10,
+        golesFavor:  41,
+        golesContra: 40,
+      },
+      'Copa del Rey (Juan Carlos I)': {
+        partidos:    1,
+        victorias:   0,
+        empates:     0,
+        derrotas:    1,
+        golesFavor:  2,
+        golesContra: 4,
+      },
+    },
+  },
+
+  jugadores: [
+
+  ],
+
+  // ENTRENADORES
+  cuerpoTecnico: [
+
+  ],
+};
+
+
 window.CLUB_DATA = CLUB_DATA;
