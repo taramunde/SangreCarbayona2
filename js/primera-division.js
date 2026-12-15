@@ -571,18 +571,24 @@ document.addEventListener('DOMContentLoaded', function () {
 
   // Si se llega con #p-AAAA-MM-DD (desde una ficha o la página del
   // partido), se baja hasta ese partido y se resalta (solo la primera vez)
+  // La página se vuelve a pintar al cargar la cabecera (idioma), así que
+  // el resaltado se reaplica en cada pintado y solo se baja hasta él la
+  // primera vez (o mientras no se haya podido bajar).
   var hashAtendido = false;
   function irAlPartidoDelHash() {
-    if (hashAtendido) return;
-    hashAtendido = true;
     const m = /^#p-(\d{4}-\d{2}-\d{2})$/.exec(location.hash);
     if (!m) return;
     const el = document.getElementById('p-' + m[1]);
     if (!el) return;
     const seccion = el.closest('.jornada-section');
-    if (seccion) seccion.classList.remove('collapsed');
+    if (!hashAtendido && seccion) seccion.classList.remove('collapsed');
     el.classList.add('partido-destacado');
-    setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'center' }), 150);
+    if (hashAtendido) return;
+    hashAtendido = true;
+    setTimeout(() => {
+      const e2 = document.getElementById('p-' + m[1]);
+      if (e2) e2.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }, 400);
   }
 
   // Icono, texto y clase CSS según el tipo de gol (normal, penalti o propia puerta)

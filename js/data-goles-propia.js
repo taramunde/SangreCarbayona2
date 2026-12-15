@@ -294,6 +294,15 @@ CLUB_DATA.golesEnPropia = [
     fuente: 'https://www.worldfootball.net/report/segunda-division-2022-2023-levante-ud-real-oviedo/liveticker/',
   },
 
+  // ── 2023/24 ───────────────────────────────────────────────
+  {
+    fecha: '2023-12-10',
+    jugador: 'Álvaro Mantilla',
+    equipo: 'Racing de Santander',
+    minuto: 18,
+    fuente: 'https://www.transfermarkt.mx/real-racing-club-_real-oviedo/index/spielbericht/4116603',
+  },
+
   // ── 2024/25 ───────────────────────────────────────────────
   {
     fecha: '2025-03-30',
