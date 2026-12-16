@@ -1435,10 +1435,10 @@ CLUB_DATA.detallesPartidos = {
     arbitro: 'César Soto Grado',
     espectadores: 18074,
     tarjetas: [
-      { jugador: 'Mossa', minuto: "44'", tipo: 'amarilla', equipo: 'local', codigo: 'jose-maria-angresola-jimenez' },
-      { jugador: 'Bolaño', minuto: "49'", tipo: 'amarilla', equipo: 'local', codigo: 'christian-fernandez-salas' },
+      { jugador: 'Mossa', minuto: "45+1'", tipo: 'amarilla', equipo: 'local', codigo: 'jose-maria-angresola-jimenez' },
+      { jugador: 'Bolaño', minuto: "50'", tipo: 'amarilla', equipo: 'local', codigo: 'christian-fernandez-salas' },
       { jugador: 'Ramón Folch', minuto: "57'", tipo: 'amarilla', equipo: 'local', codigo: 'ramon-folch-frigola' },
-      { jugador: 'Champagne', minuto: "85'", tipo: 'amarilla', equipo: 'local', codigo: 'nereo-champagne' },
+      { jugador: 'Champagne', minuto: "86'", tipo: 'amarilla', equipo: 'local', codigo: 'nereo-champagne' },
       { jugador: 'Álex Bergantiños', minuto: "59'", tipo: 'amarilla', equipo: 'visitante' },
     ],
   },
