@@ -338,6 +338,37 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   };
 
+
+  // ── Volver atrás sin perder el sitio ──
+  // La lista se pinta con JavaScript, así que el navegador no sabe
+  // devolver la posición al volver de «Ver partido y alineación»: se
+  // guarda al salir (por cada competición y temporada) y se recupera.
+  var CLAVE_POS = 'lyc-pos';
+  var posPendiente = null;
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  function guardarPosicion() {
+    try {
+      sessionStorage.setItem(
+        CLAVE_POS,
+        JSON.stringify({
+          url: location.pathname + location.search,
+          y: Math.round(window.scrollY),
+          rival: filtroRival ? filtroRival.value : 'todos',
+          resultado: filtroResultado ? filtroResultado.value : 'todos',
+          soloOviedo: soloOviedo ? soloOviedo.checked : true,
+        }),
+      );
+    } catch (e) { /* sin sessionStorage */ }
+  }
+  function leerPosicion() {
+    try {
+      const p = JSON.parse(sessionStorage.getItem(CLAVE_POS) || 'null');
+      return p && p.url === location.pathname + location.search ? p : null;
+    } catch (e) { return null; }
+  }
+  window.addEventListener('pagehide', guardarPosicion);
+  document.addEventListener('click', (e) => { if (e.target.closest('a')) guardarPosicion(); });
+
   // Inicializar
   init();
 
@@ -350,8 +381,19 @@ document.addEventListener('DOMContentLoaded', function () {
     const disponibles = COMPETICIONES.filter((c) => Object.keys(datosCompeticion(c)).length);
     window._competicionesDisponibles = disponibles;
     const pedida = disponibles.find((c) => c.id === leerParametro('comp'));
+    const guardada = leerPosicion();
     cambiarCompeticion((pedida || disponibles[0]).id, leerParametro('season'));
     setupEventListeners();
+    if (guardada) {
+      if (soloOviedo) soloOviedo.checked = guardada.soloOviedo;
+      if (filtroResultado) filtroResultado.value = guardada.resultado;
+      if (filtroRival && [...filtroRival.options].some((o) => o.value === guardada.rival)) filtroRival.value = guardada.rival;
+      // se reaplica en cada pintado durante un momento (la cabecera y el
+      // idioma vuelven a pintar la lista justo después de cargar)
+      posPendiente = guardada.y;
+      setTimeout(() => { posPendiente = null; }, 2500);
+      aplicarFiltros();
+    }
   }
 
   function cambiarCompeticion(id, temporadaPedida) {
@@ -516,6 +558,10 @@ document.addEventListener('DOMContentLoaded', function () {
     // Re-aplicar estado de colapsado/expandido
     updateToggleButtons();
     irAlPartidoDelHash();
+    if (posPendiente !== null) {
+      const y = posPendiente;
+      requestAnimationFrame(() => window.scrollTo(0, y));
+    }
   }
 
   function renderJornada(jornada, partidos) {
@@ -584,11 +630,59 @@ document.addEventListener('DOMContentLoaded', function () {
     if (!hashAtendido && seccion) seccion.classList.remove('collapsed');
     el.classList.add('partido-destacado');
     if (hashAtendido) return;
+    if (posPendiente !== null) { hashAtendido = true; return; }
     hashAtendido = true;
     setTimeout(() => {
       const e2 = document.getElementById('p-' + m[1]);
       if (e2) e2.scrollIntoView({ behavior: 'smooth', block: 'center' });
     }, 400);
+  }
+
+  // Tarjetas, estadio, árbitro y espectadores (js/data-detalles-partidos.js)
+  function detallesDe(partido) {
+    const D = CLUB_DATA.detallesPartidos;
+    return D && partido._fecha ? D[partido._fecha] || null : null;
+  }
+
+  function renderTarjeta(x) {
+    const icono = (c) => `<span class="tarjeta-icono ${c}"></span>`;
+    let iconos, mins;
+    if (x.tipo === 'doble') { iconos = icono('amarilla') + icono('roja'); mins = `${x.minuto} · ${x.minuto2 || ''}`; }
+    else if (x.tipo === 'doble-roja') { iconos = icono('amarilla') + icono('roja'); mins = `${x.minuto} · ${x.minuto2 || ''}`; }
+    else { iconos = icono(x.tipo === 'roja' ? 'roja' : 'amarilla'); mins = x.minuto || ''; }
+    const titulo =
+      x.tipo === 'doble' ? tr('lyc_doble_amarilla', 'Doble amarilla (expulsado)')
+      : x.tipo === 'doble-roja' ? tr('lyc_amarilla_y_roja', 'Amarilla y después roja directa')
+      : x.tipo === 'roja' ? tr('lyc_roja_directa', 'Roja directa') : tr('lyc_amarilla', 'Amarilla');
+    const ficha = x.codigo ? urlFichaGoleador({ codigo: x.codigo }) : null;
+    const nombre = ficha ? `<a href="${ficha}" class="gol-ficha">${x.jugador}</a>` : x.jugador;
+    const banq = x.banquillo ? ` <span class="gol-tipo">(${tr('lyc_banquillo', 'banquillo')})</span>` : '';
+    const clase = x.tipo === 'amarilla' ? '' : ' tarjeta-expulsion';
+    return `<span class="gol-info tarjeta-info${clase}" title="${titulo}">${iconos} ${nombre} ${mins}${banq}</span>`;
+  }
+
+  function renderDetalles(partido) {
+    const d = detallesDe(partido);
+    if (!d) return '';
+    let html = '';
+    const tj = d.tarjetas || [];
+    if (tj.length) {
+      const L = tj.filter((x) => x.equipo === 'local'), V = tj.filter((x) => x.equipo === 'visitante');
+      html += `<div class="goleadores tarjetas-partido">
+          <span class="tarjetas-titulo">${tr('lyc_tarjetas', 'Tarjetas')}</span>
+          ${L.length ? `<div class="goles-equipo"><span class="goles-equipo-nombre">${partido.local}</span><div class="goles-local">${L.map(renderTarjeta).join('')}</div></div>` : ''}
+          ${V.length ? `<div class="goles-equipo"><span class="goles-equipo-nombre">${partido.visitante}</span><div class="goles-visitante">${V.map(renderTarjeta).join('')}</div></div>` : ''}
+        </div>`;
+    }
+    const info = [];
+    if (d.estadio) info.push(`<span><i class="fas fa-location-dot"></i> ${d.estadio}</span>`);
+    if (d.arbitro) info.push(`<span title="${tr('lyc_arbitro', 'Árbitro')}"><i class="fas fa-flag"></i> ${d.arbitro}</span>`);
+    if (d.espectadores) {
+      const n = d.espectadores.toLocaleString(enIngles() ? 'en-GB' : 'es-ES');
+      info.push(`<span><i class="fas fa-users"></i> ${d.aprox ? '≈ ' : ''}${n} ${tr('lyc_espectadores', 'espectadores')}</span>`);
+    }
+    if (info.length) html += `<div class="partido-datos">${info.join('')}</div>`;
+    return html;
   }
 
   // Icono, texto y clase CSS según el tipo de gol (normal, penalti o propia puerta)
@@ -706,6 +800,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     <span class="nombre-equipo">${partido.visitante}</span>
                 </div>
                 ${goleadoresHtml}
+                ${esOviedo ? renderDetalles(partido) : ''}
                 ${enlacePartido}
             </div>
         `;

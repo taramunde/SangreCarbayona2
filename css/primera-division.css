@@ -639,3 +639,64 @@
     background: rgba(255, 204, 0, 0.25);
   }
 }
+
+/* Tarjetas de los dos equipos y datos del partido (estadio, árbitro,
+   espectadores), de js/data-detalles-partidos.js */
+.tarjetas-partido {
+  margin-top: 10px;
+}
+
+.tarjetas-titulo {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--gray-600, #666);
+  margin-bottom: 8px;
+}
+
+.tarjeta-icono {
+  display: inline-block;
+  width: 10px;
+  height: 14px;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12);
+}
+
+.tarjeta-icono.amarilla {
+  background: #f5c400;
+}
+
+.tarjeta-icono.roja {
+  background: #d62828;
+}
+
+.tarjeta-icono + .tarjeta-icono {
+  margin-left: -4px;
+  transform: rotate(10deg);
+}
+
+.gol-info.tarjeta-expulsion {
+  border-color: #e7a3a3;
+  background: #fff5f5;
+}
+
+.partido-datos {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 18px;
+  font-size: 0.8rem;
+  color: var(--gray-600, #666);
+}
+
+.partido-datos i {
+  color: var(--secondary-color);
+  margin-right: 4px;
+}
+
+.goleadores + .tarjetas-partido {
+  margin-top: -18px;
+}
