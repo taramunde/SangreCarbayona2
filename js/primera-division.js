@@ -64,6 +64,7 @@ document.addEventListener('DOMContentLoaded', function () {
     'Levante',
     'Madrid',
     'Mallorca',
+    'Numancia',
     'Osasuna',
     'RayoVallecano',
     'RealSociedad',
@@ -126,6 +127,7 @@ document.addEventListener('DOMContentLoaded', function () {
     'ce sabadell': 'Sabadell',
     'rc deportivo': 'DeportivoACoruna',
     'deportivo de la coruna': 'DeportivoACoruna',
+    'rc deportivo de la coruna': 'DeportivoACoruna',
     'cd leganes': 'Leganes',
   };
 

@@ -231,6 +231,14 @@ CLUB_DATA.golesEnPropia = [
     minuto: 57,
     fuente: 'https://www.laliga.com/partido/temporada-2017-2018-laliga-1-2-3-real-oviedo-cd-numancia-16',
   },
+  {
+    // Disparo de Saúl Berjón al poste que rebota en el portero (acta).
+    fecha: '2018-01-20',
+    jugador: 'René Román',
+    equipo: 'U.D. Almería',
+    minuto: 71,
+    fuente: 'https://www.bdfutbol.com/es/p/p.php?id=129970',
+  },
 
   // ── 2018/19 ───────────────────────────────────────────────
   {
