@@ -65,7 +65,6 @@ document.addEventListener('DOMContentLoaded', function () {
     'Madrid',
     'Mallorca',
     'Osasuna',
-    'Oviedo',
     'RayoVallecano',
     'RealSociedad',
     'Sabadell',
@@ -108,7 +107,6 @@ document.addEventListener('DOMContentLoaded', function () {
     'sd eibar': 'Eibar',
     'rc celta de vigo': 'CeltaVigo',
     'celta de vigo': 'CeltaVigo',
-    'real oviedo': 'Oviedo',
     'girona fc': 'Girona',
     'granada cf': 'Granada',
     'elche cf': 'Elche',
@@ -144,6 +142,15 @@ document.addEventListener('DOMContentLoaded', function () {
   function getEscudoEquipo(nombre) {
     const normalizado = normalizarNombreEquipo(nombre);
     if (!normalizado) return null;
+
+    // Real Oviedo (y sus filiales): el escudo de la temporada que se
+    // está viendo (CLUB_DATA.escudosEpoca, js/data-escudos.js).
+    if (normalizado.replace(/\s+/g, '').includes('realoviedo')) {
+      const epoca =
+        CLUB_DATA.escudoEnEpoca &&
+        CLUB_DATA.escudoEnEpoca('Real Oviedo', temporadaActiva);
+      return epoca || 'img/escudos/realoviedo-2019-actualidad.webp';
+    }
 
     if (ESCUDOS_ALIAS[normalizado]) {
       return `img/escudos/${ESCUDOS_ALIAS[normalizado]}.webp`;

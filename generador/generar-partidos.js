@@ -142,7 +142,15 @@ function claseNombreEquipo(texto) {
   return '';
 }
 
-function escudoDe(nombre) {
+// Con temporada (tid), si el club tiene escudos por época
+// (CLUB_DATA.escudosEpoca en js/data-escudos.js), sale el de esa temporada.
+function escudoDe(nombre, tid) {
+  const epoca =
+    tid && CLUB_DATA.escudoEnEpoca ? CLUB_DATA.escudoEnEpoca(nombre, tid) : null;
+  if (epoca) {
+    if (fs.existsSync(path.join(__dirname, '..', epoca))) return `../${epoca}`;
+    escudosAusentes.add(`${nombre} (${tid}) → ${epoca}`);
+  }
   const clave = claveEquipo(nombre);
   if (escudoPorClave.has(clave)) return escudoPorClave.get(clave);
   const primero =
@@ -158,8 +166,8 @@ function escudoDe(nombre) {
   return null;
 }
 
-function htmlEscudo(nombre, clase = 'escudo') {
-  const src = escudoDe(nombre);
+function htmlEscudo(nombre, clase = 'escudo', tid) {
+  const src = escudoDe(nombre, tid);
   if (src) {
     return `<img class="${clase}" src="${src}" alt="Escudo ${e(nombre)}" width="76" height="76" loading="lazy" />`;
   }
@@ -621,7 +629,7 @@ partidos.forEach((p, i) => {
   const equipoHtml = (
     nombre,
   ) => `<div class="marcador-equipo${nombre === OVIEDO ? ' es-oviedo' : ''}">
-            ${htmlEscudo(nombre === OVIEDO ? nombre : p.club)}
+            ${htmlEscudo(nombre === OVIEDO ? nombre : p.club, 'escudo', p.tid)}
             <span class="${['nombre', claseNombreEquipo(nombre)].filter(Boolean).join(' ')}">${nombre === OVIEDO ? e(nombre) : `<a href="${slugRival(p.club)}.html">${e(nombre)}</a>`}</span>
             ${nombre !== OVIEDO && nombreAntiguo ? `<span class="nombre-actual">${(clubInfo.get(claveEquipo(p.club)) || {}).desaparecido ? e(p.club) : bi(`hoy ${e(p.club)}`, `now ${e(p.club)}`)}</span>` : ''}
           </div>`;
@@ -793,8 +801,8 @@ partidos.forEach((p, i) => {
           linea: compYJornadaEs,
           local: p.local,
           visitante: p.visitante,
-          escudoLocal: escudoDe(p.local),
-          escudoVisitante: escudoDe(p.visitante),
+          escudoLocal: escudoDe(p.local, p.tid),
+          escudoVisitante: escudoDe(p.visitante, p.tid),
           centro: marcador(p).replace(/\s*\(.*$/, ''),
           centroPeq:
             p.penaltisLocal !== null && p.penaltisLocal !== undefined

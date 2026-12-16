@@ -2693,7 +2693,7 @@
     panel.setAttribute('aria-label', 'Pregúntale al Carbayón');
     panel.innerHTML = `
       <header class="sc-asis-cabecera">
-        <img src="${esc(url('img/escudos/Oviedo.webp'))}" alt="" />
+        <img src="${esc(url('img/escudos/realoviedo-2019-actualidad.webp'))}" alt="" />
         <div>
           <b>Pregúntale al Carbayón</b>
           <small>Datos de la web, de <span class="sc-asis-desde">${esc(primeraTemporada())}</span> a hoy</small>

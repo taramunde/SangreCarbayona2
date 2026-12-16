@@ -23,7 +23,7 @@
 CLUB_DATA.estadios = [
   {
     equipo: 'Real Oviedo',
-    escudo: 'img/escudos/Oviedo.webp',
+    escudo: 'img/escudos/realoviedo-2019-actualidad.webp',
     estadio: 'Estadio Municipal Carlos Tartiere',
     ciudad: 'Oviedo',
   },

@@ -272,7 +272,7 @@ del Oviedo).
 
 ```js
 const equipos = [
-  { nombre: 'Real Oviedo', escudo: 'img/escudos/Oviedo.webp' },
+  { nombre: 'Real Oviedo', escudo: 'img/escudos/realoviedo-2019-actualidad.webp' },
   { nombre: 'Real Sporting de Gijón', escudo: 'img/escudos/Sporting.webp' },
   // ...todos los equipos de la categoría
 ];

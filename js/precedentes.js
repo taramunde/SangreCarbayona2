@@ -166,7 +166,7 @@
       typeof window.getEscudoEquipo === 'function'
         ? window.getEscudoEquipo(nombre)
         : '';
-    if (!src && nombre === OVIEDO) src = 'img/escudos/Oviedo.webp';
+    if (!src && nombre === OVIEDO) src = 'img/escudos/realoviedo-2019-actualidad.webp';
     if (!src && club && club.e) src = club.e;
     if (src) {
       return `<img src="${esc(src)}" alt="${esc(nombre)}" class="${clase}" loading="lazy">`;

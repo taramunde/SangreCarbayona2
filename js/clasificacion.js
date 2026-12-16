@@ -26,7 +26,7 @@
     { nombre: 'U.D. Las Palmas', escudo: 'img/escudos/LasPalmas.webp' },
     { nombre: 'C.D. Leganés', escudo: 'img/escudos/Leganes.webp' },
     { nombre: 'R.C.D. Mallorca', escudo: 'img/escudos/Mallorca.webp' },
-    { nombre: 'Real Oviedo', escudo: 'img/escudos/Oviedo.webp' },
+    { nombre: 'Real Oviedo', escudo: 'img/escudos/realoviedo-2019-actualidad.webp' },
     { nombre: 'Real Sociedad B', escudo: 'img/escudos/RealSociedad.webp' },
     { nombre: 'C.E. Sabadell', escudo: 'img/escudos/Sabadell.webp' },
     { nombre: 'Real Sporting de Gijón', escudo: 'img/escudos/Sporting.webp' },

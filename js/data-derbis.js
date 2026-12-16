@@ -15,7 +15,7 @@ window.DERBIS_DATA = [
     ganador: 'oviedo', // 'oviedo', 'sporting' o 'empate'
     local: {
       nombre: 'Real Oviedo',
-      escudo: 'https://i.postimg.cc/T2VtkXHR/Real-Oviedo-1942-44.png',
+      escudo: 'https://taramunde.github.io/SangreCarbayona2/img/escudos/realoviedocf-1942-1944.webp',
       cssClass: 'oviedo',
       entrenador: {
         nombre: 'Meana',

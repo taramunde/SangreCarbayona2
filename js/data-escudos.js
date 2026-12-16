@@ -57,7 +57,7 @@ CLUB_DATA.escudos = {
   'Rayo Vallecano': 'img/escudos/RayoVallecano.webp',
   'Real Betis': 'img/escudos/Betis.webp',
   'Real Madrid': 'img/escudos/Madrid.webp',
-  'Real Oviedo': 'img/escudos/Oviedo.webp',
+  'Real Oviedo': 'img/escudos/realoviedo-2019-actualidad.webp',
   'Real Sociedad': 'img/escudos/RealSociedad.webp',
   'Real Sporting de Gijón': 'img/escudos/Sporting.webp',
   'Real Valladolid': 'img/escudos/Valladolid.webp',
@@ -135,6 +135,57 @@ CLUB_DATA.escudos = {
   // 'Ourense C.F.': 'img/escudos/CFOurense.webp', // 1 partido
   // 'Real Ávila': 'img/escudos/Avila.webp', // 1 partido
   // 'U.E. Manresa': 'img/escudos/Manresa.webp', // 1 partido
+};
+
+// ── ESCUDOS POR ÉPOCA ─────────────────────────────────────────
+// Clubes que han cambiado de escudo. En cada partido sale el escudo
+// que tenía el club ESA temporada; fuera de estos tramos (y en las
+// páginas de hoy: calendario, clasificación...) sale el de arriba.
+//
+// Nombre del archivo: club-AAAA-AAAA.webp, con el año en que EMPIEZA
+// la primera temporada y el año en que EMPIEZA la última:
+//   realoviedo-2000-2018.webp → de la 2000/01 a la 2018/19
+//   realoviedo-2019-actualidad.webp → de la 2019/20 hasta hoy
+// Aquí cada tramo se escribe con ids de temporada ('2000-01'); sin
+// 'hasta' = hasta hoy. Si un escudo cambió a mitad de temporada, se
+// puede afinar con una fecha: { desdeFecha: '1942-11-01', ... }.
+CLUB_DATA.escudosEpoca = {
+  'Real Oviedo': [
+    { desde: '1926-27', hasta: '1930-31', escudo: 'img/escudos/realoviedofc-1926-1930.webp' },
+    { desde: '1931-32', hasta: '1933-34', escudo: 'img/escudos/oviedofc-1931-1933.webp' },
+    { desde: '1934-35', hasta: '1940-41', escudo: 'img/escudos/oviedofc-1934-1940.webp' },
+    { desde: '1941-42', hasta: '1941-42', escudo: 'img/escudos/realoviedocf-1941-1942.webp' },
+    { desde: '1942-43', hasta: '1944-45', escudo: 'img/escudos/realoviedocf-1942-1944.webp' },
+    { desde: '1945-46', hasta: '1952-53', escudo: 'img/escudos/realoviedofc-1945-1952.webp' },
+    { desde: '1953-54', hasta: '1956-57', escudo: 'img/escudos/realoviedocf-1953-1956.webp' },
+    { desde: '1957-58', hasta: '1987-88', escudo: 'img/escudos/realoviedocf-1957-1987.webp' },
+    { desde: '1988-89', hasta: '1995-96', escudo: 'img/escudos/realoviedocf-1988-1995.webp' },
+    { desde: '1996-97', hasta: '1999-00', escudo: 'img/escudos/realoviedo-1996-1999.webp' },
+    { desde: '2000-01', hasta: '2018-19', escudo: 'img/escudos/realoviedo-2000-2018.webp' },
+    { desde: '2019-20', escudo: 'img/escudos/realoviedo-2019-actualidad.webp' },
+  ],
+};
+
+// Escudo de un club en una temporada ('2004-05') o fecha ('2004-12-10').
+// Devuelve null si el club no tiene escudos por época para ese momento.
+CLUB_DATA.escudoEnEpoca = function (nombre, cuando) {
+  const norm = (t) => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
+  const clave = norm(nombre);
+  const club = Object.keys(CLUB_DATA.escudosEpoca || {}).find((k) => norm(k) === clave);
+  if (!club || !cuando) return null;
+  const c = String(cuando);
+  // Una fecha (AAAA-MM-DD) pertenece a la temporada que empieza en
+  // julio de ese año, o a la del año anterior si es de enero a junio.
+  let anio = parseInt(c, 10);
+  if (/^\d{4}-\d{2}-\d{2}/.test(c) && parseInt(c.slice(5, 7), 10) < 7) anio -= 1;
+  const tramo = CLUB_DATA.escudosEpoca[club].find((t) => {
+    if (t.desdeFecha && /^\d{4}-\d{2}-\d{2}/.test(c) && c < t.desdeFecha) return false;
+    if (t.hastaFecha && /^\d{4}-\d{2}-\d{2}/.test(c) && c > t.hastaFecha) return false;
+    const d = t.desde ? parseInt(t.desde, 10) : -Infinity;
+    const h = t.hasta ? parseInt(t.hasta, 10) : Infinity;
+    return anio >= d && anio <= h;
+  });
+  return tramo ? tramo.escudo : null;
 };
 
 // Filiales con un nombre que no acaba en ' B' / ' C':
