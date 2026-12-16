@@ -160,7 +160,9 @@ window.getJugadorById = getJugadorById;
 // podía llevar varios números en la misma temporada.
 // - Si sus partidos tienen el campo «dorsal», se cuentan de ahí.
 // - Las veces que estuvo en el banquillo sin jugar, en dorsalesSinJugar.
-// - Si no, se puede poner a mano en el jugador: dorsales: [6, 14, 3].
+// - Si se sabe cuántas veces llevó cada número pero no en qué partidos:
+//   dorsales: { 11: 4, 14: 1 }.
+// - Si solo se saben los números: dorsales: [6, 14, 3].
 // Devuelve { principal, otros: [{ n, partidos }] }: principal es el
 // que más llevó (o el dorsal de la temporada si lo tiene puesto).
 function getDorsalesTemporada(j) {
@@ -173,6 +175,14 @@ function getDorsalesTemporada(j) {
   });
   // Convocatorias en el banquillo sin llegar a jugar (no tienen
   // partido en los datos): dorsalesSinJugar: { 13: 22 }
+  // dorsales: { 11: 4, 14: 1 } → veces que llevó cada número, cuando se
+  // sabe la cuenta pero no en qué partidos (no se asigna a ninguno)
+  const porCuenta =
+    j.dorsales && !Array.isArray(j.dorsales) && typeof j.dorsales === 'object' ? j.dorsales : {};
+  Object.entries({ ...porCuenta }).forEach(([n, veces]) => {
+    const k = Number(n);
+    cuenta.set(k, (cuenta.get(k) || 0) + veces);
+  });
   Object.entries(j.dorsalesSinJugar || {}).forEach(([n, veces]) => {
     const k = Number(n);
     cuenta.set(k, (cuenta.get(k) || 0) + veces);

@@ -1240,6 +1240,13 @@ const App = {
 
     // Usa POSITION_GROUPS definido en data.js (centralizado)
     let html = '';
+    // Temporadas sin dorsal fijo (Segunda B / Tercera): nota explicativa
+    if (jugadoresCompletos.some((j) => getDorsalesTemporada(j).otros.length)) {
+      html += `<p class="nota-dorsales"><i class="fas fa-tshirt"></i> ${
+        t('nota_dorsales') ||
+        'En Segunda B y Tercera no había dorsal fijo: los titulares llevaban del 1 al 11 y los suplentes del 12 en adelante. En cada jugador, el círculo grande es el número que más llevó y los naranjas, los otros (al pasar por encima se ve en cuántos partidos).'
+      }</p>`;
+    }
     for (const group of Object.values(POSITION_GROUPS)) {
       const nombrePosicion = t(group.key);
       const jugadoresPos = jugadoresCompletos.filter((j) =>

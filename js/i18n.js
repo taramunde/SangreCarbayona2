@@ -57,6 +57,8 @@ const translations = {
     lyc_pp: 'p.p.',
     lyc_pendiente: 'Pendiente',
     lyc_adjudicado: 'Adjudicado',
+    nota_dorsales:
+      'En Segunda B y Tercera no había dorsal fijo: los titulares llevaban del 1 al 11 y los suplentes del 12 en adelante. En cada jugador, el círculo grande es el número que más llevó y los naranjas, los otros (al pasar por encima se ve en cuántos partidos).',
     lyc_en_juego: 'En juego',
     lyc_tarjetas: 'Tarjetas',
     lyc_amarilla: 'Amarilla',
@@ -699,6 +701,8 @@ const translations = {
     lyc_pp: 'o.g.',
     lyc_pendiente: 'Scheduled',
     lyc_adjudicado: 'Awarded',
+    nota_dorsales:
+      'In Segunda B and Tercera there were no fixed squad numbers: starters wore 1 to 11 and substitutes 12 upwards. For each player, the big circle is the number he wore most and the orange ones are the others (hover to see in how many matches).',
     lyc_en_juego: 'Live',
     lyc_tarjetas: 'Cards',
     lyc_amarilla: 'Yellow card',
