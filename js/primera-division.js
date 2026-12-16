@@ -647,8 +647,8 @@ document.addEventListener('DOMContentLoaded', function () {
   function renderTarjeta(x) {
     const icono = (c) => `<span class="tarjeta-icono ${c}"></span>`;
     let iconos, mins;
-    if (x.tipo === 'doble') { iconos = icono('amarilla') + icono('roja'); mins = `${x.minuto} · ${x.minuto2 || ''}`; }
-    else if (x.tipo === 'doble-roja') { iconos = icono('amarilla') + icono('roja'); mins = `${x.minuto} · ${x.minuto2 || ''}`; }
+    if (x.tipo === 'doble') { iconos = icono('amarilla') + icono('roja'); mins = [x.minuto, x.minuto2].filter(Boolean).join(' · '); }
+    else if (x.tipo === 'doble-roja') { iconos = icono('amarilla') + icono('roja'); mins = [x.minuto, x.minuto2].filter(Boolean).join(' · '); }
     else { iconos = icono(x.tipo === 'roja' ? 'roja' : 'amarilla'); mins = x.minuto || ''; }
     const titulo =
       x.tipo === 'doble' ? tr('lyc_doble_amarilla', 'Doble amarilla (expulsado)')
