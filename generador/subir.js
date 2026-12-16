@@ -32,7 +32,7 @@ const { ordenarArchivo } = require('./ordenar-jugadores');
 const RAIZ = path.join(__dirname, '..');
 const MENSAJE = 'Actualización automática';
 const GENERADOS =
-  /^(fichas\/|partidos\/|sitemap\.xml$|generador\/\.sitemap-cache\.json$|js\/data-precedentes\.js$|js\/data-indice-partidos\.js$|js\/data-fotos-campos\.js$|js\/data-imagenes-puzzle\.js$)/;
+  /^(fichas\/|partidos\/|sitemap\.xml$|generador\/\.sitemap-cache\.json$|js\/data-precedentes\.js$|js\/data-indice-partidos\.js$|js\/data-fotos-campos\.js$|js\/data-imagenes-puzzle\.js$|ligas-[a-z-]+\.html$)/;
 
 function run(cmd, opciones = {}) {
   return execSync(cmd, {
@@ -62,6 +62,8 @@ function generar() {
   run('node generador/generar-fotos-campos.js');
   // Lista de imágenes de los puzzles (lo que haya en las carpetas de img/).
   run('node generador/generar-imagenes-puzzle.js');
+  // Copias de Ligas y Copas por competición (imagen propia al compartir).
+  run('node generador/generar-ligas-copas.js');
 }
 
 function archivosEnConflicto() {

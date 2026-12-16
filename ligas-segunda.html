@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/webp" href="img/varios/LogoSangreCarbayona.webp" />
+    <title>
+      Segunda División | Sangre Carbayona
+    </title>
+    <link rel="stylesheet" href="css/styles.css?nocache=20261216v7" />
+    <link rel="stylesheet" href="css/equipo-styles.css?nocache=20261216v7" />
+    <link rel="stylesheet" href="css/primera-division.css?nocache=20261216v7" />
+    <link rel="stylesheet" href="css/season-selector.css?nocache=20261216v7" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <meta
+      name="description"
+      content="Histórico de partidos del Real Oviedo por competición: Primera, Segunda, Segunda B, Tercera, Copa del Rey y Copa de la R.F.E.F."
+    />
+    <meta property="og:title" content="Segunda División - Ligas y Copas - Sangre Carbayona" />
+    <meta
+      property="og:description"
+      content="Histórico de partidos del Real Oviedo por competición y temporada"
+    />
+    <meta
+      property="og:image"
+      content="https://taramunde.github.io/SangreCarbayona2/img/varios/segundadivision.webp"
+    />
+    <meta property="og:type" content="website" />
+  </head>
+  <body data-comp="segunda">
+    <!-- Header Principal -->
+    <header class="main-header" id="header-placeholder"></header>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+      <div class="search-container">
+        <form class="search-form">
+          <input
+            type="text"
+            data-i18n="buscar"
+            placeholder="Buscar en la web..."
+          />
+          <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <button class="close-search" id="closeSearch">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="page-header-bg">
+        <img
+          src="img/varios/segundadivision.webp"
+          alt="Segunda División"
+        />
+      </div>
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html" data-i18n="nav_inicio">Inicio</a><span>/</span>
+          <a href="#" data-i18n="nav_competiciones">Competiciones</a
+          ><span>/</span>
+          <span class="current"
+            >Segunda División</span
+          >
+        </div>
+        <h1 class="page-title">
+          Segunda División
+        </h1>
+        <p class="page-subtitle" data-i18n="primera_div_subtitulo">
+          Histórico de partidos temporada por temporada
+        </p>
+      </div>
+    </section>
+
+    <!-- Contenido Principal -->
+    <section class="primera-division-section">
+      <div class="container">
+        <!-- Selector de Competición -->
+        <div class="competicion-tabs" id="competicionSelector">
+          <!-- Se genera dinámicamente desde JS -->
+        </div>
+
+        <!-- Selector de Temporadas -->
+        <div class="temporada-tabs" id="temporadaSelector">
+          <!-- Se genera dinámicamente desde JS -->
+        </div>
+
+        <!-- Panel de Filtros -->
+        <div class="filtros-panel">
+          <div class="filtro-grupo">
+            <label class="filtro-label">
+              <input type="checkbox" id="soloOviedo" checked />
+              <span data-i18n="solo_oviedo">Solo partidos del Real Oviedo</span>
+            </label>
+          </div>
+
+          <div class="filtro-grupo">
+            <label class="filtro-label" data-i18n="filtro_rival">Rival:</label>
+            <select id="filtroRival" class="filtro-select">
+              <option value="todos" data-i18n="todos_equipos">
+                Todos los equipos
+              </option>
+              <!-- Se rellena dinámicamente -->
+            </select>
+          </div>
+
+          <div class="filtro-grupo">
+            <label class="filtro-label" data-i18n="filtro_resultado"
+              >Resultado:</label
+            >
+            <select id="filtroResultado" class="filtro-select">
+              <option value="todos" data-i18n="filtro_todos">Todos</option>
+              <option value="victoria" data-i18n="victorias_oviedo">
+                Victorias Oviedo
+              </option>
+              <option value="empate" data-i18n="empates_resultado">
+                Empates
+              </option>
+              <option value="derrota" data-i18n="derrotas_oviedo">
+                Derrotas Oviedo
+              </option>
+            </select>
+          </div>
+
+          <div class="filtro-grupo">
+            <button class="btn-toggle-all" id="colapsarTodas">
+              <i class="fas fa-compress-alt"></i>
+              <span data-i18n="colapsar_todas">Colapsar todas</span>
+            </button>
+            <button
+              class="btn-toggle-all"
+              id="expandirTodas"
+              style="display: none"
+            >
+              <i class="fas fa-expand-alt"></i>
+              <span data-i18n="expandir_todas">Expandir todas</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Resumen de filtros activos -->
+        <div class="resumen-filtros" id="resumenFiltros" style="display: none">
+          <span
+            ><span data-i18n="mostrando_partidos">Mostrando:</span>
+            <strong id="contadorPartidos">0</strong>
+            <span data-i18n="partidos_contador">partidos</span></span
+          >
+          <button
+            class="btn-limpiar"
+            id="limpiarFiltros"
+            data-i18n="limpiar_filtros"
+          >
+            Limpiar filtros
+          </button>
+        </div>
+
+        <!-- Contenedor de Jornadas -->
+        <div id="jornadasContainer">
+          <!-- Se genera dinámicamente -->
+        </div>
+
+        <!-- Mensaje cuando no hay resultados -->
+        <div class="no-resultados" id="noResultados" style="display: none">
+          <i class="fas fa-search"></i>
+          <p data-i18n="no_resultados_filtros">
+            No se encontraron partidos con los filtros seleccionados
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compartir página -->
+    <div class="container">
+      <div class="page-share">
+        <p data-i18n="compartir_pagina">Comparte esta página</p>
+        <div class="page-share-buttons" id="pageShareButtons"></div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer" id="footer-placeholder"></footer>
+
+    <script src="js/i18n.js?nocache=20261216v7"></script>
+    <script src="js/seo.js?nocache=20261216v7"></script>
+    <script src="js/data-club.js?nocache=20261216v7"></script>
+    <script src="js/data-jugadores.js?nocache=20261216v7"></script>
+    <script src="js/busqueda.js?nocache=20261216v7"></script>
+    <script src="js/data-temporada-actual.js?nocache=20261216v7"></script>
+    <script src="js/data-historico.js?nocache=20261216v7"></script>
+    <script src="js/data-goles-propia.js?nocache=20261216v7"></script>
+    <script src="js/data-indice-partidos.js?nocache=20261216v7"></script>
+    <script src="js/data-detalles-partidos.js?nocache=20261216v7"></script>
+    <script src="js/data-competiciones.js?nocache=20261216v7"></script>
+    <script src="js/data-primera-division.js?nocache=20261216v7"></script>
+    <script src="js/data-utils.js?nocache=20261216v7"></script>
+    <script src="js/season-selector.js?nocache=20261216v7"></script>
+    <script src="js/primera-division.js?nocache=20261216v7"></script>
+    <script src="js/script.js?nocache=20261216v7"></script>
+    <script src="js/compartir-pagina.js?nocache=20261216v7"></script>
+    <script src="js/main.js?nocache=20261216v7"></script>
+  </body>
+</html>

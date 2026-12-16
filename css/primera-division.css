@@ -700,3 +700,8 @@
 .goleadores + .tarjetas-partido {
   margin-top: -18px;
 }
+
+/* Portadas de competición (img/varios): lo importante está abajo */
+.page-header-bg img {
+  object-position: center 78%;
+}

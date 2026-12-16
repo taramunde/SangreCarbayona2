@@ -171,13 +171,13 @@ document.addEventListener('DOMContentLoaded', function () {
   //   - Primera División: CLUB_DATA.primeraDivisionHistorico[temporada]
   //   - Resto: CLUB_DATA.historicoCompeticiones[idCompeticion][temporada]
   const COMPETICIONES = [
-    { id: 'primera', nombre: 'Primera División', es: (c) => c === 'Primera División' },
-    { id: 'segunda', nombre: 'Segunda División', es: (c) => c === 'Segunda División' },
-    { id: 'segunda-b', nombre: 'Segunda División B', es: (c) => c === 'Segunda División B' },
-    { id: 'tercera', nombre: 'Tercera División', es: (c) => c === 'Tercera División' },
-    { id: 'fase-ascenso', nombre: 'Fase de Ascenso', icono: 'fa-arrow-trend-up', es: (c) => c === 'Fase de Ascenso' },
-    { id: 'copa-del-rey', nombre: 'Copa del Rey', clave: 'lyc_copa_del_rey', copa: true, es: (c) => c.startsWith('Copa del Rey') },
-    { id: 'copa-rfef', nombre: 'Copa de la R.F.E.F.', clave: 'lyc_copa_rfef', copa: true, es: (c) => c.startsWith('Copa de la R.F.E.F.') },
+    { id: 'primera', nombre: 'Primera División', imagen: 'primeradivision', es: (c) => c === 'Primera División' },
+    { id: 'segunda', nombre: 'Segunda División', imagen: 'segundadivision', es: (c) => c === 'Segunda División' },
+    { id: 'segunda-b', nombre: 'Segunda División B', imagen: 'segundadivisionb', es: (c) => c === 'Segunda División B' },
+    { id: 'tercera', nombre: 'Tercera División', imagen: 'terceradivision', es: (c) => c === 'Tercera División' },
+    { id: 'fase-ascenso', nombre: 'Fase de Ascenso', imagen: 'segundadivision', icono: 'fa-arrow-trend-up', es: (c) => c === 'Fase de Ascenso' },
+    { id: 'copa-del-rey', nombre: 'Copa del Rey', imagen: 'copaespana', clave: 'lyc_copa_del_rey', copa: true, es: (c) => c.startsWith('Copa del Rey') },
+    { id: 'copa-rfef', nombre: 'Copa de la R.F.E.F.', imagen: 'coparfef', clave: 'lyc_copa_rfef', copa: true, es: (c) => c.startsWith('Copa de la R.F.E.F.') },
   ];
   const MESES = ['ENE', 'FEB', 'MAR', 'ABR', 'MAY', 'JUN', 'JUL', 'AGO', 'SEP', 'OCT', 'NOV', 'DIC'];
   let competicionActiva = null;
@@ -297,7 +297,10 @@ document.addEventListener('DOMContentLoaded', function () {
 
   function actualizarUrl() {
     const url = new URL(location.href);
-    url.searchParams.set('comp', competicionActiva.id);
+    // cada competición tiene su página (con su imagen al compartir): primera-division.html, ligas-segunda.html...
+    const pagina = competicionActiva.id === 'primera' ? 'primera-division.html' : `ligas-${competicionActiva.id}.html`;
+    url.pathname = url.pathname.replace(/[^/]*$/, pagina);
+    url.searchParams.delete('comp');
     if (temporadaActiva) url.searchParams.set('season', temporadaActiva);
     history.replaceState(null, '', url);
   }
@@ -309,6 +312,13 @@ document.addEventListener('DOMContentLoaded', function () {
     if (h1) h1.textContent = nombre;
     if (actual) actual.textContent = nombre;
     document.title = `${nombre} | Sangre Carbayona`;
+    // portada de la competición (img/varios)
+    const portada = document.querySelector('.page-header-bg img');
+    if (portada && comp.imagen) {
+      const src = `img/varios/${comp.imagen}.webp`;
+      if (portada.getAttribute('src') !== src) portada.setAttribute('src', src);
+      portada.alt = nombre;
+    }
   }
 
   function pintarSelectorCompeticion(disponibles) {
@@ -380,7 +390,8 @@ document.addEventListener('DOMContentLoaded', function () {
     }
     const disponibles = COMPETICIONES.filter((c) => Object.keys(datosCompeticion(c)).length);
     window._competicionesDisponibles = disponibles;
-    const pedida = disponibles.find((c) => c.id === leerParametro('comp'));
+    // ?comp= (enlaces antiguos) o la página de la competición (<body data-comp>, ver generador/generar-ligas-copas.js)
+    const pedida = disponibles.find((c) => c.id === (leerParametro('comp') || document.body.dataset.comp));
     const guardada = leerPosicion();
     cambiarCompeticion((pedida || disponibles[0]).id, leerParametro('season'));
     setupEventListeners();
