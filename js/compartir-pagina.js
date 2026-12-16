@@ -37,3 +37,40 @@
     pintar();
   }
 })();
+
+/* ===================================
+   WHATSAPP DIRECTO EN EL MÓVIL
+   Los botones apuntan a https://api.whatsapp.com/send (sirve en el
+   ordenador), pero en el móvil esa dirección se abre en el navegador y
+   pregunta «¿Abrir en otra aplicación?». En el móvil se abre la app
+   directamente (whatsapp://send); si en 1,5 s no se ha abierto (no hay
+   WhatsApp instalado), se abre la dirección web de siempre.
+   =================================== */
+(function () {
+  if (window.__scWhatsappDirecto) return;
+  window.__scWhatsappDirecto = true;
+  if (!/Android|iPhone|iPad|iPod/i.test(navigator.userAgent || '')) return;
+  document.addEventListener(
+    'click',
+    function (ev) {
+      const a =
+        ev.target && ev.target.closest
+          ? ev.target.closest('a[href^="https://api.whatsapp.com/send"]')
+          : null;
+      if (!a) return;
+      ev.preventDefault();
+      const web = a.href;
+      const app = 'whatsapp://send?' + (web.split('?')[1] || '');
+      let fuera = false;
+      const marcar = () => (fuera = true);
+      document.addEventListener('visibilitychange', marcar, { once: true });
+      window.addEventListener('pagehide', marcar, { once: true });
+      window.location.href = app;
+      setTimeout(function () {
+        document.removeEventListener('visibilitychange', marcar);
+        if (!fuera && !document.hidden) window.open(web, '_blank', 'noopener');
+      }, 1500);
+    },
+    true,
+  );
+})();
