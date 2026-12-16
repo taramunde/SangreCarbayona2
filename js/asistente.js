@@ -451,7 +451,8 @@
     masAsistencias:
       /mas asistencias|maximos? asistentes?|\basistentes\b|mas pases de gol|quien(es)? (ha |han )?dado mas (asistencias|pases)|quien(es)? (ha |han )?asistido mas/,
     masMinutos: /mas minutos/,
-    masVictorias: /mas victorias|mas partidos ganados|quien(es)? (ha |han )?ganado mas/,
+    masVictorias:
+      /mas victorias|mas partidos ganados|quien(es)? (ha |han )?ganado mas/,
     // También el verbo ("¿a quién ha goleado más el Oviedo?"); \b evita
     // "goleador".
     goleada:
@@ -515,6 +516,52 @@
       if (re.test(q)) res[k] = true;
     });
     return res;
+  }
+
+  // ── FECHAS CONCRETAS ───────────────────────────────────────
+  // "29/05/2021", "29-5-21", "29.05.2021", "2021-05-29", "29 de mayo
+  // de 2021". Va antes que la temporada: si no, "29/05" de la fecha se
+  // tomaba como la temporada 2029/30.
+  const RE_FECHA_NUM =
+    /\b(\d{1,2})\s*([/.-])\s*(\d{1,2})\s*\2\s*(\d{4}|\d{2})\b/;
+  const RE_FECHA_ISO = /\b((?:19|20)\d{2})-(\d{1,2})-(\d{1,2})\b/;
+  const RE_FECHA_LARGA = new RegExp(
+    `\\b(\\d{1,2})\\s+de\\s+(${MESES.join('|')}|setiembre)(?:\\s+(?:de|del)\\s+(\\d{4}))?\\b`,
+  );
+
+  // Devuelve { iso, texto } (texto: el trozo tal cual aparece en la
+  // pregunta en minúsculas y sin tildes), { invalida, texto } si la
+  // fecha no existe (31/02), o null.
+  function detectarFecha(pregunta) {
+    const t = minusculasSinTildes(pregunta);
+    let d, m, a, texto;
+    let r;
+    if ((r = t.match(RE_FECHA_ISO))) {
+      [texto, a, m, d] = r;
+    } else if ((r = t.match(RE_FECHA_NUM))) {
+      [texto, d, , m, a] = r;
+    } else if ((r = t.match(RE_FECHA_LARGA))) {
+      // Sin año ("el 29 de mayo") no se puede saber de qué temporada.
+      if (!r[3]) return null;
+      texto = r[0];
+      d = r[1];
+      m = r[2] === 'setiembre' ? 9 : MESES.indexOf(r[2]) + 1;
+      a = r[3];
+    } else return null;
+    d = parseInt(d, 10);
+    m = parseInt(m, 10);
+    a = anio4(a);
+    const iso = `${a}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+    const f = new Date(Date.UTC(a, m - 1, d));
+    if (
+      m < 1 ||
+      m > 12 ||
+      f.getUTCFullYear() !== a ||
+      f.getUTCMonth() !== m - 1 ||
+      f.getUTCDate() !== d
+    )
+      return { invalida: true, texto };
+    return { iso, texto };
   }
 
   function detectarTemporada(q, preguntaOriginal) {
@@ -756,6 +803,7 @@
     // "Real Avilés C.F." son dos clubes distintos según la época.
     if (f.rival && M.claveRival(rival, p.temporada) !== f.rival.clave)
       return false;
+    if (f.fecha && p.fecha !== f.fecha) return false;
     if (f.temporada && p.temporada !== f.temporada) return false;
     if (f.rango && (p.temporada < f.rango.desde || p.temporada > f.rango.hasta))
       return false;
@@ -966,7 +1014,8 @@
     if (f.rival) partes.push(`contra el ${f.rival.nombre}`);
     if (f.comp) partes.push(f.comp.texto);
     if (f.localidad) partes.push(f.localidad.texto);
-    if (f.temporada) partes.push(`en la ${nombreTemporada(f.temporada)}`);
+    if (f.fecha) partes.push(`el ${fechaLarga(f.fecha)}`);
+    else if (f.temporada) partes.push(`en la ${nombreTemporada(f.temporada)}`);
     if (f.rango)
       partes.push(
         `entre la ${nombreTemporada(f.rango.desde)} y la ${nombreTemporada(f.rango.hasta)}`,
@@ -1370,25 +1419,76 @@
 
   // Qué se cuenta. El orden importa: lo más largo primero.
   const STATS_UMBRAL = [
-    { re: 'partidos ganados|victorias', clave: 'v', sing: 'victoria', plu: 'victorias' },
-    { re: 'partidos empatados|empates', clave: 'e', sing: 'empate', plu: 'empates' },
-    { re: 'partidos perdidos|derrotas', clave: 'd', sing: 'derrota', plu: 'derrotas' },
-    { re: 'partidos dirigidos|partidos|encuentros|apariciones|veces', clave: 'pj', sing: 'partido', plu: 'partidos' },
-    { re: 'goles encajados|goles en contra', clave: 'encajados', sing: 'gol encajado', plu: 'goles encajados' },
+    {
+      re: 'partidos ganados|victorias',
+      clave: 'v',
+      sing: 'victoria',
+      plu: 'victorias',
+    },
+    {
+      re: 'partidos empatados|empates',
+      clave: 'e',
+      sing: 'empate',
+      plu: 'empates',
+    },
+    {
+      re: 'partidos perdidos|derrotas',
+      clave: 'd',
+      sing: 'derrota',
+      plu: 'derrotas',
+    },
+    {
+      re: 'partidos dirigidos|partidos|encuentros|apariciones|veces',
+      clave: 'pj',
+      sing: 'partido',
+      plu: 'partidos',
+    },
+    {
+      re: 'goles encajados|goles en contra',
+      clave: 'encajados',
+      sing: 'gol encajado',
+      plu: 'goles encajados',
+    },
     { re: 'goles|gol', clave: 'goles', sing: 'gol', plu: 'goles' },
-    { re: 'asistencias|asistencia|pases de gol', clave: 'asist', sing: 'asistencia', plu: 'asistencias' },
-    { re: 'tarjetas amarillas|amarillas|amarilla', clave: 'amar', sing: 'amarilla', plu: 'amarillas' },
-    { re: 'tarjetas rojas|rojas|roja|expulsiones', clave: 'rojas', sing: 'roja', plu: 'rojas' },
+    {
+      re: 'asistencias|asistencia|pases de gol',
+      clave: 'asist',
+      sing: 'asistencia',
+      plu: 'asistencias',
+    },
+    {
+      re: 'tarjetas amarillas|amarillas|amarilla',
+      clave: 'amar',
+      sing: 'amarilla',
+      plu: 'amarillas',
+    },
+    {
+      re: 'tarjetas rojas|rojas|roja|expulsiones',
+      clave: 'rojas',
+      sing: 'roja',
+      plu: 'rojas',
+    },
     { re: 'tarjetas', clave: 'tarjetas', sing: 'tarjeta', plu: 'tarjetas' },
     { re: 'minutos', clave: 'min', sing: 'minuto', plu: 'minutos' },
-    { re: 'temporadas|campanas', clave: 'temporadas', sing: 'temporada', plu: 'temporadas' },
+    {
+      re: 'temporadas|campanas',
+      clave: 'temporadas',
+      sing: 'temporada',
+      plu: 'temporadas',
+    },
   ];
   const RE_STAT_TXT = `(${STATS_UMBRAL.map((s) => s.re).join('|')})`;
 
   const OPS_UMBRAL = [
-    ['>', 'mas de|mas que|por encima de|superiores a|superior a|pasan de|pasa de|pasado de|sobrepasan|sobrepasa|superan|supera|superado|superen'],
+    [
+      '>',
+      'mas de|mas que|por encima de|superiores a|superior a|pasan de|pasa de|pasado de|sobrepasan|sobrepasa|superan|supera|superado|superen',
+    ],
     ['>=', 'al menos|por lo menos|como minimo|un minimo de|minimo de|minimo'],
-    ['<', 'menos de|por debajo de|inferiores a|inferior a|no llegan a|no llega a|no lleguen a'],
+    [
+      '<',
+      'menos de|por debajo de|inferiores a|inferior a|no llegan a|no llega a|no lleguen a',
+    ],
     ['<=', 'como maximo|como mucho|un maximo de|maximo de'],
     ['=', 'exactamente|justo|con'],
   ];
@@ -1438,7 +1538,9 @@
     }
     m = t.match(RE_UMBRAL_OP);
     if (m) {
-      let op = OPS_UMBRAL.find((o) => new RegExp(`^(?:${o[1]})$`).test(m[1]))[0];
+      let op = OPS_UMBRAL.find((o) =>
+        new RegExp(`^(?:${o[1]})$`).test(m[1]),
+      )[0];
       if (m[4] === 'mas') op = '>=';
       else if (m[4] === 'menos') op = '<=';
       return { op, n: numeroDe(m[2]), stat: statDe(m[3]), texto: m[0] };
@@ -1483,7 +1585,11 @@
     const st = u.stat;
     const unidad = (n) =>
       `${n.toLocaleString('es-ES')} ${n === 1 ? st.sing : st.plu}` +
-      (entrenador && st.clave === 'pj' ? (n === 1 ? ' dirigido' : ' dirigidos') : '');
+      (entrenador && st.clave === 'pj'
+        ? n === 1
+          ? ' dirigido'
+          : ' dirigidos'
+        : '');
     if (u.op === 'entre')
       return `entre ${u.n.toLocaleString('es-ES')} y ${unidad(u.n2)}`;
     const pre = {
@@ -1516,7 +1622,8 @@
     const st = u.stat;
     const entrenador = /entrenador|mister|tecnico|\bdirigid/.test(q);
     const soloPortero =
-      !entrenador && (st.clave === 'encajados' || /\bporter[oa]s?\b|guardamet/.test(q));
+      !entrenador &&
+      (st.clave === 'encajados' || /\bporter[oa]s?\b|guardamet/.test(q));
     if (entrenador && !['pj', 'v', 'e', 'd', 'temporadas'].includes(st.clave))
       return 'De los entrenadores solo tengo partidos dirigidos, victorias, empates, derrotas y temporadas.';
     const valor = (s) => {
@@ -1576,8 +1683,7 @@
       filas
         .slice(0, MAX)
         .map(
-          (x) =>
-            `<li>${enlace(x.per.nombre, x.per.url)} — ${unidad(x.v)}</li>`,
+          (x) => `<li>${enlace(x.per.nombre, x.per.url)} — ${unidad(x.v)}</li>`,
         )
         .join('') +
       '</ol>' +
@@ -1783,6 +1889,24 @@
     return t;
   }
 
+  // "¿Qué partido se jugó el 29/05/2021?": el partido (o partidos) de
+  // ese día; si no hubo, los más cercanos antes y después.
+  function respuestaFecha(f) {
+    const lista = M.partidos.filter((p) => pasaFiltros(p, f));
+    const dia = fechaLarga(f.fecha);
+    if (lista.length)
+      return `${lista.length > 1 ? 'Partidos' : 'Partido'} del Oviedo el <b>${esc(dia)}</b>:<ul>${lista.map(filaPartido).join('')}</ul>`;
+    const sinFecha = { ...f, fecha: null };
+    const candidatos = M.partidos.filter((p) => pasaFiltros(p, sinFecha));
+    const antes = candidatos.filter((p) => p.fecha < f.fecha).pop();
+    const despues = candidatos.find((p) => p.fecha > f.fecha);
+    let t = `No tengo ningún partido del Oviedo${esc(contexto(f))}.`;
+    const cerca = [antes, despues].filter(Boolean);
+    if (cerca.length)
+      t += `<br>${cerca.length > 1 ? 'Los más cercanos' : 'El más cercano'}:<ul>${cerca.map(filaPartido).join('')}</ul>`;
+    return t;
+  }
+
   const EJEMPLOS = [
     '¿Cuántos goles ha marcado Linares?',
     '¿Qué jugadores tienen más de 100 partidos?',
@@ -1840,14 +1964,20 @@
   // Piezas de una pregunta: qué se pregunta (texto sin nombres) y con
   // qué filtros (persona, rival, temporada, competición, casa/fuera).
   function piezasDe(pregunta) {
+    const fecha = detectarFecha(pregunta);
+    const fechaTxt = fecha ? fecha.texto : null;
+    const preguntaSinFecha = fechaTxt
+      ? minusculasSinTildes(pregunta).replace(fechaTxt, ' ')
+      : pregunta;
     const q = norm(pregunta);
     const nombre = q.match(RE_CUANTOS_NOMBRE);
     const ents = detectarEntidades(q);
-    const rangoTxt =
-      (minusculasSinTildes(pregunta).match(RE_RANGO_TXT) || [])[0] || null;
+    const rangoTxt = fechaTxt
+      ? null
+      : (minusculasSinTildes(pregunta).match(RE_RANGO_TXT) || [])[0] || null;
     const tempTxt =
       rangoTxt ||
-      (pregunta.match(RE_TEMPORADA_TXT) || [])[0] ||
+      (fechaTxt ? null : (preguntaSinFecha.match(RE_TEMPORADA_TXT) || [])[0]) ||
       (q.match(RE_TEMPORADA_FRASE) || [])[0] ||
       null;
     const compTxt = (q.match(RE_COMP_FRASE) || [])[0] || null;
@@ -1859,6 +1989,7 @@
       compTxt,
       locTxt,
       rangoTxt && norm(rangoTxt),
+      fechaTxt && norm(fechaTxt),
     ]
       .filter(Boolean)
       .forEach((t) => {
@@ -1886,6 +2017,7 @@
       persona: ents.aliasPersona,
       rival: ents.aliasRival,
       temporada: tempTxt,
+      fecha: fechaTxt,
       comp: compTxt,
       localidad: locTxt,
       sentido: detectarSentido(q), // 'favor' | 'contra' | null (goleadas)
@@ -1926,7 +2058,9 @@
     // filtro ("¿y con más de 50 en Segunda B?").
     const umbralPrev = detectarUmbral(prev.texto);
     if (umbralPrev && !detectarUmbral(pregunta)) {
-      const t = minusculasSinTildes(pregunta).replace(/[¿?¡!]/g, ' ').replace(/\s+/g, ' ');
+      const t = minusculasSinTildes(pregunta)
+        .replace(/[¿?¡!]/g, ' ')
+        .replace(/\s+/g, ' ');
       const m = t.match(RE_SOLO_CIFRA);
       if (m) {
         const restoNuevo = t
@@ -1954,6 +2088,7 @@
       !actual.persona &&
       !actual.rival &&
       !actual.temporada &&
+      !actual.fecha &&
       !actual.comp &&
       !actual.localidad &&
       !actual.sentido
@@ -1983,7 +2118,9 @@
     }
     const persona = actual.persona || prev.persona;
     const rival = actual.rival || prev.rival;
-    const temporada = actual.temporada || prev.temporada;
+    // Una fecha nueva sustituye a la temporada anterior, y al revés.
+    const fecha = actual.fecha || (actual.temporada ? null : prev.fecha);
+    const temporada = fecha ? null : actual.temporada || prev.temporada;
     const comp = actual.comp || prev.comp;
     const localidad = actual.localidad || prev.localidad;
     const texto = [
@@ -1993,6 +2130,7 @@
       rival ? `contra el ${rival}` : '',
       comp || '',
       localidad || '',
+      fecha ? `el ${fecha}` : '',
       // Un rango ("desde 2010 a 2020") ya trae su preposición.
       temporada
         ? /^(?:desde|entre|de |del|a partir|hasta)/.test(temporada)
@@ -2121,30 +2259,45 @@
       );
     }
 
+    // Una fecha concreta ("29/05/2021") se saca antes de todo lo demás,
+    // para que sus números no se tomen por temporadas ni por cifras.
+    const fecha = detectarFecha(pregunta);
+    if (fecha && fecha.invalida)
+      return `La fecha «${esc(fecha.texto)}» no existe. Escríbela como día/mes/año, por ejemplo 29/05/2021.`;
+    const sinFecha = fecha
+      ? minusculasSinTildes(pregunta).replace(fecha.texto, ' ')
+      : pregunta;
+
     // "Más de 100 partidos", "entre 10 y 20 goles": se quita de la
     // pregunta antes de buscar temporadas, para que esos números no se
     // tomen por años.
-    const umbral = detectarUmbral(pregunta);
+    const umbral = detectarUmbral(sinFecha);
     const sinUmbral = umbral
-      ? minusculasSinTildes(pregunta)
+      ? minusculasSinTildes(sinFecha)
           .replace(/\s+/g, ' ')
           .replace(umbral.texto, ' ')
-      : pregunta;
-    const rango = detectarRango(sinUmbral);
+      : sinFecha;
+    const rango = fecha ? null : detectarRango(sinUmbral);
     if (rango && rango.noExiste)
       return `No tengo datos de esas temporadas (${esc(rango.noExiste)}).`;
-    const temp = rango ? rango.unica : detectarTemporada(q, sinUmbral);
+    const temp = fecha
+      ? null
+      : rango
+        ? rango.unica
+        : detectarTemporada(q, sinUmbral);
     if (temp && temp.noExiste)
       return `No tengo datos de la temporada ${esc(temp.noExiste)}.`;
     const f = {
       rival: ents.rivales[0] || null,
       temporada: temp,
+      fecha: fecha ? fecha.iso : null,
       rango: rango && !rango.unica ? rango : null,
       comp: detectarCompeticion(q),
       localidad: detectarLocalidad(q),
     };
 
     const persona = ents.personas[0];
+    if (f.fecha && !persona) return respuestaFecha(f);
     if (umbral && umbral.stat && !persona) return respuestaUmbral(umbral, f, q);
     if (persona) {
       const per = persona.ref;
@@ -2188,7 +2341,8 @@
       return respuestaRanking(f, 'partidosEntrenador', false, top);
     if (it.temporadas && it.masPartidos)
       return respuestaRanking(f, 'temporadas', false, top);
-    if (it.masAsistencias) return respuestaRanking(f, 'asistencias', false, top);
+    if (it.masAsistencias)
+      return respuestaRanking(f, 'asistencias', false, top);
     if (it.masMinutos) return respuestaRanking(f, 'minutos', false, top);
     if (it.goleador && !it.goleada)
       return respuestaRanking(f, 'goles', false, top);
