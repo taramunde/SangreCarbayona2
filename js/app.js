@@ -1327,12 +1327,14 @@ const App = {
       ? `<div class="mini-stat conceded"><span class="mini-stat-value" style="color:#e74c3c">${jugador.stats.goles || 0}</span><span class="mini-stat-label">${t('encajados') || 'Encajados'}</span></div>`
       : `<div class="mini-stat"><span class="mini-stat-value">${jugador.stats.goles || 0}</span><span class="mini-stat-label">${t('goles')}</span></div>`;
 
+    const _dorsales = getDorsalesTemporada(jugador);
     return `
     <article class="squad-card">
       <a href="${playerUrl}" class="squad-link">
         <div class="squad-image">
           <img src="${jugador.imagen}" alt="${jugador.nombreCompleto}">
-          <span class="squad-number">${jugador.dorsal}</span>
+          <span class="squad-number">${_dorsales.principal}</span>
+          ${htmlDorsalesExtra(_dorsales, 'dorsales-extra--card', 4)}
           ${ribbonHtml}
           <div class="squad-overlay"><span class="view-profile">${t('ver_ficha')}</span></div>
           ${cedidoBadgeHtml}
@@ -1537,7 +1539,8 @@ const App = {
             <div class="player-photo-container">
                 <div class="player-photo-wrapper">
                     <img src="${resolverRutaImagen(jugador.imagen)}" alt="${jugador.nombreCompleto}" class="player-main-photo">
-                    <div class="player-number-large">${jugador.dorsal}</div>
+                    <div class="player-number-large">${getDorsalesTemporada(jugador).principal}</div>
+                    ${htmlDorsalesExtra(getDorsalesTemporada(jugador), 'dorsales-extra--ficha', 4)}
                     <div class="player-role-badge"><span>${getCategoriaJugador(jugador)}</span></div>
                     ${haFallecido ? '<div class="deceased-ribbon"></div>' : ''}
                 </div>
@@ -3580,7 +3583,10 @@ const App = {
             competicionFiltro: compNombre,
             stats: statsAMostrar,
             statsGlobales: jugadorEnTemporada.stats,
-            dorsal: jugadorEnTemporada.dorsal,
+            dorsal: (() => {
+              const d = getDorsalesTemporada(jugadorEnTemporada);
+              return [d.principal, ...d.otros.map((x) => x.n)].join(' · #');
+            })(),
             posicion:
               datosMaestro.posicion ||
               jugadorEnTemporada.posicion ||

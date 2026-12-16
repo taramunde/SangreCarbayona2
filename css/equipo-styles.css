@@ -795,3 +795,42 @@
     padding: 12px 6px;
   }
 }
+
+/* Dorsales variables (Segunda B / Tercera): círculos pequeños encima
+   del dorsal, hacia arriba, para no tapar las etiquetas de abajo */
+.dorsales-extra {
+  position: absolute;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: flex-end;
+  gap: 5px;
+  pointer-events: none;
+  z-index: 2;
+}
+.dorsales-extra-col {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 5px;
+}
+.dorsal-extra {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #e67e22;
+  color: #fff;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.35);
+  pointer-events: auto;
+  cursor: default;
+}
+.dorsales-extra--card {
+  right: 28px; /* centrado sobre el dorsal grande (50px a 15px del borde) */
+  bottom: 71px;
+}
+.dorsales-extra--card .dorsal-extra {
+  width: 24px;
+  height: 24px;
+  font-size: 0.8rem;
+}

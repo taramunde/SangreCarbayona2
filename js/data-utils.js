@@ -153,3 +153,65 @@ window.calcularPosicionHistorica = calcularPosicionHistorica;
 window.CLUB_DATA = CLUB_DATA;
 window.getTemporada = getTemporada;
 window.getJugadorById = getJugadorById;
+
+// ── DORSALES DE UNA TEMPORADA ───────────────────────────────
+// En Segunda B y Tercera no había dorsal fijo: los titulares llevaban
+// del 1 al 11 y los suplentes del 12 en adelante, así que un jugador
+// podía llevar varios números en la misma temporada.
+// - Si sus partidos tienen el campo «dorsal», se cuentan de ahí.
+// - Las veces que estuvo en el banquillo sin jugar, en dorsalesSinJugar.
+// - Si no, se puede poner a mano en el jugador: dorsales: [6, 14, 3].
+// Devuelve { principal, otros: [{ n, partidos }] }: principal es el
+// que más llevó (o el dorsal de la temporada si lo tiene puesto).
+function getDorsalesTemporada(j) {
+  const res = { principal: j && j.dorsal != null ? j.dorsal : '-', otros: [] };
+  if (!j) return res;
+  const cuenta = new Map();
+  (j.partidos || []).forEach((p) => {
+    if (p.dorsal === undefined || p.dorsal === null || p.dorsal === '') return;
+    cuenta.set(p.dorsal, (cuenta.get(p.dorsal) || 0) + 1);
+  });
+  // Convocatorias en el banquillo sin llegar a jugar (no tienen
+  // partido en los datos): dorsalesSinJugar: { 13: 22 }
+  Object.entries(j.dorsalesSinJugar || {}).forEach(([n, veces]) => {
+    const k = Number(n);
+    cuenta.set(k, (cuenta.get(k) || 0) + veces);
+  });
+  let lista;
+  if (cuenta.size) {
+    lista = [...cuenta.entries()]
+      .sort((a, b) => b[1] - a[1] || Number(a[0]) - Number(b[0]))
+      .map(([n, partidos]) => ({ n, partidos }));
+  } else if (Array.isArray(j.dorsales) && j.dorsales.length) {
+    lista = j.dorsales.map((n) => ({ n, partidos: null }));
+  } else return res;
+  const fijo = j.dorsal != null && j.dorsal !== '-' && j.dorsal !== '';
+  const i = fijo ? lista.findIndex((x) => String(x.n) === String(j.dorsal)) : -1;
+  const principal = i >= 0 ? lista.splice(i, 1)[0] : lista.shift();
+  res.principal = principal.n;
+  res.principalPartidos = principal.partidos;
+  res.otros = lista;
+  return res;
+}
+
+// HTML de los círculos pequeños, en columnas de «porColumna» que crecen
+// hacia arriba desde el dorsal grande y, si no caben, hacia la izquierda.
+function htmlDorsalesExtra(d, clase, porColumna) {
+  if (!d || !d.otros || !d.otros.length) return '';
+  const n = porColumna || 4;
+  const titulo = (x) =>
+    x.partidos
+      ? `Dorsal ${x.n} · ${x.partidos} ${x.partidos === 1 ? 'partido' : 'partidos'}`
+      : `Dorsal ${x.n}`;
+  const columnas = [];
+  for (let i = 0; i < d.otros.length; i += n) columnas.push(d.otros.slice(i, i + n));
+  return `<div class="dorsales-extra ${clase || ''}" aria-label="Otros dorsales: ${d.otros.map((x) => x.n).join(', ')}">${columnas
+    .map(
+      (c) =>
+        `<div class="dorsales-extra-col">${c.map((x) => `<span class="dorsal-extra" title="${titulo(x)}">${x.n}</span>`).join('')}</div>`,
+    )
+    .join('')}</div>`;
+}
+
+window.getDorsalesTemporada = getDorsalesTemporada;
+window.htmlDorsalesExtra = htmlDorsalesExtra;

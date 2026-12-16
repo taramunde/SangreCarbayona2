@@ -1802,3 +1802,52 @@
   background: #ffd700;
   color: #0033a0;
 }
+
+/* Dorsales variables (Segunda B / Tercera) en la foto de la ficha */
+.dorsales-extra {
+  position: absolute;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: flex-end;
+  gap: 6px;
+  pointer-events: none;
+  z-index: 2;
+}
+.dorsales-extra-col {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 6px;
+}
+.dorsal-extra {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #e67e22;
+  color: #fff;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+  pointer-events: auto;
+  cursor: default;
+}
+.dorsales-extra--ficha {
+  right: 43px; /* centrado sobre el dorsal grande (80px a 20px del borde) */
+  bottom: 108px;
+}
+.dorsales-extra--ficha .dorsal-extra {
+  width: 34px;
+  height: 34px;
+  font-size: 1.05rem;
+}
+@media (max-width: 480px) {
+  .dorsales-extra--ficha {
+    right: 34px; /* dorsal grande de 60px */
+    bottom: 88px;
+  }
+  .dorsales-extra--ficha .dorsal-extra {
+    width: 28px;
+    height: 28px;
+    font-size: 0.9rem;
+  }
+}
