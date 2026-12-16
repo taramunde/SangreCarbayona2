@@ -25,7 +25,7 @@ const COMPETICIONES = [
   { id: 'segunda', nombre: 'Segunda División', imagen: 'segundadivision' },
   { id: 'segunda-b', nombre: 'Segunda División B', imagen: 'segundadivisionb' },
   { id: 'tercera', nombre: 'Tercera División', imagen: 'terceradivision' },
-  { id: 'fase-ascenso', nombre: 'Fase de Ascenso', imagen: 'segundadivision' },
+  { id: 'fase-ascenso', nombre: 'Fase de Ascenso', imagen: 'faseascenso' },
   { id: 'copa-del-rey', nombre: 'Copa del Rey', imagen: 'copaespana' },
   { id: 'copa-rfef', nombre: 'Copa de la R.F.E.F.', imagen: 'coparfef' },
 ];
