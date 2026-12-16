@@ -705,3 +705,16 @@
 .page-header-bg img {
   object-position: center 78%;
 }
+
+/* Nota de partido (resultado adjudicado, etc.) */
+.nota-partido {
+  width: 100%;
+  margin: 8px 0 0;
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #c62828;
+}
+.nota-partido i {
+  margin-right: 6px;
+}

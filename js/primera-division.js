@@ -589,7 +589,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     <div class="jornada-title">
                         <i class="fas fa-futbol"></i>
                         ${tituloJornada(jornada.numero)}
-                        <span class="jornada-fecha">${fechaJornada(jornada.fecha)}</span>
+                        ${jornada.fecha ? `<span class="jornada-fecha">${fechaJornada(jornada.fecha)}</span>` : ''}
                     </div>
                     <i class="fas fa-chevron-down jornada-toggle"></i>
                 </div>
@@ -806,6 +806,8 @@ document.addEventListener('DOMContentLoaded', function () {
                         ${
                           partido.estado === 'finalizado'
                             ? textoFinalizado(partido)
+                            : partido.estado === 'adjudicado'
+                              ? tr('lyc_adjudicado', 'Adjudicado')
                             : partido.estado === 'pendiente'
                               ? tr('lyc_pendiente', 'Pendiente')
                               : tr('lyc_en_juego', 'En juego')
@@ -817,6 +819,7 @@ document.addEventListener('DOMContentLoaded', function () {
                          onerror="this.onerror=null;this.src='${escudoFallback}'">
                     <span class="nombre-equipo">${partido.visitante}</span>
                 </div>
+                ${partido.nota ? `<p class="nota-partido"><i class="fas fa-gavel"></i> ${enIngles() && partido.notaEn ? partido.notaEn : partido.nota}</p>` : ''}
                 ${goleadoresHtml}
                 ${esOviedo ? renderDetalles(partido) : ''}
                 ${enlacePartido}

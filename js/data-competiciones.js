@@ -4338,6 +4338,733 @@ CLUB_DATA.historicoCompeticiones = {
         },
       ],
     },
+    '2018-19': {
+      jornadas: [
+        {
+          numero: 1,
+          fecha: '19 AGO',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Extremadura U.D.',
+              golesLocal: 1,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Toché', minuto: "10'", equipo: 'local', codigo: 'jose-verdu-nicolas' },
+                { jugador: 'Álex Barrera', minuto: "74'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 2,
+          fecha: '25 AGO',
+          partidos: [
+            {
+              local: 'Córdoba C.F.',
+              visitante: 'Real Oviedo',
+              golesLocal: 2,
+              golesVisitante: 4,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Saúl Berjón', minuto: "6'", equipo: 'visitante', codigo: 'saul-berjon-perez' },
+                { jugador: 'Yoel Bárcenas', minuto: "33'", equipo: 'visitante', codigo: 'edgar-yoel-barcenas-herrera' },
+                { jugador: 'Alejandro Alfaro', minuto: "51'", equipo: 'local' },
+                { jugador: 'Saúl Berjón', minuto: "56'", equipo: 'visitante', codigo: 'saul-berjon-perez' },
+                { jugador: 'Federico Piovaccari', minuto: "72'", equipo: 'local' },
+                { jugador: 'Yoel Bárcenas', minuto: "80'", equipo: 'visitante', codigo: 'edgar-yoel-barcenas-herrera' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 3,
+          fecha: '1 SEP',
+          partidos: [
+            {
+              local: 'Cádiz C.F.',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Álex Fernández', minuto: "77'", equipo: 'local', tipo: 'penalti' },
+                { jugador: 'Tejera', minuto: "90+4'", equipo: 'visitante', codigo: 'sergio-tejera-rodriguez' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 4,
+          fecha: '8 SEP',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Real Zaragoza',
+              golesLocal: 0,
+              golesVisitante: 4,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Álvaro Vázquez', minuto: "15'", equipo: 'visitante' },
+                { jugador: 'Diogo Verdasca', minuto: "53'", equipo: 'visitante' },
+                { jugador: 'James Igbekeme', minuto: "77'", equipo: 'visitante' },
+                { jugador: 'Alberto Soro', minuto: "86'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 5,
+          fecha: '16 SEP',
+          partidos: [
+            {
+              local: 'C.D. Lugo',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Joselu', minuto: "6'", equipo: 'visitante', codigo: 'jose-luis-moreno-barroso' },
+                { jugador: 'Javi Muñoz', minuto: "55'", equipo: 'visitante', codigo: 'javier-munoz-jimenez' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 6,
+          fecha: '23 SEP',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Elche C.F.',
+              golesLocal: 1,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Manuel Sánchez', minuto: "5'", equipo: 'visitante' },
+                { jugador: 'Joselu', minuto: "23'", equipo: 'local', codigo: 'jose-luis-moreno-barroso' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 7,
+          fecha: '30 SEP',
+          partidos: [
+            {
+              local: 'A.D. Alcorcón',
+              visitante: 'Real Oviedo',
+              golesLocal: 2,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Albert Dorca', minuto: "25'", equipo: 'local' },
+                { jugador: 'Juan Muñoz', minuto: "58'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 8,
+          fecha: '7 OCT',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Albacete Balompié',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Ramón Folch', minuto: "10'", equipo: 'local', codigo: 'ramon-folch-frigola' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 9,
+          fecha: '14 OCT',
+          partidos: [
+            {
+              local: 'C.F. Rayo Majadahonda',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Luso Delgado', minuto: "90'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 10,
+          fecha: '20 OCT',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'C.A. Osasuna',
+              golesLocal: 2,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Unai García', minuto: "2'", equipo: 'visitante' },
+                { jugador: 'Unai García', minuto: "61'", equipo: 'local', tipo: 'propia' },
+                { jugador: 'Saúl Berjón', minuto: "90'", equipo: 'local', codigo: 'saul-berjon-perez' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 11,
+          fecha: '28 OCT',
+          partidos: [
+            {
+              local: 'Gimnàstic de Tarragona',
+              visitante: 'Real Oviedo',
+              golesLocal: 2,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Luis Suárez', minuto: "21'", equipo: 'local' },
+                { jugador: 'Ibra', minuto: "64'", equipo: 'visitante', codigo: 'ibrahima-balde' },
+                { jugador: 'Raúl Albentosa', minuto: "90+2'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 12,
+          fecha: '4 NOV',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'R.C.D. Mallorca',
+              golesLocal: 1,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Ibra', minuto: "9'", equipo: 'local', codigo: 'ibrahima-balde' },
+                { jugador: 'Lago Junior', minuto: "52'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 13,
+          fecha: '10 NOV',
+          partidos: [
+            {
+              local: 'R.C. Deportivo de La Coruña',
+              visitante: 'Real Oviedo',
+              golesLocal: 4,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Domingos Duarte', minuto: "21'", equipo: 'local' },
+                { jugador: 'Quique González', minuto: "65'", equipo: 'local' },
+                { jugador: 'Carlos Fernández', minuto: "73'", equipo: 'local' },
+                { jugador: 'Quique González', minuto: "75'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 14,
+          fecha: '17 NOV',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Real Sporting de Gijón',
+              golesLocal: 2,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Ibra', minuto: "6'", equipo: 'local', codigo: 'ibrahima-balde' },
+                { jugador: 'Alanís', minuto: "14'", equipo: 'local', codigo: 'oswaldo-alanis-pantoja' },
+                { jugador: 'Carlos Carmona', minuto: "73'", equipo: 'visitante', tipo: 'penalti' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 15,
+          fecha: '25 NOV',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'C.F. Reus Deportiu',
+              golesLocal: 3,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Mossa', minuto: "46'", equipo: 'local', codigo: 'jose-maria-angresola-jimenez' },
+                { jugador: 'Yoel Bárcenas', minuto: "51'", equipo: 'local', codigo: 'edgar-yoel-barcenas-herrera' },
+                { jugador: 'Joselu', minuto: "67'", equipo: 'local', codigo: 'jose-luis-moreno-barroso' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 16,
+          fecha: '2 DIC',
+          partidos: [
+            {
+              local: 'U.D. Las Palmas',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [],
+            },
+          ],
+        },
+        {
+          numero: 17,
+          fecha: '8 DIC',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'U.D. Almería',
+              golesLocal: 1,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Mossa', minuto: "2'", equipo: 'local', codigo: 'jose-maria-angresola-jimenez' },
+                { jugador: 'José Corpas', minuto: "14'", equipo: 'visitante' },
+                { jugador: 'Juan Carlos Real', minuto: "18'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 18,
+          fecha: '15 DIC',
+          partidos: [
+            {
+              local: 'Granada C.F.',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Adrián Ramos', minuto: "83'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 19,
+          fecha: '22 DIC',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Málaga C.F.',
+              golesLocal: 0,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [],
+            },
+          ],
+        },
+        {
+          numero: 20,
+          fecha: '7 ENE',
+          partidos: [
+            {
+              local: 'C.D. Numancia',
+              visitante: 'Real Oviedo',
+              golesLocal: 2,
+              golesVisitante: 3,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Javi Hernández', minuto: "3'", equipo: 'visitante', codigo: 'javier-hernandez-carrera' },
+                { jugador: 'Yaw Yeboah', minuto: "50'", equipo: 'local' },
+                { jugador: 'Carlos Hernández', minuto: "52'", equipo: 'visitante', codigo: 'carlos-hernandez-alarcon' },
+                { jugador: 'Pape Diamanka', minuto: "54'", equipo: 'local' },
+                { jugador: 'Bolaño', minuto: "90'", equipo: 'visitante', codigo: 'christian-fernandez-salas' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 21,
+          fecha: '12 ENE',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'C.D. Tenerife',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Yoel Bárcenas', minuto: "22'", equipo: 'local', codigo: 'edgar-yoel-barcenas-herrera' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 22,
+          fecha: '20 ENE',
+          partidos: [
+            {
+              local: 'Extremadura U.D.',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Joselu', minuto: "34'", equipo: 'visitante', codigo: 'jose-luis-moreno-barroso' },
+                { jugador: 'Yoel Bárcenas', minuto: "54'", equipo: 'visitante', codigo: 'edgar-yoel-barcenas-herrera' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 23,
+          fecha: '25 ENE',
+          partidos: [
+            {
+              local: 'Real Zaragoza',
+              visitante: 'Real Oviedo',
+              golesLocal: 2,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Álvaro Vázquez', minuto: "76'", equipo: 'local' },
+                { jugador: 'Álvaro Vázquez', minuto: "89'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 24,
+          fecha: '3 FEB',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Cádiz C.F.',
+              golesLocal: 2,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Carlos Hernández', minuto: "12'", equipo: 'local', codigo: 'carlos-hernandez-alarcon' },
+                { jugador: 'Darwin Machís', minuto: "41'", equipo: 'visitante' },
+                { jugador: 'Johannesson', minuto: "43'", equipo: 'local', codigo: 'diego-johannesson-pando' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 25,
+          fecha: '9 FEB',
+          partidos: [
+            {
+              local: 'Elche C.F.',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Joselu', minuto: "53'", equipo: 'visitante', codigo: 'jose-luis-moreno-barroso' },
+                { jugador: 'Nino', minuto: "70'", equipo: 'local' },
+                { jugador: 'Toché', minuto: "90'", equipo: 'visitante', codigo: 'jose-verdu-nicolas', tipo: 'penalti' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 26,
+          fecha: '16 FEB',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'A.D. Alcorcón',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Tejera', minuto: "80'", equipo: 'local', codigo: 'sergio-tejera-rodriguez' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 27,
+          fecha: '23 FEB',
+          partidos: [
+            {
+              local: 'Albacete Balompié',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [],
+            },
+          ],
+        },
+        {
+          numero: 28,
+          fecha: '3 MAR',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'C.D. Lugo',
+              golesLocal: 1,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Tejera', minuto: "31'", equipo: 'local', codigo: 'sergio-tejera-rodriguez' },
+                { jugador: 'Miguel Vieira', minuto: "90'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 29,
+          fecha: '9 MAR',
+          partidos: [
+            {
+              local: 'R.C.D. Mallorca',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Pervis Estupiñán', minuto: "68'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 30,
+          fecha: '17 MAR',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Gimnàstic de Tarragona',
+              golesLocal: 2,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Joselu', minuto: "53'", equipo: 'local', codigo: 'jose-luis-moreno-barroso' },
+                { jugador: 'Bolaño', minuto: "79'", equipo: 'local', codigo: 'christian-fernandez-salas' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 31,
+          fecha: '24 MAR',
+          partidos: [
+            {
+              local: 'Real Sporting de Gijón',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Christian Fernández', minuto: "32'", equipo: 'local', tipo: 'propia' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 32,
+          fecha: '31 MAR',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'R.C. Deportivo de La Coruña',
+              golesLocal: 1,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Yoel Bárcenas', minuto: "11'", equipo: 'local', codigo: 'edgar-yoel-barcenas-herrera' },
+                { jugador: 'Quique González', minuto: "53'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 33,
+          fecha: '6 ABR',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'U.D. Las Palmas',
+              golesLocal: 1,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Ibra', minuto: "80'", equipo: 'local', codigo: 'ibrahima-balde' },
+                { jugador: 'Rafa Mir', minuto: "90'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 34,
+          fecha: '',
+          partidos: [
+            {
+              local: 'C.F. Reus Deportiu',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 1,
+              estado: 'adjudicado',
+              nota: 'Por exclusión de la competición del Reus Dep.',
+              notaEn: 'Awarded: Reus Deportiu were excluded from the competition',
+              goleadores: [],
+            },
+          ],
+        },
+        {
+          numero: 35,
+          fecha: '21 ABR',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Córdoba C.F.',
+              golesLocal: 3,
+              golesVisitante: 3,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Ibra', minuto: "2'", equipo: 'local', codigo: 'ibrahima-balde' },
+                { jugador: 'Saúl Berjón', minuto: "9'", equipo: 'local', codigo: 'saul-berjon-perez' },
+                { jugador: 'Federico Piovaccari', minuto: "39'", equipo: 'visitante' },
+                { jugador: 'Alejandro Alfaro', minuto: "68'", equipo: 'visitante' },
+                { jugador: 'Joselu', minuto: "83'", equipo: 'local', codigo: 'jose-luis-moreno-barroso' },
+                { jugador: 'Andrés Martín', minuto: "87'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 36,
+          fecha: '27 ABR',
+          partidos: [
+            {
+              local: 'U.D. Almería',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Tejera', minuto: "49'", equipo: 'visitante', codigo: 'sergio-tejera-rodriguez' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 37,
+          fecha: '5 MAY',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Granada C.F.',
+              golesLocal: 1,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Fede Vico', minuto: "50'", equipo: 'visitante' },
+                { jugador: 'Ibra', minuto: "87'", equipo: 'local', codigo: 'ibrahima-balde' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 38,
+          fecha: '13 MAY',
+          partidos: [
+            {
+              local: 'Málaga C.F.',
+              visitante: 'Real Oviedo',
+              golesLocal: 3,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Adrián González', minuto: "16'", equipo: 'local', tipo: 'penalti' },
+                { jugador: 'Javier Ontiveros', minuto: "45+1'", equipo: 'local' },
+                { jugador: 'Miguel Cifuentes', minuto: "80'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 39,
+          fecha: '19 MAY',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'C.D. Numancia',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Carlos Hernández', minuto: "47'", equipo: 'local', codigo: 'carlos-hernandez-alarcon' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 40,
+          fecha: '26 MAY',
+          partidos: [
+            {
+              local: 'C.D. Tenerife',
+              visitante: 'Real Oviedo',
+              golesLocal: 2,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Suso Santana', minuto: "41'", equipo: 'local', tipo: 'penalti' },
+                { jugador: 'Carlos Ruiz', minuto: "65'", equipo: 'local' },
+                { jugador: 'Joselu', minuto: "76'", equipo: 'visitante', codigo: 'jose-luis-moreno-barroso', tipo: 'penalti' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 41,
+          fecha: '4 JUN',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'C.F. Rayo Majadahonda',
+              golesLocal: 4,
+              golesVisitante: 3,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Francisco Varela', minuto: "26'", equipo: 'visitante' },
+                { jugador: 'Johannesson', minuto: "42'", equipo: 'local', codigo: 'diego-johannesson-pando' },
+                { jugador: 'Héctor Hernández', minuto: "68'", equipo: 'visitante' },
+                { jugador: 'Dani Romera', minuto: "71'", equipo: 'visitante' },
+                { jugador: 'Carlos Hernández', minuto: "80'", equipo: 'local', codigo: 'carlos-hernandez-alarcon' },
+                { jugador: 'Joselu', minuto: "86'", equipo: 'local', codigo: 'jose-luis-moreno-barroso' },
+                { jugador: 'Joselu', minuto: "90+5'", equipo: 'local', codigo: 'jose-luis-moreno-barroso' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 42,
+          fecha: '8 JUN',
+          partidos: [
+            {
+              local: 'C.A. Osasuna',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Xisco Jiménez', minuto: "68'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+      ],
+    },
     '2002-03': {
       jornadas: [
         {
@@ -6118,6 +6845,26 @@ CLUB_DATA.historicoCompeticiones = {
                 { jugador: 'Ibra', minuto: "52'", equipo: 'visitante', codigo: 'ibrahima-balde' },
                 { jugador: 'Cris Montes', minuto: "55'", equipo: 'local' },
                 { jugador: 'Cris Montes', minuto: "69'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    '2018-19': {
+      jornadas: [
+        {
+          numero: 'Segunda Ronda',
+          fecha: '11 SEP',
+          partidos: [
+            {
+              local: 'R.C.D. Mallorca',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Ferran Giner', minuto: "57'", equipo: 'local' },
               ],
             },
           ],
