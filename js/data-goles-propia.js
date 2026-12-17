@@ -129,13 +129,6 @@ CLUB_DATA.golesEnPropia = [
     fuente: 'https://realoviedo.info/08-09.html',
   },
 
-  // ── 2009/10 ───────────────────────────────────────────────
-  {
-    fecha: '2010-03-14',
-    jugador: 'Tomillo',
-    equipo: 'A.D. Cerro de Reyes Badajoz Atlético',
-  },
-
   // ── 2010/11 ───────────────────────────────────────────────
   {
     fecha: '2010-10-10',
