@@ -169,6 +169,7 @@ CLUB_DATA.golesEnPropia = [
     fecha: '2013-10-06',
     jugador: 'Espolita',
     equipo: 'Club Marino de Luanco',
+    minuto: 88,
     fuente: 'https://realoviedo.info/13-14.html',
   },
 
