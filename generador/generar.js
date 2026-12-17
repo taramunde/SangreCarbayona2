@@ -158,7 +158,7 @@ function rangoTemporadas(t) {
 
 function nombreParaTitulo(datos, nombreMostrar) {
   const apodo = (datos.apodo || '').trim();
-  if (apodo && !nombreMostrar.toLowerCase().includes(apodo.toLowerCase())) {
+  if (apodo && apodo.toLowerCase() !== nombreMostrar.toLowerCase()) {
     return `${apodo} (${nombreMostrar})`;
   }
   return nombreMostrar;
@@ -384,6 +384,7 @@ function generarHtmlFicha(jugador, temporadaId, slug) {
   const seo = seoFicha(jugador, nombreMostrar, jugador.codigo, false);
 
   return template
+    .replace(/\{\{NOMBRE_CORTO\}\}/g, PC.escaparHtml((jugador.apodo || '').trim() || nombreMostrar))
     .replace(/\{\{NOMBRE\}\}/g, nombreMostrar)
     .replace(/\{\{IMAGEN\}\}/g, imagenMostrar)
     .replace(/\{\{ID\}\}/g, jugador.codigo)
@@ -514,6 +515,7 @@ Object.entries(mapaEntrenadores).forEach(([slug, { miembro, temporadaId }]) => {
   );
 
   let htmlContent = template
+    .replace(/\{\{NOMBRE_CORTO\}\}/g, PC.escaparHtml((maestro.apodo || '').trim() || nombre))
     .replace(/\{\{NOMBRE\}\}/g, nombre)
     .replace(/\{\{IMAGEN\}\}/g, imagen)
     .replace(/\{\{ID\}\}/g, String(entId))

@@ -119,6 +119,12 @@ function urlPaginaPartido(temporadaId, fecha) {
   return `${prefijo}partidos/${slug}.html`;
 }
 
+// «Apodo (Nombre completo)» para el título de la pestaña
+function nombreConApodo(apodo, completo) {
+  const a = (apodo || '').trim();
+  return a && completo && a.toLowerCase() !== completo.toLowerCase() ? `${a} (${completo})` : completo || a;
+}
+
 // Enlace invisible que cubre toda la tarjeta (ver .match-card-link en
 // css/ficha-jugador-styles.css).
 function enlaceTarjetaPartido(partido) {
@@ -1480,7 +1486,7 @@ const App = {
     autoCalcularStatsJugador(jugador);
 
     if (actualizarPagina) {
-    document.title = `${jugador.nombreCompleto} | ${CLUB_DATA.club.nombreCorto} - Sangre Carbayona`;
+    document.title = `${nombreConApodo(jugador.apodo, jugador.nombreCompleto)} | ${CLUB_DATA.club.nombreCorto} - Sangre Carbayona`;
     this.updateMetaTags(jugador);
     const breadcrumb = document.querySelector('.breadcrumb .current');
     if (breadcrumb) breadcrumb.textContent = jugador.nombreCompleto;
@@ -1527,7 +1533,7 @@ const App = {
     const pageUrl = jugador.codigo
       ? `${baseUrl}/fichas/${fichaSlug}.html`
       : window.location.href;
-    const shareText = `Ficha de ${jugador.nombreCompleto} - ${CLUB_DATA.club.nombreCorto}`;
+    const shareText = `Ficha de ${jugador.apodo || jugador.nombreCompleto} - ${CLUB_DATA.club.nombreCorto}`;
     const shareLinks = generarEnlacesCompartir(
       pageUrl,
       shareText,
@@ -1577,7 +1583,7 @@ const App = {
             <div class="player-info-container">
                 <div class="player-name-section">
                     <span class="player-position-label">${translatePosition(jugador.posicion)}</span>
-                    <h1 class="player-full-name">${jugador.nombreCompleto}</h1>
+                    <h1 class="player-full-name">${jugador.apodo || jugador.nombre || jugador.nombreCompleto}</h1>
                     <div class="player-social-links">${shareLinks}</div>
                 </div>
                 <div class="player-quick-stats">${this.renderQuickStats(jugador, haFallecido, fechaFallecimiento, edadMostrar, esTemporadaActual)}</div>
@@ -1659,7 +1665,7 @@ const App = {
     }
 
     const nombre = ent.nombreCompleto || ent.nombre || '';
-    document.title = `${nombre} | ${CLUB_DATA.club.nombreCorto} - Sangre Carbayona`;
+    document.title = `${nombreConApodo(ent.apodo, nombre)} | ${CLUB_DATA.club.nombreCorto} - Sangre Carbayona`;
     this.updateMetaTags(ent);
     const breadcrumb = document.querySelector('.breadcrumb .current');
     if (breadcrumb) breadcrumb.textContent = nombre;
@@ -1695,7 +1701,7 @@ const App = {
       ? `${baseUrl}/fichas/entrenador-${entrenadorId}.html`
       : window.location.href;
 
-    const shareText = `Ficha de ${nombre} - ${CLUB_DATA.club.nombreCorto}`;
+    const shareText = `Ficha de ${ent.apodo || nombre} - ${CLUB_DATA.club.nombreCorto}`;
     const shareLinks = generarEnlacesCompartir(
       pageUrl,
       shareText,
@@ -1713,7 +1719,7 @@ const App = {
       <div class="player-info-container">
         <div class="player-name-section">
           <span class="player-position-label">${translateCargo(ent.cargo) || ''}</span>
-          <h1 class="player-full-name">${nombre}</h1>
+          <h1 class="player-full-name">${ent.apodo || nombre}</h1>
           <div class="player-social-links">${shareLinks}</div>
         </div>
         <div class="player-quick-stats">
@@ -1817,6 +1823,12 @@ const App = {
     // ── COLUMNA DERECHA: Información Personal ──────────────────
     let infoRows = '';
 
+    if (ent.nombreCompleto) {
+      infoRows += `<div class="info-row">
+        <span class="info-label"><i class="far fa-id-card"></i> ${t('nombre_completo') || 'Nombre completo'}</span>
+        <span class="info-value">${ent.nombreCompleto}</span>
+      </div>`;
+    }
     if (fechaNac) {
       infoRows += `<div class="info-row">
         <span class="info-label"><i class="far fa-calendar"></i> ${t('nacimiento')}</span>
@@ -2852,6 +2864,7 @@ const App = {
                 <div class="personal-info-card">
                     <h3 class="card-title">${t('informacion') || 'Información Personal'}</h3>
                     <div class="personal-info-list">
+                        ${jugador.nombreCompleto ? `<div class="info-row"><span class="info-label"><i class="far fa-id-card"></i> ${t('nombre_completo') || 'Nombre completo'}</span><span class="info-value">${jugador.nombreCompleto}</span></div>` : ''}
                         <div class="info-row"><span class="info-label"><i class="far fa-calendar"></i> ${t('nacimiento') || 'Nacimiento'}</span><span class="info-value">${fechaNac.completa}</span></div>
                         ${lugarRowsHtml}
                         ${nacionalidadRowsHtml}
