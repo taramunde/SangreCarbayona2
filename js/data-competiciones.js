@@ -9120,6 +9120,8 @@ CLUB_DATA.historicoCompeticiones = {
               golesLocal: 2,
               golesVisitante: 1,
               estado: 'finalizado',
+              nota: 'Sergio Egea, sancionado, lo vio desde la grada; en el banquillo, su segundo Carlos María Rodríguez',
+              notaEn: 'Sergio Egea was suspended and watched from the stands; his assistant Carlos María Rodríguez was on the bench',
               goleadores: [
                 { jugador: 'Toché', minuto: "52'", equipo: 'local', codigo: 'jose-verdu-nicolas', tipo: 'penalti' },
                 { jugador: 'Hervías', minuto: "55'", equipo: 'local', codigo: 'pablo-hervias-ruiz' },

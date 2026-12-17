@@ -1181,7 +1181,7 @@ CLUB_DATA.detallesPartidos = {
   },
   '2015-10-14': {
     estadio: 'Carlos Tartiere',
-    arbitro: 'Enrique Jesús Figueroa Vázquez',
+    arbitro: 'Jorge Figueroa Vázquez',
     espectadores: 5000,
     aprox: true,
     tarjetas: [
@@ -1566,6 +1566,7 @@ CLUB_DATA.detallesPartidos = {
   },
   '2016-05-14': {
     estadio: 'Carlos Tartiere',
+    arbitro: 'Saúl Ais Reig',
     espectadores: 12106,
     tarjetas: [
       { jugador: 'Edu Bedia', minuto: "26'", tipo: 'amarilla', equipo: 'local', codigo: 'eduardo-bedia-pelaez' },
