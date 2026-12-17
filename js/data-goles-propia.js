@@ -191,12 +191,14 @@ CLUB_DATA.golesEnPropia = [
     fecha: '2015-12-13',
     jugador: 'Gaffoor',
     equipo: 'C.D. Mirandés',
+    minuto: 64,
     fuente: 'https://realoviedo.info/15-16.html',
   },
   {
     fecha: '2016-01-03',
     jugador: 'Insúa',
     equipo: 'C.D. Leganés',
+    minuto: 83,
     fuente: 'https://realoviedo.info/15-16.html',
   },
   {
