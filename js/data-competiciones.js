@@ -10667,6 +10667,672 @@ CLUB_DATA.historicoCompeticiones = {
         },
       ],
     },
+    '2011-12': {
+      jornadas: [
+        {
+          numero: 1,
+          fecha: '21 AGO',
+          partidos: [
+            {
+              local: 'C.D. Leganés',
+              visitante: 'Real Oviedo',
+              golesLocal: 3,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Víctor Fernández', minuto: "18'", equipo: 'local', tipo: 'penalti' },
+                { jugador: 'Víctor Fernández', minuto: "21'", equipo: 'local' },
+                { jugador: 'Óscar Martínez', minuto: "27'", equipo: 'visitante', codigo: 'oscar-martinez-cid' },
+                { jugador: 'Azcárate', minuto: "69'", equipo: 'visitante', tipo: 'propia' },
+                { jugador: 'Víctor Fernández', minuto: "70'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 2,
+          fecha: '28 AGO',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'C.D. Toledo',
+              golesLocal: 0,
+              golesVisitante: 3,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'David Sanz', minuto: "9'", equipo: 'visitante' },
+                { jugador: 'Javi Fernández', minuto: "36'", equipo: 'visitante' },
+                { jugador: 'Dani Alonso', minuto: "89'", equipo: 'visitante', tipo: 'penalti' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 3,
+          fecha: '4 SEP',
+          partidos: [
+            {
+              local: 'R.C. Celta de Vigo B',
+              visitante: 'Real Oviedo',
+              golesLocal: 2,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Jota Peleteiro', minuto: "2'", equipo: 'local' },
+                { jugador: 'Manteca', minuto: "54'", equipo: 'local' },
+                { jugador: 'Borja Rubiato', minuto: "59'", equipo: 'visitante', codigo: 'borja-rubiato-martinez' },
+                { jugador: 'Óscar Martínez', minuto: "87'", equipo: 'visitante', codigo: 'oscar-martinez-cid' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 4,
+          fecha: '11 SEP',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'C.D. Lugo',
+              golesLocal: 1,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Manu', minuto: "42'", equipo: 'visitante', tipo: 'penalti' },
+                { jugador: 'Xavi Moré', minuto: "86'", equipo: 'local', codigo: 'xavier-more-roca' },
+                { jugador: 'Monti', minuto: "88'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 5,
+          fecha: '18 SEP',
+          partidos: [
+            {
+              local: 'Club Atlético de Madrid B',
+              visitante: 'Real Oviedo',
+              golesLocal: 2,
+              golesVisitante: 3,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Kader', minuto: "12'", equipo: 'local' },
+                { jugador: 'Manu Busto', minuto: "59'", equipo: 'visitante', codigo: 'manuel-adolfo-busto-loza' },
+                { jugador: 'Xavi Moré', minuto: "70'", equipo: 'visitante', codigo: 'xavier-more-roca' },
+                { jugador: 'Xavi Moré', minuto: "74'", equipo: 'visitante', codigo: 'xavier-more-roca' },
+                { jugador: 'Gerard Oliva', minuto: "81'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 6,
+          fecha: '25 SEP',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'La Roda C.F.',
+              golesLocal: 1,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Manu Busto', minuto: "30'", equipo: 'local', codigo: 'manuel-adolfo-busto-loza', tipo: 'penalti' },
+                { jugador: 'Jesús García', minuto: "77'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 7,
+          fecha: '2 OCT',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Club Marino de Luanco',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Manu Busto', minuto: "33'", equipo: 'local', codigo: 'manuel-adolfo-busto-loza' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 8,
+          fecha: '9 OCT',
+          partidos: [
+            {
+              local: 'R.S.D. Alcalá',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Gorka', minuto: "77'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 9,
+          fecha: '16 OCT',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'U.D. Vecindario',
+              golesLocal: 3,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Juanma', minuto: "61'", equipo: 'local', codigo: 'juan-manuel-marrero-monzon' },
+                { jugador: 'Manu Busto', minuto: "64'", equipo: 'local', codigo: 'manuel-adolfo-busto-loza' },
+                { jugador: 'Pelayo', minuto: "68'", equipo: 'local', codigo: 'pelayo-novo-garcia' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 10,
+          fecha: '23 OCT',
+          partidos: [
+            {
+              local: 'Real Sporting de Gijón B',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [],
+            },
+          ],
+        },
+        {
+          numero: 11,
+          fecha: '30 OCT',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'U.B. Conquense',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Manu Busto', minuto: "38'", equipo: 'local', codigo: 'manuel-adolfo-busto-loza' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 12,
+          fecha: '6 NOV',
+          partidos: [
+            {
+              local: 'Albacete Balompié',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Manu Busto', minuto: "12'", equipo: 'visitante', codigo: 'manuel-adolfo-busto-loza', tipo: 'penalti' },
+                { jugador: 'Aitor Sanz', minuto: "29'", equipo: 'visitante', codigo: 'aitor-sanz-martin' },
+                { jugador: 'David Torres', minuto: "77'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 13,
+          fecha: '13 NOV',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Coruxo F.C.',
+              golesLocal: 2,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Juanma', minuto: "41'", equipo: 'local', codigo: 'juan-manuel-marrero-monzon' },
+                { jugador: 'Martins', minuto: "49'", equipo: 'local', codigo: 'matar-diop-martins' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 14,
+          fecha: '20 NOV',
+          partidos: [
+            {
+              local: 'Getafe C.F. B',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Javi Flores', minuto: "57'", equipo: 'local' },
+                { jugador: 'Aitor Sanz', minuto: "64'", equipo: 'visitante', codigo: 'aitor-sanz-martin' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 15,
+          fecha: '27 NOV',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Montañeros C.F.',
+              golesLocal: 2,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Pelayo', minuto: "48'", equipo: 'local', codigo: 'pelayo-novo-garcia' },
+                { jugador: 'Quique Cubas', minuto: "57'", equipo: 'visitante' },
+                { jugador: 'Pelayo', minuto: "89'", equipo: 'local', codigo: 'pelayo-novo-garcia' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 16,
+          fecha: '4 DIC',
+          partidos: [
+            {
+              local: 'Real Madrid Castilla',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 3,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Óscar Martínez', minuto: "4'", equipo: 'visitante', codigo: 'oscar-martinez-cid' },
+                { jugador: 'Borja Rubiato', minuto: "42'", equipo: 'visitante', codigo: 'borja-rubiato-martinez' },
+                { jugador: 'Manu Busto', minuto: "67'", equipo: 'visitante', codigo: 'manuel-adolfo-busto-loza' },
+                { jugador: 'Víctor Merchán', minuto: "72'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 17,
+          fecha: '11 DIC',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'C.D. Tenerife',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Nano', minuto: "44'", equipo: 'local', codigo: 'mariano-gonzalez-maroto' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 18,
+          fecha: '18 DIC',
+          partidos: [
+            {
+              local: 'Rayo Vallecano B',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Rober', minuto: "5'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 19,
+          fecha: '8 ENE',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'U.D. San Sebastián de Los Reyes',
+              golesLocal: 2,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Pelayo', minuto: "49'", equipo: 'local', codigo: 'pelayo-novo-garcia' },
+                { jugador: 'Pelayo', minuto: "51'", equipo: 'local', codigo: 'pelayo-novo-garcia' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 20,
+          fecha: '15 ENE',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'C.D. Leganés',
+              golesLocal: 5,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Manu Busto', minuto: "7'", equipo: 'local', codigo: 'manuel-adolfo-busto-loza' },
+                { jugador: 'Nano', minuto: "22'", equipo: 'local', codigo: 'mariano-gonzalez-maroto' },
+                { jugador: 'Manu Busto', minuto: "47'", equipo: 'local', codigo: 'manuel-adolfo-busto-loza' },
+                { jugador: 'Álvaro Cuello', minuto: "50'", equipo: 'local', codigo: 'alvaro-garcia-cuello' },
+                { jugador: 'Pelayo', minuto: "60'", equipo: 'local', codigo: 'pelayo-novo-garcia' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 21,
+          fecha: '22 ENE',
+          partidos: [
+            {
+              local: 'C.D. Toledo',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Dani Alonso', minuto: "17'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 22,
+          fecha: '29 ENE',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'R.C. Celta de Vigo B',
+              golesLocal: 3,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Héctor Ladero', minuto: "38'", equipo: 'local', tipo: 'propia' },
+                { jugador: 'Abasolo', minuto: "52'", equipo: 'local', codigo: 'paul-abasolo-amantegui' },
+                { jugador: 'Nano', minuto: "54'", equipo: 'local', codigo: 'mariano-gonzalez-maroto' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 23,
+          fecha: '5 FEB',
+          partidos: [
+            {
+              local: 'C.D. Lugo',
+              visitante: 'Real Oviedo',
+              golesLocal: 2,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Óscar Martínez', minuto: "5'", equipo: 'visitante', codigo: 'oscar-martinez-cid' },
+                { jugador: 'Félix Quero', minuto: "14'", equipo: 'local' },
+                { jugador: 'Abasolo', minuto: "64'", equipo: 'visitante', codigo: 'paul-abasolo-amantegui' },
+                { jugador: 'Belencoso', minuto: "78'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 24,
+          fecha: '12 FEB',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Club Atlético de Madrid B',
+              golesLocal: 0,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Luque', minuto: "28'", equipo: 'visitante' },
+                { jugador: 'Pedro Martín', minuto: "85'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 25,
+          fecha: '19 FEB',
+          partidos: [
+            {
+              local: 'La Roda C.F.',
+              visitante: 'Real Oviedo',
+              golesLocal: 3,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Berni', minuto: "12'", equipo: 'local' },
+                { jugador: 'Megías', minuto: "37'", equipo: 'local' },
+                { jugador: 'Sergio Ortiz', minuto: "78'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 26,
+          fecha: '26 FEB',
+          partidos: [
+            {
+              local: 'Club Marino de Luanco',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Nano', minuto: "71'", equipo: 'visitante', codigo: 'mariano-gonzalez-maroto' },
+                { jugador: 'Nano', minuto: "87'", equipo: 'visitante', codigo: 'mariano-gonzalez-maroto' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 27,
+          fecha: '4 MAR',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'R.S.D. Alcalá',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Teo', minuto: "19'", equipo: 'local', codigo: 'teodoro-jose-tirado-garcia' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 28,
+          fecha: '11 MAR',
+          partidos: [
+            {
+              local: 'U.D. Vecindario',
+              visitante: 'Real Oviedo',
+              golesLocal: 3,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Pollo', minuto: "72'", equipo: 'local' },
+                { jugador: 'Moisés', minuto: "81'", equipo: 'local' },
+                { jugador: 'Maikel', minuto: "89'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 29,
+          fecha: '17 MAR',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Real Sporting de Gijón B',
+              golesLocal: 2,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Manu Busto', minuto: "9'", equipo: 'local', codigo: 'manuel-adolfo-busto-loza', tipo: 'penalti' },
+                { jugador: 'Guerrero', minuto: "80'", equipo: 'visitante' },
+                { jugador: 'Juanpa', minuto: "86'", equipo: 'local', codigo: 'juan-pablo-de-miguel-bravo' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 30,
+          fecha: '21 MAR',
+          partidos: [
+            {
+              local: 'U.B. Conquense',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Mauri', minuto: "85'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 31,
+          fecha: '25 MAR',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Albacete Balompié',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Pelayo', minuto: "44'", equipo: 'local', codigo: 'pelayo-novo-garcia' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 32,
+          fecha: '1 ABR',
+          partidos: [
+            {
+              local: 'Coruxo F.C.',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Óscar Martínez', minuto: "13'", equipo: 'visitante', codigo: 'oscar-martinez-cid' },
+                { jugador: 'Jesús Varela', minuto: "59'", equipo: 'local', tipo: 'penalti' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 33,
+          fecha: '8 ABR',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Getafe C.F. B',
+              golesLocal: 1,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Juanpa', minuto: "16'", equipo: 'local', codigo: 'juan-pablo-de-miguel-bravo' },
+                { jugador: 'Jorge Gotor', minuto: "55'", equipo: 'visitante' },
+                { jugador: 'Nacho Martínez', minuto: "89'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 34,
+          fecha: '15 ABR',
+          partidos: [
+            {
+              local: 'Montañeros C.F.',
+              visitante: 'Real Oviedo',
+              golesLocal: 2,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Teo', minuto: "13'", equipo: 'visitante', codigo: 'teodoro-jose-tirado-garcia' },
+                { jugador: 'Iván Pérez', minuto: "65'", equipo: 'local' },
+                { jugador: 'Quique Cubas', minuto: "87'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 35,
+          fecha: '22 ABR',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Real Madrid Castilla',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Óscar Martínez', minuto: "33'", equipo: 'local', codigo: 'oscar-martinez-cid' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 36,
+          fecha: '29 ABR',
+          partidos: [
+            {
+              local: 'C.D. Tenerife',
+              visitante: 'Real Oviedo',
+              golesLocal: 3,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Jorge Perona', minuto: "11'", equipo: 'local' },
+                { jugador: 'Jorge Perona', minuto: "44'", equipo: 'local' },
+                { jugador: 'Jorge Perona', minuto: "78'", equipo: 'local', tipo: 'penalti' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 37,
+          fecha: '6 MAY',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Rayo Vallecano B',
+              golesLocal: 3,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Manu Busto', minuto: "42'", equipo: 'local', codigo: 'manuel-adolfo-busto-loza' },
+                { jugador: 'Manu Busto', minuto: "50'", equipo: 'local', codigo: 'manuel-adolfo-busto-loza' },
+                { jugador: 'Jorge Sáez', minuto: "58'", equipo: 'visitante' },
+                { jugador: 'Martins', minuto: "67'", equipo: 'local', codigo: 'matar-diop-martins' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 38,
+          fecha: '13 MAY',
+          partidos: [
+            {
+              local: 'U.D. San Sebastián de Los Reyes',
+              visitante: 'Real Oviedo',
+              golesLocal: 2,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Héctor', minuto: "32'", equipo: 'local' },
+                { jugador: 'Héctor', minuto: "84'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+      ],
+    },
   },
   'fase-ascenso': {
     '2024-25': {
@@ -11404,6 +12070,81 @@ CLUB_DATA.historicoCompeticiones = {
               penaltisLocal: 4,
               penaltisVisitante: 5,
               goleadores: [],
+            },
+          ],
+        },
+      ],
+    },
+    '2011-12': {
+      jornadas: [
+        {
+          numero: 'Primera Ronda',
+          fecha: '31 AGO',
+          partidos: [
+            {
+              local: 'C.D. Lugo',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 3,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Borja Rubiato', minuto: "25'", equipo: 'visitante', codigo: 'borja-rubiato-martinez' },
+                { jugador: 'Borja Rubiato', minuto: "52'", equipo: 'visitante', codigo: 'borja-rubiato-martinez' },
+                { jugador: 'Garrido', minuto: "59'", equipo: 'local' },
+                { jugador: 'Martins', minuto: "61'", equipo: 'visitante', codigo: 'matar-diop-martins' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Segunda Ronda',
+          fecha: '7 SEP',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'U.D. Salamanca',
+              golesLocal: 1,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              prorroga: true,
+              penaltisLocal: 3,
+              penaltisVisitante: 2,
+              goleadores: [
+                { jugador: 'Falcón', minuto: "44'", equipo: 'local', codigo: 'miguel-falcon-garcia-ramos' },
+                { jugador: 'Jorge Rodríguez', minuto: "77'", equipo: 'visitante', tipo: 'propia' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Dieciseisavos de Final (Ida)',
+          fecha: '8 DIC',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Athletic Club',
+              golesLocal: 0,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Óscar de Marcos', minuto: "11'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Dieciseisavos de Final (Vuelta)',
+          fecha: '21 DIC',
+          partidos: [
+            {
+              local: 'Athletic Club',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Ander Herrera', minuto: "73'", equipo: 'local' },
+              ],
             },
           ],
         },

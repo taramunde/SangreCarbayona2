@@ -107,7 +107,7 @@ CLUB_DATA.escudos = {
   // 'Real Murcia': 'img/escudos/Murcia.webp', // 3 partidos
   // 'U.D. Salamanca': 'img/escudos/Salamanca.webp', // 3 partidos
   // 'Atlético Astorga F.C.': 'img/escudos/AtleticoAstorga.webp', // 2 partidos
-  // 'Atlético Coruña Montañeros C.F.': 'img/escudos/AtleticoCorunaMontaneros.webp', // 2 partidos
+  // 'Montañeros C.F.': 'img/escudos/Montaneros.webp', // 2 partidos
   // 'Barakaldo C.F.': 'img/escudos/Barakaldo.webp', // 2 partidos
   // 'C.D. La Muela': 'img/escudos/LaMuela.webp', // 2 partidos
   // 'C.D. Lealtad de Villaviciosa': 'img/escudos/LealtadDeVillaviciosa.webp', // 2 partidos

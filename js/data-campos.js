@@ -270,7 +270,7 @@ CLUB_DATA.camposClubes = {
   'S.D. Compostela': 'san-lazaro',
   'Coruxo F.C.': 'o-vao',
   'U.D. Somozas': 'pardinas',
-  'Atlético Coruña Montañeros C.F.': 'elvina',
+  'Montañeros C.F.': 'elvina',
   'Real Valladolid': 'jose-zorrilla',
   'Real Valladolid B': 'anexos-zorrilla',
   'R. Valladolid B': 'anexos-zorrilla',
