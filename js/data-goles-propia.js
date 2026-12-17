@@ -177,12 +177,14 @@ CLUB_DATA.golesEnPropia = [
     fecha: '2014-10-19',
     jugador: 'Soto',
     equipo: 'R.C. Celta de Vigo B',
+    minuto: 86,
     fuente: 'https://realoviedo.info/14-15.html',
   },
   {
     fecha: '2015-04-26',
     jugador: 'Conde',
     equipo: 'C.D. Tropezón',
+    minuto: 85,
     fuente: 'https://realoviedo.info/14-15.html',
   },
 
