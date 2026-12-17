@@ -10489,10 +10489,10 @@ CLUB_DATA.historicoCompeticiones = {
               golesVisitante: 2,
               estado: 'finalizado',
               goleadores: [
-                { jugador: 'Borja Navarro', minuto: "1'", equipo: 'visitante' },
                 { jugador: 'Diego Cervero', minuto: "22'", equipo: 'local', codigo: 'diego-cervero-otero' },
                 { jugador: 'Borja Navarro', minuto: "34'", equipo: 'visitante' },
                 { jugador: 'Diego Cervero', minuto: "54'", equipo: 'local', codigo: 'diego-cervero-otero', tipo: 'penalti' },
+                { jugador: 'Javi Sánchez', minuto: "57'", equipo: 'visitante' },
               ],
             },
           ],

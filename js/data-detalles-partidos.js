@@ -1426,11 +1426,11 @@ CLUB_DATA.detallesPartidos = {
   },
   '2013-03-10': {
     estadio: 'Carlos Tartiere',
+    arbitro: 'Zarrabeitia Arrieta',
     espectadores: 9050,
     tarjetas: [
       { jugador: 'Pepe Díaz', minuto: "6'", tipo: 'amarilla', equipo: 'local', codigo: 'jose-diaz-sanchez' },
       { jugador: 'Aitor Sanz', minuto: "44'", tipo: 'amarilla', equipo: 'local', codigo: 'aitor-sanz-martin' },
-      { jugador: 'Mantovani', minuto: "57'", tipo: 'amarilla', equipo: 'local', codigo: 'martin-maximiliano-mantovani' },
       { jugador: 'Héctor Simón', minuto: "81'", tipo: 'amarilla', equipo: 'local', codigo: 'hector-simon-escudero' },
       { jugador: 'Baquero', minuto: "85'", tipo: 'amarilla', equipo: 'local', codigo: 'pedro-jesus-lopez-baquero' },
       { jugador: 'Fran Sol', minuto: "89'", tipo: 'amarilla', equipo: 'local', codigo: 'francisco-sol-ortiz' },
