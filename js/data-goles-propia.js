@@ -117,12 +117,6 @@ CLUB_DATA.golesEnPropia = [
     fuente: 'https://realoviedo.info/08-09.html',
   },
   {
-    fecha: '2009-01-11',
-    jugador: 'Emi',
-    equipo: 'Condal C.F.',
-    fuente: 'https://realoviedo.info/08-09.html',
-  },
-  {
     fecha: '2009-04-12',
     jugador: 'Adrián',
     equipo: 'U.P. de Langreo',

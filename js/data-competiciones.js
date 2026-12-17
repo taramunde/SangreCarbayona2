@@ -12165,7 +12165,7 @@ CLUB_DATA.historicoCompeticiones = {
               golesVisitante: 0,
               estado: 'finalizado',
               nota: 'Según la crónica oficial, también fueron amonestados Curro y el entrenador Pichi Lucas; no consta en el acta.',
-              notaEn: 'According to the official report, Curro and coach Pichi Lucas were also booked; not recorded in the referee\'s report.',
+              notaEn: "According to the official report, Curro and coach Pichi Lucas were also booked; not recorded in the referee's report.",
               goleadores: [],
             },
           ],
@@ -12197,7 +12197,7 @@ CLUB_DATA.historicoCompeticiones = {
               golesVisitante: 0,
               estado: 'finalizado',
               nota: 'Según la crónica oficial, el entrenador Pichi Lucas fue amonestado; no consta en el acta.',
-              notaEn: 'According to the official report, coach Pichi Lucas was booked; not recorded in the referee\'s report.',
+              notaEn: "According to the official report, coach Pichi Lucas was booked; not recorded in the referee's report.",
               goleadores: [],
             },
           ],
@@ -12654,6 +12654,693 @@ CLUB_DATA.historicoCompeticiones = {
       ],
     },
   },
+  'tercera': {
+    '2008-09': {
+      jornadas: [
+        {
+          numero: 1,
+          fecha: '31 AGO',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'C.D. Cudillero',
+              golesLocal: 2,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Iker Lasarte', minuto: "7'", equipo: 'local', codigo: 'iker-lasarte-herrero' },
+                { jugador: 'Jaime', minuto: "26'", equipo: 'local', codigo: 'jaime-alvarez-diaz' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 2,
+          fecha: '7 SEP',
+          partidos: [
+            {
+              local: 'Gijón Industrial',
+              visitante: 'Real Oviedo',
+              golesLocal: 2,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Jorge', minuto: "19'", equipo: 'local' },
+                { jugador: 'Diego Cervero', minuto: "70'", equipo: 'visitante', codigo: 'diego-cervero-otero', tipo: 'penalti' },
+                { jugador: 'Diego López', minuto: "83'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 3,
+          fecha: '14 SEP',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Club Siero',
+              golesLocal: 4,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Lozano', minuto: "13'", equipo: 'visitante' },
+                { jugador: 'Diego Cervero', minuto: "51'", equipo: 'local', codigo: 'diego-cervero-otero', tipo: 'penalti' },
+                { jugador: 'Diego Cervero', minuto: "68'", equipo: 'local', codigo: 'diego-cervero-otero' },
+                { jugador: 'Jorge Rodríguez', minuto: "71'", equipo: 'local', codigo: 'jorge-rodriguez-martin' },
+                { jugador: 'Diego Cervero', minuto: "84'", equipo: 'local', codigo: 'diego-cervero-otero' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 4,
+          fecha: '20 SEP',
+          partidos: [
+            {
+              local: 'C.D. Covadonga',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 3,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Jorge Rodríguez', minuto: "16'", equipo: 'visitante', codigo: 'jorge-rodriguez-martin' },
+                { jugador: 'Nacho Méndez', minuto: "78'", equipo: 'visitante', codigo: 'ignacio-mendez-jardon' },
+                { jugador: 'Diego Cervero', minuto: "90'", equipo: 'visitante', codigo: 'diego-cervero-otero' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 5,
+          fecha: '28 SEP',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Ribadesella C.F.',
+              golesLocal: 3,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Curro', minuto: "4'", equipo: 'local', codigo: 'antonio-jose-gonzalez-garcia' },
+                { jugador: 'Álex García', minuto: "77'", equipo: 'local', codigo: 'alejandro-garcia-cercas' },
+                { jugador: 'Jaime', minuto: "90'", equipo: 'local', codigo: 'jaime-alvarez-diaz' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 6,
+          fecha: '5 OCT',
+          partidos: [
+            {
+              local: 'C.D. Tuilla',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Álex García', minuto: "5'", equipo: 'visitante', codigo: 'alejandro-garcia-cercas' },
+                { jugador: 'Álex García', minuto: "38'", equipo: 'visitante', codigo: 'alejandro-garcia-cercas' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 7,
+          fecha: '12 OCT',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Astur C.F.',
+              golesLocal: 6,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Mario Prieto', minuto: "2'", equipo: 'local', codigo: 'mario-prieto-garcia' },
+                { jugador: 'Armando Invernón', minuto: "4'", equipo: 'local', codigo: 'armando-invernon-menendez' },
+                { jugador: 'Jorge Rodríguez', minuto: "48'", equipo: 'local', codigo: 'jorge-rodriguez-martin' },
+                { jugador: 'Sergio Villanueva', minuto: "51'", equipo: 'local', codigo: 'sergio-villanueva-fernandez' },
+                { jugador: 'Diego Cervero', minuto: "72'", equipo: 'local', codigo: 'diego-cervero-otero' },
+                { jugador: 'Diego Cervero', minuto: "75'", equipo: 'local', codigo: 'diego-cervero-otero' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 8,
+          fecha: '19 OCT',
+          partidos: [
+            {
+              local: 'Nalón C.F.',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Sergio Villanueva', minuto: "7'", equipo: 'visitante', codigo: 'sergio-villanueva-fernandez' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 9,
+          fecha: '26 OCT',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Real Avilés Industrial C.F.',
+              golesLocal: 3,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Diego Cervero', minuto: "10'", equipo: 'local', codigo: 'diego-cervero-otero' },
+                { jugador: 'Álex García', minuto: "29'", equipo: 'local', codigo: 'alejandro-garcia-cercas' },
+                { jugador: 'Jorge Rodríguez', minuto: "80'", equipo: 'local', codigo: 'jorge-rodriguez-martin' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 10,
+          fecha: '2 NOV',
+          partidos: [
+            {
+              local: 'S.D. Navarro C.F.',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 4,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Diego Cervero', minuto: "4'", equipo: 'visitante', codigo: 'diego-cervero-otero', tipo: 'penalti' },
+                { jugador: 'Jorge Rodríguez', minuto: "9'", equipo: 'visitante', codigo: 'jorge-rodriguez-martin' },
+                { jugador: 'Pelayo', minuto: "42'", equipo: 'visitante', codigo: 'pelayo-novo-garcia' },
+                { jugador: 'Diego Cervero', minuto: "58'", equipo: 'visitante', codigo: 'diego-cervero-otero' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 11,
+          fecha: '9 NOV',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'C.D. Mosconia',
+              golesLocal: 5,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Álex García', minuto: "12'", equipo: 'local', codigo: 'alejandro-garcia-cercas' },
+                { jugador: 'Jito', minuto: "44'", equipo: 'visitante' },
+                { jugador: 'Álex García', minuto: "50'", equipo: 'local', codigo: 'alejandro-garcia-cercas' },
+                { jugador: 'Diego Cervero', minuto: "70'", equipo: 'local', codigo: 'diego-cervero-otero' },
+                { jugador: 'Jaime', minuto: "73'", equipo: 'local', codigo: 'jaime-alvarez-diaz' },
+                { jugador: 'Jorge Rodríguez', minuto: "79'", equipo: 'local', codigo: 'jorge-rodriguez-martin' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 12,
+          fecha: '15 NOV',
+          partidos: [
+            {
+              local: 'U. Ceares',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 3,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Sergio Villanueva', minuto: "39'", equipo: 'visitante', codigo: 'sergio-villanueva-fernandez' },
+                { jugador: 'Jorge Rodríguez', minuto: "81'", equipo: 'visitante', codigo: 'jorge-rodriguez-martin' },
+                { jugador: 'Diego Cervero', minuto: "90'", equipo: 'visitante', codigo: 'diego-cervero-otero' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 13,
+          fecha: '23 NOV',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'C.D. Lealtad de Villaviciosa',
+              golesLocal: 3,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Álex García', minuto: "42'", equipo: 'local', codigo: 'alejandro-garcia-cercas' },
+                { jugador: 'Armando Invernón', minuto: "50'", equipo: 'local', codigo: 'armando-invernon-menendez' },
+                { jugador: 'Naya', minuto: "72'", equipo: 'visitante' },
+                { jugador: 'Diego Cervero', minuto: "90'", equipo: 'local', codigo: 'diego-cervero-otero', tipo: 'penalti' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 14,
+          fecha: '30 NOV',
+          partidos: [
+            {
+              local: 'U.P. de Langreo',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Jaime', minuto: "16'", equipo: 'visitante', codigo: 'jaime-alvarez-diaz' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 15,
+          fecha: '7 DIC',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Candás C.F.',
+              golesLocal: 2,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Diego Cervero', minuto: "86'", equipo: 'local', codigo: 'diego-cervero-otero', tipo: 'penalti' },
+                { jugador: 'Nacho Méndez', minuto: "91'", equipo: 'local', codigo: 'ignacio-mendez-jardon' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 16,
+          fecha: '14 DIC',
+          partidos: [
+            {
+              local: 'C.D. Universidad de Oviedo',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 3,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Curro', minuto: "59'", equipo: 'visitante', codigo: 'antonio-jose-gonzalez-garcia' },
+                { jugador: 'Diego Cervero', minuto: "73'", equipo: 'visitante', codigo: 'diego-cervero-otero' },
+                { jugador: 'Álex García', minuto: "75'", equipo: 'visitante', codigo: 'alejandro-garcia-cercas' },
+                { jugador: 'Pablo Sánchez', minuto: "84'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 17,
+          fecha: '21 DIC',
+          partidos: [
+            {
+              local: 'C.D. Llanes',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Jorge Valiente', minuto: "56'", equipo: 'visitante', codigo: 'jorge-valiente-garcia' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 18,
+          fecha: '4 ENE',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Caudal Deportivo',
+              golesLocal: 2,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Diego Cervero', minuto: "27'", equipo: 'local', codigo: 'diego-cervero-otero' },
+                { jugador: 'Diego Cervero', minuto: "71'", equipo: 'local', codigo: 'diego-cervero-otero' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 19,
+          fecha: '11 ENE',
+          partidos: [
+            {
+              local: 'Condal C.F.',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Jorge Valiente', minuto: "66'", equipo: 'visitante', codigo: 'jorge-valiente-garcia' },
+                { jugador: 'Diego Cervero', minuto: "91'", equipo: 'visitante', codigo: 'diego-cervero-otero' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 20,
+          fecha: '18 ENE',
+          partidos: [
+            {
+              local: 'C.D. Cudillero',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [],
+            },
+          ],
+        },
+        {
+          numero: 21,
+          fecha: '25 ENE',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Gijón Industrial',
+              golesLocal: 3,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Diego Cervero', minuto: "10'", equipo: 'local', codigo: 'diego-cervero-otero' },
+                { jugador: 'Sergio Villanueva', minuto: "50'", equipo: 'local', codigo: 'sergio-villanueva-fernandez' },
+                { jugador: 'Jorge Rodríguez', minuto: "77'", equipo: 'local', codigo: 'jorge-rodriguez-martin' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 22,
+          fecha: '1 FEB',
+          partidos: [
+            {
+              local: 'Club Siero',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Álex García', minuto: "24'", equipo: 'visitante', codigo: 'alejandro-garcia-cercas' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 23,
+          fecha: '8 FEB',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'C.D. Covadonga',
+              golesLocal: 4,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'David Fariña', minuto: '', equipo: 'local', codigo: 'david-farina-bretal' },
+                { jugador: 'Curro', minuto: '', equipo: 'local', codigo: 'antonio-jose-gonzalez-garcia' },
+                { jugador: 'Diego Cervero', minuto: '', equipo: 'local', codigo: 'diego-cervero-otero' },
+                { jugador: 'Diego Cervero', minuto: '', equipo: 'local', codigo: 'diego-cervero-otero' },
+                { jugador: 'Desconocido', minuto: '', equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 24,
+          fecha: '14 FEB',
+          partidos: [
+            {
+              local: 'Ribadesella C.F.',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 3,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'José Luis', minuto: '', equipo: 'visitante', codigo: 'jose-luis-vazquez-alvarez' },
+                { jugador: 'Jaime', minuto: '', equipo: 'visitante', codigo: 'jaime-alvarez-diaz' },
+                { jugador: 'Jorge Rodríguez', minuto: '', equipo: 'visitante', codigo: 'jorge-rodriguez-martin' },
+                { jugador: 'Desconocido', minuto: '', equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 25,
+          fecha: '22 FEB',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'C.D. Tuilla',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Jorge Rodríguez', minuto: "68'", equipo: 'local', codigo: 'jorge-rodriguez-martin' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 26,
+          fecha: '1 MAR',
+          partidos: [
+            {
+              local: 'Astur C.F.',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Álex García', minuto: "89'", equipo: 'visitante', codigo: 'alejandro-garcia-cercas' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 27,
+          fecha: '8 MAR',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Nalón C.F.',
+              golesLocal: 0,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [],
+            },
+          ],
+        },
+        {
+          numero: 28,
+          fecha: '15 MAR',
+          partidos: [
+            {
+              local: 'Real Avilés Industrial C.F.',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Diego Cervero', minuto: "55'", equipo: 'visitante', codigo: 'diego-cervero-otero' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 29,
+          fecha: '22 MAR',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'S.D. Navarro C.F.',
+              golesLocal: 4,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Diego Cervero', minuto: "4'", equipo: 'local', codigo: 'diego-cervero-otero' },
+                { jugador: 'Curro', minuto: "33'", equipo: 'local', codigo: 'antonio-jose-gonzalez-garcia', tipo: 'penalti' },
+                { jugador: 'Diego Cervero', minuto: "50'", equipo: 'local', codigo: 'diego-cervero-otero' },
+                { jugador: 'Diego Cervero', minuto: "75'", equipo: 'local', codigo: 'diego-cervero-otero' },
+                { jugador: 'Mario Torres', minuto: "90'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 30,
+          fecha: '29 MAR',
+          partidos: [
+            {
+              local: 'C.D. Mosconia',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 3,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Diego Cervero', minuto: "33'", equipo: 'visitante', codigo: 'diego-cervero-otero' },
+                { jugador: 'Diego Cervero', minuto: "67'", equipo: 'visitante', codigo: 'diego-cervero-otero' },
+                { jugador: 'Álex García', minuto: "90'", equipo: 'visitante', codigo: 'alejandro-garcia-cercas' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 31,
+          fecha: '5 ABR',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'U. Ceares',
+              golesLocal: 7,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Diego Cervero', minuto: "38'", equipo: 'local', codigo: 'diego-cervero-otero' },
+                { jugador: 'Moisés', minuto: "43'", equipo: 'local', codigo: 'moises-alberto-martinez-moldes' },
+                { jugador: 'Diego Cervero', minuto: "55'", equipo: 'local', codigo: 'diego-cervero-otero' },
+                { jugador: 'Diego Cervero', minuto: "61'", equipo: 'local', codigo: 'diego-cervero-otero' },
+                { jugador: 'Iker Lasarte', minuto: "69'", equipo: 'local', codigo: 'iker-lasarte-herrero' },
+                { jugador: 'Álex García', minuto: "71'", equipo: 'local', codigo: 'alejandro-garcia-cercas' },
+                { jugador: 'Diego Cervero', minuto: "90'", equipo: 'local', codigo: 'diego-cervero-otero' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 32,
+          fecha: '9 ABR',
+          partidos: [
+            {
+              local: 'C.D. Lealtad de Villaviciosa',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [],
+            },
+          ],
+        },
+        {
+          numero: 33,
+          fecha: '12 ABR',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'U.P. de Langreo',
+              golesLocal: 5,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Pichón', minuto: "16'", equipo: 'visitante' },
+                { jugador: 'Gonzalo', minuto: "20'", equipo: 'local', codigo: 'gonzalo-de-la-fuente-de-la-iglesia' },
+                { jugador: 'Jaime', minuto: "34'", equipo: 'local', codigo: 'jaime-alvarez-diaz' },
+                { jugador: 'Adrián', minuto: "68'", equipo: 'local', tipo: 'propia' },
+                { jugador: 'Sergio Villanueva', minuto: "73'", equipo: 'local', codigo: 'sergio-villanueva-fernandez' },
+                { jugador: 'Diego Cervero', minuto: "87'", equipo: 'local', codigo: 'diego-cervero-otero' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 34,
+          fecha: '19 ABR',
+          partidos: [
+            {
+              local: 'Candás C.F.',
+              visitante: 'Real Oviedo',
+              golesLocal: 2,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Castillo', minuto: "6'", equipo: 'local' },
+                { jugador: 'Jaime', minuto: '', equipo: 'visitante', codigo: 'jaime-alvarez-diaz' },
+                { jugador: 'Moisés', minuto: '', equipo: 'visitante', codigo: 'moises-alberto-martinez-moldes' },
+                { jugador: 'Luengo', minuto: '', equipo: 'local', tipo: 'penalti' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 35,
+          fecha: '26 ABR',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'C.D. Universidad de Oviedo',
+              golesLocal: 6,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Sergio Villanueva', minuto: "14'", equipo: 'local', codigo: 'sergio-villanueva-fernandez' },
+                { jugador: 'Diego Cervero', minuto: "20'", equipo: 'local', codigo: 'diego-cervero-otero' },
+                { jugador: 'Álex García', minuto: "40'", equipo: 'local', codigo: 'alejandro-garcia-cercas' },
+                { jugador: 'Moisés', minuto: "70'", equipo: 'local', codigo: 'moises-alberto-martinez-moldes' },
+                { jugador: 'Pablo Sánchez', minuto: "72'", equipo: 'visitante' },
+                { jugador: 'Sergio Villanueva', minuto: "84'", equipo: 'local', codigo: 'sergio-villanueva-fernandez' },
+                { jugador: 'Jorge Valiente', minuto: "90'", equipo: 'local', codigo: 'jorge-valiente-garcia' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 36,
+          fecha: '3 MAY',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'C.D. Llanes',
+              golesLocal: 4,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'José Luis', minuto: "42'", equipo: 'local', codigo: 'jose-luis-vazquez-alvarez' },
+                { jugador: 'Moisés', minuto: "59'", equipo: 'local', codigo: 'moises-alberto-martinez-moldes' },
+                { jugador: 'Sergio Villanueva', minuto: "63'", equipo: 'local', codigo: 'sergio-villanueva-fernandez' },
+                { jugador: 'Diego Cervero', minuto: "84'", equipo: 'local', codigo: 'diego-cervero-otero' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 37,
+          fecha: '10 MAY',
+          partidos: [
+            {
+              local: 'Caudal Deportivo',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Diego Cervero', minuto: '', equipo: 'visitante', codigo: 'diego-cervero-otero' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 38,
+          fecha: '17 MAY',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Condal C.F.',
+              golesLocal: 3,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Jorge Rodríguez', minuto: "16'", equipo: 'local', codigo: 'jorge-rodriguez-martin' },
+                { jugador: 'Jorge Rodríguez', minuto: "18'", equipo: 'local', codigo: 'jorge-rodriguez-martin' },
+                { jugador: 'Nacho Méndez', minuto: "76'", equipo: 'local', codigo: 'ignacio-mendez-jardon' },
+                { jugador: 'Yeyo', minuto: "80'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+      ],
+    },
+  },
   'fase-ascenso': {
     '2024-25': {
       jornadas: [
@@ -12977,6 +13664,45 @@ CLUB_DATA.historicoCompeticiones = {
                 { jugador: 'Igor de Souza', minuto: "51'", equipo: 'visitante' },
                 { jugador: 'Perona', minuto: "81'", equipo: 'local', codigo: 'jorge-perona-garcia' },
                 { jugador: 'Igor de Souza', minuto: "89'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    '2008-09': {
+      jornadas: [
+        {
+          numero: 'Ida',
+          fecha: '24 MAY',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'R.C.D. Mallorca B',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Diego Cervero', minuto: "75'", equipo: 'local', codigo: 'diego-cervero-otero', tipo: 'penalti' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Vuelta',
+          fecha: '31 MAY',
+          partidos: [
+            {
+              local: 'R.C.D. Mallorca B',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              prorroga: true,
+              penaltisLocal: 5,
+              penaltisVisitante: 6,
+              goleadores: [
+                { jugador: 'Sergio Tejera', minuto: "23'", equipo: 'local' },
               ],
             },
           ],
@@ -13587,6 +14313,48 @@ CLUB_DATA.historicoCompeticiones = {
                 { jugador: 'Curro', minuto: "84'", equipo: 'visitante', codigo: 'antonio-jose-gonzalez-garcia', tipo: 'penalti' },
                 { jugador: 'Jandro', minuto: "86'", equipo: 'visitante', codigo: 'alejandro-martinez-diaz' },
                 { jugador: 'Guerra', minuto: "88'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    '2008-09': {
+      jornadas: [
+        {
+          numero: 'Primera Ronda',
+          fecha: '26 AGO',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Pontevedra C.F.',
+              golesLocal: 2,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Curro', minuto: "49'", equipo: 'local', codigo: 'antonio-jose-gonzalez-garcia', tipo: 'penalti' },
+                { jugador: 'Basualdo', minuto: "81'", equipo: 'local', tipo: 'propia' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Segunda Ronda',
+          fecha: '3 SEP',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'S.D. Ponferradina',
+              golesLocal: 2,
+              golesVisitante: 3,
+              estado: 'finalizado',
+              prorroga: true,
+              goleadores: [
+                { jugador: 'Cristian Portilla', minuto: "63'", equipo: 'visitante' },
+                { jugador: 'Diego Cervero', minuto: "85'", equipo: 'local', codigo: 'diego-cervero-otero' },
+                { jugador: 'Mario Prieto', minuto: "93'", equipo: 'visitante', tipo: 'propia' },
+                { jugador: 'Curro', minuto: "114'", equipo: 'local', codigo: 'antonio-jose-gonzalez-garcia' },
+                { jugador: 'Cristian Portilla', minuto: "119'", equipo: 'visitante' },
               ],
             },
           ],
