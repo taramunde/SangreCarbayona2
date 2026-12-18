@@ -1065,11 +1065,11 @@ CLUB_DATA.detallesPartidos = {
   '2006-08-30': {
     estadio: 'Ipurua',
     arbitro: 'Llorente Carcedo',
+    espectadores: 1000,
+    aprox: true,
     tarjetas: [
-      { jugador: 'Raúl Castillo', minuto: "31'", tipo: 'amarilla', equipo: 'visitante', codigo: 'raul-castillo-rubio' },
       { jugador: 'Álex Arias', minuto: "86'", tipo: 'amarilla', equipo: 'visitante', codigo: 'alejandro-miguel-arias-de-haro' },
       { jugador: 'Pablo López', minuto: "88'", tipo: 'amarilla', equipo: 'visitante', codigo: 'pablo-lopez-vidal' },
-      { jugador: 'Pepín', minuto: "94'", tipo: 'amarilla', equipo: 'visitante', codigo: 'jose-angel-perez-cebrian' },
       { jugador: 'Servando', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'servando-sanchez-barahona' },
     ],
   },
