@@ -12862,7 +12862,7 @@ CLUB_DATA.historicoCompeticiones = {
               goleadores: [
                 { jugador: 'Gurrutxaga', minuto: "45'", equipo: 'visitante' },
                 { jugador: 'Fagoaga', minuto: "47'", equipo: 'visitante' },
-                { jugador: 'Alaña', minuto: "75'", equipo: 'visitante', tipo: 'penalti' },
+                { jugador: 'Alaña', minuto: "73'", equipo: 'visitante', tipo: 'penalti' },
               ],
             },
           ],
@@ -13151,7 +13151,7 @@ CLUB_DATA.historicoCompeticiones = {
               golesVisitante: 1,
               estado: 'finalizado',
               goleadores: [
-                { jugador: 'Cuerda', minuto: "16'", equipo: 'local' },
+                { jugador: 'Cuerda', minuto: "13'", equipo: 'local' },
                 { jugador: 'Kiko', minuto: "45'", equipo: 'visitante', codigo: 'francisco-de-borja-lacasa-sancho', tipo: 'penalti' },
                 { jugador: 'Bayón', minuto: "76'", equipo: 'local' },
               ],

@@ -1216,12 +1216,15 @@ CLUB_DATA.detallesPartidos = {
   '2006-11-12': {
     estadio: 'Nueva Balastera',
     arbitro: 'Cerezo Parfenof',
+    espectadores: 6500,
+    aprox: true,
     tarjetas: [
       { jugador: 'Pablo López', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'pablo-lopez-vidal' },
       { jugador: 'Ricardo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'ricardo-jose-barreda-gonzalez' },
       { jugador: 'Jon Carrera', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jon-carrera-fernandez' },
       { jugador: 'Nacho García', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'ignacio-garcia-rodriguez' },
       { jugador: 'Raúl Castillo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'raul-castillo-rubio' },
+      { jugador: 'Nacho Calvillo', minuto: '', tipo: 'amarilla', equipo: 'local' },
     ],
   },
   '2006-11-16': {
@@ -1237,9 +1240,12 @@ CLUB_DATA.detallesPartidos = {
   '2006-11-19': {
     estadio: 'Carlos Tartiere',
     arbitro: 'Goyanes López',
+    espectadores: 5870,
     tarjetas: [
       { jugador: 'Jon Carrera', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jon-carrera-fernandez' },
       { jugador: 'Raúl Castillo', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'raul-castillo-rubio' },
+      { jugador: 'Pablo López', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'pablo-lopez-vidal' },
+      { jugador: 'Joaquín Alonso (delegado)', minuto: '', tipo: 'amarilla', equipo: 'local', banquillo: true },
     ],
   },
   '2006-11-22': {
@@ -1264,6 +1270,7 @@ CLUB_DATA.detallesPartidos = {
   '2006-12-03': {
     estadio: 'Carlos Tartiere',
     arbitro: 'Docabo Otero',
+    espectadores: 4989,
     tarjetas: [
       { jugador: 'Rotundo', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'nicolas-ezequiel-rotundo-ferraro' },
       { jugador: 'Álex Arias', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'alejandro-miguel-arias-de-haro' },
@@ -1410,18 +1417,26 @@ CLUB_DATA.detallesPartidos = {
   },
   '2007-02-18': {
     estadio: 'Carlos Tartiere',
+    arbitro: 'Fernández López',
+    espectadores: 6013,
     tarjetas: [
       { jugador: 'Pablo López', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'pablo-lopez-vidal' },
       { jugador: 'Rotundo', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'nicolas-ezequiel-rotundo-ferraro' },
       { jugador: 'Jacobo Campos', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jacobo-campos-pineiro' },
       { jugador: 'Nacho García', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'ignacio-garcia-rodriguez' },
+      { jugador: 'Otiñano', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Urrutia', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
     ],
   },
   '2007-02-24': {
     estadio: 'Las Llanas',
+    arbitro: 'Arias López',
+    espectadores: 1500,
+    aprox: true,
     tarjetas: [
       { jugador: 'Pablo López', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'pablo-lopez-vidal' },
-      { jugador: 'Lanzarote', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'manuel-lanzarote-bruno' },
+      { jugador: 'Añibarro', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Arzubiaga', minuto: '', tipo: 'amarilla', equipo: 'local' },
     ],
   },
   '2007-03-03': {
@@ -1440,14 +1455,20 @@ CLUB_DATA.detallesPartidos = {
   '2007-03-10': {
     estadio: 'Arlonagusia',
     arbitro: 'Gómez Ríos',
+    espectadores: 500,
+    aprox: true,
     tarjetas: [
       { jugador: 'Fede Bahón', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'federico-jose-bahon-lopez' },
       { jugador: 'Rotundo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'nicolas-ezequiel-rotundo-ferraro' },
+      { jugador: 'Basagoiti', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Aitor Ramos', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Ramiro Solís (entrenador)', minuto: "71'", tipo: 'roja', equipo: 'visitante', banquillo: true },
     ],
   },
   '2007-03-18': {
     estadio: 'San Gregorio',
     arbitro: 'Isturiz Latorre',
+    espectadores: 2500,
     tarjetas: [
       { jugador: 'Quinos', minuto: '', tipo: 'amarilla', equipo: 'local' },
       { jugador: 'Jorge', minuto: '', tipo: 'amarilla', equipo: 'local' },
@@ -1469,6 +1490,8 @@ CLUB_DATA.detallesPartidos = {
   '2007-04-01': {
     estadio: 'Anexos de Zorrilla',
     arbitro: 'Gorostegui Fernández',
+    espectadores: 1000,
+    aprox: true,
     tarjetas: [
       { jugador: 'Jesús', minuto: '', tipo: 'amarilla', equipo: 'local' },
       { jugador: 'Bayón', minuto: '', tipo: 'amarilla', equipo: 'local' },
@@ -1477,6 +1500,8 @@ CLUB_DATA.detallesPartidos = {
       { jugador: 'Nacho García', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'ignacio-garcia-rodriguez' },
       { jugador: 'Pepín', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jose-angel-perez-cebrian' },
       { jugador: 'Ricardo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'ricardo-jose-barreda-gonzalez' },
+      { jugador: 'Onésimo Sánchez (entrenador)', minuto: '', tipo: 'amarilla', equipo: 'local', banquillo: true },
+      { jugador: 'Lanzarote', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'manuel-lanzarote-bruno', banquillo: true },
     ],
   },
   '2007-04-08': {
