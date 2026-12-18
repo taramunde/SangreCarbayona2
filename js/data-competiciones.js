@@ -12998,7 +12998,7 @@ CLUB_DATA.historicoCompeticiones = {
               estado: 'finalizado',
               goleadores: [
                 { jugador: 'Irazoqui', minuto: "23'", equipo: 'local' },
-                { jugador: 'Marco Paixao', minuto: "55'", equipo: 'local' },
+                { jugador: 'Marco Paixao', minuto: "53'", equipo: 'local' },
                 { jugador: 'Nacho García', minuto: "72'", equipo: 'visitante', codigo: 'ignacio-garcia-rodriguez' },
                 { jugador: 'Nacho García', minuto: "93'", equipo: 'visitante', codigo: 'ignacio-garcia-rodriguez' },
               ],

@@ -1289,11 +1289,13 @@ CLUB_DATA.detallesPartidos = {
   '2006-12-10': {
     estadio: 'La Molineta',
     arbitro: 'Gorostegui Fernández',
+    espectadores: 850,
     tarjetas: [
       { jugador: 'Les', minuto: '', tipo: 'amarilla', equipo: 'local' },
       { jugador: 'Gorka Alonso', minuto: '', tipo: 'amarilla', equipo: 'local' },
       { jugador: 'Ricardo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'ricardo-jose-barreda-gonzalez' },
       { jugador: 'Pablo López', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'pablo-lopez-vidal' },
+      { jugador: 'Rotundo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'nicolas-ezequiel-rotundo-ferraro' },
     ],
   },
   '2006-12-13': {
@@ -1581,15 +1583,18 @@ CLUB_DATA.detallesPartidos = {
   '2007-05-19': {
     estadio: 'Carlos Tartiere',
     arbitro: 'Leo Ollo',
+    espectadores: 1000,
+    aprox: true,
     tarjetas: [
-      { jugador: 'Jacobo Campos', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jacobo-campos-pineiro' },
-      { jugador: 'Guerra', minuto: '', tipo: 'doble', equipo: 'local', minuto2: "93'", codigo: 'carlos-alberto-guerra-lopez' },
+      { jugador: 'Guerra', minuto: '', tipo: 'doble', equipo: 'local', minuto2: "91'", codigo: 'carlos-alberto-guerra-lopez' },
       { jugador: 'Pantiga', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
     ],
   },
   '2007-05-26': {
     estadio: 'Antonio Amilivia',
     arbitro: 'Cerezo Parfenof',
+    espectadores: 500,
+    aprox: true,
     tarjetas: [
       { jugador: 'Pablo Suárez', minuto: '', tipo: 'amarilla', equipo: 'local' },
       { jugador: 'Addison', minuto: '', tipo: 'amarilla', equipo: 'local' },
