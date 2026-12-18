@@ -224,12 +224,16 @@ function generarSitemap() {
   const hoy = new Date().toISOString().split('T')[0];
   const cache = cargarCache();
   const urls = [];
+  // Además del sitemap.xml completo se escriben sitemaps por secciones
+  // y un índice que los agrupa (ver final de la función).
+  const secciones = { general: [], jugadores: [], partidos: [] };
 
   // Las páginas fijas (noticias, calendario...) cambian de contenido a
   // menudo por su propia naturaleza, así que siempre llevan la fecha de
   // hoy: aquí sí es representativo, a diferencia de una ficha antigua.
   PAGINAS_ESTATICAS.forEach((p) => {
     urls.push(bloqueUrl(p.loc, p.changefreq, p.priority, hoy));
+    secciones.general.push(urls[urls.length - 1]);
     cache[`${SITE_BASE_URL}${p.loc}`] = { hash: null, lastmod: hoy };
   });
 
@@ -242,6 +246,7 @@ function generarSitemap() {
       hoy,
     );
     urls.push(bloqueUrl(loc, 'weekly', '0.6', lastmod));
+    secciones.jugadores.push(urls[urls.length - 1]);
   });
 
   Object.entries(mapaEntrenadores).forEach(([slug, miembro]) => {
@@ -253,6 +258,7 @@ function generarSitemap() {
       hoy,
     );
     urls.push(bloqueUrl(loc, 'weekly', '0.5', lastmod));
+    secciones.jugadores.push(urls[urls.length - 1]);
   });
 
   DERBIS_DATA.forEach((partido) => {
@@ -264,6 +270,7 @@ function generarSitemap() {
       hoy,
     );
     urls.push(bloqueUrl(loc, 'yearly', '0.5', lastmod));
+    secciones.general.push(urls[urls.length - 1]);
   });
 
   // Páginas de /partidos/
@@ -340,6 +347,10 @@ function generarSitemap() {
       hoy,
     );
     urls.push(bloqueUrl(loc, pg.changefreq, pg.priority, lastmod));
+    (pg.slug === 'index' || pg.slug === 'jugadores' || pg.slug === 'rivales'
+      ? secciones.general
+      : secciones.partidos
+    ).push(urls[urls.length - 1]);
   });
 
   const xml =
@@ -350,7 +361,53 @@ function generarSitemap() {
 
   const outputPath = path.join(__dirname, '..', 'sitemap.xml');
   fs.writeFileSync(outputPath, xml, 'utf8');
+
+  // ── Sitemaps por secciones + índice + versión en texto plano ──
+  // Search Console se quedó "atascado" con sitemap.xml ("No se ha podido
+  // obtener" sin llegar a leerlo nunca). Estos archivos son nuevos para
+  // Google, y además el informe muestra por separado cuántas fichas,
+  // partidos y páginas generales ha leído e indexado.
+  const raiz = path.join(__dirname, '..');
+  const urlset = (lista) =>
+    `<?xml version="1.0" encoding="UTF-8"?>\n` +
+    `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
+    lista.join('\n') +
+    `\n</urlset>\n`;
+  const ultimaFecha = (lista) =>
+    lista
+      .map((b) => (/<lastmod>([^<]+)<\/lastmod>/.exec(b) || [])[1] || hoy)
+      .sort()
+      .pop() || hoy;
+  const indice = Object.entries(secciones)
+    .map(([nombre, lista]) => {
+      fs.writeFileSync(path.join(raiz, `sitemap-${nombre}.xml`), urlset(lista), 'utf8');
+      return (
+        `  <sitemap>\n` +
+        `    <loc>${SITE_BASE_URL}/sitemap-${nombre}.xml</loc>\n` +
+        `    <lastmod>${ultimaFecha(lista)}</lastmod>\n` +
+        `  </sitemap>`
+      );
+    })
+    .join('\n');
+  fs.writeFileSync(
+    path.join(raiz, 'sitemap-index.xml'),
+    `<?xml version="1.0" encoding="UTF-8"?>\n` +
+      `<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
+      indice +
+      `\n</sitemapindex>\n`,
+    'utf8',
+  );
+  // Formato más simple que admite Google: una URL por línea
+  fs.writeFileSync(
+    path.join(raiz, 'sitemap.txt'),
+    urls.map((b) => /<loc>([^<]+)<\/loc>/.exec(b)[1]).join('\n') + '\n',
+    'utf8',
+  );
+
   guardarCache(cache);
+  console.log(
+    `   + sitemap-index.xml (general ${secciones.general.length}, jugadores ${secciones.jugadores.length}, partidos ${secciones.partidos.length}) y sitemap.txt`,
+  );
   console.log(
     `✅ sitemap.xml regenerado con ${urls.length} URLs ` +
       `(${PAGINAS_ESTATICAS.length} páginas fijas, ${Object.keys(mapaJugadores).length} jugadores, ${Object.keys(mapaEntrenadores).length} entrenadores, ${DERBIS_DATA.length} derbis, ${paginasPartidos.length} páginas de partidos).`,
