@@ -1537,7 +1537,7 @@ CLUB_DATA.detallesPartidos = {
     ],
   },
   '2008-05-11': {
-    estadio: 'A Xungueira',
+    estadio: 'La Xungueira',
     tarjetas: [
       { jugador: 'José Luis', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jose-luis-vazquez-alvarez' },
     ],
