@@ -1063,7 +1063,12 @@ CLUB_DATA.detallesPartidos = {
   },
   '2007-08-12': {
     estadio: 'El Molinón',
+    arbitro: 'García Martínez',
+    espectadores: 4000,
+    aprox: true,
     tarjetas: [
+      { jugador: 'Carlos', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Nacho Cases', minuto: '', tipo: 'amarilla', equipo: 'local' },
       { jugador: 'Iker Lasarte', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'iker-lasarte-herrero' },
       { jugador: 'Diego Meijide', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'diego-martin-meijide-blanco' },
       { jugador: 'José Luis', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jose-luis-vazquez-alvarez' },
@@ -1261,7 +1266,12 @@ CLUB_DATA.detallesPartidos = {
   '2007-11-18': {
     estadio: 'La Cruz',
     arbitro: 'Rodríguez García',
+    espectadores: 600,
+    aprox: true,
     tarjetas: [
+      { jugador: 'Prendes', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Esteban', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'David', minuto: '', tipo: 'amarilla', equipo: 'local' },
       { jugador: 'Diego Meijide', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'diego-martin-meijide-blanco' },
     ],
   },
@@ -1344,12 +1354,23 @@ CLUB_DATA.detallesPartidos = {
   },
   '2008-01-20': {
     estadio: 'San Gregorio',
-    tarjetas: [],
+    arbitro: 'García Martínez',
+    espectadores: 2700,
+    aprox: true,
+    tarjetas: [
+      { jugador: 'Pablo Sánchez', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Xosé', minuto: '', tipo: 'amarilla', equipo: 'local' },
+    ],
   },
   '2008-01-27': {
     estadio: 'Carlos Tartiere',
+    arbitro: 'Granda Barros',
+    espectadores: 5128,
     tarjetas: [
       { jugador: 'Diego Meijide', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'diego-martin-meijide-blanco' },
+      { jugador: 'Piero', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Rubén Valdés', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Astarloa', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
     ],
   },
   '2008-02-03': {
