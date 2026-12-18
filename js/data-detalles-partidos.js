@@ -1525,9 +1525,10 @@ CLUB_DATA.detallesPartidos = {
   '2007-04-15': {
     estadio: 'Ipurua',
     arbitro: 'Corredor Pérez',
+    espectadores: 1800,
     tarjetas: [
       { jugador: 'Etxabe', minuto: '', tipo: 'amarilla', equipo: 'local' },
-      { jugador: 'Gurrutxaga', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Codina', minuto: '', tipo: 'amarilla', equipo: 'local' },
       { jugador: 'Asensio', minuto: '', tipo: 'amarilla', equipo: 'local' },
       { jugador: 'Michu', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'miguel-perez-cuesta' },
     ],
@@ -1549,10 +1550,13 @@ CLUB_DATA.detallesPartidos = {
   '2007-04-29': {
     estadio: 'Stadium Gal',
     arbitro: 'Herrero Arenas',
+    espectadores: 2300,
+    aprox: true,
     tarjetas: [
       { jugador: 'Fede Bahón', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'federico-jose-bahon-lopez' },
       { jugador: 'Jacobo Campos', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jacobo-campos-pineiro' },
       { jugador: 'Pezzuti', minuto: '', tipo: 'doble', equipo: 'visitante', minuto2: "72'", codigo: 'gaston-fernando-pezzuti' },
+      { jugador: 'Guerrero', minuto: '', tipo: 'amarilla', equipo: 'local' },
     ],
   },
   '2007-05-06': {

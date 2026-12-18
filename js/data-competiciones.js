@@ -13183,8 +13183,8 @@ CLUB_DATA.historicoCompeticiones = {
               golesVisitante: 0,
               estado: 'finalizado',
               goleadores: [
-                { jugador: 'Altuna', minuto: "15'", equipo: 'local' },
-                { jugador: 'Eneko Romo', minuto: "25'", equipo: 'local' },
+                { jugador: 'Altuna', minuto: "13'", equipo: 'local' },
+                { jugador: 'Eneko Romo', minuto: "23'", equipo: 'local' },
                 { jugador: 'Eneko Romo', minuto: "88'", equipo: 'local', tipo: 'penalti' },
               ],
             },
@@ -13221,8 +13221,8 @@ CLUB_DATA.historicoCompeticiones = {
               golesVisitante: 1,
               estado: 'finalizado',
               goleadores: [
-                { jugador: 'Huegún', minuto: "65'", equipo: 'local' },
-                { jugador: 'Michu', minuto: "69'", equipo: 'visitante', codigo: 'miguel-perez-cuesta' },
+                { jugador: 'Huegún', minuto: "63'", equipo: 'local' },
+                { jugador: 'Michu', minuto: "67'", equipo: 'visitante', codigo: 'miguel-perez-cuesta' },
                 { jugador: 'Sergio Francisco', minuto: "73'", equipo: 'local', tipo: 'penalti' },
                 { jugador: 'Lucio', minuto: "90'", equipo: 'local' },
               ],
