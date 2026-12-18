@@ -1315,7 +1315,18 @@ CLUB_DATA.detallesPartidos = {
   },
   '2009-02-14': {
     estadio: 'Oreyana',
-    tarjetas: [],
+    arbitro: 'Fernández Fernández',
+    espectadores: 600,
+    aprox: true,
+    tarjetas: [
+      { jugador: 'Brayan', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Sergio', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Aulestia', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'oinatz-aulestia-alkorta' },
+      { jugador: 'David Fariña', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'david-farina-bretal' },
+      { jugador: 'Mario Prieto', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'mario-prieto-garcia' },
+      { jugador: 'Álex García', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'alejandro-garcia-cercas' },
+      { jugador: 'Curro', minuto: '', tipo: 'doble', equipo: 'visitante', minuto2: "58'", codigo: 'antonio-jose-gonzalez-garcia' },
+    ],
   },
   '2009-02-22': {
     estadio: 'Carlos Tartiere',
@@ -1384,7 +1395,17 @@ CLUB_DATA.detallesPartidos = {
   },
   '2009-04-19': {
     estadio: 'La Mata',
-    tarjetas: [],
+    arbitro: 'Coronas Durán',
+    espectadores: 1300,
+    tarjetas: [
+      { jugador: 'Pitiot', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Moisés', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'moises-alberto-martinez-moldes' },
+      { jugador: 'David Fariña', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'david-farina-bretal' },
+      { jugador: 'Iker Lasarte', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'iker-lasarte-herrero' },
+      { jugador: 'Curro', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'antonio-jose-gonzalez-garcia' },
+      { jugador: 'Dani Hedrera', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'daniel-hedrera-lobaton' },
+      { jugador: 'Mario Prieto', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'mario-prieto-garcia' },
+    ],
   },
   '2009-04-26': {
     estadio: 'Carlos Tartiere',
@@ -1406,7 +1427,13 @@ CLUB_DATA.detallesPartidos = {
   },
   '2009-05-10': {
     estadio: 'Hermanos Antuña',
-    tarjetas: [],
+    arbitro: 'Fernández Fernández',
+    tarjetas: [
+      { jugador: 'Parra', minuto: "87'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Curro', minuto: "20'", tipo: 'amarilla', equipo: 'visitante', codigo: 'antonio-jose-gonzalez-garcia' },
+      { jugador: 'Sergio Villanueva', minuto: "43'", tipo: 'amarilla', equipo: 'visitante', codigo: 'sergio-villanueva-fernandez' },
+      { jugador: 'David Fariña', minuto: "93'", tipo: 'amarilla', equipo: 'visitante', codigo: 'david-farina-bretal' },
+    ],
   },
   '2009-05-17': {
     estadio: 'Carlos Tartiere',
