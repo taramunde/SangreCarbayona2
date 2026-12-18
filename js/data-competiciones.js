@@ -12797,7 +12797,7 @@ CLUB_DATA.historicoCompeticiones = {
                 { jugador: 'Hugo Pérez', minuto: "49'", equipo: 'visitante' },
                 { jugador: 'Jacobo Campos', minuto: "57'", equipo: 'local', codigo: 'jacobo-campos-pineiro' },
                 { jugador: 'Raúl Castillo', minuto: "61'", equipo: 'local', codigo: 'raul-castillo-rubio' },
-                { jugador: 'Pablo Sánchez', minuto: "87'", equipo: 'visitante' },
+                { jugador: 'Pablo Sánchez', minuto: "81'", equipo: 'visitante' },
               ],
             },
           ],
@@ -12932,7 +12932,7 @@ CLUB_DATA.historicoCompeticiones = {
               estado: 'finalizado',
               goleadores: [
                 { jugador: 'Jon Carrera', minuto: "39'", equipo: 'local', codigo: 'jon-carrera-fernandez', tipo: 'penalti' },
-                { jugador: 'Samuel Bayón', minuto: "68'", equipo: 'visitante' },
+                { jugador: 'Samuel Bayón', minuto: "67'", equipo: 'visitante', tipo: 'penalti' },
               ],
             },
           ],

@@ -1054,9 +1054,12 @@ CLUB_DATA.detallesPartidos = {
   '2006-08-27': {
     estadio: 'Las Gaunas',
     arbitro: 'Crespo García',
+    espectadores: 1200,
+    aprox: true,
     tarjetas: [
       { jugador: 'Pablo López', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'pablo-lopez-vidal' },
       { jugador: 'Michu', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'miguel-perez-cuesta' },
+      { jugador: 'Xaco', minuto: '', tipo: 'amarilla', equipo: 'local' },
     ],
   },
   '2006-08-30': {
@@ -1117,66 +1120,97 @@ CLUB_DATA.detallesPartidos = {
   '2006-09-24': {
     estadio: 'Lasesarre',
     arbitro: 'Gracia Villacampa',
+    espectadores: 1500,
+    aprox: true,
     tarjetas: [
       { jugador: 'Pablo López', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'pablo-lopez-vidal' },
       { jugador: 'Pepín', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jose-angel-perez-cebrian' },
       { jugador: 'Raúl Castillo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'raul-castillo-rubio' },
+      { jugador: 'Michu', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'miguel-perez-cuesta' },
+      { jugador: 'Cerro', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Urbano', minuto: '', tipo: 'amarilla', equipo: 'local' },
     ],
   },
   '2006-10-01': {
     estadio: 'Carlos Tartiere',
     arbitro: 'Arias López',
+    espectadores: 5751,
     tarjetas: [
       { jugador: 'Pepín', minuto: '', tipo: 'doble', equipo: 'local', minuto2: "74'", codigo: 'jose-angel-perez-cebrian' },
       { jugador: 'Pablo López', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'pablo-lopez-vidal' },
       { jugador: 'Miguel', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'miguel-angel-garcia-suarez' },
       { jugador: 'Raúl Castillo', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'raul-castillo-rubio' },
+      { jugador: 'Toño Velázquez (entrenador)', minuto: '', tipo: 'amarilla', equipo: 'local', banquillo: true },
+      { jugador: 'Líbano', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Txomin', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
     ],
   },
   '2006-10-08': {
     estadio: 'Basarte',
     arbitro: 'Díaz Arias',
+    espectadores: 350,
+    aprox: true,
     tarjetas: [
       { jugador: 'Benito', minuto: '', tipo: 'amarilla', equipo: 'local' },
       { jugador: 'Iker Izeta', minuto: '', tipo: 'amarilla', equipo: 'local' },
       { jugador: 'Jon Carrera', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jon-carrera-fernandez' },
       { jugador: 'Nacho García', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'ignacio-garcia-rodriguez' },
+      { jugador: 'Benito', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Izeta', minuto: '', tipo: 'amarilla', equipo: 'local' },
     ],
   },
   '2006-10-15': {
     estadio: 'Carlos Tartiere',
     arbitro: 'González González',
+    espectadores: 5300,
+    aprox: true,
     tarjetas: [
       { jugador: 'Pepín', minuto: '', tipo: 'doble', equipo: 'local', minuto2: "16'", codigo: 'jose-angel-perez-cebrian' },
       { jugador: 'Pablo López', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'pablo-lopez-vidal' },
       { jugador: 'Jon Carrera', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jon-carrera-fernandez' },
+      { jugador: 'Juan Carlos', minuto: "5'", tipo: 'roja', equipo: 'visitante' },
+      { jugador: 'Gurrutxaga', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Íñigo', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Goikoetxea', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
     ],
   },
   '2006-10-21': {
     estadio: 'Carlos Tartiere',
     arbitro: 'Ruiz Bada',
+    espectadores: 5378,
     tarjetas: [
       { jugador: 'Ricardo', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'ricardo-jose-barreda-gonzalez' },
       { jugador: 'Michu', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'miguel-perez-cuesta' },
       { jugador: 'Jacobo Campos', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jacobo-campos-pineiro' },
+      { jugador: 'Piquer', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
     ],
   },
   '2006-10-29': {
     estadio: 'Las Gaunas',
     arbitro: 'Sánchez Maroto',
+    espectadores: 1300,
+    aprox: true,
     tarjetas: [
       { jugador: 'Pablo López', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'pablo-lopez-vidal' },
       { jugador: 'Ricardo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'ricardo-jose-barreda-gonzalez' },
       { jugador: 'Jacobo Campos', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jacobo-campos-pineiro' },
       { jugador: 'Caco Morán', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'alejandro-moran-santamaria' },
+      { jugador: 'Omar', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Gabi', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Barba', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Diego Galiano', minuto: '', tipo: 'amarilla', equipo: 'local' },
     ],
   },
   '2006-11-05': {
     estadio: 'Carlos Tartiere',
     arbitro: 'Isturiz Latorre',
+    espectadores: 4924,
     tarjetas: [
       { jugador: 'Pepín', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jose-angel-perez-cebrian' },
       { jugador: 'Jacobo Campos', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jacobo-campos-pineiro' },
+      { jugador: 'Christian', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Bayón', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Onésimo Sánchez (entrenador)', minuto: '', tipo: 'amarilla', equipo: 'visitante', banquillo: true },
     ],
   },
   '2006-11-12': {
@@ -1268,6 +1302,7 @@ CLUB_DATA.detallesPartidos = {
   '2006-12-17': {
     estadio: 'Carlos Tartiere',
     arbitro: 'Martínez Montoro',
+    espectadores: 4476,
     tarjetas: [
       { jugador: 'Pezzuti', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'gaston-fernando-pezzuti' },
       { jugador: 'Labrado', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'sergio-labrado-varela' },
@@ -1275,15 +1310,25 @@ CLUB_DATA.detallesPartidos = {
       { jugador: 'Michu', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'miguel-perez-cuesta' },
       { jugador: 'Jacobo Campos', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jacobo-campos-pineiro' },
       { jugador: 'Jon Carrera', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jon-carrera-fernandez' },
+      { jugador: 'Rotundo', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'nicolas-ezequiel-rotundo-ferraro' },
+      { jugador: 'Burgueña', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'De Simón', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Lucio', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Raúl', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
     ],
   },
   '2007-01-07': {
     estadio: 'Miramar',
     arbitro: 'Díaz Arias',
+    espectadores: 3000,
+    aprox: true,
     tarjetas: [
       { jugador: 'Pepín', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jose-angel-perez-cebrian' },
       { jugador: 'Jacobo Campos', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jacobo-campos-pineiro' },
       { jugador: 'Jon Carrera', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jon-carrera-fernandez' },
+      { jugador: 'Miki', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Samuel', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Cotrofe', minuto: '', tipo: 'amarilla', equipo: 'local' },
     ],
   },
   '2007-01-10': {
@@ -1308,11 +1353,13 @@ CLUB_DATA.detallesPartidos = {
   '2007-01-21': {
     estadio: 'Carlos Tartiere',
     arbitro: 'Cerezo Parfenof',
+    espectadores: 5472,
     tarjetas: [
       { jugador: 'Sergio Sánchez', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'sergio-sanchez-quiroga' },
       { jugador: 'Pepín', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jose-angel-perez-cebrian' },
       { jugador: 'Caco Morán', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'alejandro-moran-santamaria' },
       { jugador: 'Raúl Castillo', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'raul-castillo-rubio' },
+      { jugador: 'Pablo Martín', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
     ],
   },
   '2007-01-24': {
@@ -1351,10 +1398,14 @@ CLUB_DATA.detallesPartidos = {
   '2007-02-10': {
     estadio: 'Lezama',
     arbitro: 'Rodríguez Cayetano',
+    espectadores: 1200,
+    aprox: true,
     tarjetas: [
       { jugador: 'Guerra', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'carlos-alberto-guerra-lopez' },
       { jugador: 'Rotundo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'nicolas-ezequiel-rotundo-ferraro' },
       { jugador: 'Servando', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'servando-sanchez-barahona' },
+      { jugador: 'Toño Velázquez (entrenador)', minuto: '', tipo: 'amarilla', equipo: 'visitante', banquillo: true },
+      { jugador: 'Carracedo', minuto: '', tipo: 'amarilla', equipo: 'local' },
     ],
   },
   '2007-02-18': {
