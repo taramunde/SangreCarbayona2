@@ -1051,6 +1051,367 @@ CLUB_DATA.detallesPartidos = {
       { jugador: 'Castaño', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
     ],
   },
+  '2003-08-31': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'García González',
+    espectadores: 5000,
+    aprox: true,
+    tarjetas: [
+      { jugador: 'Luismi', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'luis-miguel-areda-figueirido' },
+      { jugador: 'Paul', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'paul-folgueras-fende' },
+    ],
+  },
+  '2003-09-06': {
+    estadio: 'Manuel Díaz Vega',
+    tarjetas: [
+      { jugador: 'Luismi', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'luis-miguel-areda-figueirido' },
+    ],
+  },
+  '2003-09-14': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Coronas Durán',
+    tarjetas: [
+      { jugador: 'Merino', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'juan-andres-merino-barrero' },
+    ],
+  },
+  '2003-09-28': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Fernández Mérida',
+    tarjetas: [
+      { jugador: 'Manu', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'manuel-casal-garrido' },
+      { jugador: 'Merino', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'juan-andres-merino-barrero' },
+      { jugador: 'Fran Sosa', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'francisco-manuel-sosa-salas' },
+    ],
+  },
+  '2003-10-04': {
+    estadio: 'Ganzábal',
+    arbitro: 'Quintanilla Sarmiento',
+    tarjetas: [],
+  },
+  '2003-10-08': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Turienzo Álvarez',
+    tarjetas: [
+      { jugador: 'Manu', minuto: "13'", tipo: 'amarilla', equipo: 'local', codigo: 'manuel-casal-garrido' },
+      { jugador: 'Luismi', minuto: "41'", tipo: 'amarilla', equipo: 'local', codigo: 'luis-miguel-areda-figueirido' },
+      { jugador: 'Benjamín', minuto: "84'", tipo: 'amarilla', equipo: 'local', codigo: 'benjamin-rodriguez-nebreda' },
+      { jugador: 'Gurrutxaga', minuto: "58'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Potillon', minuto: "86'", tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '2003-10-12': {
+    estadio: 'Carlos Tartiere',
+    tarjetas: [
+      { jugador: 'Aldeondo', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'aitor-aldeondo-sarasa' },
+      { jugador: 'Kily', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'david-alvarez-aguirre' },
+      { jugador: 'Paul', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'paul-folgueras-fende' },
+      { jugador: 'Fran Sosa', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'francisco-manuel-sosa-salas' },
+    ],
+  },
+  '2003-10-19': {
+    estadio: 'Les Tolvas',
+    tarjetas: [
+      { jugador: 'Rafa Ponzo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'rafael-antonio-ponzo-garcia' },
+      { jugador: 'Granada', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jonathan-martin-golpe' },
+      { jugador: 'Fran Cuétara', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'francisco-cuetara-fernandez' },
+    ],
+  },
+  '2003-10-26': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'González Menéndez',
+    tarjetas: [
+      { jugador: 'Paul', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'paul-folgueras-fende' },
+    ],
+  },
+  '2003-11-02': {
+    estadio: 'El Sotón',
+    arbitro: 'Méndez Méndez',
+    espectadores: 2500,
+    aprox: true,
+    tarjetas: [],
+  },
+  '2003-11-13': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Ovies López',
+    tarjetas: [
+      { jugador: 'Michu', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'miguel-perez-cuesta' },
+      { jugador: 'Granada', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jonathan-martin-golpe' },
+      { jugador: 'Paul', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'paul-folgueras-fende' },
+      { jugador: 'Fran Sosa', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'francisco-manuel-sosa-salas' },
+      { jugador: 'Aldeondo', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'aitor-aldeondo-sarasa' },
+    ],
+  },
+  '2003-11-16': {
+    estadio: 'Ferrota',
+    tarjetas: [],
+  },
+  '2003-11-23': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Santoveña Fernández',
+    tarjetas: [
+      { jugador: 'Granada', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jonathan-martin-golpe' },
+      { jugador: 'Diego Cervero', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'diego-cervero-otero' },
+    ],
+  },
+  '2003-11-30': {
+    estadio: 'El Molinón',
+    arbitro: 'Román Márquez',
+    tarjetas: [
+      { jugador: 'Rafa Ponzo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'rafael-antonio-ponzo-garcia' },
+      { jugador: 'Aláez', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'juan-manuel-fernandez-alaez' },
+      { jugador: 'Paul', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'paul-folgueras-fende' },
+      { jugador: 'Merino', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'juan-andres-merino-barrero' },
+      { jugador: 'Aldeondo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'aitor-aldeondo-sarasa' },
+      { jugador: 'Michu', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'miguel-perez-cuesta' },
+    ],
+  },
+  '2003-12-06': {
+    estadio: 'Santa Cruz',
+    arbitro: 'Menéndez Fernández',
+    tarjetas: [
+      { jugador: 'Benjamín', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'benjamin-rodriguez-nebreda' },
+      { jugador: 'Jandro', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'alejandro-martinez-diaz' },
+      { jugador: 'Merino', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'juan-andres-merino-barrero' },
+      { jugador: 'Granada', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jonathan-martin-golpe' },
+    ],
+  },
+  '2003-12-14': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Moro Sánchez',
+    tarjetas: [
+      { jugador: 'Luismi', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'luis-miguel-areda-figueirido' },
+      { jugador: 'Merino', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'juan-andres-merino-barrero' },
+      { jugador: 'Paul', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'paul-folgueras-fende' },
+      { jugador: 'Granada', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jonathan-martin-golpe' },
+      { jugador: 'Fran Sosa', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'francisco-manuel-sosa-salas' },
+      { jugador: 'Michu', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'miguel-perez-cuesta' },
+    ],
+  },
+  '2003-12-21': {
+    estadio: 'El Pardo',
+    tarjetas: [
+      { jugador: 'Jandro', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'alejandro-martinez-diaz' },
+    ],
+  },
+  '2004-01-04': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Méndez Méndez',
+    tarjetas: [],
+  },
+  '2004-01-11': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'González Fuertes',
+    espectadores: 16573,
+    tarjetas: [
+      { jugador: 'Luismi', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'luis-miguel-areda-figueirido' },
+      { jugador: 'Merino', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'juan-andres-merino-barrero' },
+      { jugador: 'Benjamín', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'benjamin-rodriguez-nebreda' },
+      { jugador: 'Kily', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'david-alvarez-aguirre' },
+      { jugador: 'Recamán', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'emilio-antonio-recaman-carracedo' },
+    ],
+  },
+  '2004-01-18': {
+    estadio: 'Miramar',
+    arbitro: 'Iglesias Hortal',
+    tarjetas: [
+      { jugador: 'Manu', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'manuel-casal-garrido' },
+      { jugador: 'Manolo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'manuel-aparicio-lopez' },
+      { jugador: 'Benjamín', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'benjamin-rodriguez-nebreda' },
+    ],
+  },
+  '2004-01-25': {
+    estadio: 'Marqués de la Vega de Anzo',
+    tarjetas: [],
+  },
+  '2004-02-01': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Montes Llaneza',
+    tarjetas: [
+      { jugador: 'Fran Sosa', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'francisco-manuel-sosa-salas' },
+    ],
+  },
+  '2004-02-08': {
+    estadio: 'San José',
+    arbitro: 'Martínez Taján',
+    tarjetas: [
+      { jugador: 'Luismi', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'luis-miguel-areda-figueirido' },
+      { jugador: 'Manu', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'manuel-casal-garrido' },
+      { jugador: 'Benjamín', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'benjamin-rodriguez-nebreda' },
+    ],
+  },
+  '2004-02-15': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Quirós Álvarez',
+    tarjetas: [
+      { jugador: 'Manu', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'manuel-casal-garrido' },
+    ],
+  },
+  '2004-02-21': {
+    estadio: 'La Cruz',
+    arbitro: 'Coronas Durán',
+    tarjetas: [
+      { jugador: 'Jandro', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'alejandro-martinez-diaz' },
+      { jugador: 'Jorge Polanco', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jorge-polanco-blanco' },
+    ],
+  },
+  '2004-02-29': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Cipollone Fernández',
+    espectadores: 5939,
+    tarjetas: [
+      { jugador: 'Merino', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'juan-andres-merino-barrero' },
+      { jugador: 'Fran Sosa', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'francisco-manuel-sosa-salas' },
+      { jugador: 'Nacho Fradejas', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Ramón Benéitez', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Andrés Guerra', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '2004-03-07': {
+    estadio: 'El Florán',
+    arbitro: 'Montero Arango',
+    tarjetas: [
+      { jugador: 'Aláez', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'juan-manuel-fernandez-alaez' },
+      { jugador: 'Fran Cuétara', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'francisco-cuetara-fernandez' },
+    ],
+  },
+  '2004-03-14': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'García Pérez',
+    tarjetas: [],
+  },
+  '2004-03-21': {
+    estadio: 'Luis Miranda',
+    tarjetas: [
+      { jugador: 'Jandro', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'alejandro-martinez-diaz' },
+      { jugador: 'Fran Cuétara', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'francisco-cuetara-fernandez' },
+    ],
+  },
+  '2004-03-28': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Fuentes Jiménez',
+    tarjetas: [],
+  },
+  '2004-04-04': {
+    estadio: 'Oreyana',
+    arbitro: 'Menéndez Gutiérrez',
+    tarjetas: [
+      { jugador: 'Manolo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'manuel-aparicio-lopez' },
+      { jugador: 'Granada', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jonathan-martin-golpe' },
+      { jugador: 'Aldeondo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'aitor-aldeondo-sarasa' },
+    ],
+  },
+  '2004-04-07': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'García Álvarez',
+    tarjetas: [
+      { jugador: 'Manolo', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'manuel-aparicio-lopez' },
+    ],
+  },
+  '2004-04-18': {
+    estadio: 'Alejandro Ortea',
+    arbitro: 'Santoveña Fernández',
+    tarjetas: [
+      { jugador: 'Fran Cuétara', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'francisco-cuetara-fernandez' },
+      { jugador: 'Manolo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'manuel-aparicio-lopez' },
+      { jugador: 'Merino', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'juan-andres-merino-barrero' },
+      { jugador: 'Benjamín', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'benjamin-rodriguez-nebreda' },
+      { jugador: 'Jorge Polanco', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jorge-polanco-blanco' },
+    ],
+  },
+  '2004-04-25': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Montes Llaneza',
+    tarjetas: [
+      { jugador: 'Benjamín', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'benjamin-rodriguez-nebreda' },
+      { jugador: 'Granada', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jonathan-martin-golpe' },
+      { jugador: 'Diego Cervero', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'diego-cervero-otero' },
+    ],
+  },
+  '2004-05-01': {
+    estadio: 'Las Callejas',
+    tarjetas: [
+      { jugador: 'José Antonio', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Israel', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Chechu', minuto: "34'", tipo: 'roja', equipo: 'local' },
+      { jugador: 'Emilio', minuto: '', tipo: 'doble', equipo: 'local', minuto2: "45'" },
+      { jugador: 'Perancho', minuto: "87'", tipo: 'roja', equipo: 'local', banquillo: true },
+      { jugador: 'Rafa Ponzo', minuto: "71'", tipo: 'roja', equipo: 'visitante', codigo: 'rafael-antonio-ponzo-garcia' },
+      { jugador: 'Manu', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'manuel-casal-garrido' },
+      { jugador: 'Aldeondo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'aitor-aldeondo-sarasa' },
+      { jugador: 'Granada', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jonathan-martin-golpe' },
+    ],
+  },
+  '2004-05-09': {
+    estadio: 'Carlos Tartiere',
+    tarjetas: [
+      { jugador: 'Benjamín', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'benjamin-rodriguez-nebreda' },
+    ],
+  },
+  '2004-05-16': {
+    estadio: 'Universitario',
+    arbitro: 'García González',
+    tarjetas: [
+      { jugador: 'Carreño', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Aláez', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'juan-manuel-fernandez-alaez' },
+      { jugador: 'Aldeondo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'aitor-aldeondo-sarasa' },
+      { jugador: 'Benjamín', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'benjamin-rodriguez-nebreda' },
+      { jugador: 'Paul', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'paul-folgueras-fende' },
+      { jugador: 'Luismi', minuto: '', tipo: 'doble', equipo: 'visitante', minuto2: "93'", codigo: 'luis-miguel-areda-figueirido' },
+    ],
+  },
+  '2004-05-23': {
+    estadio: 'San Lázaro',
+    arbitro: 'Méndez Méndez',
+    tarjetas: [
+      { jugador: 'Manolo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'manuel-aparicio-lopez' },
+      { jugador: 'Benjamín', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'benjamin-rodriguez-nebreda' },
+      { jugador: 'Fran Sosa', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'francisco-manuel-sosa-salas' },
+      { jugador: 'Michu', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'miguel-perez-cuesta' },
+      { jugador: 'Granada', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jonathan-martin-golpe' },
+      { jugador: 'Merino', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'juan-andres-merino-barrero' },
+    ],
+  },
+  '2004-05-29': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'González Fuertes',
+    tarjetas: [],
+  },
+  '2004-06-05': {
+    estadio: 'Adolfo Suárez',
+    arbitro: 'García Castán',
+    tarjetas: [
+      { jugador: 'Granada', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jonathan-martin-golpe' },
+    ],
+  },
+  '2004-06-13': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'González Arévalo',
+    tarjetas: [
+      { jugador: 'Benjamín', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'benjamin-rodriguez-nebreda' },
+      { jugador: 'Jandro', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'alejandro-martinez-diaz' },
+      { jugador: 'Granada', minuto: '', tipo: 'doble', equipo: 'local', minuto2: "74'", codigo: 'jonathan-martin-golpe' },
+      { jugador: 'Félix', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Josema', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Dani', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Alberto Cano Izquierdo', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Alberto Fernández', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '2004-06-19': {
+    estadio: 'Ponte dos Brozos',
+    tarjetas: [
+      { jugador: 'Luismi', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'luis-miguel-areda-figueirido' },
+      { jugador: 'Benjamín', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'benjamin-rodriguez-nebreda' },
+      { jugador: 'Manu', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'manuel-casal-garrido' },
+    ],
+  },
+  '2004-06-26': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Torres Fuentes',
+    espectadores: 20127,
+    aprox: true,
+    tarjetas: [],
+  },
   '2004-08-28': {
     estadio: 'Les Caleyes',
     arbitro: 'Cipollone Fernández',
