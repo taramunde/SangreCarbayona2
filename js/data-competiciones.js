@@ -11,6 +11,327 @@
 
 CLUB_DATA.historicoCompeticiones = {
   'segunda': {
+    '2026-27': {
+      jornadas: [
+        {
+          numero: 1,
+          fecha: '15 AGO',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Granada C.F.',
+              golesLocal: 0,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [],
+            },
+          ],
+        },
+        {
+          numero: 2,
+          fecha: '22 AGO',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'C.D. Leganés',
+              golesLocal: 0,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Ismaël Gharbi', minuto: "19'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 3,
+          fecha: '29 AGO',
+          partidos: [
+            {
+              local: 'Albacete Balompié',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Pablo Sáenz', minuto: "42'", equipo: 'visitante', codigo: 'pablo-saenz-ezquerra' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 4,
+          fecha: '6 SEP',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Burgos C.F.',
+              golesLocal: 0,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [],
+            },
+          ],
+        },
+        {
+          numero: 5,
+          fecha: '13 SEP',
+          partidos: [
+            {
+              local: 'Real Valladolid',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 3,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Carlos Domínguez', minuto: "25'", equipo: 'visitante', codigo: 'carlos-dominguez-caceres' },
+                { jugador: 'Dani Calvo', minuto: "53'", equipo: 'visitante', codigo: 'daniel-pedro-calvo-san-roman' },
+                { jugador: 'Pablo Sáenz', minuto: "56'", equipo: 'visitante', codigo: 'pablo-saenz-ezquerra' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 6,
+          fecha: '20 SEP',
+          partidos: [
+            {
+              local: 'C.E. Sabadell',
+              visitante: 'Real Oviedo',
+              golesLocal: 3,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Gastón Vallés', minuto: "23'", equipo: 'local' },
+                { jugador: 'Óscar Sanz', minuto: "44'", equipo: 'local' },
+                { jugador: 'Estanis', minuto: "67'", equipo: 'visitante', codigo: 'estanislau-pedrola-fortuny' },
+                { jugador: 'Ángel Baena', minuto: "78'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 7,
+          fecha: '27 SEP',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Real Sporting de Gijón',
+              golesLocal: 2,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Chris Ramos', minuto: "8'", equipo: 'local', codigo: 'christopher-ramos-de-la-flor' },
+                { jugador: 'Enzo Pérez', minuto: "82'", equipo: 'local', codigo: 'enzo-perez-miranda' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 8,
+          fecha: '2 OCT',
+          partidos: [
+            {
+              local: 'C.D. Eldense',
+              visitante: 'Real Oviedo',
+              golesLocal: 4,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Alberto Reina', minuto: "1'", equipo: 'visitante', codigo: 'alberto-reina-campos' },
+                { jugador: 'Roberto López', minuto: "56'", equipo: 'local', tipo: 'penalti' },
+                { jugador: 'Fidel Chaves', minuto: "68'", equipo: 'local', tipo: 'penalti' },
+                { jugador: 'Aingeru Olabarrieta', minuto: "90+1'", equipo: 'local' },
+                { jugador: 'Jorge Rastrojo', minuto: "90+5'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 9,
+          fecha: '12 OCT',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'S.D. Eibar',
+              golesLocal: 3,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Goti', minuto: "3'", equipo: 'local', codigo: 'mikel-goti-lopez' },
+                { jugador: 'Carlos Domínguez', minuto: "45'", equipo: 'local', codigo: 'carlos-dominguez-caceres' },
+                { jugador: 'Iván Gil', minuto: "74'", equipo: 'visitante' },
+                { jugador: 'Carlos Domínguez', minuto: "85'", equipo: 'local', codigo: 'carlos-dominguez-caceres' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 10,
+          fecha: '18 OCT',
+          partidos: [
+            {
+              local: 'A.D. Ceuta F.C.',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Samu', minuto: "23'", equipo: 'visitante', codigo: 'samuel-rodriguez-de-la-riva' },
+                { jugador: 'Carlos Domínguez', minuto: "61'", equipo: 'visitante', codigo: 'carlos-dominguez-caceres' },
+                { jugador: 'Álex Camacho', minuto: "83'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 11,
+          fecha: '24 OCT',
+          partidos: [
+            {
+              local: 'U.D. Almería',
+              visitante: 'Real Oviedo',
+              golesLocal: 2,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Sergio Arribas', minuto: "16'", equipo: 'local' },
+                { jugador: 'Miguel de la Fuente', minuto: "27'", equipo: 'local' },
+                { jugador: 'Jacobo González', minuto: "87'", equipo: 'visitante', codigo: 'jacobo-gonzalez-rodriganez' },
+                { jugador: 'Jorge Pulido', minuto: "90'", equipo: 'visitante', tipo: 'propia' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 12,
+          fecha: '2 NOV',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'U.D. Las Palmas',
+              golesLocal: 2,
+              golesVisitante: 3,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Manu Fuster', minuto: "21'", equipo: 'visitante' },
+                { jugador: 'Jesé Rodríguez', minuto: "26'", equipo: 'visitante', tipo: 'penalti' },
+                { jugador: 'Taisei Miyashiro', minuto: "54'", equipo: 'visitante' },
+                { jugador: 'Carlos Domínguez', minuto: "62'", equipo: 'local', codigo: 'carlos-dominguez-caceres' },
+                { jugador: 'Goti', minuto: "80'", equipo: 'local', codigo: 'mikel-goti-lopez' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 13,
+          fecha: '7 NOV',
+          partidos: [
+            {
+              local: 'Cádiz C.F.',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Estanis', minuto: "22'", equipo: 'visitante', codigo: 'estanislau-pedrola-fortuny' },
+                { jugador: 'Ilyas', minuto: "38'", equipo: 'visitante', codigo: 'ilyas-chaira-oihi' },
+                { jugador: 'Urko Izeta', minuto: "83'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 14,
+          fecha: '14 NOV',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Girona F.C.',
+              golesLocal: 1,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Alberto Reina', minuto: "47'", equipo: 'local', codigo: 'alberto-reina-campos' },
+                { jugador: 'Abel Ruiz', minuto: "59'", equipo: 'visitante' },
+                { jugador: 'Oleksandr Pyshchur', minuto: "64'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 15,
+          fecha: '22 NOV',
+          partidos: [
+            {
+              local: 'Córdoba C.F.',
+              visitante: 'Real Oviedo',
+              golesLocal: 3,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Daniel Budesca', minuto: "13'", equipo: 'local' },
+                { jugador: 'Diego Bri', minuto: "59'", equipo: 'local' },
+                { jugador: 'Kevin Medina', minuto: "90'", equipo: 'local', tipo: 'penalti' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 16,
+          fecha: '30 NOV',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'R.C. Celta Fortuna',
+              golesLocal: 2,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Ișfan', minuto: "22'", equipo: 'local', codigo: 'alexandru-mihai-isfan' },
+                { jugador: 'Ișfan', minuto: "67'", equipo: 'local', codigo: 'alexandru-mihai-isfan' },
+                { jugador: 'Álvaro Marín', minuto: "75'", equipo: 'visitante', tipo: 'penalti' },
+                { jugador: 'Alexis Olmedo', minuto: "89'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 17,
+          fecha: '5 DIC',
+          partidos: [
+            {
+              local: 'F.C. Andorra',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Hugo López', minuto: "23'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 18,
+          fecha: '12 DIC',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Real Sociedad B',
+              golesLocal: 2,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Carlos Fernández', minuto: "43'", equipo: 'local', codigo: 'carlos-fernandez-luna' },
+                { jugador: 'Ilyas', minuto: "81'", equipo: 'local', codigo: 'ilyas-chaira-oihi' },
+                { jugador: 'Arkaitz Mariezkurrena', minuto: "89'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+      ],
+    },
     '2024-25': {
       jornadas: [
         {
@@ -17209,6 +17530,34 @@ CLUB_DATA.historicoCompeticiones = {
     },
   },
   'copa-del-rey': {
+    '2026-27': {
+      jornadas: [
+        {
+          numero: 'Primera Ronda',
+          fecha: '29 OCT',
+          partidos: [
+            {
+              local: 'C.D. Numancia',
+              visitante: 'Real Oviedo',
+              golesLocal: 3,
+              golesVisitante: 3,
+              estado: 'finalizado',
+              prorroga: true,
+              penaltisLocal: 4,
+              penaltisVisitante: 2,
+              goleadores: [
+                { jugador: 'Aitor Aranzabe', minuto: "42'", equipo: 'local' },
+                { jugador: 'Iker León', minuto: "57'", equipo: 'local' },
+                { jugador: 'Ișfan', minuto: "74'", equipo: 'visitante', codigo: 'alexandru-mihai-isfan' },
+                { jugador: 'Goti', minuto: "75'", equipo: 'visitante', codigo: 'mikel-goti-lopez' },
+                { jugador: 'Jony González', minuto: "86'", equipo: 'local' },
+                { jugador: 'Goti', minuto: "89'", equipo: 'visitante', codigo: 'mikel-goti-lopez' },
+              ],
+            },
+          ],
+        },
+      ],
+    },
     '2024-25': {
       jornadas: [
         {

@@ -3807,7 +3807,7 @@ CLUB_DATA.temporadas['2026-27'] = {
           minutos: 67,
           goles: 1,
           asistencias: 0,
-          amarilla: false,
+          amarilla: true,
           roja: false,
         },
         {
@@ -4117,7 +4117,7 @@ CLUB_DATA.temporadas['2026-27'] = {
           golesVisitante: 2,
           resultado: 'E',
           minutos: 4,
-          goles: 2,
+          goles: 1,
           asistencias: 0,
           amarilla: false,
           roja: false,

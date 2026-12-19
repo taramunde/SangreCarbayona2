@@ -318,4 +318,13 @@ CLUB_DATA.golesEnPropia = [
     minuto: 27,
     fuente: 'https://www.laliga.com/partido/temporada-2024-2025-laliga-hypermotion-real-oviedo-levante-ud-37',
   },
+
+  // ── 2026/27 ───────────────────────────────────────────────
+  {
+    fecha: '2026-10-24',
+    jugador: 'Jorge Pulido',
+    equipo: 'U.D. Almería',
+    minuto: 90,
+    fuente: 'https://www.laliga.com/partido/temporada-2026-2027-laliga-hypermotion-ud-almeria-real-oviedo-11',
+  },
 ];
