@@ -396,11 +396,11 @@ CLUB_DATA.detallesPartidos = {
     arbitro: 'Eduardo Iturralde González',
     espectadores: 28000,
     tarjetas: [
-      { jugador: 'Tomić', minuto: "65'", tipo: 'amarilla', equipo: 'local', codigo: 'dorde-tomic' },
       { jugador: 'Amieva', minuto: "43'", tipo: 'amarilla', equipo: 'local', codigo: 'daniel-amieva-villa' },
-      { jugador: 'Oli', minuto: "92'", tipo: 'amarilla', equipo: 'local', codigo: 'oliverio-jesus-alvarez-gonzalez' },
-      { jugador: 'Pellegrino', minuto: "71'", tipo: 'doble', equipo: 'visitante', minuto2: "88'" },
-      { jugador: 'Juan Sánchez', minuto: "63'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Tomić', minuto: "65'", tipo: 'amarilla', equipo: 'local', codigo: 'dorde-tomic' },
+      { jugador: 'Juan Sánchez', minuto: "66'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Pellegrino', minuto: "71'", tipo: 'doble', equipo: 'visitante', minuto2: "89'" },
+      { jugador: 'Oli', minuto: "90+2'", tipo: 'amarilla', equipo: 'local', codigo: 'oliverio-jesus-alvarez-gonzalez' },
     ],
   },
   '2001-04-29': {
@@ -425,7 +425,7 @@ CLUB_DATA.detallesPartidos = {
     arbitro: 'José María García-Aranda',
     espectadores: 28000,
     tarjetas: [
-      { jugador: 'Felipe', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Felipe', minuto: "44'", tipo: 'amarilla', equipo: 'visitante' },
     ],
   },
   '2001-05-13': {
@@ -474,9 +474,9 @@ CLUB_DATA.detallesPartidos = {
     arbitro: 'José Javier Losantos Omar',
     espectadores: 29000,
     tarjetas: [
+      { jugador: 'Celades', minuto: "22'", tipo: 'amarilla', equipo: 'visitante' },
       { jugador: 'Oli', minuto: '', tipo: 'doble', equipo: 'local', minuto2: "43'", codigo: 'oliverio-jesus-alvarez-gonzalez' },
-      { jugador: 'Celades', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
-      { jugador: 'Iván Helguera', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Iván Helguera', minuto: "89'", tipo: 'amarilla', equipo: 'visitante' },
       { jugador: 'Munitis', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
     ],
   },
