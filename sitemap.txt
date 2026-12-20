@@ -60,6 +60,8 @@ https://taramunde.github.io/SangreCarbayona2/fichas/stanley-victor-collymore.htm
 https://taramunde.github.io/SangreCarbayona2/fichas/ruben-suarez-del-rio.html
 https://taramunde.github.io/SangreCarbayona2/fichas/peter-moller-nielsen.html
 https://taramunde.github.io/SangreCarbayona2/fichas/eugenio-suarez-santos.html
+https://taramunde.github.io/SangreCarbayona2/fichas/fabio-pinto.html
+https://taramunde.github.io/SangreCarbayona2/fichas/david-lago-rodriguez.html
 https://taramunde.github.io/SangreCarbayona2/fichas/sergio-segura-alvaro.html
 https://taramunde.github.io/SangreCarbayona2/fichas/javier-gurrutxaga-rivero.html
 https://taramunde.github.io/SangreCarbayona2/fichas/angel-luis-perez-perez.html
@@ -68,8 +70,6 @@ https://taramunde.github.io/SangreCarbayona2/fichas/tomas-sanchez-martinez.html
 https://taramunde.github.io/SangreCarbayona2/fichas/javier-paredes-arango.html
 https://taramunde.github.io/SangreCarbayona2/fichas/pablo-diaz-vazquez.html
 https://taramunde.github.io/SangreCarbayona2/fichas/sergio-santamaria-gonzalez.html
-https://taramunde.github.io/SangreCarbayona2/fichas/fabio-pinto.html
-https://taramunde.github.io/SangreCarbayona2/fichas/david-lago-rodriguez.html
 https://taramunde.github.io/SangreCarbayona2/fichas/jonathan-lopez-perez.html
 https://taramunde.github.io/SangreCarbayona2/fichas/noe-calleja-garcia.html
 https://taramunde.github.io/SangreCarbayona2/fichas/mikel-aurrekoetxea-gomez.html
