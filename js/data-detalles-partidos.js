@@ -180,6 +180,7 @@ CLUB_DATA.detallesPartidos = {
   '2000-12-13': {
     estadio: 'Heliodoro Rodríguez López',
     arbitro: 'Antonio Jesús López Nieto',
+    espectadores: 12000,
     tarjetas: [
       { jugador: 'Pablo Paz', minuto: "16'", tipo: 'roja', equipo: 'local' },
       { jugador: 'Hugo Morales', minuto: '', tipo: 'amarilla', equipo: 'local' },
@@ -418,7 +419,6 @@ CLUB_DATA.detallesPartidos = {
       { jugador: 'Rabarivony', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'ihaja-nirina-franck-rabarivony' },
       { jugador: 'Iván Ania', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'ivan-ania-cadavieco' },
       { jugador: 'Jaime', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jaime-jordan-de-urries-fernandez' },
-      { jugador: 'Paunović', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'veljko-paunovic' },
     ],
   },
   '2001-05-06': {
@@ -473,6 +473,7 @@ CLUB_DATA.detallesPartidos = {
   '2001-06-10': {
     estadio: 'Carlos Tartiere',
     arbitro: 'José Javier Losantos Omar',
+    espectadores: 29000,
     tarjetas: [
       { jugador: 'Oli', minuto: '', tipo: 'doble', equipo: 'local', minuto2: "43'", codigo: 'oliverio-jesus-alvarez-gonzalez' },
       { jugador: 'Celades', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
@@ -489,7 +490,6 @@ CLUB_DATA.detallesPartidos = {
       { jugador: 'Onopko', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'viktor-savelyevich-onopko' },
       { jugador: 'Danjou', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'frederic-danjou' },
       { jugador: 'Rabarivony', minuto: "37'", tipo: 'roja', equipo: 'visitante', codigo: 'ihaja-nirina-franck-rabarivony' },
-      { jugador: 'Boris', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'sergio-boris-gonzalez-monteagudo' },
     ],
   },
   '2001-08-26': {
