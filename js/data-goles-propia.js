@@ -37,6 +37,15 @@
 /* global CLUB_DATA */
 
 CLUB_DATA.golesEnPropia = [
+  // ── 2000/01 ───────────────────────────────────────────────
+  {
+    fecha: '2000-11-01',
+    jugador: 'Keller',
+    equipo: 'Rayo Vallecano',
+    minuto: 89,
+    fuente: 'https://www.bdfutbol.com/es/p/p.php?id=22077',
+  },
+
   // ── 2001/02 ───────────────────────────────────────────────
   {
     fecha: '2001-09-16',

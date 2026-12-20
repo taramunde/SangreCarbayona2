@@ -18406,6 +18406,28 @@ CLUB_DATA.historicoCompeticiones = {
         },
       ],
     },
+    '2000-01': {
+      jornadas: [
+        {
+          numero: 'Treintaidosavos de Final',
+          fecha: '13 DIC',
+          partidos: [
+            {
+              local: 'C.D. Tenerife',
+              visitante: 'Real Oviedo',
+              golesLocal: 2,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Juan Jesús', minuto: "4'", equipo: 'local' },
+                { jugador: 'Antonio Hidalgo', minuto: "32'", equipo: 'local' },
+                { jugador: 'Rubén Reyes', minuto: "39'", equipo: 'visitante', codigo: 'ruben-reyes-diaz' },
+              ],
+            },
+          ],
+        },
+      ],
+    },
   },
   'copa-rfef': {
     '2007-08': {

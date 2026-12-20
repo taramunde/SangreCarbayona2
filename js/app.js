@@ -2846,10 +2846,15 @@ const App = {
 
       // Siempre mostrar fechas de contrato
       estadoClubHtml += `
+        ${
+          jugador.enClubDesde
+            ? `
         <div class="info-row">
           <span class="info-label"><i class="far fa-calendar-check"></i> ${t('en_club_desde') || 'En club desde'}</span>
           <span class="info-value">${jugador.enClubDesde}</span>
-        </div>
+        </div>`
+            : ''
+        }
         ${
           jugador.contratoHasta
             ? `
