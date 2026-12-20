@@ -46,40 +46,40 @@ const MEDIOS_CONFIG = {
 const NOTICIAS_DATA = [
   {
     medio: 'lavozdeasturias',
-    url: 'https://www.lavozdeasturias.es/noticia/azulcarbayon/2026/12/12/real-oviedo-salva-vida-diciembre/00031797100036556748350.htm',
-    titulo: 'El Real Oviedo salva una vida en diciembre.',
+    url: 'https://www.lavozdeasturias.es/noticia/azulcarbayon/2026/12/20/real-oviedo-inofensivo-tenerife/00031797783254577469368.htm',
+    titulo: 'El Real Oviedo es inofensivo en Tenerife.',
     descripcion:
-      'Los azules consiguieron el primer triunfo con Raúl a los mandos en un encuentro en el que fueron superiores a la Real Sociedad B (2-1) y en el que acabaron sufriendo. Primer gol de Carlos Fernández, lesionado Costas y expulsado Carlos Domínguez.',
-    imagen: 'img/varios/J18LVA.webp',
-    fecha: '12 diciembre 2026',
+      'Los azules, en un insulso partido (0-0), no acabaron de dar el paso necesario para poder sumar un triunfo a domicilio.',
+    imagen: 'img/varios/J19LVA.webp',
+    fecha: '20 diciembre 2026',
   },
   {
     medio: 'lanuevaespana',
-    url: 'https://www.lne.es/real-oviedo/2026/12/12/real-oviedo-raul-coge-aire-137426137.html',
+    url: 'https://www.lne.es/real-oviedo/2026/12/20/oviedo-pasa-respeto-heliodoro-navidades-137688943.html',
     titulo:
-      'El Real Oviedo de Raúl coge aire: victoria agónica ante la Real Sociedad B (2-1).',
+      'El Oviedo no pasa del respeto en el Heliodoro y se va a las Navidades con tablas ante el Tenerife (0-0).',
     descripcion:
-      'El conjunto azul rompe su mala racha en el Tartiere con goles de Carlos Fernández y Chaira, aunque la expulsión de Carlos Domínguez empaña el tramo final del enfrentamiento.',
-    imagen: 'img/varios/J18LNE.webp',
-    fecha: '12 diciembre 2026',
+      'El conjunto azul logra un punto insuficiente en el Heliodoro tras un encuentro marcado por la falta de ideas y la solidez defensiva del equipo local.',
+    imagen: 'img/varios/J19LNE.webp',
+    fecha: '20 diciembre 2026',
   },
   {
     medio: 'elcomercio',
-    url: 'https://www.elcomercio.es/real-oviedo/raul-suma-primera-victoria-real-oviedo-via-20261212210728-nt.html',
-    titulo:
-      'Raúl suma la primera victoria para el Real Oviedo por la vía del sufrimiento.',
+    url: 'https://www.elcomercio.es/real-oviedo/directo-tenerife-real-oviedo-segunda-division-20261220144447-di.html',
+    titulo: 'En directo: CD Tenerife - Real Oviedo.',
     descripcion:
-      'Victoria trabajada. El Real Oviedo, a pesar mostrar cierta mejoría, acabó pidiendo la hora para celebrar el primer triunfo desde la llegada del técnico.',
-    imagen: 'img/varios/J18EC.webp',
-    fecha: '12 diciembre 2026',
+      'El conjunto ovetense se enfrenta a los de Álvaro Cervera con el ánimo de dar continuidad a la victoria lograda la pasada jornada.',
+    imagen: 'img/varios/J19EC.webp',
+    fecha: '20 diciembre 2026',
   },
   {
     medio: 'killerasturias',
-    url: 'https://killerasturias.com/cronicas/la-cronica-el-oviedo-de-raul-por-fin-respira-en-el-tartiere',
-    titulo: 'La Crónica: El Oviedo de Raúl por fin respira en el Tartiere.',
-    descripcion: 'Raúl González aprobó su primera final en el Real Oviedo.',
-    imagen: 'img/varios/J18KA.webp',
-    fecha: '12 diciembre 2026',
+    url: 'https://killerasturias.com/cronicas/la-cronica-el-oviedo-vuelve-las-andadas-en-tenerife',
+    titulo: 'La Crónica: El Oviedo vuelve a las andadas en Tenerife.',
+    descripcion:
+      'Los de Raúl González firmaron un empate con poco fútbol y menos goles en el Heliodoro Rodríguez, cerrando un 2026 para olvidar en el conjunto carbayón.',
+    imagen: 'img/varios/J19KA.webp',
+    fecha: '20 diciembre 2026',
   },
 ];
 
