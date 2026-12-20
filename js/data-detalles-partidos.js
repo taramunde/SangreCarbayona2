@@ -13773,4 +13773,15 @@ CLUB_DATA.detallesPartidos = {
       { jugador: 'Alex Marchal', minuto: "26'", tipo: 'amarilla', equipo: 'visitante' },
     ],
   },
+  '2026-12-20': {
+    estadio: 'Heliodoro Rodríguez López',
+    arbitro: 'Gonzalo Romero Freixas',
+    espectadores: 14462,
+    tarjetas: [
+      { jugador: 'Krdžalić', minuto: "70'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Landázuri', minuto: "79'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Samu', minuto: "53'", tipo: 'amarilla', equipo: 'visitante', codigo: 'samuel-rodriguez-de-la-riva' },
+      { jugador: 'Pablo Sáenz', minuto: "90+7'", tipo: 'amarilla', equipo: 'visitante', codigo: 'pablo-saenz-ezquerra' },
+    ],
+  },
 };

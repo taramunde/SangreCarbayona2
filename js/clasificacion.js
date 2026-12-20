@@ -1382,8 +1382,8 @@
       fecha: '2026-12-20',
       hora: '16:15',
       aproximada: false,
-      goles1: null,
-      goles2: null,
+      goles1: 0,
+      goles2: 0,
     },
 
     // Jornada 20 (03/01/2027)
