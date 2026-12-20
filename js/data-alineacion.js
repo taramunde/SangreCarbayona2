@@ -82,7 +82,7 @@
 /* global CLUB_DATA */
 
 CLUB_DATA.alineacion = {
-  paraFecha: '2026-12-12',
+  paraFecha: '2026-12-20',
 
   estado: 'confirmada',
   formacion: '442',
@@ -91,7 +91,7 @@ CLUB_DATA.alineacion = {
     { slot: 'def1', jugadorId: 'samuel-rodriguez-de-la-riva' },
     { slot: 'def2', jugadorId: 'juan-cruz-alvaro-armada' },
     { slot: 'def3', jugadorId: 'david-costas-cordal', capitan: true },
-    { slot: 'def4', jugadorId: 'david-jimenez-corredor' },
+    { slot: 'def4', jugadorId: 'ignacio-vidal-miralles' },
     { slot: 'mid1', jugadorId: 'diego-menendez-secades' },
     { slot: 'mid2', jugadorId: 'daniel-villahermosa-martinez' },
     { slot: 'mid3', jugadorId: 'aritz-aldasoro-sarriegi' },
@@ -106,11 +106,9 @@ CLUB_DATA.alineacion = {
     'jacobo-gonzalez-rodriganez',
     'victor-garcia-mingo',
     'pablo-saenz-ezquerra',
-    'ignacio-vidal-miralles',
-    'carlos-dominguez-caceres',
     'alexandru-mihai-isfan',
-    'jose-luis-morales-nogales',
     'marco-esteban-fernandez',
     'enzo-perez-miranda',
+    'adrian-fernandez-garcia',
   ],
 };

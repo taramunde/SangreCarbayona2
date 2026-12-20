@@ -2051,6 +2051,17 @@ CLUB_DATA.temporadas['2026-27'] = {
     },
 
     {
+      id: 'adrian-fernandez-garcia',
+      codigo: 'adrian-fernandez-garcia',
+      dorsal: 34,
+      posicion: 'Lateral Derecho',
+      enClubDesde: '2024',
+      contratoHasta: '2027',
+      stats: {},
+      partidos: [],
+    },
+
+    {
       id: 'xavi-vicente-jimenez',
       codigo: 'xavi-vicente-jimenez',
       dorsal: 35,
