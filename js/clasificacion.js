@@ -1331,8 +1331,8 @@
     {
       equipo1: 'F.C. Andorra',
       equipo2: 'Cádiz C.F.',
-      goles1: null,
-      goles2: null,
+      goles1: 1,
+      goles2: 0,
     },
     {
       equipo1: 'Burgos C.F.',
@@ -1373,8 +1373,8 @@
     {
       equipo1: 'Real Sporting de Gijón',
       equipo2: 'C.D. Leganés',
-      goles1: null,
-      goles2: null,
+      goles1: 3,
+      goles2: 0,
     },
     {
       equipo1: 'C.D. Tenerife',
