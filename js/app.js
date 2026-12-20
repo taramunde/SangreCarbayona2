@@ -1673,7 +1673,11 @@ const App = {
     // Calcular edad
     let edadMostrar = '—';
     if (ent.fechaNacimiento) {
-      const hoy = new Date();
+      // Si ha fallecido, la edad que tenía al morir (no la actual)
+      const hoy =
+        ent.fallecido === true && ent.fechaFallecimiento
+          ? new Date(ent.fechaFallecimiento)
+          : new Date();
       const nac = new Date(ent.fechaNacimiento);
       let edad = hoy.getFullYear() - nac.getFullYear();
       if (
@@ -1833,6 +1837,12 @@ const App = {
       infoRows += `<div class="info-row">
         <span class="info-label"><i class="far fa-calendar"></i> ${t('nacimiento')}</span>
         <span class="info-value">${fechaNac.completa}</span>
+      </div>`;
+    }
+    if (ent.fallecido === true) {
+      infoRows += `<div class="info-row">
+        <span class="info-label"><i class="far fa-calendar"></i> ${t('fallecimiento')}</span>
+        <span class="info-value">${ent.fechaFallecimiento ? formatearFecha(ent.fechaFallecimiento).completa : t('fecha_desconocida')}</span>
       </div>`;
     }
     if (ent.lugarNacimiento) {

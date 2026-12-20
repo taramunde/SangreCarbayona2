@@ -79,6 +79,7 @@ const BANDERAS = {
   'costa de marfil': 'ci',
   rusia: 'ru',
   dinamarca: 'dk',
+  madagascar: 'mg',
   'u.r.s.s.': 'https://upload.wikimedia.org/wikipedia/commons/a/a9/Flag_of_the_Soviet_Union.svg',
   // Yugoslavia: bandera de la R.F. de Yugoslavia (1992-2003), la de los jugadores de esta época.
   yugoslavia: 'https://upload.wikimedia.org/wikipedia/commons/3/3e/Flag_of_Serbia_and_Montenegro_%281992%E2%80%932006%29.svg',
@@ -117,13 +118,19 @@ const numero = (v) => (v == null ? null : Number(String(v).replace(',', '.')));
 
 function filas(ws) {
   if (!ws) return [];
-  const cab = ws.getRow(1).values.slice(1).map((c) => texto(c));
+  // Array.from: las cabeceras vacías son huecos y .map() se los saltaría.
+  const cab = Array.from(ws.getRow(1).values.slice(1), (c) => texto(c));
+  // Columna sin título justo detrás de «Nacionalidad 2» = tercera nacionalidad.
+  const i3 = cab.indexOf('Nacionalidad 2') + 1;
+  if (i3 > 0 && !cab[i3] && !cab.includes('Nacionalidad 3')) cab[i3] = 'Nacionalidad 3';
   const res = [];
   ws.eachRow((row, n) => {
     if (n === 1) return;
     const o = { _fila: n };
-    cab.forEach((c, i) => (o[c] = valor(row.getCell(i + 1))));
-    if (cab.some((c) => o[c] != null)) res.push(o);
+    cab.forEach((c, i) => {
+      if (c) o[c] = valor(row.getCell(i + 1));
+    });
+    if (cab.some((c) => c && o[c] != null)) res.push(o);
   });
   return res;
 }
@@ -183,7 +190,7 @@ function construirPersona(f, tipo) {
   if (!img && base) img = `${carpeta}${base.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^A-Za-z0-9]+/g, '')}.webp`;
   else if (img && !/^https?:\/\//.test(img) && !img.startsWith('img/')) img = carpeta + img;
   d.imagen = img;
-  if (tipo === 'jugador' && norm(f['Fallecido']) === 'si') {
+  if (norm(f['Fallecido']) === 'si') {
     d.fallecido = true;
     const ff = fechaISO(f['Fecha de fallecimiento']);
     if (ff === undefined) problemas.push('fecha de fallecimiento no válida');

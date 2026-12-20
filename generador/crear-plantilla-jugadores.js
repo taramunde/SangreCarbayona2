@@ -204,6 +204,7 @@ async function main() {
     { titulo: 'Altura (m)', clave: 'altura', ancho: 10, nota: 'En metros, p. ej. 1,84. Vacía si no se sabe.' },
     { titulo: 'Nacionalidad 1', clave: 'nac1', obligatoria: true, ancho: 16 },
     { titulo: 'Nacionalidad 2', clave: 'nac2', ancho: 16, nota: 'Solo si tiene doble nacionalidad.' },
+    { titulo: 'Nacionalidad 3', clave: 'nac3', ancho: 16, nota: 'Solo si tiene una tercera.' },
     { titulo: 'Lugar de nacimiento', clave: 'lugar', ancho: 20 },
     { titulo: 'Provincia / región', clave: 'provincia', ancho: 18, nota: 'Elige de la lista o escribe una nueva.' },
     { titulo: 'Fecha de nacimiento', clave: 'fechaNacimiento', ancho: 14 },
@@ -216,12 +217,13 @@ async function main() {
   validar(J, 'F', { type: 'decimal', operator: 'between', allowBlank: true, formulae: [1.4, 2.2], showErrorMessage: true, error: 'Altura en metros entre 1,40 y 2,20.' });
   validar(J, 'G', lista(rango['Nacionalidad'], false));
   validar(J, 'H', lista(rango['Nacionalidad'], false));
-  validar(J, 'J', lista(rango['Provincia'], false));
-  validar(J, 'K', fecha);
-  validar(J, 'M', lista(rango['Sí/No']));
-  validar(J, 'N', fecha);
-  formatoFecha(J, 'K');
-  formatoFecha(J, 'N');
+  validar(J, 'I', lista(rango['Nacionalidad'], false));
+  validar(J, 'K', lista(rango['Provincia'], false));
+  validar(J, 'L', fecha);
+  validar(J, 'N', lista(rango['Sí/No']));
+  validar(J, 'O', fecha);
+  formatoFecha(J, 'L');
+  formatoFecha(J, 'O');
   for (let r = 2; r <= FILAS; r++) J.getCell(`F${r}`).numFmt = '0.00';
 
   // ── Selección ──
@@ -267,17 +269,24 @@ async function main() {
     { titulo: 'Cargo', clave: 'cargo', obligatoria: true, ancho: 22 },
     { titulo: 'Nacionalidad 1', clave: 'nac1', obligatoria: true, ancho: 16 },
     { titulo: 'Nacionalidad 2', clave: 'nac2', ancho: 16 },
+    { titulo: 'Nacionalidad 3', clave: 'nac3', ancho: 16, nota: 'Solo si tiene una tercera.' },
     { titulo: 'Lugar de nacimiento', clave: 'lugar', ancho: 20 },
     { titulo: 'Provincia / región', clave: 'provincia', ancho: 18 },
     { titulo: 'Fecha de nacimiento', clave: 'fechaNacimiento', ancho: 14 },
     { titulo: 'Imagen', clave: 'imagen', ancho: 26, nota: 'Archivo en img/entrenadores/ o enlace https. Vacía = img/entrenadores/<Apodo>.webp' },
+    { titulo: 'Fallecido', clave: 'fallecido', ancho: 10 },
+    { titulo: 'Fecha de fallecimiento', clave: 'fechaFallecimiento', ancho: 14 },
   ]);
   validar(E, 'D', lista(rango['Cargo']));
   validar(E, 'E', lista(rango['Nacionalidad'], false));
   validar(E, 'F', lista(rango['Nacionalidad'], false));
-  validar(E, 'H', lista(rango['Provincia'], false));
-  validar(E, 'I', fecha);
-  formatoFecha(E, 'I');
+  validar(E, 'G', lista(rango['Nacionalidad'], false));
+  validar(E, 'I', lista(rango['Provincia'], false));
+  validar(E, 'J', fecha);
+  validar(E, 'L', lista(rango['Sí/No']));
+  validar(E, 'M', fecha);
+  formatoFecha(E, 'J');
+  formatoFecha(E, 'M');
 
   // ── Selección como entrenador ──
   const SE = wb.addWorksheet('Seleccion entrenador');
