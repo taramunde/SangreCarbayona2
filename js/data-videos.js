@@ -139,4 +139,11 @@ CLUB_DATA.videos = [
     fecha: '2026-12-12',
     videoId: '2qNdSMiCdBg',
   },
+  {
+    id: 20,
+    jornada: 19,
+    titulo: 'C.D. Tenerife Vs Real Oviedo',
+    fecha: '2026-12-20',
+    videoId: 'Hy9uSGMSYbA',
+  },
 ];
