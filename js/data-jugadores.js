@@ -135,6 +135,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/6q2B9NLZ/Aurreko.webp',
   },
 
+  'bernardo-dominguez-fernandez': {
+    nombre: 'Bernardo',
+    apellidos: 'Domínguez Fernández',
+    nombreCompleto: 'Bernardo Domínguez Fernández',
+    apodo: 'Bernardo',
+    posicion: 'Portero',
+    posicionCorta: 'PO',
+    altura: 1.85,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Zafra',
+    provinciaNacimiento: 'Badajoz',
+    fechaNacimiento: '1979-07-06',
+    imagen: 'https://i.postimg.cc/WzRjVLrF/Bernardo-PNG.webp',
+  },
+
   'alberto-horreo-taveras': {
     nombre: 'Alberto',
     apellidos: 'Hórreo Taveras',
@@ -640,6 +655,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Sevilla',
     fechaNacimiento: '1979-07-11',
     imagen: 'https://i.ibb.co/4vjwybZ/Lled-PNG.webp',
+  },
+
+  'stephane-lucas': {
+    nombre: 'Stéphane',
+    apellidos: 'Lucas',
+    nombreCompleto: 'Stéphane Lucas',
+    apodo: 'Lucas',
+    posicion: 'Portero',
+    posicionCorta: 'PO',
+    altura: 1.82,
+    nacionalidad: ['Francesa'],
+    lugarNacimiento: 'Aubervilliers',
+    provinciaNacimiento: 'Isla de Francia',
+    fechaNacimiento: '1978-04-18',
+    imagen: 'https://i.postimg.cc/8zk79MT8/Stephane-Lucas-PNG.webp',
   },
 
   'andriy-oleksiyovych-lunin': {
@@ -3625,6 +3655,21 @@ CLUB_DATA.jugadoresMaestro = {
     },
   },
 
+  'mateo-andres-corbo-sottolano': {
+    nombre: 'Mateo Andrés',
+    apellidos: 'Corbo Sottolano',
+    nombreCompleto: 'Mateo Andrés Corbo Sottolano',
+    apodo: 'Mateo Corbo',
+    posicion: 'Defensa',
+    posicionCorta: 'LI',
+    altura: 1.8,
+    nacionalidad: ['Uruguaya'],
+    lugarNacimiento: 'Montevideo',
+    provinciaNacimiento: 'Montevideo',
+    fechaNacimiento: '1976-04-21',
+    imagen: 'https://i.postimg.cc/Gmh3MKzY/Mateo-Corbo-PNG.webp',
+  },
+
   'juan-andres-merino-barrero': {
     nombre: 'Juan Andrés',
     apellidos: 'Merino Barrero',
@@ -6511,6 +6556,54 @@ CLUB_DATA.jugadoresMaestro = {
     },
   },
 
+  'xabier-eskurza-garcia': {
+    nombre: 'Xabier',
+    apellidos: 'Eskurza García',
+    nombreCompleto: 'Xabier Eskurza García',
+    apodo: 'Eskurza',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MD',
+    altura: 1.77,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Valle de Trápaga',
+    provinciaNacimiento: 'Vizcaya',
+    fechaNacimiento: '1970-01-17',
+    imagen: 'https://i.postimg.cc/Bvxt1bvQ/Eskurza-PNG.webp',
+    seleccion: {
+      pais: 'España',
+      bandera: 'https://flagcdn.com/16x12/es.webp',
+      datos: [
+        {
+          categoria: 'U23',
+          partidos: 7,
+          goles: 0,
+          asistencias: 0,
+          minutos: 486,
+          amarillas: 0,
+          rojas: 0,
+        },
+        {
+          categoria: 'U21',
+          partidos: 6,
+          goles: 0,
+          asistencias: 0,
+          minutos: 467,
+          amarillas: 1,
+          rojas: 0,
+        },
+        {
+          categoria: 'U20',
+          partidos: 3,
+          goles: 1,
+          asistencias: 0,
+          minutos: 216,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
+  },
+
   'miguel-falcon-garcia-ramos': {
     nombre: 'Miguel',
     apellidos: 'Falcón García-Ramos',
@@ -7229,6 +7322,36 @@ CLUB_DATA.jugadoresMaestro = {
           goles: 2,
           asistencias: 0,
           minutos: 874,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
+  },
+
+  'ivan-iglesias-corteguera': {
+    nombre: 'Iván',
+    apellidos: 'Iglesias Corteguera',
+    nombreCompleto: 'Iván Iglesias Corteguera',
+    apodo: 'Iván Iglesias',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: 1.76,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Gijón',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1971-12-16',
+    imagen: 'https://i.postimg.cc/k42Jv5Jb/Ivan-Iglesias-PNG.webp',
+    seleccion: {
+      pais: 'España',
+      bandera: 'https://flagcdn.com/16x12/es.webp',
+      datos: [
+        {
+          categoria: 'U21',
+          partidos: 1,
+          goles: 0,
+          asistencias: 0,
+          minutos: 90,
           amarillas: 0,
           rojas: 0,
         },
@@ -8690,6 +8813,36 @@ CLUB_DATA.jugadoresMaestro = {
     },
   },
 
+  'paulo-jorge-gomes-bento': {
+    nombre: 'Paulo Jorge',
+    apellidos: 'Gomes Bento',
+    nombreCompleto: 'Paulo Jorge Gomes Bento',
+    apodo: 'Paulo Bento',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: 1.75,
+    nacionalidad: ['Portuguesa'],
+    lugarNacimiento: 'Lisboa',
+    provinciaNacimiento: 'Lisboa',
+    fechaNacimiento: '1969-06-20',
+    imagen: 'https://i.postimg.cc/1tFtZzkZ/Paulo-Bento-PNG.webp',
+    seleccion: {
+      pais: 'Portugal',
+      bandera: 'https://flagcdn.com/16x12/pt.webp',
+      datos: [
+        {
+          categoria: 'Absoluta',
+          partidos: 35,
+          goles: 0,
+          asistencias: 0,
+          minutos: 2091,
+          amarillas: 1,
+          rojas: 0,
+        },
+      ],
+    },
+  },
+
   'pelayo-novo-garcia': {
     nombre: 'Pelayo',
     apellidos: 'Novo García',
@@ -8750,6 +8903,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Zaragoza',
     fechaNacimiento: '1994-02-22',
     imagen: 'https://i.postimg.cc/XJ9Vzz5j/Pombo-PNG.webp',
+  },
+
+  'roberto-fabian-pompei': {
+    nombre: 'Roberto Fabián',
+    apellidos: 'Pompei',
+    nombreCompleto: 'Roberto Fabián Pompei',
+    apodo: 'Pompei',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MI',
+    altura: 1.75,
+    nacionalidad: ['Argentina', 'Italiana'],
+    lugarNacimiento: 'Buenos Aires',
+    provinciaNacimiento: 'Buenos Aires',
+    fechaNacimiento: '1970-03-14',
+    imagen: 'https://i.postimg.cc/43Dfwgm2/Pompei-PNG.webp',
   },
 
   'francisco-portillo-soler': {
@@ -10314,6 +10482,36 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.ibb.co/6J8GGSGy/De-La-Hera.webp',
   },
 
+  'julio-cesar-dely-valdes': {
+    nombre: 'Julio César',
+    apellidos: 'Dely Valdés',
+    nombreCompleto: 'Julio César Dely Valdés',
+    apodo: 'Dely Valdés',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: 1.87,
+    nacionalidad: ['Panameña', 'Española'],
+    lugarNacimiento: 'Colón',
+    provinciaNacimiento: 'Colón',
+    fechaNacimiento: '1967-03-12',
+    imagen: 'https://i.postimg.cc/kG3hjn34/Dely-Valdes-PNG.webp',
+    seleccion: {
+      pais: 'Panamá',
+      bandera: 'https://flagcdn.com/16x12/pa.webp',
+      datos: [
+        {
+          categoria: 'Absoluta',
+          partidos: 40,
+          goles: 18,
+          asistencias: 0,
+          minutos: 3176,
+          amarillas: 2,
+          rojas: 0,
+        },
+      ],
+    },
+  },
+
   'diego-cervero-otero': {
     nombre: 'Diego',
     apellidos: 'Cervero Otero',
@@ -10357,6 +10555,64 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Lérida',
     fechaNacimiento: '2000-02-02',
     imagen: 'https://i.postimg.cc/R02PFM0R/Dubasin-PNG.webp',
+  },
+
+  'peter-dubovsky': {
+    nombre: 'Peter',
+    apellidos: 'Dubovský',
+    nombreCompleto: 'Peter Dubovský',
+    apodo: 'Dubovský',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: 1.79,
+    nacionalidad: ['Checoslovaca', 'Eslovaca'],
+    lugarNacimiento: 'Bratislava',
+    provinciaNacimiento: 'Bratislava',
+    fechaNacimiento: '1972-05-07',
+    imagen: 'https://i.postimg.cc/sxrwYw7G/Dubovsky-PNG.webp',
+    fallecido: true,
+    fechaFallecimiento: '2000-06-23',
+    seleccion: {
+      pais: 'Checoslovaquia',
+      bandera: 'https://flagcdn.com/16x12/cz.webp',
+      datos: [
+        {
+          categoria: 'Absoluta',
+          partidos: 11,
+          goles: 6,
+          asistencias: 0,
+          minutos: 697,
+          amarillas: 0,
+          rojas: 0,
+        },
+        {
+          categoria: 'U21',
+          partidos: 2,
+          goles: 0,
+          asistencias: 0,
+          minutos: 148,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
+    otrasSelecciones: [
+      {
+        pais: 'Eslovaquia',
+        bandera: 'https://flagcdn.com/16x12/sk.webp',
+        datos: [
+          {
+            categoria: 'Absoluta',
+            partidos: 25,
+            goles: 8,
+            asistencias: 0,
+            minutos: 2156,
+            amarillas: 4,
+            rojas: 0,
+          },
+        ],
+      },
+    ],
   },
 
   // Apellidos aún desconocidos; se completan si aparecen más datos.
@@ -12906,6 +13162,34 @@ CLUB_DATA.entrenadorMaestro = {
           victorias: 17,
           empates: 3,
           derrotas: 8,
+        },
+      ],
+    },
+  },
+  'luis-aragones-suarez': {
+    nombre: 'Luis',
+    apellidos: 'Aragonés Suárez',
+    nombreCompleto: 'Luis Aragonés Suárez',
+    apodo: 'Luis Aragonés',
+    cargo: 'Entrenador Principal',
+    cargoCorto: 'ENT',
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Hortaleza',
+    provinciaNacimiento: 'Madrid',
+    fechaNacimiento: '1938-07-28',
+    imagen: 'https://i.postimg.cc/13bqL4Xy/Luis-Aragones-(entrenador)-PNG.webp',
+    fallecido: true,
+    fechaFallecimiento: '2014-02-01',
+    seleccionComoEntrenador: {
+      pais: 'España',
+      bandera: 'https://flagcdn.com/16x12/es.webp',
+      datos: [
+        {
+          categoria: 'Absoluta',
+          partidos: 54,
+          victorias: 38,
+          empates: 12,
+          derrotas: 4,
         },
       ],
     },
