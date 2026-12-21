@@ -15,6 +15,7 @@ CLUB_DATA.detallesPartidos = {
   '1998-08-30': {
     estadio: 'Anoeta',
     arbitro: 'Luis Medina Cantalejo',
+    espectadores: 24000,
     tarjetas: [
       { jugador: 'Loren', minuto: '', tipo: 'amarilla', equipo: 'local' },
       { jugador: 'Kühbauer', minuto: '', tipo: 'amarilla', equipo: 'local' },
@@ -29,6 +30,7 @@ CLUB_DATA.detallesPartidos = {
   '1998-09-13': {
     estadio: 'Carlos Tartiere',
     arbitro: 'Evaristo Puentes Leira',
+    espectadores: 12500,
     tarjetas: [
       { jugador: 'César', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'cesar-martin-villar' },
       { jugador: 'Iván Iglesias', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'ivan-iglesias-corteguera' },
@@ -39,6 +41,7 @@ CLUB_DATA.detallesPartidos = {
   '1998-09-20': {
     estadio: 'Carlos Tartiere',
     arbitro: 'Fernando Carmona Méndez',
+    espectadores: 9500,
     tarjetas: [
       { jugador: 'Manel', minuto: '', tipo: 'doble', equipo: 'local', minuto2: "43'", codigo: 'jose-manuel-menendez-erimia' },
       { jugador: 'Onopko', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'viktor-savelyevich-onopko' },
@@ -52,6 +55,7 @@ CLUB_DATA.detallesPartidos = {
   '1998-09-27': {
     estadio: 'Luis Sitjar',
     arbitro: 'José Japón Sevilla',
+    espectadores: 11918,
     tarjetas: [
       { jugador: 'Joyce Moreno', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'joyce-renato-moreno-venecia' },
       { jugador: 'Rabarivony', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'ihaja-nirina-franck-rabarivony' },
@@ -62,6 +66,7 @@ CLUB_DATA.detallesPartidos = {
   '1998-10-04': {
     estadio: 'Carlos Tartiere',
     arbitro: 'Antonio Jesús López Nieto',
+    espectadores: 12000,
     tarjetas: [
       { jugador: 'Onopko', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'viktor-savelyevich-onopko' },
       { jugador: 'César', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'cesar-martin-villar' },
@@ -96,6 +101,7 @@ CLUB_DATA.detallesPartidos = {
     ],
   },
   '1998-10-28': {
+    estadio: 'El Vivero',
     arbitro: 'Juan Antonio Fernández Marín',
     tarjetas: [
       { jugador: 'Mancuso', minuto: '', tipo: 'doble', equipo: 'local', minuto2: "67'" },
@@ -121,6 +127,7 @@ CLUB_DATA.detallesPartidos = {
   '1998-11-08': {
     estadio: 'Carlos Tartiere',
     arbitro: 'José Ignacio Bueno Grimal',
+    espectadores: 20000,
     tarjetas: [
       { jugador: 'Manel', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jose-manuel-menendez-erimia' },
       { jugador: 'Paulo Bento', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'paulo-jorge-gomes-bento' },
@@ -129,6 +136,7 @@ CLUB_DATA.detallesPartidos = {
     ],
   },
   '1998-11-11': {
+    estadio: 'Carlos Tartiere',
     arbitro: 'José Manuel Andradas Asurmendi',
     tarjetas: [
       { jugador: 'César', minuto: "40'", tipo: 'amarilla', equipo: 'local', codigo: 'cesar-martin-villar' },
@@ -353,6 +361,7 @@ CLUB_DATA.detallesPartidos = {
     tarjetas: [
       { jugador: 'Luis Fernández', minuto: '', tipo: 'amarilla', equipo: 'local' },
       { jugador: 'Onopko', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'viktor-savelyevich-onopko' },
+      { jugador: 'Alexis', minuto: "40'", tipo: 'amarilla', equipo: 'local' },
     ],
   },
   '1999-04-25': {
