@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/temporada-1998-99.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://taramunde.github.io/SangreCarbayona2/partidos/temporada-1999-00.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>yearly</changefreq>
@@ -169,7 +175,73 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-rc-celta-de-vigo.html</loc>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-real-sociedad.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-deportivo-alaves.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-cd-tenerife.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-rcd-mallorca.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-club-atletico-de-madrid.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-rc-deportivo-de-la-coruna.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-villarreal-cf.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-cd-badajoz.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-real-valladolid.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-fc-barcelona.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-athletic-club.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-real-betis.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -187,25 +259,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-rcd-espanyol.html</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-deportivo-alaves.html</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-real-betis.html</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-real-valladolid.html</loc>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-cf-extremadura.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -217,19 +271,31 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-rc-celta-de-vigo.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-valencia-cf.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-ud-salamanca.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-rcd-espanyol.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-cd-numancia.html</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-athletic-club.html</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-rc-deportivo-de-la-coruna.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -247,24 +313,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-valencia-cf.html</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-fc-barcelona.html</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-rcd-mallorca.html</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-cd-logrones.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -277,19 +325,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-club-atletico-de-madrid.html</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-rayo-vallecano.html</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-real-sociedad.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -307,26 +343,8 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-villarreal-cf.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-ca-osasuna.html</loc>
     <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-cd-tenerife.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-cf-extremadura.html</loc>
-    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -373,19 +391,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-ud-salamanca.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-rc-recreativo-de-huelva.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-cd-badajoz.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1223,6 +1229,246 @@
     <lastmod>2026-10-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-sociedad-real-oviedo-1998-08-30.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-deportivo-alaves-1998-09-13.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-cd-tenerife-1998-09-20.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rcd-mallorca-real-oviedo-1998-09-27.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-club-atletico-de-madrid-1998-10-04.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rc-deportivo-de-la-coruna-real-oviedo-1998-10-18.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-villarreal-cf-1998-10-25.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/cd-badajoz-real-oviedo-1998-10-28.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-valladolid-real-oviedo-1998-11-01.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-fc-barcelona-1998-11-08.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-cd-badajoz-1998-11-11.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/athletic-club-real-oviedo-1998-11-15.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-real-betis-1998-11-21.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-zaragoza-real-oviedo-1998-11-29.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-racing-de-santander-1998-12-06.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/cf-extremadura-real-oviedo-1998-12-13.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-real-madrid-1998-12-20.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rc-celta-de-vigo-real-oviedo-1999-01-03.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-valencia-cf-1999-01-10.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/ud-salamanca-real-oviedo-1999-01-17.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-rcd-espanyol-1999-01-24.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-real-sociedad-1999-01-30.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/deportivo-alaves-real-oviedo-1999-02-07.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/cd-tenerife-real-oviedo-1999-02-14.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-rcd-mallorca-1999-02-21.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/club-atletico-de-madrid-real-oviedo-1999-02-27.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-rc-deportivo-de-la-coruna-1999-03-06.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/villarreal-cf-real-oviedo-1999-03-14.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-real-valladolid-1999-03-21.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/fc-barcelona-real-oviedo-1999-04-04.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-athletic-club-1999-04-11.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-betis-real-oviedo-1999-04-18.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-real-zaragoza-1999-04-25.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/racing-de-santander-real-oviedo-1999-05-02.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-cf-extremadura-1999-05-09.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-madrid-real-oviedo-1999-05-16.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-rc-celta-de-vigo-1999-05-23.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/valencia-cf-real-oviedo-1999-05-29.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-ud-salamanca-1999-06-13.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rcd-espanyol-real-oviedo-1999-06-20.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-rc-celta-de-vigo-1999-08-22.html</loc>

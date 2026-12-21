@@ -18533,6 +18533,45 @@ CLUB_DATA.historicoCompeticiones = {
         },
       ],
     },
+    '1998-99': {
+      jornadas: [
+        {
+          numero: 'Tercera Ronda (Ida)',
+          fecha: '28 OCT',
+          partidos: [
+            {
+              local: 'C.D. Badajoz',
+              visitante: 'Real Oviedo',
+              golesLocal: 3,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Luis Fernando', minuto: "2'", equipo: 'local' },
+                { jugador: 'Mauricio López', minuto: "10'", equipo: 'local' },
+                { jugador: 'Mauricio López', minuto: "36'", equipo: 'local', tipo: 'penalti' },
+                { jugador: 'Juanchi González', minuto: "38'", equipo: 'visitante', codigo: 'juan-antonio-gonzalez-crespo' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Tercera Ronda (Vuelta)',
+          fecha: '11 NOV',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'C.D. Badajoz',
+              golesLocal: 0,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Carlos Torres', minuto: "80'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+      ],
+    },
   },
   'copa-rfef': {
     '2007-08': {

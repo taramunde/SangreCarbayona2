@@ -37,6 +37,21 @@
 /* global CLUB_DATA */
 
 CLUB_DATA.golesEnPropia = [
+  // ── 1998/99 ───────────────────────────────────────────────
+  {
+    fecha: '1998-11-08',
+    jugador: 'Pellegrino',
+    equipo: 'F.C. Barcelona',
+    minuto: 89,
+    fuente: 'https://www.bdfutbol.com/es/p/p.php?id=21286',
+  },
+  {
+    fecha: '1998-11-15',
+    jugador: 'Lasa',
+    equipo: 'Athletic Club',
+    minuto: 54,
+    fuente: 'https://www.bdfutbol.com/es/p/p.php?id=21291',
+  },
   // ── 2000/01 ───────────────────────────────────────────────
   {
     fecha: '2000-11-01',

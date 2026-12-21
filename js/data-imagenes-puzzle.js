@@ -170,6 +170,12 @@ window.IMAGENES_PUZZLE = [
   "img": "img/temporadas/1999-00.webp"
  },
  {
+  "id": "plantillas-1998-99",
+  "titulo": "Plantilla 1998/99",
+  "categoria": "Plantillas",
+  "img": "img/temporadas/1998-99.webp"
+ },
+ {
   "id": "campos-carlostartiere",
   "titulo": "Estadio Carlos Tartiere",
   "categoria": "Campos",
