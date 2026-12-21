@@ -1343,8 +1343,8 @@
     {
       equipo1: 'C.D. Castellón',
       equipo2: 'Granada C.F.',
-      goles1: null,
-      goles2: null,
+      goles1: 1,
+      goles2: 0,
     },
     {
       equipo1: 'R.C. Celta Fortuna',
