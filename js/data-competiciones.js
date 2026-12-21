@@ -18428,6 +18428,111 @@ CLUB_DATA.historicoCompeticiones = {
         },
       ],
     },
+    '1999-00': {
+      jornadas: [
+        {
+          numero: 'Treintaidosavos de Final (Ida)',
+          fecha: '10 NOV',
+          partidos: [
+            {
+              local: 'Lorca C.F.',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Fabio Pinto', minuto: "68'", equipo: 'visitante', codigo: 'fabio-pinto' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Treintaidosavos de Final (Vuelta)',
+          fecha: '1 DIC',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Lorca C.F.',
+              golesLocal: 2,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Möller', minuto: "31'", equipo: 'local', codigo: 'peter-moller-nielsen' },
+                { jugador: 'Jaime', minuto: "35'", equipo: 'local', codigo: 'jaime-jordan-de-urries-fernandez' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Dieciseisavos de Final (Ida)',
+          fecha: '15 DIC',
+          partidos: [
+            {
+              local: 'C.D. Logroñés',
+              visitante: 'Real Oviedo',
+              golesLocal: 3,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Möller', minuto: "2'", equipo: 'visitante', codigo: 'peter-moller-nielsen' },
+                { jugador: 'Arenaza', minuto: "34'", equipo: 'local' },
+                { jugador: 'Arenaza', minuto: "43'", equipo: 'local' },
+                { jugador: 'Cabeza', minuto: "79'", equipo: 'local' },
+                { jugador: 'Möller', minuto: "90'", equipo: 'visitante', codigo: 'peter-moller-nielsen', tipo: 'penalti' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Dieciseisavos de Final (Vuelta)',
+          fecha: '12 ENE',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'C.D. Logroñés',
+              golesLocal: 2,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Fabio Pinto', minuto: "16'", equipo: 'local', codigo: 'fabio-pinto' },
+                { jugador: 'Juanchi González', minuto: "52'", equipo: 'local', codigo: 'juan-antonio-gonzalez-crespo' },
+                { jugador: 'Arenaza', minuto: "80'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Octavos de Final (Ida)',
+          fecha: '19 ENE',
+          partidos: [
+            {
+              local: 'C.P. Mérida',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Prieto', minuto: "65'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Octavos de Final (Vuelta)',
+          fecha: '2 FEB',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'C.P. Mérida',
+              golesLocal: 0,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [],
+            },
+          ],
+        },
+      ],
+    },
   },
   'copa-rfef': {
     '2007-08': {

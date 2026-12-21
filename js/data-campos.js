@@ -51,6 +51,7 @@
 
 CLUB_DATA.campos = [
   { id: 'carlos-tartiere', nombres: [{ nombre: "Estadio Carlos Tartiere" }], ciudad: 'Oviedo', provincia: 'Asturias', lat: 43.36087, lon: -5.87033 },
+  { id: 'carlos-tartiere-antiguo', nombres: [{ nombre: "Estadio Carlos Tartiere (antiguo)" }], ciudad: 'Oviedo', provincia: 'Asturias', lat: 43.3597, lon: -5.859, aprox: true, desaparecido: true },
   { id: 'el-molinon', nombres: [{ nombre: "Estadio El Molinón", hasta: '2018-02-28' }, { nombre: "Estadio El Molinón-Enrique Castro «Quini»", desde: '2018-03-01' }], ciudad: 'Gijón', provincia: 'Asturias', lat: 43.53627, lon: -5.63748 },
   { id: 'mareo', nombres: [{ nombre: "Escuela de Fútbol de Mareo" }], ciudad: 'Gijón', provincia: 'Asturias', lat: 43.49643, lon: -5.68202 },
   { id: 'roman-suarez-puerta', nombres: [{ nombre: "Estadio Román Suárez Puerta" }], ciudad: 'Avilés', provincia: 'Asturias', lat: 43.55751, lon: -5.93056 },
@@ -161,6 +162,7 @@ CLUB_DATA.campos = [
   { id: 'camp-nou', nombres: [{ nombre: "Spotify Camp Nou" }], ciudad: 'Barcelona', provincia: 'Barcelona', lat: 41.38078, lon: 2.11565 },
   { id: 'mini-estadi', nombres: [{ nombre: "Mini Estadi" }], ciudad: 'Barcelona', provincia: 'Barcelona', lat: 41.3783, lon: 2.1186, aprox: true },
   { id: 'rcde-stadium', nombres: [{ nombre: "RCDE Stadium" }], ciudad: 'Cornellá de Llobregat', provincia: 'Barcelona', lat: 41.34786, lon: 2.07646 },
+  { id: 'montjuic', nombres: [{ nombre: "Estadi Olímpic Lluís Companys" }], ciudad: 'Barcelona', provincia: 'Barcelona', lat: 41.36472, lon: 2.15556 },
   { id: 'montilivi', nombres: [{ nombre: "Estadi Municipal de Montilivi" }], ciudad: 'Gerona', provincia: 'Gerona', lat: 41.96123, lon: 2.829 },
   { id: 'nou-estadi-tarragona', nombres: [{ nombre: "Nou Estadi de Tarragona" }], ciudad: 'Tarragona', provincia: 'Tarragona', lat: 41.12701, lon: 1.27364 },
   { id: 'municipal-reus', nombres: [{ nombre: "Estadi Municipal de Reus" }], ciudad: 'Reus', provincia: 'Tarragona', lat: 41.15511, lon: 1.08669 },
@@ -185,6 +187,8 @@ CLUB_DATA.campos = [
   { id: 'nueva-condomina', nombres: [{ nombre: "Estadio Nueva Condomina" }], ciudad: 'Murcia', provincia: 'Murcia', lat: 38.04222, lon: -1.14473 },
   { id: 'la-condomina', nombres: [{ nombre: "Estadio La Condomina" }], ciudad: 'Murcia', provincia: 'Murcia', lat: 37.9863, lon: -1.12148 },
   { id: 'artes-carrasco', nombres: [{ nombre: "Estadio Francisco Artés Carrasco" }], ciudad: 'Lorca', provincia: 'Murcia', lat: 37.63882, lon: -1.73518 },
+  { id: 'san-jose-lorca', nombres: [{ nombre: "Estadio Municipal de San José" }], ciudad: 'Lorca', provincia: 'Murcia', lat: 37.6775, lon: -1.6985, aprox: true },
+  { id: 'estadio-romano', nombres: [{ nombre: "Estadio Romano José Fouto" }], ciudad: 'Mérida', provincia: 'Badajoz', lat: 38.9135, lon: -6.339, aprox: true },
   { id: 'el-morao', nombres: [{ nombre: "Estadio El Morao" }], ciudad: 'Caravaca de la Cruz', provincia: 'Murcia', lat: 38.09747, lon: -1.86773 },
   { id: 'carranza', nombres: [{ nombre: "Estadio Ramón de Carranza", hasta: '2021-08-31' }, { nombre: "Estadio Nuevo Mirandilla", desde: '2021-09-01' }], ciudad: 'Cádiz', provincia: 'Cádiz', lat: 36.5026, lon: -6.27302 },
   { id: 'nuevo-arcangel', nombres: [{ nombre: "Estadio Nuevo Arcángel" }], ciudad: 'Córdoba', provincia: 'Córdoba', lat: 37.87212, lon: -4.76352 },
@@ -194,6 +198,7 @@ CLUB_DATA.campos = [
   { id: 'sanchez-pizjuan', nombres: [{ nombre: "Estadio Ramón Sánchez-Pizjuán" }], ciudad: 'Sevilla', provincia: 'Sevilla', lat: 37.38409, lon: -5.97063 },
   { id: 'jesus-navas', nombres: [{ nombre: "Estadio Jesús Navas" }], ciudad: 'Sevilla', provincia: 'Sevilla', lat: 37.35223, lon: -5.9461 },
   { id: 'la-cartuja', nombres: [{ nombre: "Estadio de La Cartuja" }], ciudad: 'Sevilla', provincia: 'Sevilla', lat: 37.41724, lon: -6.00461 },
+  { id: 'villamarin', nombres: [{ nombre: "Estadio Benito Villamarín", hasta: '1997-06-30' }, { nombre: "Estadio Manuel Ruiz de Lopera", desde: '1997-07-01', hasta: '2010-06-30' }, { nombre: "Estadio Benito Villamarín", desde: '2010-07-01' }], ciudad: 'Sevilla', provincia: 'Sevilla', lat: 37.35648, lon: -5.98172 },
   { id: 'alfonso-murube', nombres: [{ nombre: "Estadio Alfonso Murube" }], ciudad: 'Ceuta', provincia: 'Ceuta', lat: 35.8856, lon: -5.32804 },
   { id: 'heliodoro', nombres: [{ nombre: "Estadio Heliodoro Rodríguez López" }], ciudad: 'Santa Cruz de Tenerife', provincia: 'Santa Cruz de Tenerife', lat: 28.46324, lon: -16.26055 },
   { id: 'campo-tenerife-b', nombres: [{ nombre: "Campo del C.D. Tenerife B" }], ciudad: 'Tenerife', provincia: 'Santa Cruz de Tenerife', lat: 28.49517, lon: -16.31936, aprox: true },
@@ -215,7 +220,7 @@ CLUB_DATA.campos = [
 ];
 
 CLUB_DATA.camposClubes = {
-  'Real Oviedo': 'carlos-tartiere',
+  'Real Oviedo': [{ campo: 'carlos-tartiere-antiguo', hasta: '2000-06-30' }, { campo: 'carlos-tartiere', desde: '2000-07-01' }],
   'Real Sporting de Gijón': 'el-molinon',
   'Real Sporting de Gijón B': 'mareo',
   'Real Avilés C.F.': 'roman-suarez-puerta',
@@ -341,7 +346,7 @@ CLUB_DATA.camposClubes = {
   'A.D. Cerro de Reyes Badajoz Atlético': 'campo-cerro-de-reyes',
   'F.C. Barcelona': 'camp-nou',
   'F.C. Barcelona B': 'mini-estadi',
-  'R.C.D. Espanyol': 'rcde-stadium',
+  'R.C.D. Espanyol': [{ campo: 'montjuic', hasta: '2009-06-30' }, { campo: 'rcde-stadium', desde: '2009-07-01' }],
   'Girona F.C.': 'montilivi',
   'Gimnàstic de Tarragona': 'nou-estadi-tarragona',
   'Gimnàstic': 'nou-estadi-tarragona',
@@ -367,6 +372,8 @@ CLUB_DATA.camposClubes = {
   'Real Murcia': [{ campo: 'la-condomina', hasta: '2006-10-10' }, { campo: 'nueva-condomina', desde: '2006-10-11' }],
   'U.C.A.M. Murcia': 'la-condomina',
   'Lorca F.C.': 'artes-carrasco',
+  'Lorca C.F.': 'san-jose-lorca',
+  'C.P. Mérida': 'estadio-romano',
   'C.F. Atlético Ciudad': 'artes-carrasco',
   'Caravaca C.F.': 'el-morao',
   'Cádiz C.F.': 'carranza',
@@ -377,7 +384,7 @@ CLUB_DATA.camposClubes = {
   'Málaga C.F.': 'la-rosaleda',
   'Sevilla F.C.': 'sanchez-pizjuan',
   'Sevilla Atlético': 'jesus-navas',
-  'Real Betis': 'la-cartuja',
+  'Real Betis': [{ campo: 'villamarin', hasta: '2025-06-30' }, { campo: 'la-cartuja', desde: '2025-07-01' }],
   'A.D. Ceuta F.C.': 'alfonso-murube',
   'C.D. Tenerife': 'heliodoro',
   'C.D. Tenerife B': 'campo-tenerife-b',

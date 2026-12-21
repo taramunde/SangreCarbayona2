@@ -1632,4 +1632,681 @@ CLUB_DATA.primeraDivisionHistorico = {
       },
     ],
   },
+  '1999-00': {
+    nombre: '1999/00',
+    competicion: 'Primera División',
+    jornadas: [
+      {
+        numero: 1,
+        fecha: '22 AGO',
+        partidos: [
+          {
+            local: 'Real Oviedo',
+            visitante: 'R.C. Celta de Vigo',
+            golesLocal: 1,
+            golesVisitante: 0,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Danjou', minuto: "56'", equipo: 'local', codigo: 'frederic-danjou' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 2,
+        fecha: '29 AGO',
+        partidos: [
+          {
+            local: 'Real Zaragoza',
+            visitante: 'Real Oviedo',
+            golesLocal: 4,
+            golesVisitante: 0,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Jamelli', minuto: "5'", equipo: 'local' },
+              { jugador: 'Vellisca', minuto: "66'", equipo: 'local' },
+              { jugador: 'Marcos Vales', minuto: "70'", equipo: 'local' },
+              { jugador: 'Milošević', minuto: "89'", equipo: 'local' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 3,
+        fecha: '12 SEP',
+        partidos: [
+          {
+            local: 'Real Oviedo',
+            visitante: 'Racing de Santander',
+            golesLocal: 1,
+            golesVisitante: 2,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Salva', minuto: "7'", equipo: 'visitante', tipo: 'penalti' },
+              { jugador: 'Salva', minuto: "44'", equipo: 'visitante', tipo: 'penalti' },
+              { jugador: 'Dely Valdés', minuto: "76'", equipo: 'local', codigo: 'julio-cesar-dely-valdes' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 4,
+        fecha: '18 SEP',
+        partidos: [
+          {
+            local: 'R.C.D. Espanyol',
+            visitante: 'Real Oviedo',
+            golesLocal: 2,
+            golesVisitante: 1,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Dely Valdés', minuto: "10'", equipo: 'visitante', codigo: 'julio-cesar-dely-valdes' },
+              { jugador: 'Tamudo', minuto: "57'", equipo: 'local' },
+              { jugador: 'Benítez', minuto: "65'", equipo: 'local' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 5,
+        fecha: '26 SEP',
+        partidos: [
+          {
+            local: 'Real Oviedo',
+            visitante: 'Deportivo Alavés',
+            golesLocal: 1,
+            golesVisitante: 0,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Losada', minuto: "40'", equipo: 'local', codigo: 'roberto-losada-rodriguez' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 6,
+        fecha: '3 OCT',
+        partidos: [
+          {
+            local: 'Real Betis',
+            visitante: 'Real Oviedo',
+            golesLocal: 1,
+            golesVisitante: 0,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Finidi', minuto: "33'", equipo: 'local' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 7,
+        fecha: '13 OCT',
+        partidos: [
+          {
+            local: 'Real Oviedo',
+            visitante: 'Real Valladolid',
+            golesLocal: 1,
+            golesVisitante: 1,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Dely Valdés', minuto: "15'", equipo: 'local', codigo: 'julio-cesar-dely-valdes' },
+              { jugador: 'Rodrigo', minuto: "68'", equipo: 'visitante', tipo: 'penalti' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 8,
+        fecha: '16 OCT',
+        partidos: [
+          {
+            local: 'Real Madrid',
+            visitante: 'Real Oviedo',
+            golesLocal: 2,
+            golesVisitante: 2,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Morientes', minuto: "11'", equipo: 'local' },
+              { jugador: 'Losada', minuto: "26'", equipo: 'visitante', codigo: 'roberto-losada-rodriguez' },
+              { jugador: 'Sávio', minuto: "28'", equipo: 'local' },
+              { jugador: 'Pompei', minuto: "84'", equipo: 'visitante', codigo: 'roberto-fabian-pompei' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 9,
+        fecha: '24 OCT',
+        partidos: [
+          {
+            local: 'Real Oviedo',
+            visitante: 'C.D. Numancia',
+            golesLocal: 1,
+            golesVisitante: 0,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Losada', minuto: "60'", equipo: 'local', codigo: 'roberto-losada-rodriguez' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 10,
+        fecha: '31 OCT',
+        partidos: [
+          {
+            local: 'Athletic Club',
+            visitante: 'Real Oviedo',
+            golesLocal: 1,
+            golesVisitante: 1,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Dubovský', minuto: "13'", equipo: 'visitante', codigo: 'peter-dubovsky' },
+              { jugador: 'Ezquerro', minuto: "20'", equipo: 'local' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 11,
+        fecha: '7 NOV',
+        partidos: [
+          {
+            local: 'Real Oviedo',
+            visitante: 'R.C. Deportivo de La Coruña',
+            golesLocal: 0,
+            golesVisitante: 1,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Djalminha', minuto: "60'", equipo: 'visitante', tipo: 'penalti' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 12,
+        fecha: '21 NOV',
+        partidos: [
+          {
+            local: 'Málaga C.F.',
+            visitante: 'Real Oviedo',
+            golesLocal: 4,
+            golesVisitante: 0,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Catanha', minuto: "9'", equipo: 'local' },
+              { jugador: 'Catanha', minuto: "42'", equipo: 'local' },
+              { jugador: 'Movilla', minuto: "57'", equipo: 'local' },
+              { jugador: 'Catanha', minuto: "59'", equipo: 'local' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 13,
+        fecha: '28 NOV',
+        partidos: [
+          {
+            local: 'Real Oviedo',
+            visitante: 'Valencia C.F.',
+            golesLocal: 0,
+            golesVisitante: 0,
+            estado: 'finalizado',
+            goleadores: [],
+          },
+        ],
+      },
+      {
+        numero: 14,
+        fecha: '4 DIC',
+        partidos: [
+          {
+            local: 'F.C. Barcelona',
+            visitante: 'Real Oviedo',
+            golesLocal: 3,
+            golesVisitante: 2,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Cocu', minuto: "16'", equipo: 'local' },
+              { jugador: 'Cocu', minuto: "26'", equipo: 'local' },
+              { jugador: 'Kluivert', minuto: "27'", equipo: 'local' },
+              { jugador: 'Losada', minuto: "73'", equipo: 'visitante', codigo: 'roberto-losada-rodriguez' },
+              { jugador: 'Juanchi González', minuto: "89'", equipo: 'visitante', codigo: 'juan-antonio-gonzalez-crespo' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 15,
+        fecha: '12 DIC',
+        partidos: [
+          {
+            local: 'R.C.D. Mallorca',
+            visitante: 'Real Oviedo',
+            golesLocal: 1,
+            golesVisitante: 1,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Dely Valdés', minuto: "62'", equipo: 'visitante', codigo: 'julio-cesar-dely-valdes' },
+              { jugador: 'Tristán', minuto: "68'", equipo: 'local' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 16,
+        fecha: '19 DIC',
+        partidos: [
+          {
+            local: 'Real Oviedo',
+            visitante: 'Sevilla F.C.',
+            golesLocal: 4,
+            golesVisitante: 2,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Juan Carlos', minuto: "27'", equipo: 'visitante' },
+              { jugador: 'Onopko', minuto: "32'", equipo: 'local', codigo: 'viktor-savelyevich-onopko' },
+              { jugador: 'Iván Iglesias', minuto: "58'", equipo: 'local', codigo: 'ivan-iglesias-corteguera' },
+              { jugador: 'Juan Carlos', minuto: "70'", equipo: 'visitante' },
+              { jugador: 'Dely Valdés', minuto: "72'", equipo: 'local', codigo: 'julio-cesar-dely-valdes' },
+              { jugador: 'Jaime', minuto: "89'", equipo: 'local', codigo: 'jaime-jordan-de-urries-fernandez' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 17,
+        fecha: '22 DIC',
+        partidos: [
+          {
+            local: 'Club Atlético de Madrid',
+            visitante: 'Real Oviedo',
+            golesLocal: 5,
+            golesVisitante: 0,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Valerón', minuto: "2'", equipo: 'local' },
+              { jugador: 'Ayala', minuto: "9'", equipo: 'local' },
+              { jugador: 'Hasselbaink', minuto: "43'", equipo: 'local' },
+              { jugador: 'Correa', minuto: "61'", equipo: 'local' },
+              { jugador: 'Hasselbaink', minuto: "69'", equipo: 'local' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 18,
+        fecha: '5 ENE',
+        partidos: [
+          {
+            local: 'Real Oviedo',
+            visitante: 'Rayo Vallecano',
+            golesLocal: 2,
+            golesVisitante: 0,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Losada', minuto: "7'", equipo: 'local', codigo: 'roberto-losada-rodriguez' },
+              { jugador: 'Iván Iglesias', minuto: "89'", equipo: 'local', codigo: 'ivan-iglesias-corteguera' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 19,
+        fecha: '9 ENE',
+        partidos: [
+          {
+            local: 'Real Sociedad',
+            visitante: 'Real Oviedo',
+            golesLocal: 0,
+            golesVisitante: 0,
+            estado: 'finalizado',
+            goleadores: [],
+          },
+        ],
+      },
+      {
+        numero: 20,
+        fecha: '16 ENE',
+        partidos: [
+          {
+            local: 'R.C. Celta de Vigo',
+            visitante: 'Real Oviedo',
+            golesLocal: 5,
+            golesVisitante: 3,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Turdó', minuto: "1'", equipo: 'local' },
+              { jugador: 'Mostovoi', minuto: "15'", equipo: 'local' },
+              { jugador: 'Turdó', minuto: "23'", equipo: 'local' },
+              { jugador: 'Dely Valdés', minuto: "34'", equipo: 'visitante', codigo: 'julio-cesar-dely-valdes' },
+              { jugador: 'Bango', minuto: "37'", equipo: 'visitante', codigo: 'ricardo-gonzalez-bango' },
+              { jugador: 'Revivo', minuto: "38'", equipo: 'local' },
+              { jugador: 'Turdó', minuto: "46'", equipo: 'local' },
+              { jugador: 'Dely Valdés', minuto: "66'", equipo: 'visitante', codigo: 'julio-cesar-dely-valdes' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 21,
+        fecha: '23 ENE',
+        partidos: [
+          {
+            local: 'Real Oviedo',
+            visitante: 'Real Zaragoza',
+            golesLocal: 1,
+            golesVisitante: 0,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Dely Valdés', minuto: "64'", equipo: 'local', codigo: 'julio-cesar-dely-valdes', tipo: 'penalti' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 22,
+        fecha: '30 ENE',
+        partidos: [
+          {
+            local: 'Racing de Santander',
+            visitante: 'Real Oviedo',
+            golesLocal: 3,
+            golesVisitante: 1,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Munitis', minuto: "18'", equipo: 'local' },
+              { jugador: 'Vivar Dorado', minuto: "20'", equipo: 'local' },
+              { jugador: 'Espina', minuto: "59'", equipo: 'local' },
+              { jugador: 'Amieva', minuto: "88'", equipo: 'visitante', codigo: 'daniel-amieva-villa' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 23,
+        fecha: '6 FEB',
+        partidos: [
+          {
+            local: 'Real Oviedo',
+            visitante: 'R.C.D. Espanyol',
+            golesLocal: 1,
+            golesVisitante: 0,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Rubén Suárez', minuto: "76'", equipo: 'local', codigo: 'ruben-suarez-del-rio' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 24,
+        fecha: '13 FEB',
+        partidos: [
+          {
+            local: 'Deportivo Alavés',
+            visitante: 'Real Oviedo',
+            golesLocal: 1,
+            golesVisitante: 0,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Desio', minuto: "25'", equipo: 'local' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 25,
+        fecha: '20 FEB',
+        partidos: [
+          {
+            local: 'Real Oviedo',
+            visitante: 'Real Betis',
+            golesLocal: 1,
+            golesVisitante: 1,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Alfonso', minuto: "19'", equipo: 'visitante' },
+              { jugador: 'Rubén Suárez', minuto: "82'", equipo: 'local', codigo: 'ruben-suarez-del-rio' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 26,
+        fecha: '27 FEB',
+        partidos: [
+          {
+            local: 'Real Valladolid',
+            visitante: 'Real Oviedo',
+            golesLocal: 2,
+            golesVisitante: 1,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Shōji Jō', minuto: "35'", equipo: 'local' },
+              { jugador: 'Shōji Jō', minuto: "70'", equipo: 'local' },
+              { jugador: 'Bango', minuto: "84'", equipo: 'visitante', codigo: 'ricardo-gonzalez-bango' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 27,
+        fecha: '4 MAR',
+        partidos: [
+          {
+            local: 'Real Oviedo',
+            visitante: 'Real Madrid',
+            golesLocal: 1,
+            golesVisitante: 1,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Raúl', minuto: "75'", equipo: 'visitante' },
+              { jugador: 'Juanchi González', minuto: "83'", equipo: 'local', codigo: 'juan-antonio-gonzalez-crespo' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 28,
+        fecha: '12 MAR',
+        partidos: [
+          {
+            local: 'C.D. Numancia',
+            visitante: 'Real Oviedo',
+            golesLocal: 1,
+            golesVisitante: 1,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Dely Valdés', minuto: "5'", equipo: 'visitante', codigo: 'julio-cesar-dely-valdes' },
+              { jugador: 'Delgado', minuto: "80'", equipo: 'local' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 29,
+        fecha: '19 MAR',
+        partidos: [
+          {
+            local: 'Real Oviedo',
+            visitante: 'Athletic Club',
+            golesLocal: 1,
+            golesVisitante: 0,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Bango', minuto: "27'", equipo: 'local', codigo: 'ricardo-gonzalez-bango' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 30,
+        fecha: '26 MAR',
+        partidos: [
+          {
+            local: 'R.C. Deportivo de La Coruña',
+            visitante: 'Real Oviedo',
+            golesLocal: 3,
+            golesVisitante: 1,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Makaay', minuto: "8'", equipo: 'local' },
+              { jugador: 'Makaay', minuto: "26'", equipo: 'local' },
+              { jugador: 'Danjou', minuto: "68'", equipo: 'visitante', codigo: 'frederic-danjou' },
+              { jugador: 'Donato', minuto: "74'", equipo: 'local' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 31,
+        fecha: '2 ABR',
+        partidos: [
+          {
+            local: 'Real Oviedo',
+            visitante: 'Málaga C.F.',
+            golesLocal: 2,
+            golesVisitante: 2,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Boris', minuto: "7'", equipo: 'local', codigo: 'sergio-boris-gonzalez-monteagudo' },
+              { jugador: 'Catanha', minuto: "27'", equipo: 'visitante' },
+              { jugador: 'Rubén Suárez', minuto: "33'", equipo: 'local', codigo: 'ruben-suarez-del-rio' },
+              { jugador: 'Catanha', minuto: "59'", equipo: 'visitante' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 32,
+        fecha: '9 ABR',
+        partidos: [
+          {
+            local: 'Valencia C.F.',
+            visitante: 'Real Oviedo',
+            golesLocal: 6,
+            golesVisitante: 2,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Claudio López', minuto: "18'", equipo: 'local' },
+              { jugador: 'Danjou', minuto: "31'", equipo: 'local', codigo: 'frederic-danjou', tipo: 'propia' },
+              { jugador: 'Claudio López', minuto: "50'", equipo: 'local' },
+              { jugador: 'Angulo', minuto: "57'", equipo: 'local' },
+              { jugador: 'Farinós', minuto: "60'", equipo: 'local', tipo: 'penalti' },
+              { jugador: 'Onopko', minuto: "65'", equipo: 'visitante', codigo: 'viktor-savelyevich-onopko' },
+              { jugador: 'Òscar', minuto: "82'", equipo: 'local' },
+              { jugador: 'Pompei', minuto: "84'", equipo: 'visitante', codigo: 'roberto-fabian-pompei' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 33,
+        fecha: '15 ABR',
+        partidos: [
+          {
+            local: 'Real Oviedo',
+            visitante: 'F.C. Barcelona',
+            golesLocal: 3,
+            golesVisitante: 0,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Dely Valdés', minuto: "32'", equipo: 'local', codigo: 'julio-cesar-dely-valdes' },
+              { jugador: 'Pompei', minuto: "55'", equipo: 'local', codigo: 'roberto-fabian-pompei' },
+              { jugador: 'Dely Valdés', minuto: "80'", equipo: 'local', codigo: 'julio-cesar-dely-valdes' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 34,
+        fecha: '23 ABR',
+        partidos: [
+          {
+            local: 'Real Oviedo',
+            visitante: 'R.C.D. Mallorca',
+            golesLocal: 0,
+            golesVisitante: 0,
+            estado: 'finalizado',
+            goleadores: [],
+          },
+        ],
+      },
+      {
+        numero: 35,
+        fecha: '30 ABR',
+        partidos: [
+          {
+            local: 'Sevilla F.C.',
+            visitante: 'Real Oviedo',
+            golesLocal: 2,
+            golesVisitante: 3,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Paulo Bento', minuto: "25'", equipo: 'visitante', codigo: 'paulo-jorge-gomes-bento' },
+              { jugador: 'Pompei', minuto: "51'", equipo: 'visitante', codigo: 'roberto-fabian-pompei' },
+              { jugador: 'Losada', minuto: "73'", equipo: 'visitante', codigo: 'roberto-losada-rodriguez' },
+              { jugador: 'Loren', minuto: "75'", equipo: 'local' },
+              { jugador: 'Nico Olivera', minuto: "78'", equipo: 'local' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 36,
+        fecha: '7 MAY',
+        partidos: [
+          {
+            local: 'Real Oviedo',
+            visitante: 'Club Atlético de Madrid',
+            golesLocal: 2,
+            golesVisitante: 2,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Losada', minuto: "25'", equipo: 'local', codigo: 'roberto-losada-rodriguez' },
+              { jugador: 'Paulo Bento', minuto: "63'", equipo: 'local', codigo: 'paulo-jorge-gomes-bento', tipo: 'penalti' },
+              { jugador: 'Capdevila', minuto: "72'", equipo: 'visitante' },
+              { jugador: 'Hasselbaink', minuto: "77'", equipo: 'visitante' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 37,
+        fecha: '14 MAY',
+        partidos: [
+          {
+            local: 'Rayo Vallecano',
+            visitante: 'Real Oviedo',
+            golesLocal: 1,
+            golesVisitante: 2,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Canabal', minuto: "16'", equipo: 'local' },
+              { jugador: 'Dubovský', minuto: "40'", equipo: 'visitante', codigo: 'peter-dubovsky' },
+              { jugador: 'Iván Ania', minuto: "80'", equipo: 'visitante', codigo: 'ivan-ania-cadavieco' },
+            ],
+          },
+        ],
+      },
+      {
+        numero: 38,
+        fecha: '20 MAY',
+        partidos: [
+          {
+            local: 'Real Oviedo',
+            visitante: 'Real Sociedad',
+            golesLocal: 0,
+            golesVisitante: 1,
+            estado: 'finalizado',
+            goleadores: [
+              { jugador: 'Barkero', minuto: "70'", equipo: 'visitante' },
+            ],
+          },
+        ],
+      },
+    ],
+  },
 };
