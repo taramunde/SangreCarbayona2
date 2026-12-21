@@ -18457,7 +18457,7 @@ CLUB_DATA.historicoCompeticiones = {
               golesVisitante: 0,
               estado: 'finalizado',
               goleadores: [
-                { jugador: 'Möller', minuto: "31'", equipo: 'local', codigo: 'peter-moller-nielsen' },
+                { jugador: 'Möller', minuto: "31'", equipo: 'local', codigo: 'peter-moller-nielsen', tipo: 'penalti' },
                 { jugador: 'Jaime', minuto: "35'", equipo: 'local', codigo: 'jaime-jordan-de-urries-fernandez' },
               ],
             },

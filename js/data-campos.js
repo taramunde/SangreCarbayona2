@@ -51,7 +51,7 @@
 
 CLUB_DATA.campos = [
   { id: 'carlos-tartiere', nombres: [{ nombre: "Estadio Carlos Tartiere" }], ciudad: 'Oviedo', provincia: 'Asturias', lat: 43.36087, lon: -5.87033 },
-  { id: 'carlos-tartiere-antiguo', nombres: [{ nombre: "Estadio Carlos Tartiere (antiguo)" }], ciudad: 'Oviedo', provincia: 'Asturias', lat: 43.3597, lon: -5.859, aprox: true, desaparecido: true },
+  { id: 'carlos-tartiere-antiguo', nombres: [{ nombre: "Estadio Carlos Tartiere (antiguo)" }], ciudad: 'Oviedo', provincia: 'Asturias', lat: 43.3579111, lon: -5.8608194, desaparecido: true },
   { id: 'el-molinon', nombres: [{ nombre: "Estadio El Molinón", hasta: '2018-02-28' }, { nombre: "Estadio El Molinón-Enrique Castro «Quini»", desde: '2018-03-01' }], ciudad: 'Gijón', provincia: 'Asturias', lat: 43.53627, lon: -5.63748 },
   { id: 'mareo', nombres: [{ nombre: "Escuela de Fútbol de Mareo" }], ciudad: 'Gijón', provincia: 'Asturias', lat: 43.49643, lon: -5.68202 },
   { id: 'roman-suarez-puerta', nombres: [{ nombre: "Estadio Román Suárez Puerta" }], ciudad: 'Avilés', provincia: 'Asturias', lat: 43.55751, lon: -5.93056 },
@@ -187,8 +187,8 @@ CLUB_DATA.campos = [
   { id: 'nueva-condomina', nombres: [{ nombre: "Estadio Nueva Condomina" }], ciudad: 'Murcia', provincia: 'Murcia', lat: 38.04222, lon: -1.14473 },
   { id: 'la-condomina', nombres: [{ nombre: "Estadio La Condomina" }], ciudad: 'Murcia', provincia: 'Murcia', lat: 37.9863, lon: -1.12148 },
   { id: 'artes-carrasco', nombres: [{ nombre: "Estadio Francisco Artés Carrasco" }], ciudad: 'Lorca', provincia: 'Murcia', lat: 37.63882, lon: -1.73518 },
-  { id: 'san-jose-lorca', nombres: [{ nombre: "Estadio Municipal de San José" }], ciudad: 'Lorca', provincia: 'Murcia', lat: 37.6775, lon: -1.6985, aprox: true },
-  { id: 'estadio-romano', nombres: [{ nombre: "Estadio Romano José Fouto" }], ciudad: 'Mérida', provincia: 'Badajoz', lat: 38.9135, lon: -6.339, aprox: true },
+  { id: 'san-jose-lorca', nombres: [{ nombre: "Estadio Municipal de San José" }], ciudad: 'Lorca', provincia: 'Murcia', lat: 37.66692, lon: -1.70361 },
+  { id: 'estadio-romano', nombres: [{ nombre: "Estadio Romano José Fouto" }], ciudad: 'Mérida', provincia: 'Badajoz', lat: 38.9139333, lon: -6.3364056 },
   { id: 'el-morao', nombres: [{ nombre: "Estadio El Morao" }], ciudad: 'Caravaca de la Cruz', provincia: 'Murcia', lat: 38.09747, lon: -1.86773 },
   { id: 'carranza', nombres: [{ nombre: "Estadio Ramón de Carranza", hasta: '2021-08-31' }, { nombre: "Estadio Nuevo Mirandilla", desde: '2021-09-01' }], ciudad: 'Cádiz', provincia: 'Cádiz', lat: 36.5026, lon: -6.27302 },
   { id: 'nuevo-arcangel', nombres: [{ nombre: "Estadio Nuevo Arcángel" }], ciudad: 'Córdoba', provincia: 'Córdoba', lat: 37.87212, lon: -4.76352 },
