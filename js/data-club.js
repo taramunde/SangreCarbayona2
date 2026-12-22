@@ -215,6 +215,12 @@ const CLUB_DATA = {
       fotoPosition: 'center 30%',
       actual: false,
     },
+    {
+      id: '1997-98',
+      nombre: '1997/98',
+      fotoPosition: 'center 30%',
+      actual: false,
+    },
   ],
 
   // ===================================

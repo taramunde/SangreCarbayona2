@@ -149,6 +149,7 @@ function idCompeticionLigasYCopas(competicion) {
   if (c.startsWith('Copa del Rey')) return 'copa-del-rey';
   if (c.startsWith('Copa de la R.F.E.F.')) return 'copa-rfef';
   if (c === 'Fase de Ascenso') return 'fase-ascenso';
+  if (c === 'Promoción de Permanencia') return 'promocion-permanencia';
   return null;
 }
 
@@ -1101,6 +1102,7 @@ const App = {
         return { icon: 'fa-globe', color: '#26C6DA' };
 
       // NUEVOS ICONOS PARA FASES ESPECIALES
+      if (n.includes('permanencia')) return { icon: 'fa-shield-alt', color: '#e67e22' };
       if (
         n.includes('ascenso') ||
         n.includes('play-off') ||

@@ -37,6 +37,21 @@
 /* global CLUB_DATA */
 
 CLUB_DATA.golesEnPropia = [
+  // ── 1997/98 ───────────────────────────────────────────────
+  {
+    fecha: '1998-03-15',
+    jugador: 'Nikiforov',
+    equipo: 'Real Sporting de Gijón',
+    minuto: 16,
+    fuente: 'https://www.bdfutbol.com/es/p/p.php?id=21086',
+  },
+  {
+    fecha: '1998-04-04',
+    jugador: 'Bogarde',
+    equipo: 'F.C. Barcelona',
+    minuto: 69,
+    fuente: 'https://www.bdfutbol.com/es/p/p.php?id=21110',
+  },
   // ── 1998/99 ───────────────────────────────────────────────
   {
     fecha: '1998-11-08',

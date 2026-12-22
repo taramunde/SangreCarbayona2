@@ -79,6 +79,8 @@ const BANDERAS = {
   'costa de marfil': 'ci',
   rusia: 'ru',
   checoslovaquia: 'cz', // misma bandera que la República Checa
+  'macedonia del norte': 'mk',
+  macedonia: 'mk',
   dinamarca: 'dk',
   madagascar: 'mg',
   'u.r.s.s.': 'https://upload.wikimedia.org/wikipedia/commons/a/a9/Flag_of_the_Soviet_Union.svg',

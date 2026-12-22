@@ -173,6 +173,7 @@ const COMPETICIONES_BASE = [
   'Segunda División B',
   'Tercera División',
   'Fase de Ascenso',
+  'Promoción de Permanencia',
   'Copa del Rey (Juan Carlos I)',
   'Copa del Rey (Felipe VI)',
   'Copa de la R.F.E.F. (Fase Regional)',

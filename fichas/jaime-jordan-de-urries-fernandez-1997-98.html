@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jaime (Jaime Jordán de Urríes Fernández) – Mediocentro del Real Oviedo | Sangre Carbayona</title>
+
+    <!-- Rutas ajustadas con ../ para salir de la carpeta fichas -->
+    <link
+      rel="icon"
+      type="image/webp"
+      href="../img/varios/LogoSangreCarbayona.webp"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/ficha-jugador-styles.css" />
+    <link rel="stylesheet" href="../css/partidos.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Ajuste uniforme de fotos de jugadores -->
+    <style>
+      .player-main-photo,
+      .squad-image img,
+      .player-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 15%;
+        filter: brightness(1.08) contrast(0.95); /* compensa el oscurecimiento visual por scale + sombras */
+      }
+
+      .player-photo-wrapper {
+        overflow: hidden;
+      }
+
+      .player-main-photo {
+        height: 100%;
+      }
+    </style>
+
+    <!-- ============================================================
+         META OPEN GRAPH — URLs ABSOLUTAS para WhatsApp / Telegram
+         ============================================================ -->
+    <meta
+      name="description"
+      content="Jaime (Jaime Jordán de Urríes Fernández), mediocentro del Real Oviedo (1997/98 a 2002/03): 145 partidos, 14 goles, 2 asistencias. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta property="og:title" content="Jaime - Real Oviedo" />
+    <meta
+      property="og:description"
+      content="Jaime (Jaime Jordán de Urríes Fernández), mediocentro del Real Oviedo (1997/98 a 2002/03): 145 partidos, 14 goles, 2 asistencias. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta property="og:image" content="https://i.postimg.cc/T3RzhVfZ/Jaime-Jord-n-PNG.png" />
+    <meta property="og:image:alt" content="Foto de Jaime - Real Oviedo" />
+    <meta
+      property="og:url"
+      content="https://taramunde.github.io/SangreCarbayona2/fichas/jaime-jordan-de-urries-fernandez.html"
+    />
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Sangre Carbayona" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Jaime - Real Oviedo" />
+    <meta
+      name="twitter:description"
+      content="Jaime (Jaime Jordán de Urríes Fernández), mediocentro del Real Oviedo (1997/98 a 2002/03): 145 partidos, 14 goles, 2 asistencias. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta name="twitter:image" content="https://i.postimg.cc/T3RzhVfZ/Jaime-Jord-n-PNG.png" />
+
+    <!-- ============================================================
+         CANONICAL: las fichas históricas con sufijo de temporada
+         (ej: alvaro-lemos-2024-25.html) tienen el mismo contenido que
+         la ficha sin sufijo del mismo jugador. Sin esta etiqueta,
+         Google las trataría como contenido duplicado. https://taramunde.github.io/SangreCarbayona2/fichas/jaime-jordan-de-urries-fernandez.html
+         siempre apunta a la versión sin sufijo, tanto si esta página
+         ES esa versión canónica como si es una variante histórica.
+         ============================================================ -->
+    <link rel="canonical" href="https://taramunde.github.io/SangreCarbayona2/fichas/jaime-jordan-de-urries-fernandez.html" />
+
+    <!-- Datos estructurados (JSON-LD) para resultados enriquecidos
+         de Google al buscar el nombre del jugador. El objeto completo
+         lo construye generador/generar.js (ver construirJsonLdPersona),
+         para poder omitir con seguridad los campos que no tengamos
+         confirmados en vez de dejarlos vacíos o inventados. -->
+    <script type="application/ld+json">
+      {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Jaime Jordán de Urríes Fernández",
+  "url": "https://taramunde.github.io/SangreCarbayona2/fichas/jaime-jordan-de-urries-fernandez.html",
+  "image": "https://i.postimg.cc/T3RzhVfZ/Jaime-Jord-n-PNG.png",
+  "jobTitle": "Mediocentro",
+  "birthDate": "1977-02-02",
+  "height": "1.72 m",
+  "nationality": "Española",
+  "birthPlace": {
+    "@type": "Place",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Oviedo",
+      "addressRegion": "Asturias"
+    }
+  },
+  "memberOf": {
+    "@type": "SportsTeam",
+    "name": "Real Oviedo",
+    "sport": "Fútbol"
+  }
+}
+    </script>
+
+    <link rel="preconnect" href="https://i.postimg.cc/T3RzhVfZ/Jaime-Jord-n-PNG.png" />
+
+    <!-- Datos inyectados para que app.js funcione -->
+    <script>
+      window.PLAYER_DATA_STATIC = {
+        id: 'jaime-jordan-de-urries-fernandez',
+        season: '1997-98',
+        nombre: 'Jaime Jordán de Urríes Fernández',
+        imagen: 'https://i.postimg.cc/T3RzhVfZ/Jaime-Jord-n-PNG.png',
+        posicion: 'Mediocentro',
+        codigo: 'jaime-jordan-de-urries-fernandez-1997-98',
+      };
+    </script>
+  </head>
+  <body>
+    <!-- Título real en el HTML servido, para que los buscadores lo vean
+         sin depender de que se ejecute el JavaScript: app.js reemplaza
+         todo el contenedor de la foto/nombre por su cuenta, así que aquí
+         no puede vivir el <h1> visible normal — se oculta visualmente
+         con .sr-only (sigue siendo legible por lectores de pantalla y
+         buscadores). -->
+    <h1 class="sr-only">
+      Jaime Jordán de Urríes Fernández — Ficha del Real Oviedo | Sangre Carbayona
+    </h1>
+
+    <!-- Header (Rutas con ../) -->
+    <header class="main-header" id="header-placeholder"></header>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+      <div class="search-container">
+        <form class="search-form">
+          <input
+            type="text"
+            data-i18n="buscar"
+            placeholder="Buscar en la web..."
+            aria-label="Buscar en la web"
+          />
+          <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <button class="close-search" id="closeSearch">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Player Hero -->
+    <section class="player-hero">
+      <div class="player-hero-bg"><div class="bg-pattern"></div></div>
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="../index.html" data-i18n="nav_inicio">Inicio</a
+          ><span>/</span> <a href="#" data-i18n="nav_equipo">Equipo</a><span>/</span>
+          <a href="../primer-equipo.html" data-i18n="nav_primer_equipo"
+            >Primer Equipo</a
+          ><span>/</span>
+          <span class="current">Jaime Jordán de Urríes Fernández</span>
+        </div>
+        <div class="player-hero-content" id="fichaJugadorContent"></div>
+      </div>
+    </section>
+
+    <!-- Stats Tabs -->
+    <section class="player-stats-section">
+      <div class="container">
+        <div class="stats-tabs">
+          <button
+            class="stats-tab active"
+            data-tab="Overview"
+            data-i18n="rendimiento"
+          >
+            Resumen
+          </button>
+          <button class="stats-tab" data-tab="Matches" data-i18n="partidos">
+            Partidos
+          </button>
+          <button class="stats-tab" data-tab="Career" data-i18n="historial">
+            Trayectoria
+          </button>
+        </div>
+        <div class="tab-content active" id="tabOverview"></div>
+        <div class="tab-content" id="tabMatches"></div>
+        <div class="tab-content" id="tabCareer"></div>
+      </div>
+    </section>
+
+    <!-- Lista ESTÁTICA de partidos (la escribe generador/generar.js a
+         partir de los datos). Está en el HTML servido para que Google la
+         lea sin ejecutar JavaScript y siga los enlaces a /partidos/. -->
+    <!-- Resumen ESTÁTICO en texto (lo escribe generador/generar.js).
+         Es contenido visible en el HTML servido: sin él, Google solo ve
+         una página casi vacía hasta ejecutar el JavaScript y suele
+         dejarla como "rastreada, actualmente sin indexar". -->
+    <section class="ficha-resumen-estatico">
+      <div class="container">
+        <div class="ficha-resumen-caja">
+          <h2><span data-en="Jaime (Jaime Jordán de Urríes Fernández) at Real Oviedo">Jaime (Jaime Jordán de Urríes Fernández) en el Real Oviedo</span></h2>
+          <p><span data-en="<strong>Jaime Jordán de Urríes Fernández</strong>, known as <strong>Jaime</strong>, was part of Real Oviedo's squad as central midfielder in 6 seasons (1997/98–2002/03). With the club: 145 matches, 14 goals, 2 assists. Born in Oviedo (Asturias) on February 2, 1977."><strong>Jaime Jordán de Urríes Fernández</strong>, conocido como <strong>Jaime</strong>, formó parte de la plantilla del Real Oviedo como mediocentro en 6 temporadas (1997/98 a 2002/03). Con el club suma 145 partidos, 14 goles, 2 asistencias. Nació en Oviedo (Asturias) el 2 de febrero de 1977.</span></p>
+          <p class="ficha-resumen-enlaces"><a href="../partidos/jugadores.html"><span data-en="All players and managers from A to Z">Todos los jugadores y entrenadores de la A a la Z</span></a> · <a href="../partidos/index.html"><span data-en="Real Oviedo results">Resultados del Real Oviedo</span></a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ficha-partidos-estaticos">
+      <div class="container">
+        <details>
+          <summary><span data-en="Matches by Jaime Jordán de Urríes Fernández with Real Oviedo (145)">Partidos de Jaime Jordán de Urríes Fernández con el Real Oviedo (145)</span></summary>
+          <ul>
+          <li><small data-en="4 May 2003">4 may 2003</small><a href="../partidos/real-oviedo-elche-cf-2003-05-04.html">Real Oviedo 2-1 Elche C.F.</a></li>
+          <li><small data-en="27 Apr 2003">27 abr 2003</small><a href="../partidos/cd-numancia-real-oviedo-2003-04-27.html">C.D. Numancia 4-2 Real Oviedo</a></li>
+          <li><small data-en="20 Apr 2003">20 abr 2003</small><a href="../partidos/real-oviedo-cd-badajoz-2003-04-20.html">Real Oviedo 2-1 C.D. Badajoz</a></li>
+          <li><small data-en="12 Apr 2003">12 abr 2003</small><a href="../partidos/terrassa-fc-real-oviedo-2003-04-12.html">Terrassa F.C. 2-2 Real Oviedo</a></li>
+          <li><small data-en="6 Apr 2003">6 abr 2003</small><a href="../partidos/real-oviedo-sd-eibar-2003-04-06.html">Real Oviedo 1-2 S.D. Eibar</a></li>
+          <li><small data-en="30 Mar 2003">30 mar 2003</small><a href="../partidos/ud-almeria-real-oviedo-2003-03-30.html">U.D. Almería 1-1 Real Oviedo</a></li>
+          <li><small data-en="23 Mar 2003">23 mar 2003</small><a href="../partidos/real-oviedo-real-zaragoza-2003-03-23.html">Real Oviedo 0-2 Real Zaragoza</a></li>
+          <li><small data-en="16 Mar 2003">16 mar 2003</small><a href="../partidos/getafe-cf-real-oviedo-2003-03-16.html">Getafe C.F. 1-1 Real Oviedo</a></li>
+          <li><small data-en="9 Mar 2003">9 mar 2003</small><a href="../partidos/real-oviedo-ud-las-palmas-2003-03-09.html">Real Oviedo 0-0 U.D. Las Palmas</a></li>
+          <li><small data-en="2 Mar 2003">2 mar 2003</small><a href="../partidos/real-oviedo-sd-compostela-2003-03-02.html">Real Oviedo 1-1 S.D. Compostela</a></li>
+          <li><small data-en="23 Feb 2003">23 feb 2003</small><a href="../partidos/racing-de-ferrol-real-oviedo-2003-02-23.html">Racing de Ferrol 1-1 Real Oviedo</a></li>
+          <li><small data-en="15 Feb 2003">15 feb 2003</small><a href="../partidos/real-oviedo-cd-tenerife-2003-02-15.html">Real Oviedo 0-2 C.D. Tenerife</a></li>
+          <li><small data-en="9 Feb 2003">9 feb 2003</small><a href="../partidos/real-murcia-real-oviedo-2003-02-09.html">Real Murcia 0-1 Real Oviedo</a></li>
+          <li><small data-en="1 Feb 2003">1 feb 2003</small><a href="../partidos/levante-ud-real-oviedo-2003-02-01.html">Levante U.D. 1-0 Real Oviedo</a></li>
+          <li><small data-en="26 Jan 2003">26 ene 2003</small><a href="../partidos/real-oviedo-cordoba-cf-2003-01-26.html">Real Oviedo 1-0 Córdoba C.F.</a></li>
+          <li><small data-en="19 Jan 2003">19 ene 2003</small><a href="../partidos/ud-salamanca-real-oviedo-2003-01-19.html">U.D. Salamanca 0-0 Real Oviedo</a></li>
+          <li><small data-en="17 Nov 2002">17 nov 2002</small><a href="../partidos/cd-badajoz-real-oviedo-2002-11-17.html">C.D. Badajoz 0-1 Real Oviedo</a></li>
+          <li><small data-en="6 Nov 2002">6 nov 2002</small><a href="../partidos/real-oviedo-real-madrid-2002-11-06.html">Real Oviedo 0-4 Real Madrid</a></li>
+          <li><small data-en="27 Oct 2002">27 oct 2002</small><a href="../partidos/real-oviedo-ud-almeria-2002-10-27.html">Real Oviedo 1-1 U.D. Almería</a></li>
+          <li><small data-en="20 Oct 2002">20 oct 2002</small><a href="../partidos/real-zaragoza-real-oviedo-2002-10-20.html">Real Zaragoza 3-1 Real Oviedo</a></li>
+          <li><small data-en="5 Oct 2002">5 oct 2002</small><a href="../partidos/ud-las-palmas-real-oviedo-2002-10-05.html">U.D. Las Palmas 2-0 Real Oviedo</a></li>
+          <li><small data-en="28 Sep 2002">28 sep 2002</small><a href="../partidos/sd-compostela-real-oviedo-2002-09-28.html">S.D. Compostela 0-1 Real Oviedo</a></li>
+          <li><small data-en="21 Sep 2002">21 sep 2002</small><a href="../partidos/real-oviedo-racing-de-ferrol-2002-09-21.html">Real Oviedo 1-2 Racing de Ferrol</a></li>
+          <li><small data-en="14 Sep 2002">14 sep 2002</small><a href="../partidos/cd-tenerife-real-oviedo-2002-09-14.html">C.D. Tenerife 1-1 Real Oviedo</a></li>
+          <li><small data-en="10 Sep 2002">10 sep 2002</small><a href="../partidos/sd-compostela-real-oviedo-2002-09-10.html">S.D. Compostela 0-1 Real Oviedo</a></li>
+          <li><small data-en="1 Sep 2002">1 sep 2002</small><a href="../partidos/real-oviedo-real-murcia-2002-09-01.html">Real Oviedo 0-1 Real Murcia</a></li>
+          <li><small data-en="25 May 2002">25 may 2002</small><a href="../partidos/xerez-cd-real-oviedo-2002-05-25.html">Xerez C.D. 2-1 Real Oviedo</a></li>
+          <li><small data-en="19 May 2002">19 may 2002</small><a href="../partidos/real-oviedo-gimnastic-de-tarragona-2002-05-19.html">Real Oviedo 0-2 Gimnàstic de Tarragona</a></li>
+          <li><small data-en="12 May 2002">12 may 2002</small><a href="../partidos/club-polideportivo-ejido-real-oviedo-2002-05-12.html">Club Polideportivo Ejido 3-0 Real Oviedo</a></li>
+          <li><small data-en="5 May 2002">5 may 2002</small><a href="../partidos/real-oviedo-club-atletico-de-madrid-2002-05-05.html">Real Oviedo 2-3 Club Atlético de Madrid</a></li>
+          <li><small data-en="28 Apr 2002">28 abr 2002</small><a href="../partidos/real-murcia-real-oviedo-2002-04-28.html">Real Murcia 1-1 Real Oviedo</a></li>
+          <li><small data-en="21 Apr 2002">21 abr 2002</small><a href="../partidos/real-oviedo-elche-cf-2002-04-21.html">Real Oviedo 3-6 Elche C.F.</a></li>
+          <li><small data-en="14 Apr 2002">14 abr 2002</small><a href="../partidos/cordoba-cf-real-oviedo-2002-04-14.html">Córdoba C.F. 0-1 Real Oviedo</a></li>
+          <li><small data-en="7 Apr 2002">7 abr 2002</small><a href="../partidos/real-oviedo-albacete-balompie-2002-04-07.html">Real Oviedo 0-0 Albacete Balompié</a></li>
+          <li><small data-en="30 Mar 2002">30 mar 2002</small><a href="../partidos/cd-numancia-real-oviedo-2002-03-30.html">C.D. Numancia 1-2 Real Oviedo</a></li>
+          <li><small data-en="24 Mar 2002">24 mar 2002</small><a href="../partidos/real-oviedo-cd-badajoz-2002-03-24.html">Real Oviedo 1-0 C.D. Badajoz</a></li>
+          <li><small data-en="17 Mar 2002">17 mar 2002</small><a href="../partidos/real-sporting-de-gijon-real-oviedo-2002-03-17.html">Real Sporting de Gijón 0-0 Real Oviedo</a></li>
+          <li><small data-en="10 Mar 2002">10 mar 2002</small><a href="../partidos/real-oviedo-rc-recreativo-de-huelva-2002-03-10.html">Real Oviedo 1-1 R.C. Recreativo de Huelva</a></li>
+          <li><small data-en="3 Mar 2002">3 mar 2002</small><a href="../partidos/ud-salamanca-real-oviedo-2002-03-03.html">U.D. Salamanca 3-0 Real Oviedo</a></li>
+          <li><small data-en="24 Feb 2002">24 feb 2002</small><a href="../partidos/real-oviedo-levante-ud-2002-02-24.html">Real Oviedo 1-1 Levante U.D.</a></li>
+          <li><small data-en="16 Feb 2002">16 feb 2002</small><a href="../partidos/cd-leganes-real-oviedo-2002-02-16.html">C.D. Leganés 1-3 Real Oviedo</a></li>
+          <li><small data-en="9 Feb 2002">9 feb 2002</small><a href="../partidos/real-oviedo-racing-de-ferrol-2002-02-09.html">Real Oviedo 2-1 Racing de Ferrol</a></li>
+          <li><small data-en="6 Feb 2002">6 feb 2002</small><a href="../partidos/sd-eibar-real-oviedo-2002-02-06.html">S.D. Eibar 1-1 Real Oviedo</a></li>
+          <li><small data-en="2 Feb 2002">2 feb 2002</small><a href="../partidos/real-oviedo-real-jaen-cf-2002-02-02.html">Real Oviedo 0-0 Real Jaén C.F.</a></li>
+          <li><small data-en="27 Jan 2002">27 ene 2002</small><a href="../partidos/burgos-cf-real-oviedo-2002-01-27.html">Burgos C.F. 1-1 Real Oviedo</a></li>
+          <li><small data-en="20 Jan 2002">20 ene 2002</small><a href="../partidos/real-oviedo-racing-de-santander-2002-01-20.html">Real Oviedo 0-0 Racing de Santander</a></li>
+          <li><small data-en="13 Jan 2002">13 ene 2002</small><a href="../partidos/cf-extremadura-real-oviedo-2002-01-13.html">C.F. Extremadura 1-1 Real Oviedo</a></li>
+          <li><small data-en="5 Jan 2002">5 ene 2002</small><a href="../partidos/real-oviedo-xerez-cd-2002-01-05.html">Real Oviedo 1-0 Xerez C.D.</a></li>
+          <li><small data-en="23 Dec 2001">23 dic 2001</small><a href="../partidos/gimnastic-de-tarragona-real-oviedo-2001-12-23.html">Gimnàstic de Tarragona 1-0 Real Oviedo</a></li>
+          <li><small data-en="16 Dec 2001">16 dic 2001</small><a href="../partidos/real-oviedo-club-polideportivo-ejido-2001-12-16.html">Real Oviedo 1-1 Club Polideportivo Ejido</a></li>
+          <li><small data-en="9 Dec 2001">9 dic 2001</small><a href="../partidos/club-atletico-de-madrid-real-oviedo-2001-12-09.html">Club Atlético de Madrid 0-0 Real Oviedo</a></li>
+          <li><small data-en="2 Dec 2001">2 dic 2001</small><a href="../partidos/real-oviedo-real-murcia-2001-12-02.html">Real Oviedo 2-0 Real Murcia</a></li>
+          <li><small data-en="24 Nov 2001">24 nov 2001</small><a href="../partidos/elche-cf-real-oviedo-2001-11-24.html">Elche C.F. 2-0 Real Oviedo</a></li>
+          <li><small data-en="18 Nov 2001">18 nov 2001</small><a href="../partidos/real-oviedo-cordoba-cf-2001-11-18.html">Real Oviedo 3-1 Córdoba C.F.</a></li>
+          <li><small data-en="11 Nov 2001">11 nov 2001</small><a href="../partidos/albacete-balompie-real-oviedo-2001-11-11.html">Albacete Balompié 1-1 Real Oviedo</a></li>
+          <li><small data-en="7 Nov 2001">7 nov 2001</small><a href="../partidos/real-oviedo-cd-numancia-2001-11-07.html">Real Oviedo 0-0 C.D. Numancia</a></li>
+          <li><small data-en="4 Nov 2001">4 nov 2001</small><a href="../partidos/cd-badajoz-real-oviedo-2001-11-04.html">C.D. Badajoz 1-0 Real Oviedo</a></li>
+          <li><small data-en="28 Oct 2001">28 oct 2001</small><a href="../partidos/real-oviedo-real-sporting-de-gijon-2001-10-28.html">Real Oviedo 0-2 Real Sporting de Gijón</a></li>
+          <li><small data-en="21 Oct 2001">21 oct 2001</small><a href="../partidos/rc-recreativo-de-huelva-real-oviedo-2001-10-21.html">R.C. Recreativo de Huelva 0-2 Real Oviedo</a></li>
+          <li><small data-en="14 Oct 2001">14 oct 2001</small><a href="../partidos/real-oviedo-ud-salamanca-2001-10-14.html">Real Oviedo 0-0 U.D. Salamanca</a></li>
+          <li><small data-en="10 Oct 2001">10 oct 2001</small><a href="../partidos/real-sporting-de-gijon-real-oviedo-2001-10-10.html">Real Sporting de Gijón 4-2 Real Oviedo</a></li>
+          <li><small data-en="6 Oct 2001">6 oct 2001</small><a href="../partidos/levante-ud-real-oviedo-2001-10-06.html">Levante U.D. 0-0 Real Oviedo</a></li>
+          <li><small data-en="3 Oct 2001">3 oct 2001</small><a href="../partidos/real-oviedo-cd-leganes-2001-10-03.html">Real Oviedo 0-0 C.D. Leganés</a></li>
+          <li><small data-en="30 Sep 2001">30 sep 2001</small><a href="../partidos/racing-de-ferrol-real-oviedo-2001-09-30.html">Racing de Ferrol 0-2 Real Oviedo</a></li>
+          <li><small data-en="23 Sep 2001">23 sep 2001</small><a href="../partidos/real-oviedo-sd-eibar-2001-09-23.html">Real Oviedo 1-0 S.D. Eibar</a></li>
+          <li><small data-en="16 Sep 2001">16 sep 2001</small><a href="../partidos/real-jaen-cf-real-oviedo-2001-09-16.html">Real Jaén C.F. 1-3 Real Oviedo</a></li>
+          <li><small data-en="9 Sep 2001">9 sep 2001</small><a href="../partidos/real-oviedo-burgos-cf-2001-09-09.html">Real Oviedo 2-0 Burgos C.F.</a></li>
+          <li><small data-en="2 Sep 2001">2 sep 2001</small><a href="../partidos/racing-de-santander-real-oviedo-2001-09-02.html">Racing de Santander 1-1 Real Oviedo</a></li>
+          <li><small data-en="26 Aug 2001">26 ago 2001</small><a href="../partidos/real-oviedo-cf-extremadura-2001-08-26.html">Real Oviedo 1-1 C.F. Extremadura</a></li>
+          <li><small data-en="17 Jun 2001">17 jun 2001</small><a href="../partidos/rcd-mallorca-real-oviedo-2001-06-17.html">R.C.D. Mallorca 4-2 Real Oviedo</a></li>
+          <li><small data-en="10 Jun 2001">10 jun 2001</small><a href="../partidos/real-oviedo-real-madrid-2001-06-10.html">Real Oviedo 1-1 Real Madrid</a></li>
+          <li><small data-en="27 May 2001">27 may 2001</small><a href="../partidos/fc-barcelona-real-oviedo-2001-05-27.html">F.C. Barcelona 0-1 Real Oviedo</a></li>
+          <li><small data-en="20 May 2001">20 may 2001</small><a href="../partidos/real-oviedo-rc-deportivo-de-la-coruna-2001-05-20.html">Real Oviedo 2-3 R.C. Deportivo de La Coruña</a></li>
+          <li><small data-en="13 May 2001">13 may 2001</small><a href="../partidos/racing-de-santander-real-oviedo-2001-05-13.html">Racing de Santander 2-0 Real Oviedo</a></li>
+          <li><small data-en="6 May 2001">6 may 2001</small><a href="../partidos/real-oviedo-athletic-club-2001-05-06.html">Real Oviedo 5-0 Athletic Club</a></li>
+          <li><small data-en="29 Apr 2001">29 abr 2001</small><a href="../partidos/malaga-cf-real-oviedo-2001-04-29.html">Málaga C.F. 2-2 Real Oviedo</a></li>
+          <li><small data-en="15 Apr 2001">15 abr 2001</small><a href="../partidos/real-valladolid-real-oviedo-2001-04-15.html">Real Valladolid 1-0 Real Oviedo</a></li>
+          <li><small data-en="1 Apr 2001">1 abr 2001</small><a href="../partidos/real-oviedo-deportivo-alaves-2001-04-01.html">Real Oviedo 3-3 Deportivo Alavés</a></li>
+          <li><small data-en="18 Mar 2001">18 mar 2001</small><a href="../partidos/rayo-vallecano-real-oviedo-2001-03-18.html">Rayo Vallecano 0-2 Real Oviedo</a></li>
+          <li><small data-en="4 Mar 2001">4 mar 2001</small><a href="../partidos/rc-celta-de-vigo-real-oviedo-2001-03-04.html">R.C. Celta de Vigo 1-0 Real Oviedo</a></li>
+          <li><small data-en="18 Feb 2001">18 feb 2001</small><a href="../partidos/real-zaragoza-real-oviedo-2001-02-18.html">Real Zaragoza 5-2 Real Oviedo</a></li>
+          <li><small data-en="28 Jan 2001">28 ene 2001</small><a href="../partidos/real-oviedo-cd-numancia-2001-01-28.html">Real Oviedo 3-0 C.D. Numancia</a></li>
+          <li><small data-en="20 Dec 2000">20 dic 2000</small><a href="../partidos/rc-deportivo-de-la-coruna-real-oviedo-2000-12-20.html">R.C. Deportivo de La Coruña 3-0 Real Oviedo</a></li>
+          <li><small data-en="17 Dec 2000">17 dic 2000</small><a href="../partidos/real-oviedo-racing-de-santander-2000-12-17.html">Real Oviedo 1-0 Racing de Santander</a></li>
+          <li><small data-en="10 Dec 2000">10 dic 2000</small><a href="../partidos/athletic-club-real-oviedo-2000-12-10.html">Athletic Club 4-0 Real Oviedo</a></li>
+          <li><small data-en="12 Nov 2000">12 nov 2000</small><a href="../partidos/real-oviedo-real-sociedad-2000-11-12.html">Real Oviedo 1-0 Real Sociedad</a></li>
+          <li><small data-en="1 Oct 2000">1 oct 2000</small><a href="../partidos/real-oviedo-real-zaragoza-2000-10-01.html">Real Oviedo 2-1 Real Zaragoza</a></li>
+          <li><small data-en="7 May 2000">7 may 2000</small><a href="../partidos/real-oviedo-club-atletico-de-madrid-2000-05-07.html">Real Oviedo 2-2 Club Atlético de Madrid</a></li>
+          <li><small data-en="23 Apr 2000">23 abr 2000</small><a href="../partidos/real-oviedo-rcd-mallorca-2000-04-23.html">Real Oviedo 0-0 R.C.D. Mallorca</a></li>
+          <li><small data-en="15 Apr 2000">15 abr 2000</small><a href="../partidos/real-oviedo-fc-barcelona-2000-04-15.html">Real Oviedo 3-0 F.C. Barcelona</a></li>
+          <li><small data-en="9 Apr 2000">9 abr 2000</small><a href="../partidos/valencia-cf-real-oviedo-2000-04-09.html">Valencia C.F. 6-2 Real Oviedo</a></li>
+          <li><small data-en="12 Mar 2000">12 mar 2000</small><a href="../partidos/cd-numancia-real-oviedo-2000-03-12.html">C.D. Numancia 1-1 Real Oviedo</a></li>
+          <li><small data-en="2 Feb 2000">2 feb 2000</small><a href="../partidos/real-oviedo-cp-merida-2000-02-02.html">Real Oviedo 0-0 C.P. Mérida</a></li>
+          <li><small data-en="19 Jan 2000">19 ene 2000</small><a href="../partidos/cp-merida-real-oviedo-2000-01-19.html">C.P. Mérida 1-0 Real Oviedo</a></li>
+          <li><small data-en="12 Jan 2000">12 ene 2000</small><a href="../partidos/real-oviedo-cd-logrones-2000-01-12.html">Real Oviedo 2-1 C.D. Logroñés</a></li>
+          <li><small data-en="5 Jan 2000">5 ene 2000</small><a href="../partidos/real-oviedo-rayo-vallecano-2000-01-05.html">Real Oviedo 2-0 Rayo Vallecano</a></li>
+          <li><small data-en="19 Dec 1999">19 dic 1999</small><a href="../partidos/real-oviedo-sevilla-fc-1999-12-19.html">Real Oviedo 4-2 Sevilla F.C.</a></li>
+          <li><small data-en="15 Dec 1999">15 dic 1999</small><a href="../partidos/cd-logrones-real-oviedo-1999-12-15.html">C.D. Logroñés 3-2 Real Oviedo</a></li>
+          <li><small data-en="12 Dec 1999">12 dic 1999</small><a href="../partidos/rcd-mallorca-real-oviedo-1999-12-12.html">R.C.D. Mallorca 1-1 Real Oviedo</a></li>
+          <li><small data-en="1 Dec 1999">1 dic 1999</small><a href="../partidos/real-oviedo-lorca-cf-1999-12-01.html">Real Oviedo 2-0 Lorca C.F.</a></li>
+          <li><small data-en="10 Nov 1999">10 nov 1999</small><a href="../partidos/lorca-cf-real-oviedo-1999-11-10.html">Lorca C.F. 0-1 Real Oviedo</a></li>
+          <li><small data-en="12 Sep 1999">12 sep 1999</small><a href="../partidos/real-oviedo-racing-de-santander-1999-09-12.html">Real Oviedo 1-2 Racing de Santander</a></li>
+          <li><small data-en="22 Aug 1999">22 ago 1999</small><a href="../partidos/real-oviedo-rc-celta-de-vigo-1999-08-22.html">Real Oviedo 1-0 R.C. Celta de Vigo</a></li>
+          <li><small data-en="20 Jun 1999">20 jun 1999</small><a href="../partidos/rcd-espanyol-real-oviedo-1999-06-20.html">R.C.D. Espanyol 2-1 Real Oviedo</a></li>
+          <li><small data-en="13 Jun 1999">13 jun 1999</small><a href="../partidos/real-oviedo-ud-salamanca-1999-06-13.html">Real Oviedo 3-2 U.D. Salamanca</a></li>
+          <li><small data-en="29 May 1999">29 may 1999</small><a href="../partidos/valencia-cf-real-oviedo-1999-05-29.html">Valencia C.F. 3-0 Real Oviedo</a></li>
+          <li><small data-en="16 May 1999">16 may 1999</small><a href="../partidos/real-madrid-real-oviedo-1999-05-16.html">Real Madrid 2-1 Real Oviedo</a></li>
+          <li><small data-en="2 May 1999">2 may 1999</small><a href="../partidos/racing-de-santander-real-oviedo-1999-05-02.html">Racing de Santander 0-0 Real Oviedo</a></li>
+          <li><small data-en="25 Apr 1999">25 abr 1999</small><a href="../partidos/real-oviedo-real-zaragoza-1999-04-25.html">Real Oviedo 1-2 Real Zaragoza</a></li>
+          <li><small data-en="18 Apr 1999">18 abr 1999</small><a href="../partidos/real-betis-real-oviedo-1999-04-18.html">Real Betis 5-0 Real Oviedo</a></li>
+          <li><small data-en="11 Apr 1999">11 abr 1999</small><a href="../partidos/real-oviedo-athletic-club-1999-04-11.html">Real Oviedo 0-0 Athletic Club</a></li>
+          <li><small data-en="6 Mar 1999">6 mar 1999</small><a href="../partidos/real-oviedo-rc-deportivo-de-la-coruna-1999-03-06.html">Real Oviedo 1-2 R.C. Deportivo de La Coruña</a></li>
+          <li><small data-en="27 Feb 1999">27 feb 1999</small><a href="../partidos/club-atletico-de-madrid-real-oviedo-1999-02-27.html">Club Atlético de Madrid 0-0 Real Oviedo</a></li>
+          <li><small data-en="21 Feb 1999">21 feb 1999</small><a href="../partidos/real-oviedo-rcd-mallorca-1999-02-21.html">Real Oviedo 1-3 R.C.D. Mallorca</a></li>
+          <li><small data-en="14 Feb 1999">14 feb 1999</small><a href="../partidos/cd-tenerife-real-oviedo-1999-02-14.html">C.D. Tenerife 0-2 Real Oviedo</a></li>
+          <li><small data-en="7 Feb 1999">7 feb 1999</small><a href="../partidos/deportivo-alaves-real-oviedo-1999-02-07.html">Deportivo Alavés 2-2 Real Oviedo</a></li>
+          <li><small data-en="3 Jan 1999">3 ene 1999</small><a href="../partidos/rc-celta-de-vigo-real-oviedo-1999-01-03.html">R.C. Celta de Vigo 6-2 Real Oviedo</a></li>
+          <li><small data-en="6 Dec 1998">6 dic 1998</small><a href="../partidos/real-oviedo-racing-de-santander-1998-12-06.html">Real Oviedo 1-0 Racing de Santander</a></li>
+          <li><small data-en="29 Nov 1998">29 nov 1998</small><a href="../partidos/real-zaragoza-real-oviedo-1998-11-29.html">Real Zaragoza 1-0 Real Oviedo</a></li>
+          <li><small data-en="21 Nov 1998">21 nov 1998</small><a href="../partidos/real-oviedo-real-betis-1998-11-21.html">Real Oviedo 0-1 Real Betis</a></li>
+          <li><small data-en="8 Nov 1998">8 nov 1998</small><a href="../partidos/real-oviedo-fc-barcelona-1998-11-08.html">Real Oviedo 2-1 F.C. Barcelona</a></li>
+          <li><small data-en="1 Nov 1998">1 nov 1998</small><a href="../partidos/real-valladolid-real-oviedo-1998-11-01.html">Real Valladolid 2-1 Real Oviedo</a></li>
+          <li><small data-en="25 Oct 1998">25 oct 1998</small><a href="../partidos/real-oviedo-villarreal-cf-1998-10-25.html">Real Oviedo 0-0 Villarreal C.F.</a></li>
+          <li><small data-en="18 Oct 1998">18 oct 1998</small><a href="../partidos/rc-deportivo-de-la-coruna-real-oviedo-1998-10-18.html">R.C. Deportivo de La Coruña 4-0 Real Oviedo</a></li>
+          <li><small data-en="4 Oct 1998">4 oct 1998</small><a href="../partidos/real-oviedo-club-atletico-de-madrid-1998-10-04.html">Real Oviedo 3-1 Club Atlético de Madrid</a></li>
+          <li><small data-en="27 Sep 1998">27 sep 1998</small><a href="../partidos/rcd-mallorca-real-oviedo-1998-09-27.html">R.C.D. Mallorca 0-0 Real Oviedo</a></li>
+          <li><small data-en="20 Sep 1998">20 sep 1998</small><a href="../partidos/real-oviedo-cd-tenerife-1998-09-20.html">Real Oviedo 0-1 C.D. Tenerife</a></li>
+          <li><small data-en="13 Sep 1998">13 sep 1998</small><a href="../partidos/real-oviedo-deportivo-alaves-1998-09-13.html">Real Oviedo 1-0 Deportivo Alavés</a></li>
+          <li><small data-en="30 Aug 1998">30 ago 1998</small><a href="../partidos/real-sociedad-real-oviedo-1998-08-30.html">Real Sociedad 3-3 Real Oviedo</a></li>
+          <li><small data-en="22 May 1998">22 may 1998</small><a href="../partidos/real-oviedo-ud-las-palmas-1998-05-22.html">Real Oviedo 3-0 U.D. Las Palmas</a></li>
+          <li><small data-en="15 May 1998">15 may 1998</small><a href="../partidos/sd-compostela-real-oviedo-1998-05-15.html">S.D. Compostela 1-0 Real Oviedo</a></li>
+          <li><small data-en="10 May 1998">10 may 1998</small><a href="../partidos/real-oviedo-rc-celta-de-vigo-1998-05-10.html">Real Oviedo 3-1 R.C. Celta de Vigo</a></li>
+          <li><small data-en="11 Jan 1998">11 ene 1998</small><a href="../partidos/cp-merida-real-oviedo-1998-01-11.html">C.P. Mérida 2-1 Real Oviedo</a></li>
+          <li><small data-en="17 Dec 1997">17 dic 1997</small><a href="../partidos/real-oviedo-athletic-club-1997-12-17.html">Real Oviedo 1-2 Athletic Club</a></li>
+          <li><small data-en="14 Dec 1997">14 dic 1997</small><a href="../partidos/real-valladolid-real-oviedo-1997-12-14.html">Real Valladolid 1-0 Real Oviedo</a></li>
+          <li><small data-en="2 Nov 1997">2 nov 1997</small><a href="../partidos/real-oviedo-rc-deportivo-de-la-coruna-1997-11-02.html">Real Oviedo 1-1 R.C. Deportivo de La Coruña</a></li>
+          <li><small data-en="29 Oct 1997">29 oct 1997</small><a href="../partidos/real-oviedo-deportivo-alaves-1997-10-29.html">Real Oviedo 0-0 Deportivo Alavés</a></li>
+          <li><small data-en="26 Oct 1997">26 oct 1997</small><a href="../partidos/valencia-cf-real-oviedo-1997-10-26.html">Valencia C.F. 1-1 Real Oviedo</a></li>
+          <li><small data-en="19 Oct 1997">19 oct 1997</small><a href="../partidos/real-oviedo-real-sociedad-1997-10-19.html">Real Oviedo 0-5 Real Sociedad</a></li>
+          <li><small data-en="15 Oct 1997">15 oct 1997</small><a href="../partidos/ud-salamanca-real-oviedo-1997-10-15.html">U.D. Salamanca 0-2 Real Oviedo</a></li>
+          <li><small data-en="8 Oct 1997">8 oct 1997</small><a href="../partidos/deportivo-alaves-real-oviedo-1997-10-08.html">Deportivo Alavés 1-0 Real Oviedo</a></li>
+          <li><small data-en="5 Oct 1997">5 oct 1997</small><a href="../partidos/real-oviedo-club-atletico-de-madrid-1997-10-05.html">Real Oviedo 0-2 Club Atlético de Madrid</a></li>
+          <li><small data-en="28 Sep 1997">28 sep 1997</small><a href="../partidos/real-betis-real-oviedo-1997-09-28.html">Real Betis 1-1 Real Oviedo</a></li>
+          <li><small data-en="7 Sep 1997">7 sep 1997</small><a href="../partidos/real-zaragoza-real-oviedo-1997-09-07.html">Real Zaragoza 3-3 Real Oviedo</a></li>
+          <li><small data-en="31 Aug 1997">31 ago 1997</small><a href="../partidos/real-oviedo-cp-merida-1997-08-31.html">Real Oviedo 2-0 C.P. Mérida</a></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer" id="footer-placeholder"></footer>
+
+    <!-- Scripts (Rutas con ../) -->
+    <script src="../js/i18n.js?nocache=20261222v1"></script>
+    <script src="../js/data-club.js?nocache=20261222v1"></script>
+    <script src="../js/data-jugadores.js?nocache=20261222v1"></script>
+    <script src="../js/busqueda.js?nocache=20261222v1"></script>
+    <script src="../js/data-temporada-actual.js?nocache=20261222v1"></script>
+    <script src="../js/data-historico.js?nocache=20261222v1"></script>
+    <script src="../js/data-utils.js?nocache=20261222v1"></script>
+    <script src="../js/data-indice-partidos.js?nocache=20261222v1"></script>
+    <script src="../js/data-resumenes.js?nocache=20261222v1"></script>
+    <script src="../js/app.js?nocache=20261222v1"></script>
+    <script src="../js/script.js?nocache=20261222v1"></script>
+    <script src="../js/main.js?nocache=20261222v1"></script>
+  </body>
+</html>

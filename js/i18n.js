@@ -279,6 +279,7 @@ const translations = {
     comp_segunda_division: 'Segunda División',
     comp_segunda_division_b: 'Segunda División B',
     comp_fase_de_ascenso: 'Fase de Ascenso',
+    comp_promocion_de_permanencia: 'Promoción de Permanencia',
     comp_fase_de_ascenso_a_segunda_b: 'Fase de Ascenso a Segunda B',
     comp_fase_de_ascenso_a_segunda_division:
       'Fase de Ascenso a Segunda División',
@@ -923,6 +924,7 @@ const translations = {
     comp_segunda_division: 'Second Division',
     comp_segunda_division_b: 'Second Division B',
     comp_fase_de_ascenso: 'Promotion Play-offs',
+    comp_promocion_de_permanencia: 'Relegation Play-off',
     comp_fase_de_ascenso_a_segunda_b:
       'Promotion Play-offs to Second Division B',
     comp_fase_de_ascenso_a_segunda_division:

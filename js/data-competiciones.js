@@ -17529,6 +17529,49 @@ CLUB_DATA.historicoCompeticiones = {
       ],
     },
   },
+  'promocion-permanencia': {
+    '1997-98': {
+      jornadas: [
+        {
+          numero: 'Ida',
+          fecha: '22 MAY',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'U.D. Las Palmas',
+              golesLocal: 3,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Iván Ania', minuto: "9'", equipo: 'local', codigo: 'ivan-ania-cadavieco', tipo: 'penalti' },
+                { jugador: 'Iván Ania', minuto: "27'", equipo: 'local', codigo: 'ivan-ania-cadavieco' },
+                { jugador: 'Dely Valdés', minuto: "59'", equipo: 'local', codigo: 'julio-cesar-dely-valdes' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Vuelta',
+          fecha: '25 MAY',
+          partidos: [
+            {
+              local: 'U.D. Las Palmas',
+              visitante: 'Real Oviedo',
+              golesLocal: 3,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Gamboa', minuto: "20'", equipo: 'visitante', codigo: 'fernando-andres-gamboa' },
+                { jugador: 'Gamboa', minuto: "29'", equipo: 'local', codigo: 'fernando-andres-gamboa', tipo: 'propia' },
+                { jugador: 'Pico', minuto: "65'", equipo: 'local' },
+                { jugador: 'Paquito', minuto: "66'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+      ],
+    },
+  },
   'copa-del-rey': {
     '2026-27': {
       jornadas: [
@@ -18567,6 +18610,40 @@ CLUB_DATA.historicoCompeticiones = {
               goleadores: [
                 { jugador: 'Carlos Torres', minuto: "80'", equipo: 'visitante' },
               ],
+            },
+          ],
+        },
+      ],
+    },
+    '1997-98': {
+      jornadas: [
+        {
+          numero: 'Treintaidosavos de Final (Ida)',
+          fecha: '8 OCT',
+          partidos: [
+            {
+              local: 'Deportivo Alavés',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Karmona', minuto: "14'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Treintaidosavos de Final (Vuelta)',
+          fecha: '29 OCT',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Deportivo Alavés',
+              golesLocal: 0,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [],
             },
           ],
         },
