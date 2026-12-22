@@ -16857,7 +16857,7 @@ CLUB_DATA.historicoCompeticiones = {
               estado: 'finalizado',
               goleadores: [
                 { jugador: 'Darío', minuto: "30'", equipo: 'visitante', codigo: 'jose-dario-aliaga-ballesteros' },
-                { jugador: 'Darío', minuto: "32'", equipo: 'visitante', codigo: 'jose-dario-aliaga-ballesteros' },
+                { jugador: 'Cervero', minuto: "32'", equipo: 'visitante', codigo: 'diego-cervero-otero' },
                 { jugador: 'Recamán', minuto: "66'", equipo: 'visitante', codigo: 'emilio-antonio-recaman-carracedo' },
                 { jugador: 'Recamán', minuto: "80'", equipo: 'visitante', codigo: 'emilio-antonio-recaman-carracedo' },
               ],
