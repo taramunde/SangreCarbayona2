@@ -1349,8 +1349,8 @@
     {
       equipo1: 'R.C. Celta Fortuna',
       equipo2: 'C.D. Eldense',
-      goles1: null,
-      goles2: null,
+      goles1: 1,
+      goles2: 3,
     },
     {
       equipo1: 'A.D. Ceuta F.C.',
