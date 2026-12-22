@@ -185,7 +185,7 @@ document.addEventListener('DOMContentLoaded', function () {
     { id: 'segunda-b', nombre: 'Segunda División B', imagen: 'segundadivisionb', es: (c) => c === 'Segunda División B' },
     { id: 'tercera', nombre: 'Tercera División', imagen: 'terceradivision', es: (c) => c === 'Tercera División' },
     { id: 'fase-ascenso', nombre: 'Fase de Ascenso', imagen: 'faseascenso', icono: 'fa-arrow-trend-up', es: (c) => c === 'Fase de Ascenso' },
-    { id: 'promocion-permanencia', nombre: 'Promoción de Permanencia', imagen: 'primeradivision', icono: 'fa-shield-halved', es: (c) => c === 'Promoción de Permanencia' },
+    { id: 'promocion-permanencia', nombre: 'Promoción de Permanencia', imagen: 'promopermanencia', icono: 'fa-shield-halved', es: (c) => c === 'Promoción de Permanencia' },
     { id: 'copa-del-rey', nombre: 'Copa del Rey', imagen: 'copaespana', clave: 'lyc_copa_del_rey', copa: true, es: (c) => c.startsWith('Copa del Rey') },
     { id: 'copa-rfef', nombre: 'Copa de la R.F.E.F.', imagen: 'coparfef', clave: 'lyc_copa_rfef', copa: true, es: (c) => c.startsWith('Copa de la R.F.E.F.') },
   ];
