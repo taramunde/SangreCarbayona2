@@ -223,5 +223,22 @@ function htmlDorsalesExtra(d, clase, porColumna) {
     .join('')}</div>`;
 }
 
+// Orden de la plantilla dentro de cada posición: primero por dorsal
+// (de menor a mayor); después los que no tienen dorsal pero han jugado
+// y al final los que no tienen dorsal ni han jugado. En caso de empate
+// se respeta el orden en que están en los datos.
+function ordenarPorDorsal(jugadores) {
+  const clave = (j) => {
+    const n = Number(getDorsalesTemporada(j).principal);
+    if (Number.isFinite(n) && n > 0) return [0, n];
+    return [(j.partidos || []).length ? 1 : 2, 0];
+  };
+  return jugadores
+    .map((j, i) => ({ j, i, k: clave(j) }))
+    .sort((a, b) => a.k[0] - b.k[0] || a.k[1] - b.k[1] || a.i - b.i)
+    .map((x) => x.j);
+}
+
 window.getDorsalesTemporada = getDorsalesTemporada;
+window.ordenarPorDorsal = ordenarPorDorsal;
 window.htmlDorsalesExtra = htmlDorsalesExtra;

@@ -687,13 +687,21 @@ const App = {
       .filter((j) => j !== null);
 
     // Usa POSITION_GROUPS definido en data.js (centralizado)
-    let playersToRender = jugadoresCompletos;
-    if (filter !== 'all') {
-      const group = POSITION_GROUPS[filter];
-      const validPositions = group ? group.positions : [];
-      playersToRender = jugadoresCompletos.filter((j) =>
-        validPositions.includes(j.posicion),
+    // Orden: por posición y, dentro de cada una, por dorsal (ordenarPorDorsal)
+    const grupos =
+      filter === 'all'
+        ? Object.values(POSITION_GROUPS)
+        : [POSITION_GROUPS[filter]].filter(Boolean);
+    let playersToRender = grupos.flatMap((g) =>
+      ordenarPorDorsal(
+        jugadoresCompletos.filter((j) => g.positions.includes(j.posicion)),
+      ),
+    );
+    if (filter === 'all') {
+      const sinGrupo = jugadoresCompletos.filter(
+        (j) => !playersToRender.includes(j),
       );
+      playersToRender = playersToRender.concat(ordenarPorDorsal(sinGrupo));
     }
 
     let html = '';
@@ -1257,9 +1265,9 @@ const App = {
     }
     for (const group of Object.values(POSITION_GROUPS)) {
       const nombrePosicion = t(group.key);
-      const jugadoresPos = jugadoresCompletos.filter((j) =>
+      const jugadoresPos = ordenarPorDorsal(jugadoresCompletos.filter((j) =>
         group.positions.includes(j.posicion),
-      );
+      ));
       if (jugadoresPos.length === 0) continue;
       html +=
         '<div class="position-group"><h3 class="position-title"><span class="position-icon"><i class="fas ' +
