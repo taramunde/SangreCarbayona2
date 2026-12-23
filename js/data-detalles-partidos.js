@@ -6803,7 +6803,11 @@ CLUB_DATA.detallesPartidos = {
     estadio: 'Nuevo Ganzábal',
     arbitro: 'Martínez Omedo',
     espectadores: 2168,
-    tarjetas: [],
+    tarjetas: [
+      { jugador: 'Carly', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Curro', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'antonio-jose-gonzalez-garcia' },
+      { jugador: 'Diego Cervero', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'diego-cervero-otero' },
+    ],
   },
   '2008-12-07': {
     estadio: 'Carlos Tartiere',
@@ -6821,7 +6825,13 @@ CLUB_DATA.detallesPartidos = {
   '2008-12-14': {
     estadio: 'Universitario',
     arbitro: 'Toyos Acosta',
-    tarjetas: [],
+    espectadores: 1500,
+    aprox: true,
+    tarjetas: [
+      { jugador: 'Juan Sánchez', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'José Viña', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Mario Prieto', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'mario-prieto-garcia' },
+    ],
   },
   '2008-12-21': {
     estadio: 'San José',
@@ -6848,7 +6858,17 @@ CLUB_DATA.detallesPartidos = {
   '2009-01-11': {
     estadio: 'Alejandro Ortea',
     arbitro: 'Iglesias Hortal',
-    tarjetas: [],
+    espectadores: 500,
+    aprox: true,
+    tarjetas: [
+      { jugador: 'López', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Yeyo', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Miguélez', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Herrero', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Rubén González', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'ruben-gonzalez-gonzalez' },
+      { jugador: 'Jorge Valiente', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jorge-valiente-garcia' },
+      { jugador: 'Mario Prieto', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'mario-prieto-garcia' },
+    ],
   },
   '2009-01-18': {
     estadio: 'Los Tarronales',
@@ -6857,7 +6877,19 @@ CLUB_DATA.detallesPartidos = {
   '2009-01-25': {
     estadio: 'Carlos Tartiere',
     arbitro: 'García Martínez',
-    tarjetas: [],
+    espectadores: 5000,
+    aprox: true,
+    tarjetas: [
+      { jugador: 'Nacho', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Mori', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Diego Arias', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Chus', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Carlos', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Dani Hedrera', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'daniel-hedrera-lobaton' },
+      { jugador: 'Curro', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'antonio-jose-gonzalez-garcia' },
+      { jugador: 'Jorge Valiente', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jorge-valiente-garcia' },
+      { jugador: 'Sergio Villanueva', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'sergio-villanueva-fernandez' },
+    ],
   },
   '2009-02-01': {
     estadio: 'El Bayu',
@@ -6871,7 +6903,17 @@ CLUB_DATA.detallesPartidos = {
   },
   '2009-02-08': {
     estadio: 'Carlos Tartiere',
-    tarjetas: [],
+    arbitro: 'Bermejo Ferrero',
+    espectadores: 4000,
+    aprox: true,
+    tarjetas: [
+      { jugador: 'Abraham', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Hernán', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Edu', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Chus', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Nacho Méndez', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'ignacio-mendez-jardon' },
+      { jugador: 'David Fariña', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'david-farina-bretal' },
+    ],
   },
   '2009-02-14': {
     estadio: 'Oreyana',
@@ -6900,7 +6942,15 @@ CLUB_DATA.detallesPartidos = {
   '2009-03-01': {
     estadio: 'Hermanos Llana',
     arbitro: 'Suárez Suárez',
-    tarjetas: [],
+    espectadores: 600,
+    aprox: true,
+    tarjetas: [
+      { jugador: 'Astarloa', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Mario Prieto', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'mario-prieto-garcia' },
+      { jugador: 'Curro', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'antonio-jose-gonzalez-garcia' },
+      { jugador: 'Jorge Rodríguez', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jorge-rodriguez-martin' },
+      { jugador: 'Aulestia', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'oinatz-aulestia-alkorta', banquillo: true },
+    ],
   },
   '2009-03-08': {
     estadio: 'Carlos Tartiere',
@@ -6916,7 +6966,16 @@ CLUB_DATA.detallesPartidos = {
   '2009-03-15': {
     estadio: 'Nuevo Román Suárez Puerta',
     arbitro: 'Peláez Fernández',
-    tarjetas: [],
+    espectadores: 1200,
+    aprox: true,
+    tarjetas: [
+      { jugador: 'Ángel', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Fran Cuétara', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Fer', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Jonás', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Moisés', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'moises-alberto-martinez-moldes' },
+      { jugador: 'Gonzalo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'gonzalo-de-la-fuente-de-la-iglesia' },
+    ],
   },
   '2009-03-22': {
     estadio: 'Carlos Tartiere',
@@ -6930,7 +6989,15 @@ CLUB_DATA.detallesPartidos = {
   '2009-03-29': {
     estadio: 'Marqués de la Vega de Anzo',
     arbitro: 'García Martínez',
-    tarjetas: [],
+    espectadores: 800,
+    aprox: true,
+    tarjetas: [
+      { jugador: 'Iván', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Berto Bobes', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Oli', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Dani Hedrera', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'daniel-hedrera-lobaton' },
+      { jugador: 'Diego Cervero', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'diego-cervero-otero' },
+    ],
   },
   '2009-04-05': {
     estadio: 'Carlos Tartiere',
@@ -6941,7 +7008,13 @@ CLUB_DATA.detallesPartidos = {
   '2009-04-09': {
     estadio: 'Las Callejas',
     arbitro: 'Martínez Omedo',
-    tarjetas: [],
+    espectadores: 800,
+    aprox: true,
+    tarjetas: [
+      { jugador: 'Rufi', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Aulestia', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'oinatz-aulestia-alkorta' },
+      { jugador: 'David Fariña', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'david-farina-bretal' },
+    ],
   },
   '2009-04-12': {
     estadio: 'Carlos Tartiere',
@@ -6983,7 +7056,15 @@ CLUB_DATA.detallesPartidos = {
   '2009-05-03': {
     estadio: 'Carlos Tartiere',
     arbitro: 'Iglesias Hortal',
-    tarjetas: [],
+    espectadores: 4364,
+    tarjetas: [
+      { jugador: 'Javi', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Rodri', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Tito', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Esteban', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'José Luis', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jose-luis-vazquez-alvarez' },
+      { jugador: 'David Fariña', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'david-farina-bretal' },
+    ],
   },
   '2009-05-10': {
     estadio: 'Hermanos Antuña',
@@ -7018,7 +7099,15 @@ CLUB_DATA.detallesPartidos = {
     arbitro: 'Company Jiménez',
     espectadores: 5000,
     aprox: true,
-    tarjetas: [],
+    tarjetas: [
+      { jugador: 'Alberto', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Ximo', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Mario Prieto', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'mario-prieto-garcia' },
+      { jugador: 'Gonzalo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'gonzalo-de-la-fuente-de-la-iglesia' },
+      { jugador: 'Curro', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'antonio-jose-gonzalez-garcia' },
+      { jugador: 'Diego Cervero', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'diego-cervero-otero' },
+      { jugador: 'Eneko Loinaz', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'eneko-loinaz-valle', banquillo: true },
+    ],
   },
   '2009-08-26': {
     estadio: 'El Val',
