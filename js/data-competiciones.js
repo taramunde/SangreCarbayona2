@@ -12637,6 +12637,8 @@ CLUB_DATA.historicoCompeticiones = {
               golesLocal: 0,
               golesVisitante: 1,
               estado: 'finalizado',
+              nota: 'Suspendido al descanso (0-1) el 10 de enero de 2010 por la nieve; la segunda parte se jugó el 18 de febrero de 2010',
+              notaEn: 'Abandoned at half-time (0-1) on 10 January 2010 due to snow; the second half was played on 18 February 2010',
               goleadores: [
                 { jugador: 'Manu Busto', minuto: "15'", equipo: 'visitante', codigo: 'manuel-adolfo-busto-loza' },
               ],

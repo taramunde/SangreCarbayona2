@@ -7007,7 +7007,7 @@ CLUB_DATA.detallesPartidos = {
   },
   '2009-04-09': {
     estadio: 'Las Callejas',
-    arbitro: 'Martínez Omedo',
+    arbitro: 'Villabrille Fernández',
     espectadores: 800,
     aprox: true,
     tarjetas: [
@@ -9619,7 +9619,7 @@ CLUB_DATA.detallesPartidos = {
       { jugador: 'Diego Cervero', minuto: "17'", tipo: 'roja', equipo: 'local', codigo: 'diego-cervero-otero' },
       { jugador: 'Susaeta', minuto: "35'", tipo: 'amarilla', equipo: 'local', codigo: 'nestor-susaeta-jaurrieta' },
       { jugador: 'Pardo', minuto: "79'", tipo: 'doble', equipo: 'local', minuto2: "89'", codigo: 'jose-antonio-pardo-lucas' },
-      { jugador: 'Antonio López', minuto: "64'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Iosu Villar', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
     ],
   },
   '2014-01-19': {
