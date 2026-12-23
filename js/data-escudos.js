@@ -60,6 +60,7 @@ CLUB_DATA.escudos = {
   'Real Oviedo': 'img/escudos/realoviedo-2019-actualidad.webp',
   'Real Sociedad': 'img/escudos/RealSociedad.webp',
   'Real Sporting de Gijón': 'img/escudos/Sporting.webp',
+  'Sporting Atlético': 'img/escudos/sportingatletico-2023-actualidad.webp',
   'Real Valladolid': 'img/escudos/Valladolid.webp',
   'S.D. Eibar': 'img/escudos/Eibar.webp',
   'Sevilla F.C.': 'img/escudos/Sevilla.webp',
@@ -149,7 +150,22 @@ CLUB_DATA.escudos = {
 // Aquí cada tramo se escribe con ids de temporada ('2000-01'); sin
 // 'hasta' = hasta hoy. Si un escudo cambió a mitad de temporada, se
 // puede afinar con una fecha: { desdeFecha: '1942-11-01', ... }.
+// Filial del Sporting: el mismo club con varios nombres a lo largo
+// del tiempo; cada nombre que sale en los partidos usa esta lista.
+const ESCUDOS_FILIAL_SPORTING = [
+  { hasta: '1978-79', escudo: 'img/escudos/cdgijon-1960-1979.webp' },
+  { desde: '1979-80', hasta: '1990-91', escudo: 'img/escudos/sportingatletico-1979-1991.webp' },
+  { desde: '1991-92', hasta: '1996-97', escudo: 'img/escudos/realsportingdegijonb-1991-1997.webp' },
+  { desde: '1997-98', hasta: '2022-23', escudo: 'img/escudos/realsportingdegijonb-1997-2023.webp' },
+  { desde: '2023-24', escudo: 'img/escudos/sportingatletico-2023-actualidad.webp' },
+];
+
 CLUB_DATA.escudosEpoca = {
+  'Sporting Atlético': ESCUDOS_FILIAL_SPORTING,
+  'Real Sporting de Gijón B': ESCUDOS_FILIAL_SPORTING,
+  'Sporting de Gijón B': ESCUDOS_FILIAL_SPORTING,
+  'Sporting de Gijón Atlético': ESCUDOS_FILIAL_SPORTING,
+  'C.D. Gijón': ESCUDOS_FILIAL_SPORTING,
   'Real Oviedo': [
     { desde: '1926-27', hasta: '1930-31', escudo: 'img/escudos/realoviedofc-1926-1930.webp' },
     { desde: '1931-32', hasta: '1933-34', escudo: 'img/escudos/oviedofc-1931-1933.webp' },
