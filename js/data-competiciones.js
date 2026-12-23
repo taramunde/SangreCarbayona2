@@ -18726,6 +18726,84 @@ CLUB_DATA.historicoCompeticiones = {
         },
       ],
     },
+    '1995-96': {
+      jornadas: [
+        {
+          numero: 'Treintaidosavos de Final (Ida)',
+          fecha: '25 OCT',
+          partidos: [
+            {
+              local: 'C.A. Osasuna',
+              visitante: 'Real Oviedo',
+              golesLocal: 3,
+              golesVisitante: 3,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Andrés Martínez', minuto: "22'", equipo: 'local' },
+                { jugador: 'Carlos', minuto: "37'", equipo: 'visitante', codigo: 'carlos-antonio-munoz-cobo' },
+                { jugador: 'Salva', minuto: "42'", equipo: 'local' },
+                { jugador: 'Carlos', minuto: "43'", equipo: 'visitante', codigo: 'carlos-antonio-munoz-cobo' },
+                { jugador: 'Oli', minuto: "52'", equipo: 'visitante', codigo: 'oliverio-jesus-alvarez-gonzalez' },
+                { jugador: 'Palacios', minuto: "73'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Treintaidosavos de Final (Vuelta)',
+          fecha: '8 NOV',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'C.A. Osasuna',
+              golesLocal: 4,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Palacios', minuto: "2'", equipo: 'visitante' },
+                { jugador: 'Iván Ania', minuto: "28'", equipo: 'local', codigo: 'ivan-ania-cadavieco' },
+                { jugador: 'Carlos', minuto: "40'", equipo: 'local', codigo: 'carlos-antonio-munoz-cobo' },
+                { jugador: 'Manel', minuto: "60'", equipo: 'local', codigo: 'jose-manuel-menendez-erimia' },
+                { jugador: 'Dubovský', minuto: "66'", equipo: 'local', codigo: 'peter-dubovsky' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Dieciseisavos de Final (Ida)',
+          fecha: '30 NOV',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Valencia C.F.',
+              golesLocal: 1,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Oli', minuto: "56'", equipo: 'local', codigo: 'oliverio-jesus-alvarez-gonzalez' },
+                { jugador: 'Mijatović', minuto: "77'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Dieciseisavos de Final (Vuelta)',
+          fecha: '12 DIC',
+          partidos: [
+            {
+              local: 'Valencia C.F.',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Berto', minuto: "45'", equipo: 'local', codigo: 'alberto-martinez-diaz', tipo: 'propia' },
+              ],
+            },
+          ],
+        },
+      ],
+    },
   },
   'copa-rfef': {
     '2007-08': {

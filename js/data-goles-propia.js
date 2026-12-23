@@ -37,6 +37,14 @@
 /* global CLUB_DATA */
 
 CLUB_DATA.golesEnPropia = [
+  // ── 1995/96 ───────────────────────────────────────────────
+  {
+    fecha: '1995-12-03',
+    jugador: 'Bango',
+    equipo: 'Real Sporting de Gijón',
+    minuto: 89,
+    fuente: 'https://www.bdfutbol.com/es/p/p.php?id=19961',
+  },
   // ── 1997/98 ───────────────────────────────────────────────
   {
     fecha: '1998-03-15',

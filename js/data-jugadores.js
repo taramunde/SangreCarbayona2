@@ -498,6 +498,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.ibb.co/DHzk30CY/Gorka-Magunazelaia-PNG.webp',
   },
 
+  'guillermo-suarez-rodriguez': {
+    nombre: 'Guillermo',
+    apellidos: 'Suárez Rodríguez',
+    nombreCompleto: 'Guillermo Suárez Rodríguez',
+    apodo: 'Guillermo',
+    posicion: 'Portero',
+    posicionCorta: 'PO',
+    altura: 1.93,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Oviedo',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1978-06-13',
+    imagen: 'https://i.postimg.cc/Y2f1yWLS/Guillermo-PNG.png',
+  },
+
   'ivan-cosio-martinez': {
     nombre: 'Iván',
     apellidos: 'Cosío Martínez',
@@ -1712,6 +1727,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/XYDdjpzZ/Alvaro-Lemos-PNG-(3).webp',
   },
 
+  'andres-de-la-rosa-bolanos': {
+    nombre: 'Andrés',
+    apellidos: 'De La Rosa Bolaños',
+    nombreCompleto: 'Andrés De La Rosa Bolaños',
+    apodo: 'Andrés',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: 1.76,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Turón',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1969-08-13',
+    imagen: 'https://i.postimg.cc/zGd7wshC/Andr-s-PNG.png',
+  },
+
   'angel-luis-perez-perez': {
     nombre: 'Ángel Luis',
     apellidos: 'Pérez Pérez',
@@ -1740,6 +1770,36 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '1994-06-10',
     imagen: 'https://i.ibb.co/7NTTwnLK/ngel-Saiz-PNG.webp',
+  },
+
+  'armando-alvarez-alvarez': {
+    nombre: 'Armando',
+    apellidos: 'Álvarez Álvarez',
+    nombreCompleto: 'Armando Álvarez Álvarez',
+    apodo: 'Armando',
+    posicion: 'Defensa',
+    posicionCorta: 'LD',
+    altura: 1.73,
+    nacionalidad: ['Francesa', 'Española'],
+    lugarNacimiento: 'Colmar',
+    provinciaNacimiento: 'Gran Este',
+    fechaNacimiento: '1970-07-18',
+    imagen: 'https://i.postimg.cc/y8wVL7F0/Armando_PNG.png',
+    seleccion: {
+      pais: 'España',
+      bandera: 'https://flagcdn.com/16x12/es.webp',
+      datos: [
+        {
+          categoria: 'Absoluta',
+          partidos: 2,
+          goles: 0,
+          asistencias: 0,
+          minutos: 110,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
   },
 
   'alejandro-arribas-garrido': {
@@ -2533,6 +2593,21 @@ CLUB_DATA.jugadoresMaestro = {
     },
   },
 
+  'diego-barcena-alvarez': {
+    nombre: 'Diego',
+    apellidos: 'Bárcena Álvarez',
+    nombreCompleto: 'Diego Bárcena Álvarez',
+    apodo: 'Diego Bárcena',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: 1.75,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Oviedo',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1977-02-14',
+    imagen: 'https://i.postimg.cc/ydX9TpM9/Diego-B-rcena-PNG.png',
+  },
+
   'diego-martin-meijide-blanco': {
     nombre: 'Diego Martín',
     apellidos: 'Meijide Blanco',
@@ -3031,6 +3106,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/1RHHx5sF/Iker-Lasarte-PNG.webp',
   },
 
+  'ivan-casquero-cosio': {
+    nombre: 'Iván',
+    apellidos: 'Casquero Cosío',
+    nombreCompleto: 'Iván Casquero Cosío',
+    apodo: 'Iván Casquero',
+    posicion: 'Defensa',
+    posicionCorta: 'LI',
+    altura: 1.68,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Gijón',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1979-07-14',
+    imagen: 'https://i.postimg.cc/rp011KMT/Iv-n-Casquero-PNG.png',
+  },
+
   'ivan-rodriguez-rabell': {
     nombre: 'Iván',
     apellidos: 'Rodríguez Rabell',
@@ -3281,6 +3371,53 @@ CLUB_DATA.jugadoresMaestro = {
         },
       ],
     },
+  },
+
+  'nikola-jerkan': {
+    nombre: 'Nikola',
+    apellidos: 'Jerkan',
+    nombreCompleto: 'Nikola Jerkan',
+    apodo: 'Jerkan',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: 1.89,
+    nacionalidad: ['Yugoslava', 'Croata'],
+    lugarNacimiento: 'Split',
+    provinciaNacimiento: 'Croacia',
+    fechaNacimiento: '1964-12-08',
+    imagen: 'https://i.postimg.cc/wMv7zpPy/Jerkan-PNG-Alineaci-n.png',
+    seleccion: {
+      pais: 'Yugoslavia',
+      bandera: 'https://upload.wikimedia.org/wikipedia/commons/3/3e/Flag_of_Serbia_and_Montenegro_%281992%E2%80%932006%29.svg',
+      datos: [
+        {
+          categoria: 'Absoluta',
+          partidos: 2,
+          goles: 0,
+          asistencias: 0,
+          minutos: 180,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
+    otrasSelecciones: [
+      {
+        pais: 'Croacia',
+        bandera: 'https://flagcdn.com/16x12/hr.webp',
+        datos: [
+          {
+            categoria: 'Absoluta',
+            partidos: 31,
+            goles: 1,
+            asistencias: 0,
+            minutos: 2719,
+            amarillas: 0,
+            rojas: 0,
+          },
+        ],
+      },
+    ],
   },
 
   'jeronimo-rodriguez-guemes': {
@@ -4392,6 +4529,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '1979-09-16',
     imagen: 'https://i.postimg.cc/V6Bm4SkQ/Pablo-Su-rez-PNG.png',
+  },
+
+  'francisco-sanz-duran': {
+    nombre: 'Francisco',
+    apellidos: 'Sanz Durán',
+    nombreCompleto: 'Francisco Sanz Durán',
+    apodo: 'Paco Sanz',
+    posicion: 'Defensa',
+    posicionCorta: 'LD',
+    altura: 1.83,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Madrid',
+    provinciaNacimiento: 'Madrid',
+    fechaNacimiento: '1972-11-29',
+    imagen: 'https://i.postimg.cc/sDjBTGVg/Paco_Sanz_PNG.png',
   },
 
   'jose-antonio-pardo-lucas': {
@@ -5711,6 +5863,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/VNbkP6tW/Ander-PNG.webp',
   },
 
+  'juan-antonio-andrades-gutierrez': {
+    nombre: 'Juan Antonio',
+    apellidos: 'Andrades Gutiérrez',
+    nombreCompleto: 'Juan Antonio Andrades Gutiérrez',
+    apodo: 'Andrades',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MI',
+    altura: 1.82,
+    nacionalidad: ['Francesa', 'Española'],
+    lugarNacimiento: 'Lyon',
+    provinciaNacimiento: 'Auvernia-Ródano-Alpes',
+    fechaNacimiento: '1966-01-30',
+    imagen: 'https://i.postimg.cc/4dGXTw2d/Andrades_PNG.png',
+  },
+
   'andre-bevilacqua': {
     nombre: 'André',
     apellidos: 'Bevilacqua',
@@ -6307,6 +6474,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.ibb.co/JRVxrmfP/Chamorro-PNG.webp',
   },
 
+  'jose-tome-martinez': {
+    nombre: 'José',
+    apellidos: 'Tomé Martínez',
+    nombreCompleto: 'José Tomé Martínez',
+    apodo: 'Chechu',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: 1.8,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'El Ferrol',
+    provinciaNacimiento: 'La Coruña',
+    fechaNacimiento: '1978-05-07',
+    imagen: 'https://i.postimg.cc/yNNXKs6p/Chechu_PNG.png',
+  },
+
   'jose-luis-pereda-lopez': {
     nombre: 'José Luis',
     apellidos: 'Pereda López',
@@ -6896,6 +7078,21 @@ CLUB_DATA.jugadoresMaestro = {
         },
       ],
     },
+  },
+
+  'emilio-fernandez-pertierra': {
+    nombre: 'Emilio',
+    apellidos: 'Fernández Pertierra',
+    nombreCompleto: 'Emilio Fernández Pertierra',
+    apodo: 'Emilio',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MD',
+    altura: 1.88,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Oviedo',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1974-01-28',
+    imagen: 'https://i.postimg.cc/Hsd9qY40/Emilio-PNG.png',
   },
 
   'eneko-fernandez-de-garayalde-jimenez': {
@@ -9338,6 +9535,23 @@ CLUB_DATA.jugadoresMaestro = {
     },
   },
 
+  'pedro-alberto-cano-arenas': {
+    nombre: 'Pedro Alberto',
+    apellidos: 'Cano Arenas',
+    nombreCompleto: 'Pedro Alberto Cano Arenas',
+    apodo: 'Pedro Alberto',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MCD',
+    altura: 1.82,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Bilbao',
+    provinciaNacimiento: 'Vizcaya',
+    fechaNacimiento: '1969-06-11',
+    imagen: 'https://i.postimg.cc/wBL77SDy/Pedro-Alberto-PNG.png',
+    fallecido: true,
+    fechaFallecimiento: '2002-07-20',
+  },
+
   'pelayo-novo-garcia': {
     nombre: 'Pelayo',
     apellidos: 'Novo García',
@@ -9796,6 +10010,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/59PGMmmb/Santos-PNG.webp',
   },
 
+  'nebojsa-scepanovic': {
+    nombre: 'Nebojša',
+    apellidos: 'Scepanović',
+    nombreCompleto: 'Nebojša Scepanović',
+    apodo: 'Scepanović',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: 1.81,
+    nacionalidad: ['Yugoslava', 'Montenegrina'],
+    lugarNacimiento: 'Podgorica',
+    provinciaNacimiento: 'Montenegro',
+    fechaNacimiento: '1967-12-04',
+    imagen: 'https://i.postimg.cc/xdGZy714/Scepanovi-PNG.png',
+  },
+
   'sebastian-coris-cardenosa': {
     nombre: 'Sebastián',
     apellidos: 'Coris Cardeñosa',
@@ -9938,6 +10167,21 @@ CLUB_DATA.jugadoresMaestro = {
         },
       ],
     },
+  },
+
+  'manuel-cuervo-simon': {
+    nombre: 'Manuel',
+    apellidos: 'Cuervo Simón',
+    nombreCompleto: 'Manuel Cuervo Simón',
+    apodo: 'Simón',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: 1.8,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Oviedo',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1972-06-10',
+    imagen: 'https://i.postimg.cc/sDWxbvdz/Sim-n-PNG.png',
   },
 
   'roberto-suarez-alvarez': {
@@ -10737,6 +10981,36 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/zDcsh1P9/Bruno-PNG.webp',
   },
 
+  'carlos-antonio-munoz-cobo': {
+    nombre: 'Carlos Antonio',
+    apellidos: 'Muñoz Cobo',
+    nombreCompleto: 'Carlos Antonio Muñoz Cobo',
+    apodo: 'Carlos',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: 1.75,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Úbeda',
+    provinciaNacimiento: 'Jaén',
+    fechaNacimiento: '1961-08-25',
+    imagen: 'https://i.postimg.cc/fRHpczL3/Carlos-PNG.png',
+    seleccion: {
+      pais: 'España',
+      bandera: 'https://flagcdn.com/16x12/es.webp',
+      datos: [
+        {
+          categoria: 'Absoluta',
+          partidos: 6,
+          goles: 6,
+          asistencias: 0,
+          minutos: 427,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
+  },
+
   'carlos-cano-martin': {
     nombre: 'Carlos',
     apellidos: 'Cano Martín',
@@ -11014,6 +11288,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '1979-10-26',
     imagen: 'https://i.postimg.cc/25fg9q0J/David-Lago.webp',
+  },
+
+  'david-hernandez-matilla': {
+    nombre: 'David',
+    apellidos: 'Hernández Matilla',
+    nombreCompleto: 'David Hernández Matilla',
+    apodo: 'David Matilla',
+    posicion: 'Delantero',
+    posicionCorta: 'EI',
+    altura: 1.75,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Gijón',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1978-01-20',
+    imagen: 'https://i.postimg.cc/k4ZMpdTD/David-Hern-ndez-PNG.png',
   },
 
   'oscar-de-la-hera-suarez': {
@@ -12077,6 +12366,54 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '1978-06-03',
     imagen: 'https://i.ibb.co/G4rBhyPh/Miguel-Cedr-n-PNG.webp',
+  },
+
+  'santiago-miguelez-alvarez': {
+    nombre: 'Santiago',
+    apellidos: 'Miguélez Álvarez',
+    nombreCompleto: 'Santiago Miguélez Álvarez',
+    apodo: 'Miguélez',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: 1.84,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Jiménez de Jamuz',
+    provinciaNacimiento: 'León',
+    fechaNacimiento: '1973-10-14',
+    imagen: 'https://i.postimg.cc/j5kQt2XP/Migu-lez-PNG.png',
+    seleccion: {
+      pais: 'España',
+      bandera: 'https://flagcdn.com/16x12/es.webp',
+      datos: [
+        {
+          categoria: 'U18',
+          partidos: 4,
+          goles: 0,
+          asistencias: 0,
+          minutos: 236,
+          amarillas: 1,
+          rojas: 0,
+        },
+        {
+          categoria: 'U17',
+          partidos: 3,
+          goles: 0,
+          asistencias: 0,
+          minutos: 180,
+          amarillas: 0,
+          rojas: 0,
+        },
+        {
+          categoria: 'U16',
+          partidos: 2,
+          goles: 0,
+          asistencias: 0,
+          minutos: 77,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
   },
 
   'victor-garcia-mingo': {
@@ -13902,6 +14239,21 @@ CLUB_DATA.entrenadorMaestro = {
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '1950-03-12',
     imagen: 'https://i.postimg.cc/WbnZCBPP/Novo-entrenador-PNG.png',
+  },
+  'ivica-brzic': {
+    nombre: 'Ivica',
+    apellidos: 'Brzić',
+    nombreCompleto: 'Ivica Brzić',
+    apodo: 'Iván Brzić',
+    cargo: 'Entrenador Principal',
+    cargoCorto: 'ENT',
+    nacionalidad: ['Húngara', 'Yugoslava', 'Serbia'],
+    lugarNacimiento: 'Novi Sad',
+    provinciaNacimiento: 'Serbia',
+    fechaNacimiento: '1941-05-28',
+    imagen: 'https://i.postimg.cc/RhHm0xPH/Ivan-Brzic-entrenador-PNG.png',
+    fallecido: true,
+    fechaFallecimiento: '2014-06-01',
   },
 };
 

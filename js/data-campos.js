@@ -425,6 +425,7 @@ CLUB_DATA.camposComunidades = {
 };
 
 CLUB_DATA.camposExcepciones = {
+  '1996-05-08': { campo: 'nova-creu-alta', nota: 'Sarrià estaba clausurado; el Espanyol jugó en Sabadell.' },
   '2003-06-28': { campo: 'roman-suarez-puerta', nota: 'El Tartiere estaba clausurado tras la avalancha del derbi de mayo de 2003; el Oviedo jugó en Avilés.' },
   '2021-10-17': { campo: 'anoeta', nota: 'La Real Sociedad B jugaba en Anoeta sus partidos de Segunda.' },
   '2016-05-07': { campo: 'palamos', nota: 'El Llagostera jugaba en Palamós sus partidos de Segunda.' },
