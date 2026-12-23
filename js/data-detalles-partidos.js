@@ -7090,7 +7090,12 @@ CLUB_DATA.detallesPartidos = {
   '2009-09-20': {
     estadio: 'Cerro del Espino',
     arbitro: 'De Burgos Bengoetxea',
-    tarjetas: [],
+    espectadores: 900,
+    aprox: true,
+    tarjetas: [
+      { jugador: 'Sergio Rodríguez', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Jorge Eugenio Rodríguez', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jorge-eugenio-rodriguez-alvarez' },
+    ],
   },
   '2009-09-23': {
     estadio: 'Carlos Tartiere',
@@ -7189,7 +7194,16 @@ CLUB_DATA.detallesPartidos = {
   '2009-11-08': {
     estadio: 'El Val',
     arbitro: 'Alexandre Alemán Pérez',
-    tarjetas: [],
+    espectadores: 500,
+    aprox: true,
+    tarjetas: [
+      { jugador: 'Villarejo', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Albarrán', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Óscar Quesada', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Jaime Moreno', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Curro', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'antonio-jose-gonzalez-garcia' },
+      { jugador: 'Armando Invernón', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'armando-invernon-menendez' },
+    ],
   },
   '2009-11-15': {
     estadio: 'Carlos Tartiere',
@@ -7217,7 +7231,14 @@ CLUB_DATA.detallesPartidos = {
     estadio: 'Carlos Tartiere',
     arbitro: 'Luis Miguel Martínez Montoro',
     tarjetas: [
-      { jugador: 'Alberto', minuto: "59'", tipo: 'roja', equipo: 'visitante' },
+      { jugador: 'Alberto', minuto: '', tipo: 'doble', equipo: 'visitante', minuto2: "59'" },
+      { jugador: 'Mario', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Armando Invernón', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'armando-invernon-menendez' },
+      { jugador: 'Rubén García', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'ruben-garcia-martinez' },
+      { jugador: 'Jorge Eugenio Rodríguez', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jorge-eugenio-rodriguez-alvarez' },
+      { jugador: 'Nacho Méndez', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'ignacio-mendez-jardon' },
+      { jugador: 'Aulestia', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'oinatz-aulestia-alkorta' },
+      { jugador: 'Iván Ania', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'ivan-ania-cadavieco' },
     ],
   },
   '2009-12-06': {
@@ -7266,7 +7287,15 @@ CLUB_DATA.detallesPartidos = {
   '2010-01-03': {
     estadio: 'Pepe Gonçalvez',
     arbitro: 'Óscar Ruiz García',
-    tarjetas: [],
+    espectadores: 500,
+    aprox: true,
+    tarjetas: [
+      { jugador: 'Sergio', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Cristo Marrero', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Aridai Cabrera', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Rubén García', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'ruben-garcia-martinez' },
+      { jugador: 'Curro', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'antonio-jose-gonzalez-garcia' },
+    ],
   },
   '2010-01-17': {
     estadio: 'Carlos Tartiere',
@@ -7355,17 +7384,17 @@ CLUB_DATA.detallesPartidos = {
     espectadores: 3000,
     aprox: true,
     tarjetas: [
-      { jugador: 'Alberto Martín', minuto: '', tipo: 'amarilla', equipo: 'local' },
-      { jugador: 'Óscar', minuto: '', tipo: 'amarilla', equipo: 'local' },
-      { jugador: 'Manuel López', minuto: '', tipo: 'amarilla', equipo: 'local', banquillo: true },
-      { jugador: 'Pulga', minuto: '', tipo: 'amarilla', equipo: 'local' },
-      { jugador: 'Rufino', minuto: '', tipo: 'amarilla', equipo: 'local' },
-      { jugador: 'Mario Prieto', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'mario-prieto-garcia' },
-      { jugador: 'Dani Hedrera', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'daniel-hedrera-lobaton' },
-      { jugador: 'Rubén González', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'ruben-gonzalez-gonzalez' },
-      { jugador: 'Xavi Moré', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'xavier-more-roca' },
-      { jugador: 'Jorge Eugenio Rodríguez', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jorge-eugenio-rodriguez-alvarez' },
-      { jugador: 'Miguel', minuto: '', tipo: 'doble', equipo: 'visitante', minuto2: "70'", codigo: 'miguel-angel-lopez-cedron-freije' },
+      { jugador: 'Alberto Martín', minuto: "28'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Óscar', minuto: "48'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Manuel López', minuto: "66'", tipo: 'amarilla', equipo: 'local', banquillo: true },
+      { jugador: 'Pulga', minuto: "89'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Rufino', minuto: "89'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Mario Prieto', minuto: "9'", tipo: 'amarilla', equipo: 'visitante', codigo: 'mario-prieto-garcia' },
+      { jugador: 'Dani Hedrera', minuto: "42'", tipo: 'amarilla', equipo: 'visitante', codigo: 'daniel-hedrera-lobaton' },
+      { jugador: 'Rubén González', minuto: "17'", tipo: 'amarilla', equipo: 'visitante', codigo: 'ruben-gonzalez-gonzalez' },
+      { jugador: 'Xavi Moré', minuto: "44'", tipo: 'amarilla', equipo: 'visitante', codigo: 'xavier-more-roca' },
+      { jugador: 'Jorge Eugenio Rodríguez', minuto: "61'", tipo: 'amarilla', equipo: 'visitante', codigo: 'jorge-eugenio-rodriguez-alvarez' },
+      { jugador: 'Miguel', minuto: "50'", tipo: 'doble', equipo: 'visitante', minuto2: "70'", codigo: 'miguel-angel-lopez-cedron-freije' },
     ],
   },
   '2010-02-21': {
@@ -7388,7 +7417,13 @@ CLUB_DATA.detallesPartidos = {
     arbitro: 'Jorge Valdés Aller',
     espectadores: 17274,
     tarjetas: [
-      { jugador: 'Sergio Álvarez', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Mario Prieto', minuto: "88'", tipo: 'amarilla', equipo: 'local', codigo: 'mario-prieto-garcia' },
+      { jugador: 'Dani Hedrera', minuto: "90+2'", tipo: 'amarilla', equipo: 'local', codigo: 'daniel-hedrera-lobaton' },
+      { jugador: 'Cristian Portilla', minuto: "10'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Guillermo', minuto: "52'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Borja Navarro', minuto: "69'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Carlinos', minuto: "73'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Sergio Álvarez', minuto: "90'", tipo: 'amarilla', equipo: 'visitante' },
     ],
   },
   '2010-03-07': {
@@ -10066,9 +10101,10 @@ CLUB_DATA.detallesPartidos = {
     aprox: true,
     tarjetas: [
       { jugador: 'Garban', minuto: "38'", tipo: 'amarilla', equipo: 'local' },
-      { jugador: 'Rigo', minuto: "53'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Chuchi', minuto: '', tipo: 'amarilla', equipo: 'local' },
       { jugador: 'Pastor', minuto: "68'", tipo: 'amarilla', equipo: 'local' },
       { jugador: 'Jorge Alonso', minuto: "77'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Nacho López', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'ignacio-lopez-iglesias' },
     ],
   },
   '2015-02-15': {
@@ -12969,7 +13005,6 @@ CLUB_DATA.detallesPartidos = {
       { jugador: 'Carlos Vigaray', minuto: "56'", tipo: 'amarilla', equipo: 'local' },
       { jugador: 'Javi Puado', minuto: "66'", tipo: 'amarilla', equipo: 'local' },
       { jugador: 'Luis Suárez', minuto: "84'", tipo: 'amarilla', equipo: 'local' },
-      { jugador: 'Rodri Ríos', minuto: "47'", tipo: 'amarilla', equipo: 'visitante', codigo: 'rodrigo-rios-lozano' },
     ],
   },
   '2020-07-17': {

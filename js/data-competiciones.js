@@ -12371,8 +12371,8 @@ CLUB_DATA.historicoCompeticiones = {
               golesVisitante: 2,
               estado: 'finalizado',
               goleadores: [
-                { jugador: 'Curro', minuto: '', equipo: 'visitante', codigo: 'antonio-jose-gonzalez-garcia' },
-                { jugador: 'Manu Busto', minuto: '', equipo: 'visitante', codigo: 'manuel-adolfo-busto-loza' },
+                { jugador: 'Curro', minuto: "37'", equipo: 'visitante', codigo: 'antonio-jose-gonzalez-garcia', tipo: 'penalti' },
+                { jugador: 'Manu Busto', minuto: "67'", equipo: 'visitante', codigo: 'manuel-adolfo-busto-loza' },
               ],
             },
           ],
@@ -12622,7 +12622,7 @@ CLUB_DATA.historicoCompeticiones = {
               goleadores: [
                 { jugador: 'Acoidán Roque', minuto: "34'", equipo: 'local' },
                 { jugador: 'Aridai Cabrera', minuto: "81'", equipo: 'local' },
-                { jugador: 'Aridai Cabrera', minuto: "89'", equipo: 'local' },
+                { jugador: 'Aridai Cabrera', minuto: "90+4'", equipo: 'local' },
               ],
             },
           ],
@@ -17595,6 +17595,32 @@ CLUB_DATA.historicoCompeticiones = {
                 { jugador: 'Goti', minuto: "75'", equipo: 'visitante', codigo: 'mikel-goti-lopez' },
                 { jugador: 'Jony González', minuto: "86'", equipo: 'local' },
                 { jugador: 'Goti', minuto: "89'", equipo: 'visitante', codigo: 'mikel-goti-lopez' },
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    '2025-26': {
+      jornadas: [
+        {
+          numero: 'Primera Ronda',
+          fecha: '28 OCT',
+          partidos: [
+            {
+              local: 'Ourense C.F.',
+              visitante: 'Real Oviedo',
+              golesLocal: 4,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              prorroga: true,
+              goleadores: [
+                { jugador: 'Brekalo', minuto: "16'", equipo: 'visitante', codigo: 'josip-brekalo' },
+                { jugador: 'Jerin Ramos', minuto: "53'", equipo: 'local' },
+                { jugador: 'Ilić', minuto: "60'", equipo: 'visitante', codigo: 'luka-ilic' },
+                { jugador: 'Aymane Jelbat', minuto: "90+4'", equipo: 'local' },
+                { jugador: 'Omar Ouhdadi', minuto: "98'", equipo: 'local' },
+                { jugador: 'Amin Bouzaig', minuto: "113'", equipo: 'local', tipo: 'penalti' },
               ],
             },
           ],

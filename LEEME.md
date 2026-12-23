@@ -683,6 +683,7 @@ En la carpeta del proyecto, por terminal:
 | `npm run generar` | Regenera las páginas de partidos (`/partidos/`), las fichas y el sitemap a partir de los datos, sin subir nada a GitHub. Úsalo para previsualizar en local. |
 | `npm run subir` | Primero descarga lo nuevo de GitHub, corrige solo lo seguro de `revisar-partidos` (sección 22), luego genera, hace commit y sube. El comando normal del día a día. |
 | `npm run revisar` | Revisa el proyecto entero y explica cada fallo y su solución, sin cambiar nada (sección 24). `subir` ya lo hace solo. |
+| `npm run revisar-datos` | Lista los datos que pudieran estar mal o duplicados (sección 24). `revisar` y `subir` ya lo hacen solos. |
 | `npm run forzar` | Como `subir`, pero con `git push --force`. Solo si sabes lo que haces — sobrescribe lo que haya en GitHub. |
 | `node generador/generar-derbis.js` | Regenera las fichas de derbis. **No** está incluido en `generar`/`subir`: hay que ejecutarlo aparte si has tocado `data-derbis.js`, antes de subir. |
 
@@ -1034,6 +1035,20 @@ nada.** Hay dos niveles:
 - **⚠ Aviso**: conviene mirarlo, pero no impide subir.
 
 Para abrir las páginas usa Edge o Chrome; hace falta `npm install` una vez.
+
+### Datos que pudieran estar mal o duplicados
+
+`npm run revisar-datos` (o `npm run revisar-datos 2014-15` para una sola
+temporada) compara las fichas con «Ligas y Copas» y la clasificación:
+marcadores, goles y tarjetas de cada jugador, minutos y duplicados. Son
+solo avisos: dice que dos sitios no coinciden, no cuál es el bueno.
+
+Si lo compruebas y está bien así, se apunta en
+`generador/datos-comprobados.json` y deja de avisar:
+
+```json
+[{ "donde": "(tal cual sale)", "que": "(tal cual sale)", "motivo": "crónica de La Nueva España" }]
+```
 
 En una urgencia se puede subir sin revisar con
 `npm run subir -- --sin-revisar`.

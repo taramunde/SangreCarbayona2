@@ -19,9 +19,11 @@
         git va a publicar y distingue mayúsculas: GitHub Pages las
         distingue aunque Windows no.
      4. Jugadores: repetidos, sin ficha maestra, fechas imposibles,
-        partidos repetidos o minutos imposibles.
+        o minutos imposibles.
      5. Partidos cuyas copias no coinciden (usa revisar-partidos.js).
-     6. Abre las páginas principales en Edge o Chrome y mira si dan
+     6. Datos que pudieran estar mal o duplicados: goles, tarjetas,
+        minutos y marcadores (usa revisar-datos.js). Solo avisa.
+     7. Abre las páginas principales en Edge o Chrome y mira si dan
         errores (hace falta `npm install` una vez).
 
    Uso:
@@ -410,8 +412,6 @@ function pasoDatos() {
             'Juntar los partidos en un solo bloque.',
           );
         enPlantilla.add(codigo);
-
-        const fechas = new Set();
         for (const p of j.partidos || []) {
           if (!fechaValida(String(p.fecha)))
             grave(
@@ -420,14 +420,6 @@ function pasoDatos() {
               `Partido con fecha imposible: ${p.fecha}.`,
               'Escribirla como AAAA-MM-DD.',
             );
-          else if (fechas.has(p.fecha))
-            aviso(
-              'Partidos',
-              donde,
-              `Tiene dos veces el partido del ${p.fecha}.`,
-              'Comprobar cuál es el bueno y quitar el otro.',
-            );
-          fechas.add(p.fecha);
           if (
             typeof p.minutos === 'number' &&
             (p.minutos < 0 || p.minutos > 120)
@@ -472,7 +464,30 @@ function pasoPartidos() {
 }
 
 // ----------------------------------------------------------------------
-// 6. Abrir las páginas en un navegador
+// 6. Datos que pudieran estar mal o duplicados
+// ----------------------------------------------------------------------
+function pasoDatosDudosos() {
+  try {
+    const { revisarDatos } = require('./revisar-datos');
+    for (const d of revisarDatos())
+      aviso(
+        'Datos por comprobar',
+        `${d.tipo} · ${d.temporada} · ${d.donde}`,
+        d.que,
+        'Comprobar en una fuente cuál es el dato bueno y corregir el otro.',
+      );
+  } catch (e) {
+    aviso(
+      'Datos por comprobar',
+      'generador/revisar-datos.js',
+      `No se han podido revisar: ${e.message}`,
+      'Ejecutar "npm run revisar-datos" y mirar el error.',
+    );
+  }
+}
+
+// ----------------------------------------------------------------------
+// 7. Abrir las páginas en un navegador
 // ----------------------------------------------------------------------
 const TIPOS = {
   '.html': 'text/html; charset=utf-8',
@@ -692,6 +707,14 @@ async function main() {
   pasoEnlaces();
   pasoDatos();
   pasoPartidos();
+  // Si algún archivo de datos no carga, eso ya ha salido como grave.
+  if (
+    ![...hallazgos.values()].some(
+      (h) =>
+        h.nivel === 'grave' && h.donde.some((d) => d.startsWith('js/data-')),
+    )
+  )
+    pasoDatosDudosos();
   if (!SIN_NAVEGADOR) await pasoNavegador();
   process.exitCode = informe() ? 1 : 0;
 }
