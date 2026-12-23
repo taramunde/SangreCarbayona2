@@ -132,7 +132,8 @@
         };
 
         (temporada.jugadores || []).forEach((j) => {
-          const cod = j.codigo || j.id;
+          // Jugador y entrenador con el mismo código: listas aparte (j: / e:)
+          const cod = (j.codigo || j.id) && 'j:' + (j.codigo || j.id);
           if (!cod) return;
           if (!mapa[cod]) mapa[cod] = [];
           if (!mapa[cod].find((x) => x.id === seasonId)) {
@@ -145,7 +146,7 @@
         });
 
         (temporada.cuerpoTecnico || []).forEach((c) => {
-          const cod = c.codigo || c.id;
+          const cod = (c.codigo || c.id) && 'e:' + (c.codigo || c.id);
           if (!cod) return;
           if (!mapa[cod]) mapa[cod] = [];
           if (!mapa[cod].find((x) => x.id === seasonId)) {
@@ -169,7 +170,7 @@
 
     const maestro = CLUB_DATA.jugadoresMaestro || {};
     Object.entries(maestro).forEach(([codigo, datos]) => {
-      const temporadas = mapaTemporadas[codigo] || [];
+      const temporadas = mapaTemporadas['j:' + codigo] || [];
       const nombreMostrar =
         datos.apodo || datos.nombreCompleto || datos.nombre || codigo;
 
@@ -208,7 +209,7 @@
 
     const entMaestro = CLUB_DATA.entrenadorMaestro || {};
     Object.entries(entMaestro).forEach(([codigo, datos]) => {
-      const temporadas = mapaTemporadas[codigo] || [];
+      const temporadas = mapaTemporadas['e:' + codigo] || [];
       const nombreMostrar =
         datos.apodo || datos.nombreCompleto || datos.nombre || codigo;
       const seasonPorDefecto = temporadas.length ? temporadas[0].id : null;
