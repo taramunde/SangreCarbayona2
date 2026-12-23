@@ -18649,6 +18649,83 @@ CLUB_DATA.historicoCompeticiones = {
         },
       ],
     },
+    '1996-97': {
+      jornadas: [
+        {
+          numero: 'Treintaidosavos de Final (Ida)',
+          fecha: '6 NOV',
+          partidos: [
+            {
+              local: 'Real Avilés Industrial C.F.',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 5,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Oli', minuto: "13'", equipo: 'visitante', codigo: 'oliverio-jesus-alvarez-gonzalez' },
+                { jugador: 'Dubovský', minuto: "66'", equipo: 'visitante', codigo: 'peter-dubovsky', tipo: 'penalti' },
+                { jugador: 'Joaquín', minuto: "78'", equipo: 'local' },
+                { jugador: 'Christiansen', minuto: "84'", equipo: 'visitante', codigo: 'thomas-christiansen-tarin' },
+                { jugador: 'Amieva', minuto: "87'", equipo: 'visitante', codigo: 'daniel-amieva-villa' },
+                { jugador: 'Christiansen', minuto: "91'", equipo: 'visitante', codigo: 'thomas-christiansen-tarin' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Treintaidosavos de Final (Vuelta)',
+          fecha: '27 NOV',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Real Avilés Industrial C.F.',
+              golesLocal: 3,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Toni Velamazán', minuto: "46'", equipo: 'local', codigo: 'antonio-velamazan-tejedor' },
+                { jugador: 'Toni Velamazán', minuto: "49'", equipo: 'local', codigo: 'antonio-velamazan-tejedor' },
+                { jugador: 'Paulo Bento', minuto: "74'", equipo: 'local', codigo: 'paulo-jorge-gomes-bento' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Dieciseisavos de Final (Ida)',
+          fecha: '8 ENE',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'S.D. Compostela',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Oli', minuto: "50'", equipo: 'local', codigo: 'oliverio-jesus-alvarez-gonzalez' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Dieciseisavos de Final (Vuelta)',
+          fecha: '15 ENE',
+          partidos: [
+            {
+              local: 'S.D. Compostela',
+              visitante: 'Real Oviedo',
+              golesLocal: 3,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Penev', minuto: "3'", equipo: 'local' },
+                { jugador: 'Penev', minuto: "49'", equipo: 'local' },
+                { jugador: 'Mauro', minuto: "88'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+      ],
+    },
   },
   'copa-rfef': {
     '2007-08': {

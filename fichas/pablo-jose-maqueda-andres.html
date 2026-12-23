@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maqueda (Pablo José Maqueda Andrés) – Delantero Centro del Real Oviedo | Sangre Carbayona</title>
+
+    <!-- Rutas ajustadas con ../ para salir de la carpeta fichas -->
+    <link
+      rel="icon"
+      type="image/webp"
+      href="../img/varios/LogoSangreCarbayona.webp"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/ficha-jugador-styles.css" />
+    <link rel="stylesheet" href="../css/partidos.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Ajuste uniforme de fotos de jugadores -->
+    <style>
+      .player-main-photo,
+      .squad-image img,
+      .player-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 15%;
+        filter: brightness(1.08) contrast(0.95); /* compensa el oscurecimiento visual por scale + sombras */
+      }
+
+      .player-photo-wrapper {
+        overflow: hidden;
+      }
+
+      .player-main-photo {
+        height: 100%;
+      }
+    </style>
+
+    <!-- ============================================================
+         META OPEN GRAPH — URLs ABSOLUTAS para WhatsApp / Telegram
+         ============================================================ -->
+    <meta
+      name="description"
+      content="Maqueda (Pablo José Maqueda Andrés), delantero centro del Real Oviedo (1996/97): 34 partidos, 7 goles. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta property="og:title" content="Maqueda - Real Oviedo" />
+    <meta
+      property="og:description"
+      content="Maqueda (Pablo José Maqueda Andrés), delantero centro del Real Oviedo (1996/97): 34 partidos, 7 goles. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta property="og:image" content="https://i.postimg.cc/NGSxTFHL/Maqueda_PNG.png" />
+    <meta property="og:image:alt" content="Foto de Maqueda - Real Oviedo" />
+    <meta
+      property="og:url"
+      content="https://taramunde.github.io/SangreCarbayona2/fichas/pablo-jose-maqueda-andres.html"
+    />
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Sangre Carbayona" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Maqueda - Real Oviedo" />
+    <meta
+      name="twitter:description"
+      content="Maqueda (Pablo José Maqueda Andrés), delantero centro del Real Oviedo (1996/97): 34 partidos, 7 goles. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta name="twitter:image" content="https://i.postimg.cc/NGSxTFHL/Maqueda_PNG.png" />
+
+    <!-- ============================================================
+         CANONICAL: las fichas históricas con sufijo de temporada
+         (ej: alvaro-lemos-2024-25.html) tienen el mismo contenido que
+         la ficha sin sufijo del mismo jugador. Sin esta etiqueta,
+         Google las trataría como contenido duplicado. https://taramunde.github.io/SangreCarbayona2/fichas/pablo-jose-maqueda-andres.html
+         siempre apunta a la versión sin sufijo, tanto si esta página
+         ES esa versión canónica como si es una variante histórica.
+         ============================================================ -->
+    <link rel="canonical" href="https://taramunde.github.io/SangreCarbayona2/fichas/pablo-jose-maqueda-andres.html" />
+
+    <!-- Datos estructurados (JSON-LD) para resultados enriquecidos
+         de Google al buscar el nombre del jugador. El objeto completo
+         lo construye generador/generar.js (ver construirJsonLdPersona),
+         para poder omitir con seguridad los campos que no tengamos
+         confirmados en vez de dejarlos vacíos o inventados. -->
+    <script type="application/ld+json">
+      {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Pablo José Maqueda Andrés",
+  "url": "https://taramunde.github.io/SangreCarbayona2/fichas/pablo-jose-maqueda-andres.html",
+  "image": "https://i.postimg.cc/NGSxTFHL/Maqueda_PNG.png",
+  "jobTitle": "Delantero Centro",
+  "birthDate": "1971-01-18",
+  "height": "1.74 m",
+  "nationality": "Española",
+  "birthPlace": {
+    "@type": "Place",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Barcelona"
+    }
+  },
+  "memberOf": {
+    "@type": "SportsTeam",
+    "name": "Real Oviedo",
+    "sport": "Fútbol"
+  }
+}
+    </script>
+
+    <link rel="preconnect" href="https://i.postimg.cc/NGSxTFHL/Maqueda_PNG.png" />
+
+    <!-- Datos inyectados para que app.js funcione -->
+    <script>
+      window.PLAYER_DATA_STATIC = {
+        id: 'pablo-jose-maqueda-andres',
+        season: '1996-97',
+        nombre: 'Pablo José Maqueda Andrés',
+        imagen: 'https://i.postimg.cc/NGSxTFHL/Maqueda_PNG.png',
+        posicion: 'Delantero Centro',
+        codigo: 'pablo-jose-maqueda-andres',
+      };
+    </script>
+  </head>
+  <body>
+    <!-- Título real en el HTML servido, para que los buscadores lo vean
+         sin depender de que se ejecute el JavaScript: app.js reemplaza
+         todo el contenedor de la foto/nombre por su cuenta, así que aquí
+         no puede vivir el <h1> visible normal — se oculta visualmente
+         con .sr-only (sigue siendo legible por lectores de pantalla y
+         buscadores). -->
+    <h1 class="sr-only">
+      Pablo José Maqueda Andrés — Ficha del Real Oviedo | Sangre Carbayona
+    </h1>
+
+    <!-- Header (Rutas con ../) -->
+    <header class="main-header" id="header-placeholder"></header>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+      <div class="search-container">
+        <form class="search-form">
+          <input
+            type="text"
+            data-i18n="buscar"
+            placeholder="Buscar en la web..."
+            aria-label="Buscar en la web"
+          />
+          <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <button class="close-search" id="closeSearch">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Player Hero -->
+    <section class="player-hero">
+      <div class="player-hero-bg"><div class="bg-pattern"></div></div>
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="../index.html" data-i18n="nav_inicio">Inicio</a
+          ><span>/</span> <a href="#" data-i18n="nav_equipo">Equipo</a><span>/</span>
+          <a href="../primer-equipo.html" data-i18n="nav_primer_equipo"
+            >Primer Equipo</a
+          ><span>/</span>
+          <span class="current">Pablo José Maqueda Andrés</span>
+        </div>
+        <div class="player-hero-content" id="fichaJugadorContent"></div>
+      </div>
+    </section>
+
+    <!-- Stats Tabs -->
+    <section class="player-stats-section">
+      <div class="container">
+        <div class="stats-tabs">
+          <button
+            class="stats-tab active"
+            data-tab="Overview"
+            data-i18n="rendimiento"
+          >
+            Resumen
+          </button>
+          <button class="stats-tab" data-tab="Matches" data-i18n="partidos">
+            Partidos
+          </button>
+          <button class="stats-tab" data-tab="Career" data-i18n="historial">
+            Trayectoria
+          </button>
+        </div>
+        <div class="tab-content active" id="tabOverview"></div>
+        <div class="tab-content" id="tabMatches"></div>
+        <div class="tab-content" id="tabCareer"></div>
+      </div>
+    </section>
+
+    <!-- Lista ESTÁTICA de partidos (la escribe generador/generar.js a
+         partir de los datos). Está en el HTML servido para que Google la
+         lea sin ejecutar JavaScript y siga los enlaces a /partidos/. -->
+    <!-- Resumen ESTÁTICO en texto (lo escribe generador/generar.js).
+         Es contenido visible en el HTML servido: sin él, Google solo ve
+         una página casi vacía hasta ejecutar el JavaScript y suele
+         dejarla como "rastreada, actualmente sin indexar". -->
+    <section class="ficha-resumen-estatico">
+      <div class="container">
+        <div class="ficha-resumen-caja">
+          <h2><span data-en="Maqueda (Pablo José Maqueda Andrés) at Real Oviedo">Maqueda (Pablo José Maqueda Andrés) en el Real Oviedo</span></h2>
+          <p><span data-en="<strong>Pablo José Maqueda Andrés</strong>, known as <strong>Maqueda</strong>, was part of Real Oviedo's squad as centre forward in the 1996/97 season. With the club: 34 matches, 7 goals. Born in Barcelona on January 18, 1971."><strong>Pablo José Maqueda Andrés</strong>, conocido como <strong>Maqueda</strong>, formó parte de la plantilla del Real Oviedo como delantero centro en la temporada 1996/97. Con el club suma 34 partidos, 7 goles. Nació en Barcelona el 18 de enero de 1971.</span></p>
+          <p class="ficha-resumen-enlaces"><a href="../partidos/jugadores.html"><span data-en="All players and managers from A to Z">Todos los jugadores y entrenadores de la A a la Z</span></a> · <a href="../partidos/index.html"><span data-en="Real Oviedo results">Resultados del Real Oviedo</span></a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ficha-partidos-estaticos">
+      <div class="container">
+        <details>
+          <summary><span data-en="Matches by Pablo José Maqueda Andrés with Real Oviedo (34)">Partidos de Pablo José Maqueda Andrés con el Real Oviedo (34)</span></summary>
+          <ul>
+          <li><small data-en="1 Jun 1997">1 jun 1997</small><a href="../partidos/real-oviedo-sevilla-fc-1997-06-01.html">Real Oviedo 1-0 Sevilla F.C.</a></li>
+          <li><small data-en="25 May 1997">25 may 1997</small><a href="../partidos/cd-logrones-real-oviedo-1997-05-25.html">C.D. Logroñés 1-1 Real Oviedo</a></li>
+          <li><small data-en="17 Apr 1997">17 abr 1997</small><a href="../partidos/real-oviedo-racing-de-santander-1997-04-17.html">Real Oviedo 1-5 Racing de Santander</a></li>
+          <li><small data-en="14 Apr 1997">14 abr 1997</small><a href="../partidos/rcd-espanyol-real-oviedo-1997-04-14.html">R.C.D. Espanyol 2-0 Real Oviedo</a></li>
+          <li><small data-en="5 Apr 1997">5 abr 1997</small><a href="../partidos/real-oviedo-club-atletico-de-madrid-1997-04-05.html">Real Oviedo 4-1 Club Atlético de Madrid</a></li>
+          <li><small data-en="30 Mar 1997">30 mar 1997</small><a href="../partidos/real-oviedo-rayo-vallecano-1997-03-30.html">Real Oviedo 0-2 Rayo Vallecano</a></li>
+          <li><small data-en="22 Mar 1997">22 mar 1997</small><a href="../partidos/real-betis-real-oviedo-1997-03-22.html">Real Betis 4-0 Real Oviedo</a></li>
+          <li><small data-en="16 Mar 1997">16 mar 1997</small><a href="../partidos/real-oviedo-hercules-cf-1997-03-16.html">Real Oviedo 2-0 Hércules C.F.</a></li>
+          <li><small data-en="9 Mar 1997">9 mar 1997</small><a href="../partidos/rc-deportivo-de-la-coruna-real-oviedo-1997-03-09.html">R.C. Deportivo de La Coruña 3-0 Real Oviedo</a></li>
+          <li><small data-en="2 Mar 1997">2 mar 1997</small><a href="../partidos/real-oviedo-rc-celta-de-vigo-1997-03-02.html">Real Oviedo 2-1 R.C. Celta de Vigo</a></li>
+          <li><small data-en="23 Feb 1997">23 feb 1997</small><a href="../partidos/real-madrid-real-oviedo-1997-02-23.html">Real Madrid 6-1 Real Oviedo</a></li>
+          <li><small data-en="19 Feb 1997">19 feb 1997</small><a href="../partidos/real-oviedo-cf-extremadura-1997-02-19.html">Real Oviedo 0-0 C.F. Extremadura</a></li>
+          <li><small data-en="16 Feb 1997">16 feb 1997</small><a href="../partidos/athletic-club-real-oviedo-1997-02-16.html">Athletic Club 3-2 Real Oviedo</a></li>
+          <li><small data-en="9 Feb 1997">9 feb 1997</small><a href="../partidos/real-oviedo-real-valladolid-1997-02-09.html">Real Oviedo 1-1 Real Valladolid</a></li>
+          <li><small data-en="2 Feb 1997">2 feb 1997</small><a href="../partidos/fc-barcelona-real-oviedo-1997-02-02.html">F.C. Barcelona 2-2 Real Oviedo</a></li>
+          <li><small data-en="26 Jan 1997">26 ene 1997</small><a href="../partidos/real-sporting-de-gijon-real-oviedo-1997-01-26.html">Real Sporting de Gijón 0-0 Real Oviedo</a></li>
+          <li><small data-en="19 Jan 1997">19 ene 1997</small><a href="../partidos/real-oviedo-valencia-cf-1997-01-19.html">Real Oviedo 3-0 Valencia C.F.</a></li>
+          <li><small data-en="15 Jan 1997">15 ene 1997</small><a href="../partidos/sd-compostela-real-oviedo-1997-01-15.html">S.D. Compostela 3-0 Real Oviedo</a></li>
+          <li><small data-en="12 Jan 1997">12 ene 1997</small><a href="../partidos/sevilla-fc-real-oviedo-1997-01-12.html">Sevilla F.C. 2-1 Real Oviedo</a></li>
+          <li><small data-en="8 Jan 1997">8 ene 1997</small><a href="../partidos/real-oviedo-sd-compostela-1997-01-08.html">Real Oviedo 1-0 S.D. Compostela</a></li>
+          <li><small data-en="5 Jan 1997">5 ene 1997</small><a href="../partidos/real-oviedo-cd-logrones-1997-01-05.html">Real Oviedo 2-1 C.D. Logroñés</a></li>
+          <li><small data-en="22 Dec 1996">22 dic 1996</small><a href="../partidos/sd-compostela-real-oviedo-1996-12-22.html">S.D. Compostela 0-2 Real Oviedo</a></li>
+          <li><small data-en="8 Dec 1996">8 dic 1996</small><a href="../partidos/real-oviedo-cd-tenerife-1996-12-08.html">Real Oviedo 1-3 C.D. Tenerife</a></li>
+          <li><small data-en="1 Dec 1996">1 dic 1996</small><a href="../partidos/real-zaragoza-real-oviedo-1996-12-01.html">Real Zaragoza 1-0 Real Oviedo</a></li>
+          <li><small data-en="27 Nov 1996">27 nov 1996</small><a href="../partidos/real-oviedo-real-aviles-industrial-cf-1996-11-27.html">Real Oviedo 3-0 Real Avilés Industrial C.F.</a></li>
+          <li><small data-en="24 Nov 1996">24 nov 1996</small><a href="../partidos/real-oviedo-real-sociedad-1996-11-24.html">Real Oviedo 0-0 Real Sociedad</a></li>
+          <li><small data-en="17 Nov 1996">17 nov 1996</small><a href="../partidos/racing-de-santander-real-oviedo-1996-11-17.html">Racing de Santander 1-0 Real Oviedo</a></li>
+          <li><small data-en="13 Oct 1996">13 oct 1996</small><a href="../partidos/real-oviedo-rc-deportivo-de-la-coruna-1996-10-13.html">Real Oviedo 0-1 R.C. Deportivo de La Coruña</a></li>
+          <li><small data-en="2 Oct 1996">2 oct 1996</small><a href="../partidos/rc-celta-de-vigo-real-oviedo-1996-10-02.html">R.C. Celta de Vigo 3-1 Real Oviedo</a></li>
+          <li><small data-en="29 Sep 1996">29 sep 1996</small><a href="../partidos/real-oviedo-real-madrid-1996-09-29.html">Real Oviedo 2-3 Real Madrid</a></li>
+          <li><small data-en="22 Sep 1996">22 sep 1996</small><a href="../partidos/cf-extremadura-real-oviedo-1996-09-22.html">C.F. Extremadura 0-2 Real Oviedo</a></li>
+          <li><small data-en="15 Sep 1996">15 sep 1996</small><a href="../partidos/real-oviedo-athletic-club-1996-09-15.html">Real Oviedo 2-0 Athletic Club</a></li>
+          <li><small data-en="8 Sep 1996">8 sep 1996</small><a href="../partidos/real-valladolid-real-oviedo-1996-09-08.html">Real Valladolid 0-1 Real Oviedo</a></li>
+          <li><small data-en="1 Sep 1996">1 sep 1996</small><a href="../partidos/real-oviedo-fc-barcelona-1996-09-01.html">Real Oviedo 2-4 F.C. Barcelona</a></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer" id="footer-placeholder"></footer>
+
+    <!-- Scripts (Rutas con ../) -->
+    <script src="../js/i18n.js?nocache=20261223v1"></script>
+    <script src="../js/data-club.js?nocache=20261223v1"></script>
+    <script src="../js/data-jugadores.js?nocache=20261223v1"></script>
+    <script src="../js/busqueda.js?nocache=20261223v1"></script>
+    <script src="../js/data-temporada-actual.js?nocache=20261223v1"></script>
+    <script src="../js/data-historico.js?nocache=20261223v1"></script>
+    <script src="../js/data-utils.js?nocache=20261223v1"></script>
+    <script src="../js/data-indice-partidos.js?nocache=20261223v1"></script>
+    <script src="../js/data-resumenes.js?nocache=20261223v1"></script>
+    <script src="../js/app.js?nocache=20261223v1"></script>
+    <script src="../js/script.js?nocache=20261223v1"></script>
+    <script src="../js/main.js?nocache=20261223v1"></script>
+  </body>
+</html>
