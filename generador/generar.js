@@ -385,6 +385,7 @@ function generarHtmlFicha(jugador, temporadaId, slug) {
 
   return template
     .replace(/\{\{NOMBRE_CORTO\}\}/g, PC.escaparHtml((jugador.apodo || '').trim() || nombreMostrar))
+    .replace(/\{\{NOMBRE_JS\}\}/g, () => String(nombreMostrar).replace(/['\\]/g, '\\$&'))
     .replace(/\{\{NOMBRE\}\}/g, nombreMostrar)
     .replace(/\{\{IMAGEN\}\}/g, imagenMostrar)
     .replace(/\{\{ID\}\}/g, jugador.codigo)
@@ -516,6 +517,7 @@ Object.entries(mapaEntrenadores).forEach(([slug, { miembro, temporadaId }]) => {
 
   let htmlContent = template
     .replace(/\{\{NOMBRE_CORTO\}\}/g, PC.escaparHtml((maestro.apodo || '').trim() || nombre))
+    .replace(/\{\{NOMBRE_JS\}\}/g, () => String(nombre).replace(/['\\]/g, '\\$&'))
     .replace(/\{\{NOMBRE\}\}/g, nombre)
     .replace(/\{\{IMAGEN\}\}/g, imagen)
     .replace(/\{\{ID\}\}/g, String(entId))

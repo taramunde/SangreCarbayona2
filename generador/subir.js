@@ -16,6 +16,9 @@
  *    enseña para que lo mires, pero no para la subida.
  * 4. Genera fichas, páginas de partidos y sitemap YA sobre esa versión
  *    al día, para que no choquen con las que hay en GitHub.
+ * 4b. Revisa el proyecto entero (ver revisar-todo.js). Si hay algún fallo
+ *    GRAVE, se para sin subir nada y explica qué pasa y cómo arreglarlo.
+ *    Para subir igualmente en una urgencia: npm run subir -- --sin-revisar
  * 5. Hace commit y sube.
  *
  * Si mientras tanto alguien subió algo y vuelve a haber choque SOLO en
@@ -196,6 +199,22 @@ async function main() {
 
   // 4. Generar sobre la versión al día.
   generar();
+
+  // 4b. Revisión completa: con un fallo grave no se sube nada.
+  if (process.argv.includes('--sin-revisar')) {
+    console.log('\n⚠ Subiendo SIN revisar el proyecto (--sin-revisar).');
+  } else {
+    console.log('\n▶ Revisando todo el proyecto…');
+    try {
+      run('node generador/revisar-todo.js');
+    } catch (e) {
+      parar(
+        'No se ha subido nada: la revisión ha encontrado fallos graves (mira arriba).\n' +
+          '  Pásale la lista a Claude: te dirá la mejor solución de cada uno y los\n' +
+          '  arreglará cuando los apruebes. Después, vuelve a hacer npm run subir.',
+      );
+    }
+  }
 
   // 5. Commit (si hay algo) y subida, con reintento si GitHub cambió entretanto.
   run('git add -A', { silencio: true });

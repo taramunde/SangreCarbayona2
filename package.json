@@ -5,6 +5,7 @@
   "scripts": {
     "generar": "node generador/generar-partidos.js && node generador/generar.js && node generador/generar-sitemap.js && node generador/generar-previa-partido.js && node generador/generar-fotos-campos.js && node generador/generar-imagenes-puzzle.js && node generador/generar-ligas-copas.js",
     "fotos-campos": "node generador/generar-fotos-campos.js",
+    "revisar": "node generador/revisar-todo.js",
     "subir": "node generador/subir.js",
     "forzar": "node generador/generar-partidos.js && node generador/generar.js && node generador/generar-sitemap.js && git add . && git commit -m \"Subida forzada\" && git push origin main --force",
     "ordenar-jugadores": "node generador/ordenar-jugadores.js",
@@ -23,6 +24,7 @@
   "license": "ISC",
   "devDependencies": {
     "exceljs": "^4.4.0",
+    "playwright-core": "^1.66.1",
     "prettier": "^3.8.3",
     "sharp": "^0.34.5"
   }

@@ -44,6 +44,7 @@ cambiar los valores.
 21. [Precedentes contra el rival](#21-precedentes-contra-el-rival)
 22. [Revisar que cada partido diga lo mismo en todas las fichas](#22-revisar-que-cada-partido-diga-lo-mismo-en-todas-las-fichas)
 23. [Peñas](#23-peñas)
+24. [Revisar todo antes de subir](#24-revisar-todo-antes-de-subir)
 
 ---
 
@@ -681,6 +682,7 @@ En la carpeta del proyecto, por terminal:
 |---|---|
 | `npm run generar` | Regenera las páginas de partidos (`/partidos/`), las fichas y el sitemap a partir de los datos, sin subir nada a GitHub. Úsalo para previsualizar en local. |
 | `npm run subir` | Primero descarga lo nuevo de GitHub, corrige solo lo seguro de `revisar-partidos` (sección 22), luego genera, hace commit y sube. El comando normal del día a día. |
+| `npm run revisar` | Revisa el proyecto entero y explica cada fallo y su solución, sin cambiar nada (sección 24). `subir` ya lo hace solo. |
 | `npm run forzar` | Como `subir`, pero con `git push --force`. Solo si sabes lo que haces — sobrescribe lo que haya en GitHub. |
 | `node generador/generar-derbis.js` | Regenera las fichas de derbis. **No** está incluido en `generar`/`subir`: hay que ejecutarlo aparte si has tocado `data-derbis.js`, antes de subir. |
 
@@ -1010,3 +1012,31 @@ bloque parecido y cambia los valores; lo que no sepas, déjalo fuera.
 - Se puede enlazar a un municipio con `penas.html?municipio=Gijón` y a
   una peña concreta con `penas.html#pena-{codigo}`.
 
+---
+
+## 24. Revisar todo antes de subir
+
+`npm run subir` revisa el proyecto entero justo antes de subir. También
+se puede lanzar suelto:
+
+```
+npm run revisar                      (todo)
+npm run revisar -- --sin-navegador   (sin abrir páginas, más rápido)
+npm run revisar -- --completo        (lista entera, sin recortar)
+```
+
+Dice dónde está cada fallo, qué pasa y qué solución propone. **No cambia
+nada.** Hay dos niveles:
+
+- **✖ Grave**: código mal escrito, conflictos de git, archivos que no
+  existen, jugadores sin ficha maestra, páginas que dan error al abrirse.
+  `npm run subir` se para y no sube nada.
+- **⚠ Aviso**: conviene mirarlo, pero no impide subir.
+
+Para abrir las páginas usa Edge o Chrome; hace falta `npm install` una vez.
+
+En una urgencia se puede subir sin revisar con
+`npm run subir -- --sin-revisar`.
+
+> No detecta todo: algo que funciona pero se ve mal, o un dato equivocado
+> que está igual en todas partes, no lo ve.
