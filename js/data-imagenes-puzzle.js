@@ -188,6 +188,12 @@ window.IMAGENES_PUZZLE = [
   "img": "img/temporadas/1996-97.webp"
  },
  {
+  "id": "plantillas-1995-96",
+  "titulo": "Plantilla 1995/96",
+  "categoria": "Plantillas",
+  "img": "img/temporadas/1995-96.webp"
+ },
+ {
   "id": "campos-carlostartiere",
   "titulo": "Estadio Carlos Tartiere",
   "categoria": "Campos",
