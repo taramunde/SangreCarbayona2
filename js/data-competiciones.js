@@ -18832,6 +18832,44 @@ CLUB_DATA.historicoCompeticiones = {
         },
       ],
     },
+    '1994-95': {
+      jornadas: [
+        {
+          numero: 'Treintaidosavos de Final (Ida)',
+          fecha: '5 ENE',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'S.D. Compostela',
+              golesLocal: 1,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Fabiano', minuto: "26'", equipo: 'visitante' },
+                { jugador: 'Oli', minuto: "41'", equipo: 'local', codigo: 'oliverio-jesus-alvarez-gonzalez' },
+                { jugador: 'Abadía', minuto: "60'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Treintaidosavos de Final (Vuelta)',
+          fecha: '11 ENE',
+          partidos: [
+            {
+              local: 'S.D. Compostela',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Paniagua', minuto: "22'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+      ],
+    },
   },
   'copa-rfef': {
     '2007-08': {
