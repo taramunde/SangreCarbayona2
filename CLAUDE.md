@@ -18,6 +18,25 @@
 Lo único que se corrige sin preguntar es lo que ya hace solo
 `npm run subir` (`revisar-partidos --aplicar` y ordenar jugadores).
 
+## Cómo revisar el código
+
+Al revisar código, porque Taramunde lo pida o antes de subir cambios, busca
+por este orden:
+
+1. Errores reales y casos límite: datos vacíos, cargas que fallan, `codigo`
+   que no existe, jugadores distintos con el mismo apodo.
+2. Datos que no coinciden entre archivos, páginas sin regenerar y enlaces
+   rotos.
+3. Seguridad: textos metidos con `innerHTML` sin limpiar y claves o datos
+   privados a la vista.
+4. Textos sin traducir en `i18n.js`.
+5. Velocidad, vista en móvil y accesibilidad.
+
+De cada fallo indica la gravedad (alta, media o baja), el archivo y la
+línea, y ordénalos de más a menos grave. Omite los apartados sin fallos y no
+comentes el estilo salvo que dificulte el mantenimiento. Distingue lo que has
+comprobado ejecutándolo de lo que solo has leído y, si dudas, dilo.
+
 ## Datos
 
 - No inventes ni cambies un dato (goles, minutos, fechas, dorsales…) sin una
