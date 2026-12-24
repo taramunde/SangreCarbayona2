@@ -176,7 +176,7 @@ CLUB_DATA.campos = [
   { id: 'sa-plana', nombres: [{ nombre: "Camp de Sa Plana" }], ciudad: 'Andrache', provincia: 'Baleares', lat: 39.59677, lon: 2.42363, aprox: true },
   { id: 'can-misses', nombres: [{ nombre: "Estadio de Can Misses" }], ciudad: 'Ibiza', provincia: 'Baleares', lat: 38.9131, lon: 1.4236 },
   { id: 'estadi-nacional-andorra', nombres: [{ nombre: "Estadi Nacional" }], ciudad: 'Andorra la Vieja', provincia: 'Andorra', lat: 42.50466, lon: 1.51758 },
-  { id: 'mestalla', nombres: [{ nombre: "Estadio de Mestalla" }], ciudad: 'Valencia', provincia: 'Valencia', lat: 39.47472, lon: -0.35833 },
+  { id: 'mestalla', nombres: [{ nombre: "Campo de Mestalla", hasta: '1969-12-31' }, { nombre: "Estadio Luis Casanova", desde: '1970-01-01', hasta: '1994-12-31' }, { nombre: "Camp de Mestalla", desde: '1995-01-01' }], ciudad: 'Valencia', provincia: 'Valencia', lat: 39.47472, lon: -0.35833 },
   { id: 'ciutat-de-valencia', nombres: [{ nombre: "Estadi Ciutat de València" }], ciudad: 'Valencia', provincia: 'Valencia', lat: 39.49464, lon: -0.36386 },
   { id: 'la-ceramica', nombres: [{ nombre: "El Madrigal", hasta: '2017-01-07' }, { nombre: "Estadio de la Cerámica", desde: '2017-01-08' }], ciudad: 'Villarreal', provincia: 'Castellón', lat: 39.94421, lon: -0.1034 },
   { id: 'mini-estadi-villarreal', nombres: [{ nombre: "Mini Estadi (Ciudad Deportiva del Villarreal)" }], ciudad: 'Villarreal', provincia: 'Castellón', lat: 39.9535, lon: -0.1165, aprox: true },
