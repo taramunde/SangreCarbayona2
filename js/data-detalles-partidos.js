@@ -196,11 +196,14 @@ CLUB_DATA.detallesPartidos = {
   '1995-01-05': {
     estadio: 'Carlos Tartiere',
     arbitro: 'Santamaría Uzqueda',
+    espectadores: 5313,
     tarjetas: [
-      { jugador: 'Rivas', minuto: '', tipo: 'doble', equipo: 'local', minuto2: "90'", codigo: 'antonio-rivas-martinez' },
-      { jugador: 'Nacho', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
-      { jugador: 'Lekumberri', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
-      { jugador: 'Fabiano', minuto: '', tipo: 'doble', equipo: 'visitante', minuto2: "62'" },
+      { jugador: 'Rivas', minuto: "51'", tipo: 'doble', equipo: 'local', minuto2: "90'", codigo: 'antonio-rivas-martinez' },
+      { jugador: 'Sietes', minuto: "62'", tipo: 'amarilla', equipo: 'local', codigo: 'jose-manuel-suarez-rivas' },
+      { jugador: 'Nacho', minuto: "34'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Fabiano', minuto: "44'", tipo: 'doble', equipo: 'visitante', minuto2: "61'" },
+      { jugador: 'Christensen', minuto: "51'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Lekumberri', minuto: "61'", tipo: 'amarilla', equipo: 'visitante' },
     ],
   },
   '1995-01-08': {
@@ -217,6 +220,7 @@ CLUB_DATA.detallesPartidos = {
   '1995-01-11': {
     estadio: 'Multiusos de San Lázaro',
     arbitro: 'Rubio Valdivieso',
+    espectadores: 11000,
     tarjetas: [
       { jugador: 'Toño Castro', minuto: '', tipo: 'amarilla', equipo: 'local' },
       { jugador: 'Goyo', minuto: '', tipo: 'amarilla', equipo: 'local' },
@@ -316,6 +320,7 @@ CLUB_DATA.detallesPartidos = {
   '1995-03-04': {
     estadio: 'Carlos Tartiere',
     arbitro: 'Núñez Manrique',
+    espectadores: 10101,
     tarjetas: [
       { jugador: 'Armando', minuto: "26'", tipo: 'amarilla', equipo: 'local', codigo: 'armando-alvarez-alvarez' },
       { jugador: 'Giner', minuto: "30'", tipo: 'doble', equipo: 'visitante', minuto2: "33'" },
@@ -362,6 +367,7 @@ CLUB_DATA.detallesPartidos = {
   '1995-04-09': {
     estadio: 'José Zorrilla',
     arbitro: 'Juan Manuel Brito Arceo',
+    espectadores: 20000,
     tarjetas: [
       { jugador: 'Ramón', minuto: '', tipo: 'amarilla', equipo: 'local' },
       { jugador: 'Nilson', minuto: '', tipo: 'amarilla', equipo: 'local' },
@@ -383,12 +389,12 @@ CLUB_DATA.detallesPartidos = {
   '1995-04-23': {
     estadio: 'Riazor',
     arbitro: 'Gómez López',
+    espectadores: 25000,
     tarjetas: [
-      { jugador: 'Fran', minuto: '', tipo: 'amarilla', equipo: 'local' },
-      { jugador: 'Cristóbal', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'cristobal-parralo-aguilera' },
-      { jugador: 'Rivas', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'antonio-rivas-martinez' },
-      { jugador: 'Armando', minuto: '', tipo: 'doble', equipo: 'visitante', minuto2: "61'", codigo: 'armando-alvarez-alvarez' },
-      { jugador: 'Oli', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'oliverio-jesus-alvarez-gonzalez' },
+      { jugador: 'Fran', minuto: "53'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Oli', minuto: "13'", tipo: 'amarilla', equipo: 'visitante', codigo: 'oliverio-jesus-alvarez-gonzalez' },
+      { jugador: 'Armando', minuto: "41'", tipo: 'doble', equipo: 'visitante', minuto2: "60'", codigo: 'armando-alvarez-alvarez' },
+      { jugador: 'Cristóbal', minuto: "56'", tipo: 'amarilla', equipo: 'visitante', codigo: 'cristobal-parralo-aguilera' },
     ],
   },
   '1995-04-30': {
@@ -484,6 +490,7 @@ CLUB_DATA.detallesPartidos = {
   '1995-06-18': {
     estadio: 'El Sardinero',
     arbitro: 'Marín López',
+    espectadores: 20000,
     tarjetas: [
       { jugador: 'Iñaki', minuto: "89'", tipo: 'amarilla', equipo: 'local' },
       { jugador: 'Merino', minuto: "63'", tipo: 'amarilla', equipo: 'local' },
