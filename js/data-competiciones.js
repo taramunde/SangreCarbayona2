@@ -18845,7 +18845,7 @@ CLUB_DATA.historicoCompeticiones = {
               golesVisitante: 2,
               estado: 'finalizado',
               goleadores: [
-                { jugador: 'Fabiano', minuto: "26'", equipo: 'visitante' },
+                { jugador: 'Fabiano', minuto: "25'", equipo: 'visitante' },
                 { jugador: 'Oli', minuto: "41'", equipo: 'local', codigo: 'oliverio-jesus-alvarez-gonzalez' },
                 { jugador: 'Abadía', minuto: "60'", equipo: 'visitante' },
               ],
@@ -18863,7 +18863,7 @@ CLUB_DATA.historicoCompeticiones = {
               golesVisitante: 0,
               estado: 'finalizado',
               goleadores: [
-                { jugador: 'Paniagua', minuto: "22'", equipo: 'local' },
+                { jugador: 'Paniagua', minuto: "21'", equipo: 'local' },
               ],
             },
           ],

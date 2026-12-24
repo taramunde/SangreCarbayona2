@@ -5608,7 +5608,7 @@ CLUB_DATA.primeraDivisionHistorico = {
             estado: 'finalizado',
             goleadores: [
               { jugador: 'Nilson', minuto: "17'", equipo: 'local' },
-              { jugador: 'Oli', minuto: "66'", equipo: 'visitante', codigo: 'oliverio-jesus-alvarez-gonzalez' },
+              { jugador: 'Oli', minuto: "65'", equipo: 'visitante', codigo: 'oliverio-jesus-alvarez-gonzalez' },
               { jugador: 'Urban', minuto: "73'", equipo: 'local' },
             ],
           },
@@ -5641,7 +5641,7 @@ CLUB_DATA.primeraDivisionHistorico = {
             goleadores: [
               { jugador: 'Julio Salinas', minuto: "35'", equipo: 'local' },
               { jugador: 'Bebeto', minuto: "39'", equipo: 'local' },
-              { jugador: 'Oli', minuto: "47'", equipo: 'visitante', codigo: 'oliverio-jesus-alvarez-gonzalez' },
+              { jugador: 'Oli', minuto: "48'", equipo: 'visitante', codigo: 'oliverio-jesus-alvarez-gonzalez' },
               { jugador: 'Prosinečki', minuto: "85'", equipo: 'visitante', codigo: 'robert-prosinecki' },
             ],
           },
@@ -5780,7 +5780,7 @@ CLUB_DATA.primeraDivisionHistorico = {
             estado: 'finalizado',
             goleadores: [
               { jugador: 'Popov', minuto: "36'", equipo: 'local' },
-              { jugador: 'Radchenko', minuto: "80'", equipo: 'local' },
+              { jugador: 'Radchenko', minuto: "85'", equipo: 'local' },
             ],
           },
         ],

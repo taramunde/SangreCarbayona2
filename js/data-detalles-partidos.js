@@ -388,7 +388,7 @@ CLUB_DATA.detallesPartidos = {
   },
   '1995-04-23': {
     estadio: 'Riazor',
-    arbitro: 'Gómez López',
+    arbitro: 'Alonso Gómez López',
     espectadores: 25000,
     tarjetas: [
       { jugador: 'Fran', minuto: "53'", tipo: 'amarilla', equipo: 'local' },
