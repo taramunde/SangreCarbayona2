@@ -200,6 +200,12 @@ window.IMAGENES_PUZZLE = [
   "img": "img/temporadas/1994-95.webp"
  },
  {
+  "id": "plantillas-1993-94",
+  "titulo": "Plantilla 1993/94",
+  "categoria": "Plantillas",
+  "img": "img/temporadas/1993-94.webp"
+ },
+ {
   "id": "campos-carlostartiere",
   "titulo": "Estadio Carlos Tartiere",
   "categoria": "Campos",

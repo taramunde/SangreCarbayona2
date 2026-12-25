@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Viti (Víctor Manuel García Rodríguez) – Portero del Real Oviedo | Sangre Carbayona</title>
+
+    <!-- Rutas ajustadas con ../ para salir de la carpeta fichas -->
+    <link
+      rel="icon"
+      type="image/webp"
+      href="../img/varios/LogoSangreCarbayona.webp"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/ficha-jugador-styles.css" />
+    <link rel="stylesheet" href="../css/partidos.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Ajuste uniforme de fotos de jugadores -->
+    <style>
+      .player-main-photo,
+      .squad-image img,
+      .player-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 15%;
+        filter: brightness(1.08) contrast(0.95); /* compensa el oscurecimiento visual por scale + sombras */
+      }
+
+      .player-photo-wrapper {
+        overflow: hidden;
+      }
+
+      .player-main-photo {
+        height: 100%;
+      }
+    </style>
+
+    <!-- ============================================================
+         META OPEN GRAPH — URLs ABSOLUTAS para WhatsApp / Telegram
+         ============================================================ -->
+    <meta
+      name="description"
+      content="Viti (Víctor Manuel García Rodríguez), portero del Real Oviedo (1993/94): 39 partidos. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta property="og:title" content="Viti - Real Oviedo" />
+    <meta
+      property="og:description"
+      content="Viti (Víctor Manuel García Rodríguez), portero del Real Oviedo (1993/94): 39 partidos. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta property="og:image" content="https://i.ibb.co/BH5xk0Js/Viti-PNG.webp" />
+    <meta property="og:image:alt" content="Foto de Viti - Real Oviedo" />
+    <meta
+      property="og:url"
+      content="https://taramunde.github.io/SangreCarbayona2/fichas/victor-manuel-garcia-rodriguez.html"
+    />
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Sangre Carbayona" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Viti - Real Oviedo" />
+    <meta
+      name="twitter:description"
+      content="Viti (Víctor Manuel García Rodríguez), portero del Real Oviedo (1993/94): 39 partidos. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta name="twitter:image" content="https://i.ibb.co/BH5xk0Js/Viti-PNG.webp" />
+
+    <!-- ============================================================
+         CANONICAL: las fichas históricas con sufijo de temporada
+         (ej: alvaro-lemos-2024-25.html) tienen el mismo contenido que
+         la ficha sin sufijo del mismo jugador. Sin esta etiqueta,
+         Google las trataría como contenido duplicado. https://taramunde.github.io/SangreCarbayona2/fichas/victor-manuel-garcia-rodriguez.html
+         siempre apunta a la versión sin sufijo, tanto si esta página
+         ES esa versión canónica como si es una variante histórica.
+         ============================================================ -->
+    <link rel="canonical" href="https://taramunde.github.io/SangreCarbayona2/fichas/victor-manuel-garcia-rodriguez.html" />
+
+    <!-- Datos estructurados (JSON-LD) para resultados enriquecidos
+         de Google al buscar el nombre del jugador. El objeto completo
+         lo construye generador/generar.js (ver construirJsonLdPersona),
+         para poder omitir con seguridad los campos que no tengamos
+         confirmados en vez de dejarlos vacíos o inventados. -->
+    <script type="application/ld+json">
+      {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Víctor Manuel García Rodríguez",
+  "url": "https://taramunde.github.io/SangreCarbayona2/fichas/victor-manuel-garcia-rodriguez.html",
+  "image": "https://i.ibb.co/BH5xk0Js/Viti-PNG.webp",
+  "jobTitle": "Portero",
+  "birthDate": "1959-07-09",
+  "height": "1.86 m",
+  "nationality": "Española",
+  "birthPlace": {
+    "@type": "Place",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Pruvia de Arriba",
+      "addressRegion": "Asturias"
+    }
+  },
+  "memberOf": {
+    "@type": "SportsTeam",
+    "name": "Real Oviedo",
+    "sport": "Fútbol"
+  }
+}
+    </script>
+
+    <link rel="preconnect" href="https://i.ibb.co/BH5xk0Js/Viti-PNG.webp" />
+
+    <!-- Datos inyectados para que app.js funcione -->
+    <script>
+      window.PLAYER_DATA_STATIC = {
+        id: 'victor-manuel-garcia-rodriguez',
+        season: '1993-94',
+        nombre: 'Víctor Manuel García Rodríguez',
+        imagen: 'https://i.ibb.co/BH5xk0Js/Viti-PNG.webp',
+        posicion: 'Portero',
+        codigo: 'victor-manuel-garcia-rodriguez-1993-94',
+      };
+    </script>
+  </head>
+  <body>
+    <!-- Título real en el HTML servido, para que los buscadores lo vean
+         sin depender de que se ejecute el JavaScript: app.js reemplaza
+         todo el contenedor de la foto/nombre por su cuenta, así que aquí
+         no puede vivir el <h1> visible normal — se oculta visualmente
+         con .sr-only (sigue siendo legible por lectores de pantalla y
+         buscadores). -->
+    <h1 class="sr-only">
+      Víctor Manuel García Rodríguez — Ficha del Real Oviedo | Sangre Carbayona
+    </h1>
+
+    <!-- Header (Rutas con ../) -->
+    <header class="main-header" id="header-placeholder"></header>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+      <div class="search-container">
+        <form class="search-form">
+          <input
+            type="text"
+            data-i18n="buscar"
+            placeholder="Buscar en la web..."
+            aria-label="Buscar en la web"
+          />
+          <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <button class="close-search" id="closeSearch">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Player Hero -->
+    <section class="player-hero">
+      <div class="player-hero-bg"><div class="bg-pattern"></div></div>
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="../index.html" data-i18n="nav_inicio">Inicio</a
+          ><span>/</span> <a href="#" data-i18n="nav_equipo">Equipo</a><span>/</span>
+          <a href="../primer-equipo.html" data-i18n="nav_primer_equipo"
+            >Primer Equipo</a
+          ><span>/</span>
+          <span class="current">Víctor Manuel García Rodríguez</span>
+        </div>
+        <div class="player-hero-content" id="fichaJugadorContent"></div>
+      </div>
+    </section>
+
+    <!-- Stats Tabs -->
+    <section class="player-stats-section">
+      <div class="container">
+        <div class="stats-tabs">
+          <button
+            class="stats-tab active"
+            data-tab="Overview"
+            data-i18n="rendimiento"
+          >
+            Resumen
+          </button>
+          <button class="stats-tab" data-tab="Matches" data-i18n="partidos">
+            Partidos
+          </button>
+          <button class="stats-tab" data-tab="Career" data-i18n="historial">
+            Trayectoria
+          </button>
+        </div>
+        <div class="tab-content active" id="tabOverview"></div>
+        <div class="tab-content" id="tabMatches"></div>
+        <div class="tab-content" id="tabCareer"></div>
+      </div>
+    </section>
+
+    <!-- Lista ESTÁTICA de partidos (la escribe generador/generar.js a
+         partir de los datos). Está en el HTML servido para que Google la
+         lea sin ejecutar JavaScript y siga los enlaces a /partidos/. -->
+    <!-- Resumen ESTÁTICO en texto (lo escribe generador/generar.js).
+         Es contenido visible en el HTML servido: sin él, Google solo ve
+         una página casi vacía hasta ejecutar el JavaScript y suele
+         dejarla como "rastreada, actualmente sin indexar". -->
+    <section class="ficha-resumen-estatico">
+      <div class="container">
+        <div class="ficha-resumen-caja">
+          <h2><span data-en="Viti (Víctor Manuel García Rodríguez) at Real Oviedo">Viti (Víctor Manuel García Rodríguez) en el Real Oviedo</span></h2>
+          <p><span data-en="<strong>Víctor Manuel García Rodríguez</strong>, known as <strong>Viti</strong>, was part of Real Oviedo's squad as goalkeeper in the 1993/94 season. With the club: 39 matches. Born in Pruvia de Arriba (Asturias) on July 9, 1959."><strong>Víctor Manuel García Rodríguez</strong>, conocido como <strong>Viti</strong>, formó parte de la plantilla del Real Oviedo como portero en la temporada 1993/94. Con el club suma 39 partidos. Nació en Pruvia de Arriba (Asturias) el 9 de julio de 1959.</span></p>
+          <p class="ficha-resumen-enlaces"><a href="../partidos/jugadores.html"><span data-en="All players and managers from A to Z">Todos los jugadores y entrenadores de la A a la Z</span></a> · <a href="../partidos/index.html"><span data-en="Real Oviedo results">Resultados del Real Oviedo</span></a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ficha-partidos-estaticos">
+      <div class="container">
+        <details>
+          <summary><span data-en="Matches by Víctor Manuel García Rodríguez with Real Oviedo (39)">Partidos de Víctor Manuel García Rodríguez con el Real Oviedo (39)</span></summary>
+          <ul>
+          <li><small data-en="3 Apr 1994">3 abr 1994</small><a href="../partidos/real-oviedo-rc-deportivo-de-la-coruna-1994-04-03.html">Real Oviedo 2-5 R.C. Deportivo de La Coruña</a></li>
+          <li><small data-en="27 Mar 1994">27 mar 1994</small><a href="../partidos/real-valladolid-real-oviedo-1994-03-27.html">Real Valladolid 0-0 Real Oviedo</a></li>
+          <li><small data-en="20 Mar 1994">20 mar 1994</small><a href="../partidos/real-oviedo-ca-osasuna-1994-03-20.html">Real Oviedo 1-0 C.A. Osasuna</a></li>
+          <li><small data-en="13 Mar 1994">13 mar 1994</small><a href="../partidos/real-zaragoza-real-oviedo-1994-03-13.html">Real Zaragoza 2-1 Real Oviedo</a></li>
+          <li><small data-en="6 Mar 1994">6 mar 1994</small><a href="../partidos/real-oviedo-fc-barcelona-1994-03-06.html">Real Oviedo 1-3 F.C. Barcelona</a></li>
+          <li><small data-en="27 Feb 1994">27 feb 1994</small><a href="../partidos/albacete-balompie-real-oviedo-1994-02-27.html">Albacete Balompié 5-0 Real Oviedo</a></li>
+          <li><small data-en="23 Feb 1994">23 feb 1994</small><a href="../partidos/real-oviedo-real-sociedad-1994-02-23.html">Real Oviedo 2-1 Real Sociedad</a></li>
+          <li><small data-en="20 Feb 1994">20 feb 1994</small><a href="../partidos/sevilla-fc-real-oviedo-1994-02-20.html">Sevilla F.C. 2-0 Real Oviedo</a></li>
+          <li><small data-en="13 Feb 1994">13 feb 1994</small><a href="../partidos/real-oviedo-real-madrid-1994-02-13.html">Real Oviedo 0-1 Real Madrid</a></li>
+          <li><small data-en="6 Feb 1994">6 feb 1994</small><a href="../partidos/real-sporting-de-gijon-real-oviedo-1994-02-06.html">Real Sporting de Gijón 0-0 Real Oviedo</a></li>
+          <li><small data-en="2 Feb 1994">2 feb 1994</small><a href="../partidos/rc-celta-de-vigo-real-oviedo-1994-02-02.html">R.C. Celta de Vigo 5-0 Real Oviedo</a></li>
+          <li><small data-en="30 Jan 1994">30 ene 1994</small><a href="../partidos/real-oviedo-rc-celta-de-vigo-1994-01-30.html">Real Oviedo 1-0 R.C. Celta de Vigo</a></li>
+          <li><small data-en="27 Jan 1994">27 ene 1994</small><a href="../partidos/real-oviedo-rc-celta-de-vigo-1994-01-27.html">Real Oviedo 1-0 R.C. Celta de Vigo</a></li>
+          <li><small data-en="23 Jan 1994">23 ene 1994</small><a href="../partidos/valencia-cf-real-oviedo-1994-01-23.html">Valencia C.F. 2-2 Real Oviedo</a></li>
+          <li><small data-en="16 Jan 1994">16 ene 1994</small><a href="../partidos/cd-logrones-real-oviedo-1994-01-16.html">C.D. Logroñés 2-2 Real Oviedo</a></li>
+          <li><small data-en="12 Jan 1994">12 ene 1994</small><a href="../partidos/real-oviedo-rc-deportivo-de-la-coruna-1994-01-12.html">Real Oviedo 0-1 R.C. Deportivo de La Coruña</a></li>
+          <li><small data-en="9 Jan 1994">9 ene 1994</small><a href="../partidos/real-oviedo-rayo-vallecano-1994-01-09.html">Real Oviedo 5-0 Rayo Vallecano</a></li>
+          <li><small data-en="5 Jan 1994">5 ene 1994</small><a href="../partidos/rc-deportivo-de-la-coruna-real-oviedo-1994-01-05.html">R.C. Deportivo de La Coruña 1-3 Real Oviedo</a></li>
+          <li><small data-en="2 Jan 1994">2 ene 1994</small><a href="../partidos/ue-lleida-real-oviedo-1994-01-02.html">U.E. Lleida 1-1 Real Oviedo</a></li>
+          <li><small data-en="19 Dec 1993">19 dic 1993</small><a href="../partidos/real-oviedo-cd-tenerife-1993-12-19.html">Real Oviedo 1-0 C.D. Tenerife</a></li>
+          <li><small data-en="12 Dec 1993">12 dic 1993</small><a href="../partidos/racing-de-santander-real-oviedo-1993-12-12.html">Racing de Santander 1-2 Real Oviedo</a></li>
+          <li><small data-en="8 Dec 1993">8 dic 1993</small><a href="../partidos/cd-toledo-real-oviedo-1993-12-08.html">C.D. Toledo 1-1 Real Oviedo</a></li>
+          <li><small data-en="4 Dec 1993">4 dic 1993</small><a href="../partidos/real-oviedo-club-atletico-de-madrid-1993-12-04.html">Real Oviedo 1-1 Club Atlético de Madrid</a></li>
+          <li><small data-en="28 Nov 1993">28 nov 1993</small><a href="../partidos/athletic-club-real-oviedo-1993-11-28.html">Athletic Club 1-1 Real Oviedo</a></li>
+          <li><small data-en="20 Nov 1993">20 nov 1993</small><a href="../partidos/rc-deportivo-de-la-coruna-real-oviedo-1993-11-20.html">R.C. Deportivo de La Coruña 4-0 Real Oviedo</a></li>
+          <li><small data-en="13 Nov 1993">13 nov 1993</small><a href="../partidos/real-oviedo-cadiz-cf-1993-11-13.html">Real Oviedo 4-0 Cádiz C.F.</a></li>
+          <li><small data-en="10 Nov 1993">10 nov 1993</small><a href="../partidos/real-oviedo-real-valladolid-1993-11-10.html">Real Oviedo 1-0 Real Valladolid</a></li>
+          <li><small data-en="7 Nov 1993">7 nov 1993</small><a href="../partidos/ca-osasuna-real-oviedo-1993-11-07.html">C.A. Osasuna 2-0 Real Oviedo</a></li>
+          <li><small data-en="31 Oct 1993">31 oct 1993</small><a href="../partidos/real-oviedo-real-zaragoza-1993-10-31.html">Real Oviedo 2-1 Real Zaragoza</a></li>
+          <li><small data-en="26 Oct 1993">26 oct 1993</small><a href="../partidos/cadiz-cf-real-oviedo-1993-10-26.html">Cádiz C.F. 0-2 Real Oviedo</a></li>
+          <li><small data-en="24 Oct 1993">24 oct 1993</small><a href="../partidos/fc-barcelona-real-oviedo-1993-10-24.html">F.C. Barcelona 1-0 Real Oviedo</a></li>
+          <li><small data-en="17 Oct 1993">17 oct 1993</small><a href="../partidos/real-oviedo-albacete-balompie-1993-10-17.html">Real Oviedo 1-1 Albacete Balompié</a></li>
+          <li><small data-en="6 Oct 1993">6 oct 1993</small><a href="../partidos/real-sociedad-real-oviedo-1993-10-06.html">Real Sociedad 2-2 Real Oviedo</a></li>
+          <li><small data-en="3 Oct 1993">3 oct 1993</small><a href="../partidos/real-oviedo-sevilla-fc-1993-10-03.html">Real Oviedo 0-2 Sevilla F.C.</a></li>
+          <li><small data-en="26 Sep 1993">26 sep 1993</small><a href="../partidos/real-madrid-real-oviedo-1993-09-26.html">Real Madrid 0-1 Real Oviedo</a></li>
+          <li><small data-en="19 Sep 1993">19 sep 1993</small><a href="../partidos/real-oviedo-real-sporting-de-gijon-1993-09-19.html">Real Oviedo 0-1 Real Sporting de Gijón</a></li>
+          <li><small data-en="12 Sep 1993">12 sep 1993</small><a href="../partidos/rc-celta-de-vigo-real-oviedo-1993-09-12.html">R.C. Celta de Vigo 1-1 Real Oviedo</a></li>
+          <li><small data-en="5 Sep 1993">5 sep 1993</small><a href="../partidos/real-oviedo-valencia-cf-1993-09-05.html">Real Oviedo 0-3 Valencia C.F.</a></li>
+          <li><small data-en="2 Sep 1993">2 sep 1993</small><a href="../partidos/rc-recreativo-de-huelva-real-oviedo-1993-09-02.html">R.C. Recreativo de Huelva 1-2 Real Oviedo</a></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer" id="footer-placeholder"></footer>
+
+    <!-- Scripts (Rutas con ../) -->
+    <script src="../js/i18n.js?nocache=20261224v4"></script>
+    <script src="../js/data-club.js?nocache=20261224v4"></script>
+    <script src="../js/data-jugadores.js?nocache=20261224v4"></script>
+    <script src="../js/busqueda.js?nocache=20261224v4"></script>
+    <script src="../js/data-temporada-actual.js?nocache=20261224v4"></script>
+    <script src="../js/data-historico.js?nocache=20261224v4"></script>
+    <script src="../js/data-utils.js?nocache=20261224v4"></script>
+    <script src="../js/data-indice-partidos.js?nocache=20261224v4"></script>
+    <script src="../js/data-resumenes.js?nocache=20261224v4"></script>
+    <script src="../js/app.js?nocache=20261224v4"></script>
+    <script src="../js/script.js?nocache=20261224v4"></script>
+    <script src="../js/main.js?nocache=20261224v4"></script>
+  </body>
+</html>

@@ -1371,6 +1371,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/tRh7g2TQ/Victor-Egboh-PNG.webp',
   },
 
+  'victor-manuel-garcia-rodriguez': {
+    nombre: 'Víctor Manuel',
+    apellidos: 'García Rodríguez',
+    nombreCompleto: 'Víctor Manuel García Rodríguez',
+    apodo: 'Viti',
+    posicion: 'Portero',
+    posicionCorta: 'PO',
+    altura: 1.86,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Pruvia de Arriba',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1959-07-09',
+    imagen: 'https://i.ibb.co/BH5xk0Js/Viti-PNG.webp',
+  },
+
   'jonathan-roman-perez': {
     nombre: 'Jonathan',
     apellidos: 'Román Pérez',
@@ -2064,6 +2079,54 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Badajoz',
     fechaNacimiento: '1985-06-03',
     imagen: 'https://i.postimg.cc/k4MmTg7c/Carmona-PNG.webp',
+  },
+
+  'luis-carreras-ferrer': {
+    nombre: 'Luis',
+    apellidos: 'Carreras Ferrer',
+    nombreCompleto: 'Luis Carreras Ferrer',
+    apodo: 'Carreras',
+    posicion: 'Defensa',
+    posicionCorta: 'LI',
+    altura: 1.85,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'San Pol del Mar',
+    provinciaNacimiento: 'Barcelona',
+    fechaNacimiento: '1972-09-24',
+    imagen: 'https://i.postimg.cc/MZygYHY8/Carreras-PNG.png',
+    seleccion: {
+      pais: 'España',
+      bandera: 'https://flagcdn.com/16x12/es.webp',
+      datos: [
+        {
+          categoria: 'U21',
+          partidos: 7,
+          goles: 0,
+          asistencias: 0,
+          minutos: 391,
+          amarillas: 0,
+          rojas: 0,
+        },
+        {
+          categoria: 'U18',
+          partidos: 3,
+          goles: 0,
+          asistencias: 0,
+          minutos: 143,
+          amarillas: 0,
+          rojas: 0,
+        },
+        {
+          categoria: 'U16',
+          partidos: 2,
+          goles: 1,
+          asistencias: 0,
+          minutos: 106,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
   },
 
   'pablo-castiello-montes': {
@@ -5304,6 +5367,21 @@ CLUB_DATA.jugadoresMaestro = {
     },
   },
 
+  'juan-bautista-carcedo-anca': {
+    nombre: 'Juan Bautista',
+    apellidos: 'Carcedo Anca',
+    nombreCompleto: 'Juan Bautista Carcedo Anca',
+    apodo: 'Tista',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: 1.8,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'La Felguera',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1969-11-01',
+    imagen: 'https://i.postimg.cc/Ghxqt8hS/Tista-PNG.png',
+  },
+
   'norberto-fernandez-menendez': {
     nombre: 'Norberto',
     apellidos: 'Fernández Menéndez',
@@ -7228,6 +7306,21 @@ CLUB_DATA.jugadoresMaestro = {
         },
       ],
     },
+  },
+
+  'luis-elcacho-roda': {
+    nombre: 'Luis',
+    apellidos: 'Elcacho Roda',
+    nombreCompleto: 'Luis Elcacho Roda',
+    apodo: 'Elcacho',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MI',
+    altura: 1.78,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Lérida',
+    provinciaNacimiento: 'Lérida',
+    fechaNacimiento: '1964-01-06',
+    imagen: 'https://i.postimg.cc/yN4gZZFY/Elcacho_PNG.png',
   },
 
   'emilio-fernandez-pertierra': {
@@ -9649,6 +9742,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/k4RVXstz/Pablo-Prieto-PNG.webp',
   },
 
+  'francisco-fernandez-gomez': {
+    nombre: 'Francisco',
+    apellidos: 'Fernández Gómez',
+    nombreCompleto: 'Francisco Fernández Gómez',
+    apodo: 'Paco',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: 1.8,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Oviedo',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1967-09-28',
+    imagen: 'https://i.postimg.cc/qRm6BYjd/Paco-PNG.png',
+  },
+
   'pascual-puente-aller': {
     nombre: 'Pascual',
     apellidos: 'Puente Aller',
@@ -10688,6 +10796,36 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Barcelona',
     fechaNacimiento: '2001-01-02',
     imagen: 'img/jugadores/DaniVillahermosa.webp',
+  },
+
+  'jordi-vinals-martori': {
+    nombre: 'Jordi',
+    apellidos: 'Viñals Martori',
+    nombreCompleto: 'Jordi Viñals Martori',
+    apodo: 'Viñals',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: 1.8,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Cardedeu',
+    provinciaNacimiento: 'Barcelona',
+    fechaNacimiento: '1963-11-24',
+    imagen: 'https://i.postimg.cc/qvC6qL65/Vi%C3%B1als_PNG.png',
+    seleccion: {
+      pais: 'España',
+      bandera: 'https://flagcdn.com/16x12/es.webp',
+      datos: [
+        {
+          categoria: 'U18',
+          partidos: 6,
+          goles: 0,
+          asistencias: 0,
+          minutos: 514,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
   },
 
   'victor-alvarez-rozada': {
@@ -13585,6 +13723,36 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '2002-04-05',
     imagen: 'https://i.postimg.cc/0Q0PdXFL/Santi-Miguelez-PNG.webp',
+  },
+
+  'felix-angel-sarriugarte-montoya': {
+    nombre: 'Félix Ángel',
+    apellidos: 'Sarriugarte Montoya',
+    nombreCompleto: 'Félix Ángel Sarriugarte Montoya',
+    apodo: 'Sarriugarte',
+    posicion: 'Delantero',
+    posicionCorta: 'EI',
+    altura: 1.74,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Durango',
+    provinciaNacimiento: 'Vizcaya',
+    fechaNacimiento: '1964-11-06',
+    imagen: 'https://i.postimg.cc/ydVh0H4n/Sarriugarte-PNG.png',
+    seleccion: {
+      pais: 'España',
+      bandera: 'https://flagcdn.com/16x12/es.webp',
+      datos: [
+        {
+          categoria: 'U18',
+          partidos: 4,
+          goles: 0,
+          asistencias: 0,
+          minutos: 243,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
   },
 
   'saul-berjon-perez': {

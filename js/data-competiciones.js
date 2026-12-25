@@ -18870,6 +18870,189 @@ CLUB_DATA.historicoCompeticiones = {
         },
       ],
     },
+    '1993-94': {
+      jornadas: [
+        {
+          numero: 'Tercera Ronda (Ida)',
+          fecha: '2 SEP',
+          partidos: [
+            {
+              local: 'R.C. Recreativo de Huelva',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Armando', minuto: "47'", equipo: 'visitante', codigo: 'armando-alvarez-alvarez' },
+                { jugador: 'Maqueda', minuto: "65'", equipo: 'visitante', codigo: 'pablo-jose-maqueda-andres' },
+                { jugador: 'Méndez', minuto: "89'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Tercera Ronda (Vuelta)',
+          fecha: '14 SEP',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'R.C. Recreativo de Huelva',
+              golesLocal: 4,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Oli', minuto: "41'", equipo: 'local', codigo: 'oliverio-jesus-alvarez-gonzalez' },
+                { jugador: 'Janković', minuto: "72'", equipo: 'local', codigo: 'janko-jankovic' },
+                { jugador: 'Maqueda', minuto: "78'", equipo: 'local', codigo: 'pablo-jose-maqueda-andres' },
+                { jugador: 'Oli', minuto: "85'", equipo: 'local', codigo: 'oliverio-jesus-alvarez-gonzalez' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Treintaidosavos de Final (Ida)',
+          fecha: '26 OCT',
+          partidos: [
+            {
+              local: 'Cádiz C.F.',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Carlos', minuto: "49'", equipo: 'visitante', codigo: 'carlos-antonio-munoz-cobo' },
+                { jugador: 'Oli', minuto: "74'", equipo: 'visitante', codigo: 'oliverio-jesus-alvarez-gonzalez' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Treintaidosavos de Final (Vuelta)',
+          fecha: '13 NOV',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Cádiz C.F.',
+              golesLocal: 4,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Oli', minuto: "15'", equipo: 'local', codigo: 'oliverio-jesus-alvarez-gonzalez' },
+                { jugador: 'Maqueda', minuto: "30'", equipo: 'local', codigo: 'pablo-jose-maqueda-andres' },
+                { jugador: 'Cristóbal', minuto: "72'", equipo: 'local', codigo: 'cristobal-parralo-aguilera' },
+                { jugador: 'Sarriugarte', minuto: "86'", equipo: 'local', codigo: 'felix-angel-sarriugarte-montoya' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Dieciseisavos de Final (Ida)',
+          fecha: '8 DIC',
+          partidos: [
+            {
+              local: 'C.D. Toledo',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Parada', minuto: "23'", equipo: 'local' },
+                { jugador: 'Oli', minuto: "66'", equipo: 'visitante', codigo: 'oliverio-jesus-alvarez-gonzalez' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Dieciseisavos de Final (Vuelta)',
+          fecha: '15 DIC',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'C.D. Toledo',
+              golesLocal: 2,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Marina', minuto: "35'", equipo: 'visitante' },
+                { jugador: 'Jokanović', minuto: "37'", equipo: 'local', codigo: 'slavisa-jokanovic-jankovic' },
+                { jugador: 'Jokanović', minuto: "90'", equipo: 'local', codigo: 'slavisa-jokanovic-jankovic' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Octavos de Final (Ida)',
+          fecha: '5 ENE',
+          partidos: [
+            {
+              local: 'R.C. Deportivo de La Coruña',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 3,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Armando', minuto: "24'", equipo: 'visitante', codigo: 'armando-alvarez-alvarez' },
+                { jugador: 'Jokanović', minuto: "30'", equipo: 'visitante', codigo: 'slavisa-jokanovic-jankovic' },
+                { jugador: 'Rivas', minuto: "41'", equipo: 'visitante', codigo: 'antonio-rivas-martinez' },
+                { jugador: 'Donato', minuto: "91'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Octavos de Final (Vuelta)',
+          fecha: '12 ENE',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'R.C. Deportivo de La Coruña',
+              golesLocal: 0,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Pedro Riesco', minuto: "42'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Cuartos de Final (Ida)',
+          fecha: '27 ENE',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'R.C. Celta de Vigo',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Janković', minuto: "29'", equipo: 'local', codigo: 'janko-jankovic' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Cuartos de Final (Vuelta)',
+          fecha: '2 FEB',
+          partidos: [
+            {
+              local: 'R.C. Celta de Vigo',
+              visitante: 'Real Oviedo',
+              golesLocal: 5,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Salillas', minuto: "1'", equipo: 'local' },
+                { jugador: 'Salva', minuto: "46'", equipo: 'local' },
+                { jugador: 'Ratković', minuto: "55'", equipo: 'local' },
+                { jugador: 'Gudelj', minuto: "78'", equipo: 'local' },
+                { jugador: 'Carlos Pérez', minuto: "88'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+      ],
+    },
   },
   'copa-rfef': {
     '2007-08': {
