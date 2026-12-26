@@ -319,6 +319,13 @@ window.IMAGENES_PUZZLE = [
   "fondo": true
  },
  {
+  "id": "jugadores-arana",
+  "titulo": "Arana",
+  "categoria": "Jugadores",
+  "img": "img/jugadores/Arana.webp",
+  "fondo": true
+ },
+ {
   "id": "jugadores-aulestia",
   "titulo": "Aulestia",
   "categoria": "Jugadores",

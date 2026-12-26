@@ -11418,6 +11418,21 @@ CLUB_DATA.jugadoresMaestro = {
     },
   },
 
+  'juan-carlos-arana-gomez': {
+    nombre: 'Juan Carlos',
+    apellidos: 'Arana Gómez',
+    nombreCompleto: 'Juan Carlos Arana Gómez',
+    apodo: 'Arana',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: 1.82,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Las Palmas de Gran Canaria',
+    provinciaNacimiento: 'Las Palmas',
+    fechaNacimiento: '2000-02-08',
+    imagen: 'img/jugadores/Arana.webp',
+  },
+
   'armando-jose-quesada-herrera': {
     nombre: 'Armando José',
     apellidos: 'Quesada Herrera',
