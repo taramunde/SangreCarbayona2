@@ -6916,7 +6916,7 @@ CLUB_DATA.primeraDivisionHistorico = {
             goleadores: [
               { jugador: 'Janković', minuto: "2'", equipo: 'local', codigo: 'janko-jankovic' },
               { jugador: 'Rivas', minuto: "66'", equipo: 'local', codigo: 'antonio-rivas-martinez' },
-              { jugador: 'Armando', minuto: "83'", equipo: 'local', codigo: 'armando-alvarez-alvarez' },
+              { jugador: 'Carlos', minuto: "83'", equipo: 'local', codigo: 'carlos-antonio-munoz-cobo' },
               { jugador: 'Gudelj', minuto: "86'", equipo: 'visitante', tipo: 'penalti' },
             ],
           },
