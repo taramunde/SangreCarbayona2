@@ -19053,6 +19053,194 @@ CLUB_DATA.historicoCompeticiones = {
         },
       ],
     },
+    '1992-93': {
+      jornadas: [
+        {
+          numero: 'Tercera Ronda (Ida)',
+          fecha: '1 OCT',
+          partidos: [
+            {
+              local: 'Real Murcia',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 3,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Lăcătuș', minuto: "31'", equipo: 'visitante', codigo: 'marius-mihai-lacatus', tipo: 'penalti' },
+                { jugador: 'Pirri', minuto: "60'", equipo: 'visitante', codigo: 'francisco-javier-mori-cuesta' },
+                { jugador: 'Lăcătuș', minuto: "80'", equipo: 'visitante', codigo: 'marius-mihai-lacatus' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Tercera Ronda (Vuelta)',
+          fecha: '22 OCT',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Real Murcia',
+              golesLocal: 0,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Juanito', minuto: "65'", equipo: 'visitante', tipo: 'penalti' },
+                { jugador: 'Córcoles', minuto: "90'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Treintaidosavos de Final (Ida)',
+          fecha: '2 DIC',
+          partidos: [
+            {
+              local: 'Racing de Santander',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 5,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Pirri', minuto: "20'", equipo: 'visitante', codigo: 'francisco-javier-mori-cuesta' },
+                { jugador: 'Rivas', minuto: "29'", equipo: 'visitante', codigo: 'antonio-rivas-martinez' },
+                { jugador: 'Gračan', minuto: "62'", equipo: 'visitante', codigo: 'nenad-gracan-stanisic' },
+                { jugador: 'Armando', minuto: "74'", equipo: 'visitante', codigo: 'armando-alvarez-alvarez' },
+                { jugador: 'Chili', minuto: "88'", equipo: 'local' },
+                { jugador: 'Viñals', minuto: "91'", equipo: 'visitante', codigo: 'jordi-vinals-martori' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Treintaidosavos de Final (Vuelta)',
+          fecha: '30 DIC',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Racing de Santander',
+              golesLocal: 3,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Manel', minuto: "20'", equipo: 'local', codigo: 'jose-manuel-menendez-erimia' },
+                { jugador: 'Sarriugarte', minuto: "42'", equipo: 'local', codigo: 'felix-angel-sarriugarte-montoya' },
+                { jugador: 'Geli', minuto: "59'", equipo: 'visitante' },
+                { jugador: 'Oli', minuto: "73'", equipo: 'local', codigo: 'oliverio-jesus-alvarez-gonzalez' },
+                { jugador: 'Julián', minuto: "90'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Dieciseisavos de Final (Ida)',
+          fecha: '13 ENE',
+          partidos: [
+            {
+              local: 'Real Betis',
+              visitante: 'Real Oviedo',
+              golesLocal: 2,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Lăcătuș', minuto: "9'", equipo: 'visitante', codigo: 'marius-mihai-lacatus' },
+                { jugador: 'Cuéllar', minuto: "23'", equipo: 'local' },
+                { jugador: 'Cuéllar', minuto: "52'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Dieciseisavos de Final (Vuelta)',
+          fecha: '20 ENE',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Real Betis',
+              golesLocal: 5,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Janković', minuto: "25'", equipo: 'local', codigo: 'janko-jankovic' },
+                { jugador: 'Carlos', minuto: "59'", equipo: 'local', codigo: 'carlos-antonio-munoz-cobo' },
+                { jugador: 'Lăcătuș', minuto: "86'", equipo: 'local', codigo: 'marius-mihai-lacatus' },
+                { jugador: 'Paco', minuto: "88'", equipo: 'local', codigo: 'francisco-fernandez-gomez' },
+                { jugador: 'Carlos', minuto: "92'", equipo: 'local', codigo: 'carlos-antonio-munoz-cobo' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Octavos de Final (Ida)',
+          fecha: '3 FEB',
+          partidos: [
+            {
+              local: 'C.F. Extremadura',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Janković', minuto: "27'", equipo: 'visitante', codigo: 'janko-jankovic' },
+                { jugador: 'Carlos', minuto: "85'", equipo: 'visitante', codigo: 'carlos-antonio-munoz-cobo' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Octavos de Final (Vuelta)',
+          fecha: '17 FEB',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'C.F. Extremadura',
+              golesLocal: 2,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Viñals', minuto: "18'", equipo: 'local', codigo: 'jordi-vinals-martori' },
+                { jugador: 'Carlos', minuto: "64'", equipo: 'local', codigo: 'carlos-antonio-munoz-cobo' },
+                { jugador: 'Manuel', minuto: "80'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Cuartos de Final (Ida)',
+          fecha: '24 MAR',
+          partidos: [
+            {
+              local: 'Real Zaragoza',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Armando', minuto: "34'", equipo: 'visitante', codigo: 'armando-alvarez-alvarez' },
+                { jugador: 'Seba', minuto: "50'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Cuartos de Final (Vuelta)',
+          fecha: '14 ABR',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Real Zaragoza',
+              golesLocal: 1,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Carlos', minuto: "37'", equipo: 'local', codigo: 'carlos-antonio-munoz-cobo' },
+                { jugador: 'Darío Franco', minuto: "46'", equipo: 'visitante' },
+                { jugador: 'Gay', minuto: "58'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+      ],
+    },
   },
   'copa-rfef': {
     '2007-08': {

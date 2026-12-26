@@ -37,6 +37,14 @@
 /* global CLUB_DATA */
 
 CLUB_DATA.golesEnPropia = [
+  // ── 1992/93 ───────────────────────────────────────────────
+  {
+    fecha: '1993-03-14',
+    jugador: 'Ayarza',
+    equipo: 'Rayo Vallecano',
+    minuto: 58,
+    fuente: 'https://www.bdfutbol.com/es/p/p.php?id=18855',
+  },
   // ── 1995/96 ───────────────────────────────────────────────
   {
     fecha: '1995-12-03',

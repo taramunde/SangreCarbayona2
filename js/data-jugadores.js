@@ -354,6 +354,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/Gtjf5Zj1/Chavi-Pascual-PNG.webp',
   },
 
+  'jose-manuel-valles-montilla': {
+    nombre: 'José Manuel',
+    apellidos: 'Valles Montilla',
+    nombreCompleto: 'José Manuel Valles Montilla',
+    apodo: 'Chimpi',
+    posicion: 'Portero',
+    posicionCorta: 'PO',
+    altura: null,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'El Entrego',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1971-10-22',
+    imagen: 'https://i.postimg.cc/J0qZyfCX/Chimpi-PNG.png',
+  },
+
   'damian-suarez-fernandez': {
     nombre: 'Damián',
     apellidos: 'Suárez Fernández',
@@ -925,6 +940,21 @@ CLUB_DATA.jugadoresMaestro = {
         },
       ],
     },
+  },
+
+  'miguel-angel-gonzalez-alvarez': {
+    nombre: 'Miguel Ángel',
+    apellidos: 'González Álvarez',
+    nombreCompleto: 'Miguel Ángel González Álvarez',
+    apodo: 'Miguel Ángel',
+    posicion: 'Portero',
+    posicionCorta: 'PO',
+    altura: 1.86,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Gijón',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1972-05-01',
+    imagen: 'https://i.postimg.cc/xTfKr1L3/Miguel-ngel-PNG.png',
   },
 
   'horatiu-alexandru-moldovan': {
@@ -3023,6 +3053,21 @@ CLUB_DATA.jugadoresMaestro = {
         },
       ],
     },
+  },
+
+  'gaspar-rodriguez-llaneza': {
+    nombre: 'Gaspar',
+    apellidos: 'Rodríguez Llaneza',
+    nombreCompleto: 'Gaspar Rodríguez Llaneza',
+    apodo: 'Gaspar',
+    posicion: 'Defensa',
+    posicionCorta: 'LD',
+    altura: 1.72,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Roiles',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1968-06-09',
+    imagen: 'https://i.postimg.cc/vmcz007p/Gaspar-Rguez-PNG.png',
   },
 
   'gonzalo-de-la-fuente-de-la-iglesia': {
@@ -7521,6 +7566,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/T3b3Z1gq/Falo-PNG.webp',
   },
 
+  'fermin-oscar-alvarez-alvarez': {
+    nombre: 'Fermín Óscar',
+    apellidos: 'Álvarez Álvarez',
+    nombreCompleto: 'Fermín Óscar Álvarez Álvarez',
+    apodo: 'Fermín',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: 1.8,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Grado',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1967-07-15',
+    imagen: 'https://i.postimg.cc/43sY6Z0g/Ferm-n-1990-PNG.png',
+  },
+
   'nicolas-fonseca': {
     nombre: 'Nicolás',
     apellidos: 'Fonseca',
@@ -7657,6 +7717,45 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Vizcaya',
     fechaNacimiento: '2002-05-23',
     imagen: 'img/jugadores/Goti.webp',
+  },
+
+  'nenad-gracan-stanisic': {
+    nombre: 'Nenad',
+    apellidos: 'Gračan Stanišić',
+    nombreCompleto: 'Nenad Gračan Stanišić',
+    apodo: 'Gračan',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: 1.84,
+    nacionalidad: ['Yugoslava', 'Croata'],
+    lugarNacimiento: 'Rijeka',
+    provinciaNacimiento: 'Croacia',
+    fechaNacimiento: '1962-01-23',
+    imagen: 'https://i.postimg.cc/PqdCKryB/Gracan-PNG.png',
+    seleccion: {
+      pais: 'Yugoslavia',
+      bandera: 'https://upload.wikimedia.org/wikipedia/commons/3/3e/Flag_of_Serbia_and_Montenegro_%281992%E2%80%932006%29.svg',
+      datos: [
+        {
+          categoria: 'Absoluta',
+          partidos: 8,
+          goles: 2,
+          asistencias: 0,
+          minutos: 452,
+          amarillas: 0,
+          rojas: 0,
+        },
+        {
+          categoria: 'U21',
+          partidos: 1,
+          goles: 0,
+          asistencias: 0,
+          minutos: 90,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
   },
 
   'jonathan-martin-golpe': {
@@ -8929,6 +9028,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/gcK4Lr2y/Juan_2017_PNG.webp',
   },
 
+  'juan-alberto-fernandez-arguelles': {
+    nombre: 'Juan Alberto',
+    apellidos: 'Fernández Argüelles',
+    nombreCompleto: 'Juan Alberto Fernández Argüelles',
+    apodo: 'Juan Alberto',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: 1.74,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Oviedo',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1969-06-26',
+    imagen: 'https://i.postimg.cc/GtVBGyW7/Juan-Alberto-PNG.png',
+  },
+
   'juan-luis-hevia-fernandez': {
     nombre: 'Juan Luis',
     apellidos: 'Hevia Fernández',
@@ -9881,6 +9995,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'img/jugadores/Pepin2006.webp',
   },
 
+  'francisco-javier-mori-cuesta': {
+    nombre: 'Francisco Javier',
+    apellidos: 'Mori Cuesta',
+    nombreCompleto: 'Francisco Javier Mori Cuesta',
+    apodo: 'Pirri',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MI',
+    altura: 1.8,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Cangas de Onís',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1970-11-10',
+    imagen: 'https://i.postimg.cc/5yh06MzD/Pirri-Mori-PNG.png',
+  },
+
   'marcos-gabriel-pitiot': {
     nombre: 'Marcos',
     apellidos: 'Gabriel Pitiot',
@@ -10100,6 +10229,21 @@ CLUB_DATA.jugadoresMaestro = {
         },
       ],
     },
+  },
+
+  'jose-antonio-quiroga-fernandez': {
+    nombre: 'José Antonio',
+    apellidos: 'Quiroga Fernández',
+    nombreCompleto: 'José Antonio Quiroga Fernández',
+    apodo: 'Quiroga',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MD',
+    altura: 1.7,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'gijón',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1969-01-02',
+    imagen: 'https://i.postimg.cc/mgQc1h8j/Quiroga-PNG.png',
   },
 
   'ramon-folch-frigola': {
@@ -11661,6 +11805,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/CxF9TLZn/David-Alvarez-PNG.webp',
   },
 
+  'david-fernandez-rodriguez': {
+    nombre: 'David',
+    apellidos: 'Fernández Rodríguez',
+    nombreCompleto: 'David Fernández Rodríguez',
+    apodo: 'David Fernández',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: 1.83,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Oviedo',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1972-01-06',
+    imagen: 'https://i.postimg.cc/tRhYGMTy/David-Fern-ndez-PNG.png',
+  },
+
   'david-gonzalez-gomez': {
     nombre: 'David',
     apellidos: 'González Gómez',
@@ -12564,6 +12723,36 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Abiyán',
     fechaNacimiento: '1991-12-25',
     imagen: 'https://i.ibb.co/Swjh1C9B/Kon-PNG.webp',
+  },
+
+  'marius-mihai-lacatus': {
+    nombre: 'Marius Mihai',
+    apellidos: 'Lăcătuș',
+    nombreCompleto: 'Marius Mihai Lăcătuș',
+    apodo: 'Lăcătuș',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: 1.81,
+    nacionalidad: ['Rumana'],
+    lugarNacimiento: 'Brașov',
+    provinciaNacimiento: 'Transilvania',
+    fechaNacimiento: '1964-04-05',
+    imagen: 'https://i.postimg.cc/W1hBF7qt/Lacatus-PNG.png',
+    seleccion: {
+      pais: 'Rumanía',
+      bandera: 'https://flagcdn.com/16x12/ro.webp',
+      datos: [
+        {
+          categoria: 'Absoluta',
+          partidos: 80,
+          goles: 13,
+          asistencias: 1,
+          minutos: 5553,
+          amarillas: 9,
+          rojas: 1,
+        },
+      ],
+    },
   },
 
   'leonardo-exequiel-sequeira': {
@@ -14715,6 +14904,19 @@ CLUB_DATA.entrenadorMaestro = {
     imagen: 'https://i.postimg.cc/RhHm0xPH/Ivan-Brzic-entrenador-PNG.png',
     fallecido: true,
     fechaFallecimiento: '2014-06-01',
+  },
+  'javier-iruretagoyena-amiano': {
+    nombre: 'Javier',
+    apellidos: 'Iruretagoyena Amiano',
+    nombreCompleto: 'Javier Iruretagoyena Amiano',
+    apodo: 'Javi Irureta',
+    cargo: 'Entrenador Principal',
+    cargoCorto: 'ENT',
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Irún',
+    provinciaNacimiento: 'Guipúzcoa',
+    fechaNacimiento: '1948-04-01',
+    imagen: 'https://i.postimg.cc/KvBQrqQ0/Irureta-entrenador-PNG.png',
   },
 };
 
