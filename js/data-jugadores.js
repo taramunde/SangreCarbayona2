@@ -14918,6 +14918,21 @@ CLUB_DATA.entrenadorMaestro = {
     fechaNacimiento: '1948-04-01',
     imagen: 'https://i.postimg.cc/KvBQrqQ0/Irureta-entrenador-PNG.png',
   },
+  'julio-marigil-merino': {
+    nombre: 'Julio',
+    apellidos: 'Marigil Merino',
+    nombreCompleto: 'Julio Marigil Merino',
+    apodo: 'Julio Marigil',
+    cargo: 'Entrenador Principal',
+    cargoCorto: 'ENT',
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Bilbao',
+    provinciaNacimiento: 'Vizcaya',
+    fechaNacimiento: '1936-08-24',
+    imagen: 'https://i.postimg.cc/VLRfFyYb/Julio-Marigil-PNG.webp',
+    fallecido: true,
+    fechaFallecimiento: '2013-08-24',
+  },
 };
 
 window.CLUB_DATA = CLUB_DATA;
