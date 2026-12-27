@@ -5685,7 +5685,7 @@ CLUB_DATA.temporadas['2026-27'] = {
       codigo: 'juan-carlos-arana-gomez',
       dorsal: '-',
       posicion: 'Delantero Centro',
-      enClubDesde: '2027',
+      enClubDesde: '2026',
       contratoHasta: '2029',
       stats: {},
       partidos: [],
