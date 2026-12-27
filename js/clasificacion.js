@@ -1500,8 +1500,9 @@
     {
       equipo1: 'R.C.D. Mallorca',
       equipo2: 'Real Oviedo',
-      fecha: '2027-01-10',
-      aproximada: true,
+      fecha: '2027-01-09',
+      hora: '18:30',
+      aproximada: false,
       goles1: null,
       goles2: null,
     },
