@@ -31,6 +31,9 @@
     if (href.includes('/partidos/')) {
       return href.split('/partidos/')[0];
     }
+    if (href.includes('/juegos/')) {
+      return href.split('/juegos/')[0];
+    }
     return href.replace(/\/[^/]*\.html$/, '').replace(/\/$/, '');
   }
 
