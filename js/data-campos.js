@@ -115,6 +115,7 @@ CLUB_DATA.campos = [
   { id: 'san-mames-antiguo', nombres: [{ nombre: "Estadio de San Mamés (antiguo)" }], ciudad: 'Bilbao', provincia: 'Vizcaya', lat: 43.26387, lon: -2.94795, aprox: true },
   { id: 'san-mames', nombres: [{ nombre: "Estadio de San Mamés" }], ciudad: 'Bilbao', provincia: 'Vizcaya', lat: 43.2642, lon: -2.94937 },
   { id: 'lezama', nombres: [{ nombre: "Instalaciones de Lezama" }], ciudad: 'Lezama', provincia: 'Vizcaya', lat: 43.2775, lon: -2.83932 },
+  { id: 'luigi-ferraris', nombres: [{ nombre: "Stadio Luigi Ferraris" }], ciudad: 'Génova', provincia: 'Génova', lat: 44.416431, lon: 8.952428 },
   { id: 'atocha', nombres: [{ nombre: "Estadio de Atocha" }], ciudad: 'San Sebastián', provincia: 'Guipúzcoa', lat: 43.3173, lon: -1.9737, aprox: true, desaparecido: true },
   { id: 'anoeta', nombres: [{ nombre: "Estadio de Anoeta", hasta: '2019-06-30' }, { nombre: "Reale Arena", desde: '2019-07-01' }], ciudad: 'San Sebastián', provincia: 'Guipúzcoa', lat: 43.30139, lon: -1.97357 },
   { id: 'zubieta', nombres: [{ nombre: "Instalaciones de Zubieta" }], ciudad: 'Zubieta (San Sebastián)', provincia: 'Guipúzcoa', lat: 43.2589, lon: -2.02382, aprox: true },
@@ -150,7 +151,7 @@ CLUB_DATA.campos = [
   { id: 'el-val', nombres: [{ nombre: "Estadio Municipal del Val" }], ciudad: 'Alcalá de Henares', provincia: 'Madrid', lat: 40.48293, lon: -3.34714 },
   { id: 'matapinonera', nombres: [{ nombre: "Estadio Nuevo Matapiñonera" }], ciudad: 'San Sebastián de los Reyes', provincia: 'Madrid', lat: 40.58824, lon: -3.67345 },
   { id: 'pedro-escartin', nombres: [{ nombre: "Estadio Pedro Escartín" }], ciudad: 'Guadalajara', provincia: 'Guadalajara', lat: 40.63452, lon: -3.18241 },
-  { id: 'camp-d-esports', nombres: [{ nombre: "Camp d'Esports" }], ciudad: 'Lleida', provincia: 'Lleida', lat: 41.6195, lon: 0.6185, aprox: true },
+  { id: 'camp-d-esports', nombres: [{ nombre: "Camp d'Esports" }], ciudad: 'Lleida', provincia: 'Lérida', lat: 41.6195, lon: 0.6185, aprox: true },
   { id: 'salto-del-caballo', nombres: [{ nombre: "Estadio Salto del Caballo" }], ciudad: 'Toledo', provincia: 'Toledo', lat: 39.86902, lon: -4.01809 },
   { id: 'la-fuensanta', nombres: [{ nombre: "Estadio Municipal de La Fuensanta" }], ciudad: 'Cuenca', provincia: 'Cuenca', lat: 40.07568, lon: -2.14583 },
   { id: 'carlos-belmonte', nombres: [{ nombre: "Estadio Carlos Belmonte" }], ciudad: 'Albacete', provincia: 'Albacete', lat: 38.98108, lon: -1.85214 },
@@ -401,6 +402,7 @@ CLUB_DATA.camposClubes = {
   'U.D. Vecindario': 'municipal-vecindario',
   'Universidad de Las Palmas de Gran Canaria C.F.': 'campo-ulpgc',
   'U.D. Lanzarote': 'ciudad-deportiva-lanzarote',
+  'Genoa C.F.C.': 'luigi-ferraris',
 };
 
 // Provincia → comunidad autónoma (para agrupar la lista de campos).
@@ -419,6 +421,7 @@ CLUB_DATA.camposComunidades = {
   'Badajoz': 'Extremadura', 'Cáceres': 'Extremadura',
   'Barcelona': 'Cataluña', 'Gerona': 'Cataluña', 'Lérida': 'Cataluña', 'Tarragona': 'Cataluña',
   'Baleares': 'Islas Baleares',
+  'Génova': 'Italia',
   'Alicante': 'Comunidad Valenciana', 'Castellón': 'Comunidad Valenciana', 'Valencia': 'Comunidad Valenciana',
   'Murcia': 'Región de Murcia',
   'Almería': 'Andalucía', 'Cádiz': 'Andalucía', 'Córdoba': 'Andalucía', 'Granada': 'Andalucía',

@@ -246,6 +246,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/k4K4gZSy/Buljubasich-PNG.png',
   },
 
+  'miguel-angel-calleja-verger': {
+    nombre: 'Miguel Ángel',
+    apellidos: 'Calleja Verger',
+    nombreCompleto: 'Miguel Ángel Calleja Verger',
+    apodo: 'Calleja',
+    posicion: 'Portero',
+    posicionCorta: 'PO',
+    altura: 1.86,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Palma',
+    provinciaNacimiento: 'Islas Baleares',
+    fechaNacimiento: '1970-05-23',
+    imagen: 'https://i.postimg.cc/MpwtW6Fq/Calleja-1991-PNG.png',
+  },
+
   'noe-calleja-garcia': {
     nombre: 'Noé',
     apellidos: 'Calleja García',
@@ -1429,6 +1444,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '1984-12-09',
     imagen: 'https://i.postimg.cc/DwzzBhcn/Yoyo-PNG.webp',
+  },
+
+  'sabino-zubeldia-carril': {
+    nombre: 'Sabino',
+    apellidos: 'Zubeldia Carril',
+    nombreCompleto: 'Sabino Zubeldia Carril',
+    apodo: 'Zubeldia',
+    posicion: 'Portero',
+    posicionCorta: 'PO',
+    altura: 1.82,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'San Sebastián',
+    provinciaNacimiento: 'Guipúzcoa',
+    fechaNacimiento: '1955-04-14',
+    imagen: 'https://i.postimg.cc/k461LhN8/Sabino-Zubeldia-PNG.png',
   },
 
   // ── DEFENSAS ──────────────────────────────────────────────
@@ -5205,6 +5235,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'img/jugadores/SamuRodriguez.webp',
   },
 
+  'juan-antonio-sanudo-herrero': {
+    nombre: 'Juan Antonio',
+    apellidos: 'Sañudo Herrero',
+    nombreCompleto: 'Juan Antonio Sañudo Herrero',
+    apodo: 'Sañudo',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: 1.76,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Serdio',
+    provinciaNacimiento: 'Cantabria',
+    fechaNacimiento: '1956-06-13',
+    imagen: 'https://i.postimg.cc/mkC4YSgx/Sa-udo-PNG.png',
+  },
+
   'koldo-sarasua-gamazo': {
     nombre: 'Koldo',
     apellidos: 'Sarasúa Gamazo',
@@ -5733,6 +5778,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Madrid',
     fechaNacimiento: '1984-04-22',
     imagen: 'https://i.postimg.cc/XvPf8QS7/Zamora-PNG.webp',
+  },
+
+  'jose-miguel-zuniga-martiarena': {
+    nombre: 'José Miguel',
+    apellidos: 'Zúñiga Martiarena',
+    nombreCompleto: 'José Miguel Zúñiga Martiarena',
+    apodo: 'Zúñiga',
+    posicion: 'Defensa',
+    posicionCorta: 'LD',
+    altura: 1.81,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'San Sebastián',
+    provinciaNacimiento: 'Guipúzcoa',
+    fechaNacimiento: '1962-08-21',
+    imagen: 'https://i.postimg.cc/cLtXHJsJ/Z-iga-PNG.png',
   },
 
   // ── CENTROCAMPISTAS ───────────────────────────────────────

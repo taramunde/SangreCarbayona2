@@ -615,7 +615,8 @@
     document.getElementById('camposPeninsula').addEventListener('click', encuadrar);
   }
 
-  // Encuadre: los campos de la península (Canarias tiene su botón).
+  // Encuadre: los campos de la península (Canarias tiene su botón; los
+  // de fuera de España, como el de Génova, tampoco cuentan).
   // Con una comunidad elegida, todos sus campos (Canarias incluida).
   function encuadrar() {
     if (!mapa) return;
@@ -624,7 +625,7 @@
     marcadores.forEach((m) => {
       const ll = m.getLatLng();
       todos.push(ll);
-      if (ll.lat > 34) peninsula.push(ll);
+      if (ll.lat > 34 && ll.lng < 5) peninsula.push(ll);
     });
     const puntos = filtro.comunidad || !peninsula.length ? todos : peninsula;
     if (puntos.length) mapa.fitBounds(L.latLngBounds(puntos).pad(0.08), { maxZoom: 11 });

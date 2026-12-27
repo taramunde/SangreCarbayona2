@@ -179,6 +179,7 @@ const COMPETICIONES_BASE = [
   'Copa de la R.F.E.F. (Fase Regional)',
   'Copa de la R.F.E.F. (Fase Nacional)',
   'Copa R.F.E.F.',
+  'Copa de la U.E.F.A.',
 ];
 
 // Tarjetas: un solo desplegable que cubre todos los casos de app.js.

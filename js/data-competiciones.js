@@ -19241,6 +19241,87 @@ CLUB_DATA.historicoCompeticiones = {
         },
       ],
     },
+    '1991-92': {
+      jornadas: [
+        {
+          numero: 'Octavos de Final (Ida)',
+          fecha: '8 ENE',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Club Atlético de Madrid',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Sarriugarte', minuto: "16'", equipo: 'local', codigo: 'felix-angel-sarriugarte-montoya' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Octavos de Final (Vuelta)',
+          fecha: '22 ENE',
+          partidos: [
+            {
+              local: 'Club Atlético de Madrid',
+              visitante: 'Real Oviedo',
+              golesLocal: 5,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Futre', minuto: "13'", equipo: 'local' },
+                { jugador: 'Toni Muñoz', minuto: "33'", equipo: 'local' },
+                { jugador: 'Moya', minuto: "40'", equipo: 'local' },
+                { jugador: 'Manolo', minuto: "57'", equipo: 'local' },
+                { jugador: 'Futre', minuto: "78'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+      ],
+    },
+  },
+  'copa-uefa': {
+    '1991-92': {
+      jornadas: [
+        {
+          numero: 'Primera Ronda (Ida)',
+          fecha: '19 SEP',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Genoa C.F.C.',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Bango', minuto: "41'", equipo: 'local', codigo: 'ricardo-gonzalez-bango' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Primera Ronda (Vuelta)',
+          fecha: '3 OCT',
+          partidos: [
+            {
+              local: 'Genoa C.F.C.',
+              visitante: 'Real Oviedo',
+              golesLocal: 3,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Skuhravý', minuto: "20'", equipo: 'local' },
+                { jugador: 'Carlos', minuto: "38'", equipo: 'visitante', codigo: 'carlos-antonio-munoz-cobo' },
+                { jugador: 'Caricola', minuto: "74'", equipo: 'local' },
+                { jugador: 'Skuhravý', minuto: "89'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+      ],
+    },
   },
   'copa-rfef': {
     '2007-08': {

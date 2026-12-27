@@ -239,6 +239,7 @@ function idLigasYCopas(competicion) {
   if (c.startsWith('Copa de la R.F.E.F.')) return 'copa-rfef';
   if (c === 'Fase de Ascenso') return 'fase-ascenso';
   if (c === 'Promoción de Permanencia') return 'promocion-permanencia';
+  if (c === 'Copa de la U.E.F.A.') return 'copa-uefa';
   return null;
 }
 

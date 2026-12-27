@@ -37,6 +37,14 @@
 /* global CLUB_DATA */
 
 CLUB_DATA.golesEnPropia = [
+  // ── 1991/92 ───────────────────────────────────────────────
+  {
+    fecha: '1992-04-12',
+    jugador: 'César Esteban',
+    equipo: 'Real Valladolid',
+    minuto: 35,
+    fuente: 'https://archive.org/stream/marca-1992/MARCA%201992/MARCA%284%29abril1992/MARCA_19920413_djvu.txt',
+  },
   // ── 1992/93 ───────────────────────────────────────────────
   {
     fecha: '1993-03-14',

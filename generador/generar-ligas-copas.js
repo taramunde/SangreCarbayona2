@@ -28,6 +28,7 @@ const COMPETICIONES = [
   { id: 'fase-ascenso', nombre: 'Fase de Ascenso', imagen: 'faseascenso' },
   { id: 'promocion-permanencia', nombre: 'Promoción de Permanencia', imagen: 'promopermanencia' },
   { id: 'copa-del-rey', nombre: 'Copa del Rey', imagen: 'copaespana' },
+  { id: 'copa-uefa', nombre: 'Copa de la U.E.F.A.', imagen: 'copauefa' },
   { id: 'copa-rfef', nombre: 'Copa de la R.F.E.F.', imagen: 'coparfef' },
 ];
 
