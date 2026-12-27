@@ -30,74 +30,25 @@
 <body>
 
     <!-- Header Principal -->
-    <header class="main-header">
-        <div class="container">
-            <div class="header-content">
-                <a href="../index.html" class="logo">
-                    <div class="logo-shield">
-                        <img src="https://i.postimg.cc/8PjPkJHc/Real-Oviedo-Joya.png" alt="Escudo" class="logo-img">
-                    </div>
-                    <div class="logo-name">
-                        <span class="club-name">REAL OVIEDO</span>
-                        <span class="team-name">Sangre Carbayona</span>
-                    </div>
-                </a>
+    <header class="main-header" id="header-placeholder"></header>
 
-                <nav class="main-nav" id="mainNav">
-                    <div class="mobile-nav-header">
-                        <span class="mobile-nav-title">Menú</span>
-                        <button class="close-mobile-nav" id="closeMobileNav"><i class="fas fa-times"></i></button>
-                    </div>
-                    
-                    <ul class="nav-list">
-                        <li class="nav-item"><a href="../index.html" data-i18n="nav_inicio">Inicio</a></li>
-                        <li class="nav-item has-submenu">
-                            <a href="#" data-i18n="nav_club">Club <i class="fas fa-chevron-down"></i></a>
-                            <ul class="submenu">
-                                <li><a href="../historia.html" data-i18n="nav_historia">Historia</a></li>
-                                <li><a href="../palmares.html" data-i18n="nav_palmares">Palmarés</a></li>
-                                <li><a href="../estadios.html" data-i18n="nav_estadio">Estadio Municipal</a></li>
-                            </ul>
-                        </li>
-                        <li class="nav-item has-submenu">
-                            <a href="#" data-i18n="nav_equipo">Equipo <i class="fas fa-chevron-down"></i></a>
-                            <ul class="submenu">
-                                <li><a href="../primer-equipo.html" data-i18n="nav_primer_equipo">1ª Equip.</a></li>
-                                <li><a href="../primer-equipo.html#cuerpo-tecnico" data-i18n="nav_cuerpo_tecnico">Cuerpo Técnico</a></li>
-                            </ul>
-                        </li>
-                        <li class="nav-item has-submenu">
-                            <a href="#" data-i18n="nav_competiciones">Competiciones <i class="fas fa-chevron-down"></i></a>
-                            <ul class="submenu">
-                                <li><a href="../primera-division.html" data-i18n="nav_primera_div">Ligas y Copas</a></li>
-                                <li><a href="../calendario.html" data-i18n="nav_calendario">Calendario</a></li>
-                                <li><a href="../clasificacion.html" data-i18n="nav_clasificacion">Clasificación</a></li>
-                            </ul>
-                        </li>
-                        <li class="nav-item"><a href="../noticias.html" data-i18n="nav_noticias">Noticias</a></li>
-                        
-                        <!-- MULTIMEDIA ACTIVO -->
-                        <li class="nav-item has-submenu active">
-                            <a href="#" data-i18n="nav_multimedia">Multimedia <i class="fas fa-chevron-down"></i></a>
-                            <ul class="submenu">
-                                <li><a href="../juegos.html" data-i18n="nav_juegos">Juegos</a></li>
-                                <li><a href="../videos.html" data-i18n="nav_videos">Vídeos</a></li>
-                            </ul>
-                        </li>
-
-                    </ul>
-                </nav>
-
-                <div class="header-actions">
-                    <div class="lang-switcher">
-                        <button class="lang-btn active" data-lang="es" onclick="setLanguage('es')"><img src="https://flagcdn.com/w40/es.png" alt="ES"></button>
-                        <button class="lang-btn" data-lang="en" onclick="setLanguage('en')"><img src="https://flagcdn.com/w40/gb.png" alt="EN"></button>
-                    </div>
-                    <button class="mobile-menu-btn" id="mobileMenuBtn"><span></span><span></span><span></span></button>
-                </div>
-            </div>
-        </div>
-    </header>
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+      <div class="search-container">
+        <form class="search-form">
+          <input
+            type="text"
+            data-i18n="buscar"
+            placeholder="Buscar en la web..."
+            aria-label="Buscar en la web"
+          />
+          <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <button class="close-search" id="closeSearch">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+    </div>
 
     <!-- Page Header -->
     <section class="page-header">
