@@ -613,6 +613,7 @@ const translations = {
     footer_privacidad: 'Política de privacidad',
     footer_cookies: 'Política de cookies',
     footer_legal: 'Aviso legal',
+    footer_web_antigua: 'Web antigua',
     derechos: 'Todos los derechos reservados.',
 
     // ============================================
@@ -1253,6 +1254,7 @@ const translations = {
     footer_privacidad: 'Privacy Policy',
     footer_cookies: 'Cookie Policy',
     footer_legal: 'Legal Notice',
+    footer_web_antigua: 'Old website',
     derechos: 'All rights reserved.',
 
     // ============================================
