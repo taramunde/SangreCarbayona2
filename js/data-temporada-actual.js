@@ -4795,6 +4795,7 @@ CLUB_DATA.temporadas['2026-27'] = {
       posicion: 'Delantero Centro',
       enClubDesde: '2026',
       contratoHasta: '2028',
+      estados: [{ tipo: 'cedido', club: 'Racing de Ferrol' }, { tipo: 'baja' }],
       stats: {},
       partidos: [
         {
@@ -5508,7 +5509,8 @@ CLUB_DATA.temporadas['2026-27'] = {
       dorsal: 25,
       posicion: 'Delantero Centro',
       enClubDesde: '2026',
-      contratoHasta: '2027',
+      contratoHasta: '2026',
+      estados: [{ tipo: 'baja' }],
       stats: {},
       partidos: [
         {
