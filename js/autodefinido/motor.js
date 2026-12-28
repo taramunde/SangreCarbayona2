@@ -1,25 +1,26 @@
 /* ===================================
    AUTODEFINIDO / MOTOR.JS
-   Construye un autodefinido completo (rejilla llena, sin huecos
-   blancos) a partir de las palabras del diccionario general y del
-   banco del Oviedo. Lo usa el juego (game.js) en el navegador y se
-   puede probar en Node con generador/probar-autodefinido.js.
+   Construye un autodefinido SOLO con palabras del Real Oviedo
+   (js/autodefinido/banco-oviedo.js, que sale de los datos de la web,
+   la historia, el palmarés, el Quiz Carbayón y Wikipedia).
 
-   Cómo es la rejilla (como en los autodefinidos de los periódicos):
-   - La fila de arriba y la columna de la izquierda alternan casillas de
-     definición y casillas de letra.
-   - Cada casilla de definición lleva una o dos definiciones, cada una
-     con su flecha: → (la palabra va a la derecha), ↓ (va hacia abajo)
-     o flechas en ángulo ↴ (empieza al lado y baja) y ↳ (empieza debajo
-     y va a la derecha), que solo se usan en los bordes.
-   - Dentro de la rejilla, toda letra forma parte de una palabra
-     horizontal y de otra vertical.
+   Cómo es la rejilla:
+   - Cada palabra tiene su definición en la casilla de al lado: a la
+     izquierda si va en horizontal (→) o encima si va en vertical (↓).
+     En los bordes se usan flechas en ángulo: ↴ (empieza a la derecha de
+     la definición y baja) y ↳ (empieza debajo y va a la derecha).
+   - Una casilla de definición lleva como mucho dos definiciones.
+   - Las palabras se cruzan entre sí lo más posible. Como solo hay
+     palabras del Oviedo (casi todas largas), no todas las letras se
+     cruzan, y las casillas que sobran llevan el escudo.
+   - Se prueban muchas colocaciones y se queda la más apretada.
 
-   El mismo número de autodefinido da siempre la misma rejilla, así se
-   puede compartir ("autodefinido nº 1234").
+   El mismo número de autodefinido da siempre la misma rejilla (mientras
+   no cambie la lista de palabras), así se puede compartir.
 
-   Sin import/export a propósito (igual que runs.js): sirve como
-   <script> normal en el navegador y con require() en Node.
+   Sin import/export a propósito: sirve como <script> normal en el
+   navegador, dentro del trabajador (trabajador.js) y con require() en
+   Node (generador/probar-autodefinido.js).
    =================================== */
 
 (function (raiz) {
@@ -35,391 +36,233 @@
     };
   }
 
-  // ── Diccionario: une las entradas y monta el árbol de prefijos ──
-  function prepararDiccionario(listas, maxLargo) {
+  // ── Palabras: une las entradas repetidas e indexa por letra ──
+  function prepararPalabras(listas, maxLargo) {
     const porPalabra = new Map();
     listas.forEach((lista) =>
       (lista || []).forEach((e) => {
-        if (!e || !e.p || e.p.length < 2 || e.p.length > maxLargo) return;
+        if (!e || !e.p || e.p.length < 3 || e.p.length > maxLargo) return;
         if (!/^[A-ZÑ]+$/.test(e.p)) return;
         let x = porPalabra.get(e.p);
         if (!x) {
-          x = { p: e.p, general: [], oviedo: [] };
+          x = { p: e.p, d: [] };
           porPalabra.set(e.p, x);
         }
-        const destino = e.tipo === 'oviedo' ? x.oviedo : x.general;
-        e.d.forEach((d) => {
-          if (!destino.includes(d)) destino.push(d);
+        (e.d || []).forEach((d) => {
+          if (d && !x.d.includes(d)) x.d.push(d);
         });
       }),
     );
-    const palabras = [...porPalabra.values()];
-    // Palabras de relleno pobre (formas verbales, siglas, símbolos): se usan
-    // solo cuando hacen falta.
-    const POBRE = /^(Del verbo|Símbolo del|Matrícula|.* romano$|.*, abreviad|.*, en siglas|.*, en inglés)/;
+    const palabras = [...porPalabra.values()].filter((w) => w.d.length);
+    // porLetra[letra] = [[palabra, posición], ...]
+    const porLetra = Object.create(null);
     palabras.forEach((w) => {
-      w.pobre = !w.oviedo.length && w.general.every((d) => POBRE.test(d));
-    });
-    // Árbol de prefijos. "largos" guarda, en bits, cuántas letras le
-    // pueden faltar a ese prefijo para cerrar una palabra (bit 0 = ya es
-    // palabra). Sirve para no empezar palabras que no caben.
-    const raizArbol = { h: Object.create(null), fin: false, largos: 0, cuenta: 0 };
-    palabras.forEach((w) => {
-      let nodo = raizArbol;
-      const p = w.p;
-      for (let i = 0; i < p.length; i++) {
-        nodo.largos |= 1 << (p.length - i);
-        nodo.cuenta++;
-        const letra = p[i];
-        if (!nodo.h[letra]) nodo.h[letra] = { h: Object.create(null), fin: false, largos: 0, cuenta: 0 };
-        nodo = nodo.h[letra];
+      for (let i = 0; i < w.p.length; i++) {
+        (porLetra[w.p[i]] = porLetra[w.p[i]] || []).push([w, i]);
       }
-      nodo.fin = true;
-      nodo.largos |= 1;
-      nodo.cuenta++;
     });
-    const porLargo = [];
-    palabras.forEach((w) => {
-      (porLargo[w.p.length] = porLargo[w.p.length] || []).push(w);
-    });
-    // Índice para buscar rápido: indice[L][i][letra] = bits de las palabras
-    // de L letras que tienen esa letra en la posición i.
-    const indice = [];
-    porLargo.forEach((lista, L) => {
-      if (!lista) return;
-      const n = Math.ceil(lista.length / 32);
-      indice[L] = [];
-      for (let i = 0; i < L; i++) indice[L][i] = Object.create(null);
-      lista.forEach((w, j) => {
-        for (let i = 0; i < L; i++) {
-          const l = w.p[i];
-          if (!indice[L][i][l]) indice[L][i][l] = new Uint32Array(n);
-          indice[L][i][l][j >>> 5] |= 1 << (j & 31);
-        }
-      });
-    });
-    return { palabras, porPalabra, arbol: raizArbol, porLargo, indice };
-  }
-
-  function nodoDe(arbol, prefijo) {
-    let n = arbol;
-    for (let i = 0; i < prefijo.length; i++) {
-      n = n.h[prefijo[i]];
-      if (!n) return null;
-    }
-    return n;
+    return { palabras, porLetra };
   }
 
   /**
-   * Intenta rellenar una rejilla. Devuelve null si se pasa del
-   * presupuesto de pasos (entonces se prueba con otra semilla).
-   *
-   * Reglas:
-   *  - Fila 0: definición en columnas pares, letra en impares.
-   *  - Columna 0: definición en filas pares, letra en impares.
-   *  - El resto se decide al rellenar, fila a fila y de izquierda a
-   *    derecha, colocando palabras horizontales enteras; las verticales
-   *    se van formando solas y se comprueban con el árbol de prefijos.
-   *  - Toda definición tiene que definir algo: si no tiene letra a su
-   *    derecha, necesita una letra debajo ("necesitaAbajo").
+   * Un intento de rejilla: una palabra larga de partida y luego, una y
+   * otra vez, la mejor palabra que cruce con lo que ya hay.
    */
-  function intentar(dic, filas, cols, azar, opciones) {
-    const presupuesto = opciones.presupuesto || 4000;
-    const anchura = opciones.anchura || 8; // palabras que se prueban como mucho en cada hueco
-    const pesoOviedo = opciones.pesoOviedo == null ? 0.6 : opciones.pesoOviedo;
-    const pesoSalida = opciones.pesoSalida == null ? 0.35 : opciones.pesoSalida;
-    const pesoPobre = opciones.pesoPobre == null ? 0.45 : opciones.pesoPobre;
-    const ultima = filas - 1;
-    const ARBOL = dic.arbol;
-    const LETRAS = Object.keys(ARBOL.h);
-    let pasos = 0;
-
-    const celdas = Array.from({ length: filas }, () => Array(cols).fill(null));
-    const nodo = Array(cols).fill(null); // nodo del árbol de la vertical en curso (null = vacía)
-    const largo = Array(cols).fill(0); // letras de la vertical en curso
-    const texto = Array(cols).fill('');
-    const necesitaAbajo = Array(cols).fill(false);
+  function intentar(dic, filas, cols, azar, rellenar) {
+    // tipo: null libre · 'L' letra · 'D' definición · 'X' no puede ser letra
+    const tipo = Array.from({ length: filas }, () => Array(cols).fill(null));
+    const letra = Array.from({ length: filas }, () => Array(cols).fill(''));
+    const enH = Array.from({ length: filas }, () => Array(cols).fill(-1));
+    const enV = Array.from({ length: filas }, () => Array(cols).fill(-1));
+    const nDefs = Array.from({ length: filas }, () => Array(cols).fill(0));
+    const colocadas = [];
     const usadas = new Set();
+    const dentro = (r, c) => r >= 0 && r < filas && c >= 0 && c < cols;
+    const esL = (r, c) => dentro(r, c) && tipo[r][c] === 'L';
 
-    function barajar(x) {
-      for (let i = x.length - 1; i > 0; i--) {
-        const j = Math.floor(azar() * (i + 1));
-        const t = x[i];
-        x[i] = x[j];
-        x[j] = t;
+    // Dónde va la definición de una palabra que empieza en (r, c).
+    function sitioDef(r, c, dir) {
+      if (dir === 'h') {
+        if (c > 0) return { r, c: c - 1, flecha: 'derecha' };
+        if (r > 0) return { r: r - 1, c: 0, flecha: 'abajo-derecha' };
+        return null;
       }
-      return x;
+      if (r > 0) return { r: r - 1, c, flecha: 'abajo' };
+      if (c > 0) return { r: 0, c: c - 1, flecha: 'derecha-abajo' };
+      return null;
     }
 
-    // Letras que admite la columna k en la fila r.
-    function letrasColumna(r, k) {
-      if (k === 0) return null; // cualquiera: la columna 0 no forma verticales
-      const n = nodo[k] || ARBOL;
-      const res = [];
-      const quedan = ultima - r;
-      const mascara = (1 << (quedan + 1)) - 1;
-      for (const l in n.h) {
-        const h = n.h[l];
-        if (r === ultima) {
-          if (h.fin && largo[k] + 1 >= 2 && !usadas.has(texto[k] + l)) res.push(l);
-        } else if (h.largos & mascara) res.push(l);
-      }
-      return res;
-    }
-
-    function ponerDefinicion(r, c) {
-      if (c > 0 && necesitaAbajo[c]) return null;
-      const izquierdaEsDef = c > 0 && celdas[r][c - 1] === '#';
-      if (izquierdaEsDef && r === ultima) return null;
-      if (c === cols - 1 && c > 0 && r === ultima) return null;
-      let cerrada = null;
-      if (c > 0 && largo[c]) {
-        if (largo[c] === 1 || !nodo[c].fin || usadas.has(texto[c])) return null;
-        cerrada = texto[c];
-      }
-      const antes = [nodo[c], largo[c], texto[c], necesitaAbajo[c], c - 1 >= 1 ? necesitaAbajo[c - 1] : null];
-      celdas[r][c] = '#';
-      nodo[c] = null;
-      largo[c] = 0;
-      texto[c] = '';
-      if (cerrada) usadas.add(cerrada);
-      if (izquierdaEsDef && c - 1 >= 1) necesitaAbajo[c - 1] = true;
-      if (c > 0) necesitaAbajo[c] = c === cols - 1;
-      return function deshacer() {
-        celdas[r][c] = null;
-        nodo[c] = antes[0];
-        largo[c] = antes[1];
-        texto[c] = antes[2];
-        necesitaAbajo[c] = antes[3];
-        if (antes[4] !== null) necesitaAbajo[c - 1] = antes[4];
-        if (cerrada) usadas.delete(cerrada);
-      };
-    }
-
-    function fila0(c) {
-      if (c >= cols) return fila(1, 0);
-      if (c % 2 === 0) {
-        celdas[0][c] = '#';
-        necesitaAbajo[c] = c === cols - 1 && c > 0;
-        return fila0(c + 1);
-      }
-      const letras = barajar(letrasColumna(0, c)).slice(0, anchura);
-      for (const l of letras) {
-        if (++pasos > presupuesto) return false;
-        celdas[0][c] = l;
-        nodo[c] = ARBOL.h[l];
-        largo[c] = 1;
-        texto[c] = l;
-        if (fila0(c + 1)) return true;
-      }
-      celdas[0][c] = null;
-      nodo[c] = null;
-      largo[c] = 0;
-      texto[c] = '';
-      return false;
-    }
-
-    // Palabras que caben en la fila r desde la columna c.
-    function candidatas(r, c) {
-      const permit = [];
-      for (let k = c; k < cols; k++) {
-        const ls = letrasColumna(r, k);
-        if (ls && !ls.length) break;
-        permit.push(ls);
-      }
-      const res = [];
-      for (let L = permit.length; L >= 2; L--) {
-        const lista = dic.porLargo[L];
-        if (!lista) continue;
-        const ind = dic.indice[L];
-        const n = Math.ceil(lista.length / 32);
-        let bits = null;
-        for (let i = 0; i < L && (bits === null || bits.some((x) => x)); i++) {
-          if (!permit[i]) continue; // columna 0: vale cualquier letra
-          const u = new Uint32Array(n);
-          for (const l of permit[i]) {
-            const b = ind[i][l];
-            if (b) for (let j = 0; j < n; j++) u[j] |= b[j];
-          }
-          if (bits === null) bits = u;
-          else for (let j = 0; j < n; j++) bits[j] &= u[j];
-        }
-        for (let j = 0; j < lista.length; j++) {
-          if (bits && !(bits[j >>> 5] & (1 << (j & 31)))) continue;
-          const w = lista[j];
-          if (!usadas.has(w.p)) res.push(w);
-        }
-      }
-      return res;
-    }
-
-    function fila(r, c) {
-      if (r >= filas) {
-        for (let k = 1; k < cols; k++) if (necesitaAbajo[k] || largo[k] === 1) return false;
-        return true;
-      }
-      if (c >= cols) return fila(r + 1, 0);
-      if (++pasos > presupuesto) return false;
-
-      if (c === 0 && r % 2 === 0) {
-        const deshacer = ponerDefinicion(r, 0);
-        if (!deshacer) return false;
-        if (fila(r, 1)) return true;
-        deshacer();
-        return false;
-      }
-
-      // Elegir las mejores candidatas (algo de azar, preferencia por las del
-      // Oviedo y por las largas).
-      // "Salida": cuántas palabras pueden seguir por cada columna tras
-      // esta palabra (si alguna columna se queda con muy pocas, mala señal).
-      const salida = (w) => {
-        if (r === ultima) return 0;
-        let peor = 99;
-        for (let i = 0; i < w.p.length; i++) {
-          const k = c + i;
-          if (k === 0) continue;
-          const h = (nodo[k] || ARBOL).h[w.p[i]];
-          const v = Math.log(1 + (h ? h.cuenta : 0));
-          if (v < peor) peor = v;
-        }
-        return peor === 99 ? 0 : peor;
-      };
-      const lista = candidatas(r, c)
-        .map((w) => ({
-          w,
-          k:
-            azar() * 1.2 +
-            (w.oviedo.length ? pesoOviedo : 0) +
-            (w.p.length >= 4 ? 0.3 : 0) -
-            (w.p.length === 2 ? 0.4 : 0) -
-            (w.pobre ? pesoPobre : 0) +
-            pesoSalida * salida(w),
-        }))
-        .sort((x, y) => y.k - x.k)
-        .slice(0, anchura)
-        .map((x) => x.w);
-      const puedeDefinicion = c > 0;
-      const posDef = puedeDefinicion ? Math.min(lista.length, 1 + Math.floor(azar() * 3)) : -1;
-      const total = lista.length + (puedeDefinicion ? 1 : 0);
-      for (let i = 0, iw = 0; i < total; i++) {
-        if (pasos > presupuesto) return false;
-        if (i === posDef) {
-          const deshacer = ponerDefinicion(r, c);
-          if (deshacer) {
-            if (fila(r, c + 1)) return true;
-            deshacer();
-          }
-          continue;
-        }
-        if (ponerPalabra(r, c, lista[iw++])) return true;
-      }
-      return false;
-    }
-
-    function ponerPalabra(r, c, w) {
-      pasos++;
+    function cabe(w, r, c, dir) {
       const L = w.p.length;
-      const guardado = [];
+      const dr = dir === 'v' ? 1 : 0;
+      const dc = 1 - dr;
+      const rf = r + dr * (L - 1);
+      const cf = c + dc * (L - 1);
+      if (r < 0 || c < 0 || rf >= filas || cf >= cols) return null;
+      // Detrás de la palabra no puede haber una letra.
+      if (esL(rf + dr, cf + dc)) return null;
+      const def = sitioDef(r, c, dir);
+      if (!def) return null;
+      const td = tipo[def.r][def.c];
+      if (td === 'L' || nDefs[def.r][def.c] >= 2) return null;
+      let cruces = 0;
       for (let i = 0; i < L; i++) {
-        const k = c + i;
-        guardado.push([nodo[k], largo[k], texto[k], necesitaAbajo[k]]);
-        celdas[r][k] = w.p[i];
-        if (k > 0) {
-          nodo[k] = (nodo[k] || ARBOL).h[w.p[i]];
-          largo[k]++;
-          texto[k] += w.p[i];
-        }
-        necesitaAbajo[k] = false;
-      }
-      usadas.add(w.p);
-      const cerradas = [];
-      let ok = true;
-      if (r === ultima) {
-        for (let i = 0; i < L && ok; i++) {
-          const k = c + i;
-          if (k === 0) continue;
-          const p = texto[k];
-          if (usadas.has(p) || cerradas.includes(p)) ok = false;
-          else cerradas.push(p);
+        const rr = r + dr * i;
+        const cc = c + dc * i;
+        const t = tipo[rr][cc];
+        if (t === 'L') {
+          if (letra[rr][cc] !== w.p[i]) return null;
+          if ((dir === 'h' ? enH : enV)[rr][cc] !== -1) return null;
+          cruces++;
+        } else if (t !== null) {
+          return null;
+        } else if (esL(rr + dc, cc + dr) || esL(rr - dc, cc - dr)) {
+          // Sin letras pegadas a los lados: formarían palabras que no existen.
+          return null;
         }
       }
-      let res = false;
-      if (ok) {
-        cerradas.forEach((p) => usadas.add(p));
-        const fin = c + L;
-        if (fin >= cols) res = fila(r + 1, 0);
-        else {
-          const deshacer = ponerDefinicion(r, fin);
-          if (deshacer) {
-            res = fila(r, fin + 1);
-            if (!res) deshacer();
-          }
-        }
-        if (!res) cerradas.forEach((p) => usadas.delete(p));
-      }
-      if (res) return true;
-      for (let i = 0; i < L; i++) {
-        const k = c + i;
-        celdas[r][k] = null;
-        [nodo[k], largo[k], texto[k], necesitaAbajo[k]] = guardado[i];
-      }
-      usadas.delete(w.p);
-      return false;
+      if (cruces === L) return null;
+      return { w, r, c, dir, def, cruces };
     }
 
-    if (!fila0(0)) return null;
-    return { celdas, pasos };
-  }
+    function poner(x) {
+      const { w, r, c, dir, def } = x;
+      const id = colocadas.length;
+      const dr = dir === 'v' ? 1 : 0;
+      const dc = 1 - dr;
+      const L = w.p.length;
+      for (let i = 0; i < L; i++) {
+        const rr = r + dr * i;
+        const cc = c + dc * i;
+        tipo[rr][cc] = 'L';
+        letra[rr][cc] = w.p[i];
+        (dir === 'h' ? enH : enV)[rr][cc] = id;
+      }
+      const ra = r + dr * L;
+      const ca = c + dc * L;
+      if (dentro(ra, ca) && tipo[ra][ca] === null) tipo[ra][ca] = 'X';
+      tipo[def.r][def.c] = 'D';
+      nDefs[def.r][def.c]++;
+      usadas.add(w.p);
+      colocadas.push(x);
+    }
 
-  // ── Una vez rellena: palabras, definiciones y flechas ──
-  function montarPuzzle(dic, celdas, azar, numero) {
-    const filas = celdas.length;
-    const cols = celdas[0].length;
-    const esLetra = (r, c) => r >= 0 && r < filas && c >= 0 && c < cols && celdas[r][c] !== '#';
-    const palabras = [];
-    // Horizontales
+    function buscarSuelta() {
+      let mejor = null;
+      let notaMejor = -1;
+      for (let r = 0; r < filas; r++) {
+        for (let c = 0; c < cols; c++) {
+          if (tipo[r][c] !== null) continue;
+          for (const dir of ['h', 'v']) {
+            const hueco = dir === 'h' ? cols - c : filas - r;
+            for (const w of dic.palabras) {
+              if (w.p.length > hueco || usadas.has(w.p)) continue;
+              const x = cabe(w, r, c, dir);
+              if (!x) continue;
+              const nota = w.p.length + azar();
+              if (nota > notaMejor) {
+                notaMejor = nota;
+                mejor = x;
+              }
+            }
+          }
+        }
+      }
+      return mejor;
+    }
+
+    // Palabra de partida: larga, en una fila o columna al azar.
+    const max = Math.max(filas, cols) - 1;
+    const largas = dic.palabras.filter((w) => w.p.length >= Math.min(7, max - 1) && w.p.length <= max);
+    if (!largas.length) return null;
+    for (let k = 0; k < 20 && !colocadas.length; k++) {
+      const w = largas[Math.floor(azar() * largas.length)];
+      const dir = azar() < 0.5 ? 'h' : 'v';
+      const largo = dir === 'h' ? cols : filas;
+      const ancho = dir === 'h' ? filas : cols;
+      const ini = 1 + Math.floor(azar() * Math.max(1, largo - w.p.length));
+      const fijo = Math.floor(azar() * ancho);
+      const x = dir === 'h' ? cabe(w, fijo, ini, 'h') : cabe(w, ini, fijo, 'v');
+      if (x) poner(x);
+    }
+    if (!colocadas.length) return null;
+
+    for (let paso = 0; paso < 200; paso++) {
+      let mejor = null;
+      let notaMejor = -1;
+      for (let r = 0; r < filas; r++) {
+        for (let c = 0; c < cols; c++) {
+          if (tipo[r][c] !== 'L') continue;
+          const dir = enH[r][c] === -1 ? 'h' : enV[r][c] === -1 ? 'v' : null;
+          if (!dir) continue;
+          const lista = dic.porLetra[letra[r][c]];
+          if (!lista) continue;
+          for (let j = 0; j < lista.length; j++) {
+            const w = lista[j][0];
+            if (usadas.has(w.p)) continue;
+            const k = lista[j][1];
+            const x = dir === 'v' ? cabe(w, r - k, c, 'v') : cabe(w, r, c - k, 'h');
+            if (!x) continue;
+            // Nota: más cruces y más letras nuevas, con algo de azar.
+            const nota = x.cruces * 3 + (w.p.length - x.cruces) + azar() * 3;
+            if (nota > notaMejor) {
+              notaMejor = nota;
+              mejor = x;
+            }
+          }
+        }
+      }
+      // Al final (solo en la rejilla elegida): palabras sueltas en los
+      // huecos que quedan, para que sobren menos casillas.
+      if (!mejor && rellenar) mejor = buscarSuelta();
+      if (!mejor) break;
+      poner(mejor);
+    }
+
+    let letras = 0;
+    let cruces = 0;
+    let sobran = 0;
     for (let r = 0; r < filas; r++) {
       for (let c = 0; c < cols; c++) {
-        if (!esLetra(r, c) || esLetra(r, c - 1)) continue;
-        let k = c;
-        while (esLetra(r, k)) k++;
-        if (k - c < 2) continue;
-        const def = c > 0 ? { r, c: c - 1, flecha: 'derecha' } : { r: r - 1, c: 0, flecha: 'abajo-derecha' };
-        palabras.push({ dir: 'h', r, c, largo: k - c, def });
+        if (tipo[r][c] === 'L') {
+          letras++;
+          if (enH[r][c] !== -1 && enV[r][c] !== -1) cruces++;
+        } else if (tipo[r][c] !== 'D') sobran++;
       }
     }
-    // Verticales
-    for (let c = 0; c < cols; c++) {
-      for (let r = 0; r < filas; r++) {
-        if (!esLetra(r, c) || esLetra(r - 1, c)) continue;
-        let k = r;
-        while (esLetra(k, c)) k++;
-        if (k - r < 2) continue;
-        const def = r > 0 ? { r: r - 1, c, flecha: 'abajo' } : { r: 0, c: c - 1, flecha: 'derecha-abajo' };
-        palabras.push({ dir: 'v', r, c, largo: k - r, def });
+    return { tipo, letra, enH, enV, colocadas, letras, cruces, sobran, nota: letras + cruces * 2 - sobran * 1.5 };
+  }
+
+  const GENERICA = /^(Rival del Oviedo en la|Campo del |Estadio de |Ciudad del estadio|\S+ del Oviedo en la \d)/;
+
+  // ── Del intento a la rejilla del juego ──
+  function montarPuzzle(res, filas, cols, azar, numero) {
+    const rejilla = [];
+    for (let r = 0; r < filas; r++) {
+      rejilla[r] = [];
+      for (let c = 0; c < cols; c++) {
+        const t = res.tipo[r][c];
+        if (t === 'L') rejilla[r][c] = { tipo: 'letra', sol: res.letra[r][c], h: null, v: null };
+        else if (t === 'D') rejilla[r][c] = { tipo: 'def', defs: [] };
+        else rejilla[r][c] = { tipo: 'escudo' };
       }
     }
-    const rejilla = celdas.map((fila) =>
-      fila.map((x) => (x === '#' ? { tipo: 'def', defs: [] } : { tipo: 'letra', sol: x })),
-    );
-    let nOviedo = 0;
-    palabras.forEach((p, i) => {
-      p.id = i;
-      p.celdas = [];
-      for (let j = 0; j < p.largo; j++) p.celdas.push(p.dir === 'h' ? [p.r, p.c + j] : [p.r + j, p.c]);
-      p.sol = p.celdas.map(([r, c]) => celdas[r][c]).join('');
-      const w = dic.porPalabra.get(p.sol);
-      // Si es palabra del Oviedo, casi siempre se usa su definición oviedista.
-      let lista = w.general;
-      if (w.oviedo.length && (!w.general.length || azar() < 0.75)) lista = w.oviedo;
-      const buenas = lista.filter((d) => !/^(Del verbo|Símbolo del|Matrícula)/.test(d));
-      const deEstas = buenas.length ? buenas : lista;
-      p.texto = deEstas[Math.floor(azar() * deEstas.length)];
-      p.oviedo = lista === w.oviedo;
-      if (p.oviedo) nOviedo++;
-      const celdaDef = rejilla[p.def.r][p.def.c];
-      celdaDef.defs.push({ palabra: i, flecha: p.def.flecha, texto: p.texto });
+    const textosUsados = new Set();
+    const palabras = res.colocadas.map((x, id) => {
+      const celdas = [];
+      for (let i = 0; i < x.w.p.length; i++) celdas.push(x.dir === 'h' ? [x.r, x.c + i] : [x.r + i, x.c]);
+      celdas.forEach(([r, c]) => {
+        rejilla[r][c][x.dir] = id;
+      });
+      // Una definición al azar, sin repetir el mismo texto en el autodefinido.
+      // Mejor las definiciones concretas que las de «Rival del Oviedo en la…».
+      const libres = x.w.d.filter((d) => !textosUsados.has(d));
+      const concretas = libres.filter((d) => !GENERICA.test(d));
+      const lista = concretas.length ? concretas : libres.length ? libres : x.w.d;
+      const texto = lista[Math.floor(azar() * lista.length)];
+      textosUsados.add(texto);
+      rejilla[x.def.r][x.def.c].defs.push({ palabra: id, flecha: x.def.flecha, texto });
+      return { id, dir: x.dir, r: x.r, c: x.c, largo: x.w.p.length, sol: x.w.p, texto, def: x.def, celdas, oviedo: true };
     });
     // Orden dentro de la casilla: arriba la que va a la derecha.
     const ORDEN = { derecha: 0, 'derecha-abajo': 1, abajo: 2, 'abajo-derecha': 3 };
@@ -428,60 +271,54 @@
         if (x.tipo === 'def') x.defs.sort((a, b) => ORDEN[a.flecha] - ORDEN[b.flecha]);
       }),
     );
-    rejilla.forEach((fila, r) =>
-      fila.forEach((x, c) => {
-        if (x.tipo !== 'letra') return;
-        x.h = null;
-        x.v = null;
-      }),
-    );
-    palabras.forEach((p) =>
-      p.celdas.forEach(([r, c]) => {
-        rejilla[r][c][p.dir] = p.id;
-      }),
-    );
-    return { numero, filas, cols, rejilla, palabras, nOviedo };
+    return { numero, filas, cols, rejilla, palabras, nOviedo: palabras.length };
   }
 
   const TAMANOS = {
-    pequeno: { filas: 9, cols: 8 },
-    mediano: { filas: 11, cols: 10 },
-    grande: { filas: 12, cols: 11 },
+    pequeno: { filas: 8, cols: 8, intentos: 60 },
+    mediano: { filas: 10, cols: 10, intentos: 40 },
+    grande: { filas: 12, cols: 12, intentos: 30 },
   };
 
-  let cacheDic = null;
-  function diccionario(listas, maxLargo) {
-    if (!cacheDic || cacheDic.maxLargo !== maxLargo || cacheDic.listas !== listas) {
-      cacheDic = { maxLargo, listas, dic: prepararDiccionario(listas, maxLargo) };
+  let cache = null;
+  function palabrasDe(listas, maxLargo) {
+    if (!cache || cache.listas !== listas || cache.maxLargo !== maxLargo) {
+      cache = { listas, maxLargo, dic: prepararPalabras(listas, maxLargo) };
     }
-    return cacheDic.dic;
+    return cache.dic;
   }
 
   /**
    * Crea el autodefinido número `numero` del tamaño indicado.
-   * listas: arrays de entradas {p, d:[...], tipo}.
+   * listas: arrays de entradas {p, d:[...]}.
    */
   function crear(numero, tamano, listas, opciones) {
     opciones = opciones || {};
     const t = TAMANOS[tamano] || TAMANOS.mediano;
-    const dic = diccionario(listas, Math.max(t.filas, t.cols));
+    const dic = palabrasDe(listas, Math.max(t.filas, t.cols) - 1);
     const base = (numero * 2654435761 + (tamano === 'grande' ? 7 : tamano === 'pequeno' ? 3 : 5)) >>> 0;
-    const maxIntentos = opciones.intentos || 400;
-    for (let i = 0; i < maxIntentos; i++) {
-      const azar = crearAzar(base + i * 977);
-      const res = intentar(dic, t.filas, t.cols, azar, opciones);
-      if (res) {
-        const puzzle = montarPuzzle(dic, res.celdas, azar, numero);
-        puzzle.tamano = tamano;
-        puzzle.intento = i;
-        puzzle.pasos = res.pasos;
-        return puzzle;
+    const intentos = opciones.intentos || t.intentos;
+    let mejor = null;
+    let semillaMejor = 0;
+    for (let i = 0; i < intentos; i++) {
+      const semilla = base + i * 977;
+      const res = intentar(dic, t.filas, t.cols, crearAzar(semilla));
+      if (res && (!mejor || res.nota > mejor.nota)) {
+        mejor = res;
+        semillaMejor = semilla;
       }
     }
-    return null;
+    if (!mejor) return null;
+    mejor = intentar(dic, t.filas, t.cols, crearAzar(semillaMejor), true);
+    const puzzle = montarPuzzle(mejor, t.filas, t.cols, crearAzar(semillaMejor ^ 0x5bd1e995), numero);
+    puzzle.tamano = tamano;
+    puzzle.letras = mejor.letras;
+    puzzle.cruces = mejor.cruces;
+    puzzle.sobran = mejor.sobran;
+    return puzzle;
   }
 
-  const api = { crear, TAMANOS, prepararDiccionario };
+  const api = { crear, TAMANOS };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else raiz.AutodefinidoMotor = api;
 })(typeof window !== 'undefined' ? window : globalThis);

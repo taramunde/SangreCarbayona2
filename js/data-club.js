@@ -289,7 +289,7 @@ const CLUB_DATA = {
     {
       id: 'autodefinido',
       titulo: 'Autodefinido Carbayón',
-      descripcion: 'Un autodefinido nuevo cada vez, con jugadores, rivales y campos del Real Oviedo.',
+      descripcion: 'Un autodefinido nuevo cada vez, solo del Real Oviedo: jugadores, historia, rivales y campos.',
       imagen: 'img/varios/AutodefinidoRealOviedo.webp',
       enlace: 'juegos/autodefinido.html',
       esEspecial: false,

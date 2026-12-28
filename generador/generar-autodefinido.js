@@ -32,7 +32,7 @@ function cargar() {
   const ctx = { window: {}, console, localStorage: { getItem: () => 'es' } };
   ctx.globalThis = ctx;
   vm.createContext(ctx);
-  ['data-club', 'data-jugadores', 'data-historico', 'data-temporada-actual', 'data-campos'].forEach(
+  ['data-club', 'data-jugadores', 'data-historico', 'data-temporada-actual', 'data-campos', 'data-penas', 'data-derbis', 'data-oviesportinguistas'].forEach(
     (f) => {
       const ruta = path.join(RAIZ, 'js', f + '.js');
       if (!fs.existsSync(ruta)) return;
@@ -41,6 +41,8 @@ function cargar() {
       vm.runInContext(src, ctx, { filename: f });
     },
   );
+  ctx.CLUB_DATA.__penas = ctx.window.PENAS || [];
+  ctx.CLUB_DATA.__derbis = ctx.window.DERBIS_DATA || [];
   return ctx.CLUB_DATA;
 }
 
@@ -279,8 +281,13 @@ function main() {
     }
   });
 
-  // ── Historia (respuestas del Quiz Carbayón, js/quiz.js) ──
+  // ── Historia ──
+  // Fuentes: Quiz Carbayón (js/quiz.js), historia y palmarés de la web
+  // (js/data-historia.js, js/data-palmares.js, ya contrastados con
+  // realoviedo.es, realoviedo.info y Wikipedia) y el artículo «Real
+  // Oviedo» de Wikipedia en español (consultado el 28/12/2026).
   const HISTORIA = [
+    // Quiz Carbayón
     ['TARTIERE', 'Primer presidente; da nombre al estadio'],
     ['TEATINOS', 'Campo del Oviedo antes de Buenavista'],
     ['LANGARA', 'Máximo goleador histórico del club'],
@@ -304,14 +311,111 @@ function main() {
     ['AGUDIN', 'El más joven en debutar con el Oviedo'],
     ['LINARES', 'Pichichi de Segunda B en 2014/15'],
     ['MOSSA', 'Dos goles en el derbi del nuevo Tartiere, 2018'],
-    ['ONOPKO', 'Último capitán del Oviedo en Primera'],
+    ['ONOPKO', 'Último capitán del Oviedo en Primera en 2001'],
     ['ONOPKO', 'Extranjero con más partidos en el club'],
     ['ESPANYOL', 'Rival de la final del playoff de 2024'],
     ['BERTO', 'Récord de partidos oficiales en el Oviedo'],
-    ['BUENAVISTA', 'Barrio del estadio Carlos Tartiere'],
     ['JUSTO', 'Primer gol de la historia del Oviedo'],
+    // Historia de la web (data-historia.js)
+    ['STADIUM', 'Real ___ Club Ovetense, club fundador'],
+    ['DEPORTIVO', 'Real Club ___ de Oviedo, club fundador'],
+    ['MARZO', 'Mes de la fundación del club, en 1926'],
+    ['AZUL', 'Color del club, el de la ciudad'],
+    ['CRUZ', 'La de los Ángeles, en el escudo'],
+    ['ANGELES', 'Cruz de los ___, en el escudo'],
+    ['ARENAS', 'Rival del primer partido oficial, en 1926'],
+    ['MAYO', 'Mes del primer partido oficial, en 1926'],
+    ['PICHICHI', 'Trofeo que Lángara ganó tres años seguidos'],
+    ['BUENAVISTA', 'Estadio del Oviedo inaugurado en 1932'],
+    ['YUGOSLAVIA', 'Rival de España al estrenar Buenavista'],
+    ['TRINCHERA', 'Se excavó en Teatinos durante la guerra'],
+    ['BANGO', 'Autor del primer gol europeo del Oviedo'],
+    ['JABO', 'Apodo de Irureta, el técnico europeo'],
+    ['IRURETA', 'Entrenador del debut europeo, en 1991'],
+    ['SEXTO', 'Puesto del Oviedo en la Liga 1990/91'],
+    ['ATLETICO', 'Su Copa de 1991 llevó al Oviedo a Europa'],
+    ['PARTIZAN', 'Rival del amistoso que estrenó el nuevo Tartiere'],
+    ['OESTE', 'Parque del ___, junto al nuevo Tartiere'],
+    ['TRECE', 'Temporadas seguidas en Primera hasta 2001'],
+    ['TERCERA', 'Categoría a la que bajó por deudas en 2003'],
+    ['AGOSTO', 'Mes de 2003 en que pasó a Tercera'],
+    ['SOS', 'Campaña #___RealOviedo de 2012'],
+    ['SLIM', 'Carlos ___, inversor mexicano en 2012'],
+    ['CARSO', 'Grupo de Carlos Slim, accionista desde 2012'],
+    ['PACHUCA', 'Grupo dueño del 51 % del club desde 2022'],
+    ['MARTINEZ', 'Jesús ___, dueño del Grupo Pachuca'],
+    ['ALMERIA', 'Cayó ante el Oviedo en la semifinal de 2025'],
+    ['MIRANDES', 'Rival de la final del playoff de 2025'],
+    ['PORTILLO', 'Gol del ascenso de 2025, en la prórroga'],
+    ['PAUNOVIC', 'Entrenador del ascenso de 2025'],
+    ['JUNIO', 'Mes del ascenso a Primera de 2025'],
+    ['PRORROGA', 'Ahí llegó el gol del ascenso de 2025'],
+    // Palmarés de la web (data-palmares.js)
+    ['CINCO', 'Ligas de Segunda ganadas por el Oviedo'],
+    ['CUATRO', 'Ligas de Tercera ganadas por el Oviedo'],
+    // Wikipedia: «Real Oviedo»
+    ['CARBAYONES', 'Así llaman a los jugadores y a los ovetenses'],
+    ['OVIEDISTA', 'Seguidor del Real Oviedo'],
+    ['BALON', 'Está bajo la cruz en el escudo'],
+    ['MORO', 'Rafael ___, autor del himno del club'],
+    ['MELENDI', 'Compuso el himno del centenario'],
+    ['HALA', '¡___ Oviedo!, grito de la afición'],
+    ['GARRA', 'Mascota del club, un oso pardo'],
+    ['OSO', 'Animal de Garra, la mascota'],
+    ['GELU', 'Antigua mascota del club, con Gelín'],
+    ['GELIN', 'Antigua mascota del club, con Gelu'],
+    ['PRIETO', 'Eugenio ___, presidente desde 1988'],
+    ['BANCES', 'Presidente del club entre 2007 y 2011'],
+    ['PELAEZ', 'Presidente tras la llegada de Pachuca'],
+    ['VALLINA', 'Menéndez ___, presidente antes de Peláez'],
+    ['LAFUENTE', 'Primer presidente del club en Tercera'],
+    ['PENTLAND', 'Primer entrenador de la historia del club'],
+    ['ZIGANDA', 'Entrenador del Oviedo entre 2020 y 2022'],
+    ['CUCO', 'Apodo de Ziganda, técnico de 2020 a 2022'],
+    ['MIERA', 'Entrenó al Oviedo en dos etapas'],
+    ['GALAN', 'Pichichi de Segunda con el Oviedo en 1971/72'],
+    ['MARIANIN', 'Pichichi de Segunda con el Oviedo en 1972/73'],
+    ['AULESTIA', 'Portero héroe del ascenso de 2009'],
+    ['MICHU', 'Se retiró en el Oviedo en 2017'],
+    ['VETUSTA', 'Nombre del filial del Oviedo'],
+    ['MATA', 'Juan ___, canterano de El Requexón'],
+    ['PALMAS', 'Las ___, primer rival oficial en el nuevo Tartiere'],
+    ['CHILE', 'Rival en la reinauguración de 1982'],
+    ['ERIA', 'La ___, barrio del estadio actual'],
+    ['LATORES', 'Terrenos para la futura ciudad deportiva'],
+    ['DERBI', 'Duelo del Oviedo con el Sporting'],
+    ['SPORTING', 'Máximo rival del Real Oviedo'],
+    ['ROBLE', 'Árbol que es un carbayón'],
   ];
   HISTORIA.forEach(([p, d]) => meter(p, d));
+
+  // ── Peñas (js/data-penas.js): "Peña Azul Frixuelos" -> FRIXUELOS ──
+  (C.__penas || []).forEach((pe) => {
+    const nombre = String(pe.nombre || '');
+    const m = nombre.match(/^Peña (Azul|Oviedista) (.+)$/);
+    if (!m) return;
+    const palabra = palabraValida(m[2]);
+    if (palabra && palabra.length >= 4) meter(palabra, `Peña ${m[1]} ___`);
+  });
+
+  // ── Derbis (js/data-derbis.js): goleadores y entrenador azules ──
+  (C.__derbis || []).forEach((d) => {
+    const ov = d.local && d.local.nombre === 'Real Oviedo' ? d.local : d.visitante;
+    if (!ov) return;
+    const cuando = d.temporada ? `del derbi de la ${d.temporada}` : 'de un derbi';
+    (ov.alineacion || []).forEach((j) => {
+      const goles = (j.eventos || []).filter((e) => e.tipo === 'gol').length;
+      const palabra = palabraValida(j.nombre);
+      if (palabra && goles) meter(palabra, `Goleador azul ${cuando}`);
+    });
+    const ent = ov.entrenador && palabraValida(ov.entrenador.nombre);
+    if (ent) meter(ent, `Entrenador azul ${cuando}`);
+  });
+
+  // ── Jugadores y entrenadores de Oviedo y Sporting ──
+  const os = C.oviesportinguistas || {};
+  (os.jugadores || []).forEach((j) => meter(palabraValida(j.nombre), 'Jugó en el Oviedo y en el Sporting'));
+  (os.entrenadores || []).forEach((j) => meter(palabraValida(j.nombre), 'Entrenó al Oviedo y al Sporting'));
 
   const entradas = [...banco.entries()]
     .sort((a, b) => a[0].localeCompare(b[0]))

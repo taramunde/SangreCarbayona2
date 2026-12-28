@@ -5,19 +5,16 @@
    Recibe {numero, tamano} y devuelve el autodefinido listo.
    =================================== */
 
-/* global importScripts, AutodefinidoMotor, AutodefinidoDiccionario, AutodefinidoBancoOviedo */
+/* global importScripts, AutodefinidoMotor, AutodefinidoBancoOviedo */
 
 const version = (self.location.search.match(/nocache=([\w.-]+)/) || [])[1] || '';
 const q = version ? '?nocache=' + version : '';
-importScripts('diccionario.js' + q, 'banco-oviedo.js' + q, 'motor.js' + q);
+importScripts('banco-oviedo.js' + q, 'motor.js' + q);
 
 self.onmessage = (e) => {
   const { numero, tamano } = e.data || {};
   try {
-    const puzzle = AutodefinidoMotor.crear(numero, tamano, [
-      AutodefinidoDiccionario.entradas,
-      AutodefinidoBancoOviedo.entradas,
-    ]);
+    const puzzle = AutodefinidoMotor.crear(numero, tamano, [AutodefinidoBancoOviedo.entradas]);
     self.postMessage({ numero, tamano, puzzle });
   } catch (err) {
     self.postMessage({ numero, tamano, error: String((err && err.message) || err) });

@@ -6,7 +6,6 @@
    victoria.
 
    Depende de (cargados antes como <script> normal):
-     - js/autodefinido/diccionario.js  → window.AutodefinidoDiccionario
      - js/autodefinido/banco-oviedo.js → window.AutodefinidoBancoOviedo
      - js/autodefinido/motor.js        → window.AutodefinidoMotor
    =================================== */
@@ -15,7 +14,7 @@ import { launchConfetti } from '../puzzle/confetti.js';
 
 const $ = (s) => document.querySelector(s);
 const VERSION = (new URL(import.meta.url).search.match(/nocache=([\w.-]+)/) || [])[1] || '';
-const CLAVE = 'autodefinido-carbayon-v2';
+const CLAVE = 'autodefinido-carbayon-v3';
 const TAMANOS = ['pequeno', 'mediano', 'grande'];
 const NOMBRE_TAMANO = { pequeno: 'pequeño', mediano: 'mediano', grande: 'grande' };
 
@@ -90,10 +89,7 @@ function guardar() {
    =================================== */
 
 function listas() {
-  return [
-    (window.AutodefinidoDiccionario || {}).entradas || [],
-    (window.AutodefinidoBancoOviedo || {}).entradas || [],
-  ];
+  return [(window.AutodefinidoBancoOviedo || {}).entradas || []];
 }
 
 function crearEnSegundoPlano(numero, tamano) {
@@ -246,12 +242,12 @@ function pintarTablero() {
     for (let c = 0; c < cols; c++) {
       const x = rejilla[r][c];
       const div = document.createElement('div');
-      if (x.tipo === 'def') {
+      if (x.tipo === 'escudo') {
+        // Casilla que sobra: fondo azul con el escudo.
+        div.className = 'ad-celda ad-escudo';
+        div.setAttribute('aria-hidden', 'true');
+      } else if (x.tipo === 'def') {
         div.className = 'ad-celda ad-def' + (x.defs.length === 2 ? ' ad-def--doble' : '');
-        if (!x.defs.length) {
-          div.classList.add('ad-def--vacia');
-          div.innerHTML = '<span class="ad-sello" aria-hidden="true">SC</span>';
-        }
         x.defs.forEach((d) => {
           const b = document.createElement('button');
           b.type = 'button';

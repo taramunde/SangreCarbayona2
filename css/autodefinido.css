@@ -191,7 +191,8 @@
 .ad-tablero {
   position: relative;
   display: grid;
-  grid-template-columns: repeat(var(--ad-cols, 10), 1fr);
+  grid-template-columns: repeat(var(--ad-cols, 10), minmax(0, 1fr));
+  grid-template-rows: repeat(var(--ad-filas, 11), minmax(0, 1fr));
   width: min(100%, 820px);
   aspect-ratio: var(--ad-cols, 10) / var(--ad-filas, 11);
   background: var(--primary-color, #001a6e);
@@ -378,16 +379,11 @@
   padding-bottom: 14%;
 }
 
-.ad-def--vacia {
-  align-items: center;
-  justify-content: center;
-}
-
-.ad-sello {
-  font-family: var(--font-heading, 'Oswald', sans-serif);
-  color: #fdb913;
-  font-weight: 700;
-  font-size: calc(100cqw / var(--ad-cols, 10) * 0.32);
+/* Casilla que sobra: fondo azul con el escudo del Oviedo */
+.ad-escudo {
+  padding: 16%;
+  background: #0b2a86 url('../img/escudos/realoviedo-2019-actualidad.webp') center / contain no-repeat;
+  background-origin: content-box;
 }
 
 /* Campo invisible encima de la casilla elegida: así sale el teclado del
