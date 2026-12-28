@@ -67,6 +67,8 @@ function generar() {
   run('node generador/generar-imagenes-puzzle.js');
   // Copias de Ligas y Copas por competición (imagen propia al compartir).
   run('node generador/generar-ligas-copas.js');
+  // Palabras del Oviedo para el autodefinido (jugadores, rivales, campos…).
+  run('node generador/generar-autodefinido.js');
 }
 
 function archivosEnConflicto() {

@@ -581,7 +581,7 @@ const translations = {
       'Puzzle clásico o deslizante con el Tartiere, Buenavista, leyendas y las plantillas de cada temporada.',
     juego_autodefinido_titulo: 'Autodefinido Carbayón',
     juego_autodefinido_desc:
-      'Pon a prueba lo que sabes del Real Oviedo con este crucigrama autodefinido.',
+      'Un autodefinido nuevo cada vez, con jugadores, rivales y campos del Real Oviedo.',
 
     // ============================================
     // VÍDEOS
@@ -1222,7 +1222,7 @@ const translations = {
       "Jigsaw or sliding puzzle with the Tartiere, Buenavista, legends and every season's squad.",
     juego_autodefinido_titulo: 'Autodefinido Carbayón',
     juego_autodefinido_desc:
-      'Put your Real Oviedo knowledge to the test with this crossword.',
+      'A new Spanish-style crossword every time, with Real Oviedo players, rivals and grounds.',
 
     // ============================================
     // VIDEOS

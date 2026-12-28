@@ -289,7 +289,7 @@ const CLUB_DATA = {
     {
       id: 'autodefinido',
       titulo: 'Autodefinido Carbayón',
-      descripcion: 'Pon a prueba lo que sabes del Real Oviedo con este crucigrama autodefinido.',
+      descripcion: 'Un autodefinido nuevo cada vez, con jugadores, rivales y campos del Real Oviedo.',
       imagen: 'img/varios/AutodefinidoRealOviedo.webp',
       enlace: 'juegos/autodefinido.html',
       esEspecial: false,

@@ -1,148 +1,258 @@
 /* ===================================
    AUTODEFINIDO CARBAYÓN - ESTILOS
+   (juegos/autodefinido.html, motor en js/autodefinido/)
    =================================== */
 
-.cg-dashboard {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 15px;
-  justify-content: space-between;
-  align-items: center;
+.ad-seccion {
+  padding: 30px 0 50px;
+}
+
+/* ── Cabecera de la partida: título, marcador y botones ── */
+.ad-panel {
   background: #fff;
-  padding: 20px;
-  border-radius: 12px;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
-  margin-bottom: 20px;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0, 26, 110, 0.08);
+  padding: 18px 20px;
+  margin-bottom: 14px;
 }
 
-.cg-controls {
+.ad-cabecera {
   display: flex;
-  gap: 10px;
   flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
 }
 
-.cg-controls select,
-.cg-controls button {
-  padding: 10px 15px;
+.ad-cabecera h2 {
+  margin: 0;
+  font-family: var(--font-heading, 'Oswald', sans-serif);
+  color: var(--primary-color, #001a6e);
+  font-size: clamp(1.2rem, 3vw, 1.6rem);
+}
+
+.ad-sub {
+  margin: 4px 0 0;
+  color: #5b6478;
+  font-size: 0.95rem;
+  max-width: 60ch;
+}
+
+.ad-stats {
+  display: flex;
+  gap: 16px;
+  font-weight: 700;
+  color: var(--primary-color, #001a6e);
+  white-space: nowrap;
+}
+
+.ad-stats i {
+  color: #fdb913;
+}
+
+.ad-controles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+  align-items: center;
+}
+
+.ad-tamano {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  color: #444;
+  margin-right: 4px;
+}
+
+.ad-tamano select {
+  padding: 9px 10px;
   border-radius: 8px;
-  border: none;
+  border: 2px solid var(--primary-color, #001a6e);
   font-family: inherit;
   font-weight: 600;
-  background: var(--primary-color, #001a6e);
-  color: white;
+  color: var(--primary-color, #001a6e);
+  background: #fff;
   cursor: pointer;
-  transition: 0.2s;
 }
 
-.cg-controls button:hover {
-  opacity: 0.9;
-}
-
-.cg-stats {
-  display: flex;
-  gap: 20px;
+.ad-btn {
+  padding: 9px 14px;
+  border-radius: 8px;
+  border: 2px solid var(--primary-color, #001a6e);
+  background: var(--primary-color, #001a6e);
+  color: #fff;
+  font-family: inherit;
   font-weight: 600;
-  color: #555;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    color 0.15s,
+    transform 0.1s;
 }
 
-#cgClueBar {
+.ad-btn:hover {
+  background: #0a2d9a;
+}
+
+.ad-btn:active {
+  transform: scale(0.97);
+}
+
+.ad-btn:focus-visible,
+.ad-tamano select:focus-visible {
+  outline: 3px solid #fdb913;
+  outline-offset: 2px;
+}
+
+.ad-btn--oro {
+  background: #fdb913;
+  border-color: #fdb913;
+  color: #001a6e;
+}
+
+.ad-btn--oro:hover {
+  background: #ffcb45;
+}
+
+.ad-btn--suave {
+  background: #fff;
+  color: var(--primary-color, #001a6e);
+}
+
+.ad-btn--suave:hover {
+  background: #eef2ff;
+}
+
+/* ── Barra con la definición de la palabra elegida ── */
+.ad-pista {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex-wrap: wrap;
   background: var(--primary-color, #001a6e);
   color: #fff;
   font-weight: 600;
-  padding: 14px 18px;
+  font-size: 1.05rem;
+  padding: 12px 16px;
   border-radius: 10px;
-  margin-bottom: 16px;
-  min-height: 1.4em;
+  margin-bottom: 14px;
+  min-height: 1.5em;
   text-align: center;
+  /* Se queda arriba al bajar por el tablero (debajo del menú de la web) */
+  position: sticky;
+  top: 86px;
+  z-index: 6;
+  box-shadow: 0 4px 12px rgba(0, 26, 110, 0.18);
 }
 
-#cgBoardWrap {
+@media (max-width: 1100px) {
+  .ad-pista {
+    top: 76px;
+  }
+}
+
+.ad-pista small {
+  color: #fdb913;
+  font-weight: 700;
+}
+
+.ad-pista .ad-flecha {
+  width: 1.2em;
+  height: 1.2em;
+  position: static;
+  stroke: #fdb913;
+}
+
+/* ── Tablero + listas ── */
+.ad-juego {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+@media (min-width: 1000px) {
+  .ad-juego {
+    grid-template-columns: minmax(0, 1fr) 320px;
+  }
+}
+
+.ad-tablero-caja {
   position: relative;
-  width: 100%;
   display: flex;
   justify-content: center;
 }
 
-#cgBoard {
+.ad-tablero {
   position: relative;
   display: grid;
-  grid-template-columns: repeat(var(--cg-cols), 1fr);
-  grid-template-rows: repeat(var(--cg-rows), 1fr);
-  aspect-ratio: var(--cg-cols) / var(--cg-rows);
-  width: min(100%, 560px);
-  border: 2px solid var(--primary-color, #001a6e);
-  border-radius: 4px;
+  grid-template-columns: repeat(var(--ad-cols, 10), 1fr);
+  width: min(100%, 820px);
+  aspect-ratio: var(--ad-cols, 10) / var(--ad-filas, 11);
+  background: var(--primary-color, #001a6e);
+  border: 3px solid var(--primary-color, #001a6e);
+  border-radius: 6px;
+  gap: 1px;
+  container-type: inline-size;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+.ad-celda {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
   overflow: hidden;
 }
 
-/* En pantallas grandes hay sitio de sobra: agrandar el tablero para que
-   el texto de las pistas dentro de las celdas se lea mejor sin zoom
-   (en el móvil se puede hacer zoom con los dedos; en PC no). */
-@media (min-width: 900px) {
-  #cgBoard {
-    width: min(100%, 760px);
-  }
-}
-@media (min-width: 1200px) {
-  #cgBoard {
-    width: min(100%, 880px);
-  }
-}
-
-.cg-cell {
-  position: relative;
+/* Casilla de letra */
+.ad-letra {
   display: flex;
   align-items: center;
   justify-content: center;
-  overflow: hidden;
-  min-width: 0;
-  min-height: 0;
-  border: 1px solid #d5dae8;
-  font-family: var(--font-heading, 'Oswald', sans-serif);
-  font-weight: 700;
-  font-size: clamp(0.9rem, 4vw, 1.4rem);
-  color: var(--primary-color, #001a6e);
-  user-select: none;
-}
-
-.cg-cell--letter {
   background: #fff;
   cursor: pointer;
+  font-family: var(--font-heading, 'Oswald', sans-serif);
+  font-weight: 600;
+  font-size: calc(100cqw / var(--ad-cols, 10) * 0.56);
+  line-height: 1;
+  color: var(--primary-color, #001a6e);
 }
 
-.cg-cell--letter:hover {
+.ad-letra:hover {
   background: #f0f4ff;
 }
 
-.cg-cell--blocked {
-  background: transparent;
-  border-color: transparent;
+.ad-letra--palabra {
+  background: #dfe8ff;
 }
 
-.cg-cell--selected {
-  background: #ffe9a8 !important;
-  box-shadow: inset 0 0 0 2px #fdb913;
-  z-index: 2;
+.ad-letra--sel {
+  background: #ffe18a !important;
+  box-shadow: inset 0 0 0 3px #fdb913;
 }
 
-.cg-cell--activa {
-  background: #eaf0ff;
+.ad-letra--revelada {
+  color: #b07a00;
 }
 
-.cg-cell--correcta {
+.ad-letra--mal {
+  color: #c0392b;
+  background: #fde3e1;
+  animation: adTiembla 0.35s ease;
+}
+
+.ad-letra--bien {
   color: #128c3e;
 }
 
-.cg-cell--incorrecta {
-  color: #c0392b;
-}
-
-.cg-cell--incorrecta-flash {
-  animation: cgShake 0.35s ease;
-  background: #fde3e1 !important;
-}
-
-@keyframes cgShake {
+@keyframes adTiembla {
   0%,
   100% {
     transform: translateX(0);
@@ -155,112 +265,278 @@
   }
 }
 
-.cg-cell--pista::after {
-  content: '';
-  position: absolute;
-  top: 3px;
-  right: 3px;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: #fdb913;
-}
-
-/* Celdas de pista (autodefinido: la pista va dentro de la propia rejilla) */
-.cg-cell--clue {
-  background: var(--primary-color, #001a6e);
-  cursor: pointer;
-  padding: 2px;
-}
-
-.cg-clue {
-  position: absolute;
-  font-family: var(--font-body, 'Source Sans 3', sans-serif);
-  font-weight: 400;
-  color: #fff;
-  font-size: clamp(0.34rem, 1.4vw, 0.52rem);
-  line-height: 1.02;
-  overflow: hidden;
-  display: -webkit-box;
-  -webkit-line-clamp: 5;
-  -webkit-box-orient: vertical;
-  padding: 2px 3px;
-}
-
-/* El tope del clamp() de arriba está pensado para móvil (donde además
-   se puede hacer zoom con los dedos). En PC no hay zoom táctil, así
-   que aquí el tablero es más grande (ver #cgBoard) y el texto también
-   puede crecer más para leerse sin entornar los ojos. */
-@media (min-width: 900px) {
-  .cg-clue {
-    font-size: clamp(0.6rem, 0.95vw, 0.72rem);
-    line-height: 1.15;
-  }
-}
-@media (min-width: 1200px) {
-  .cg-clue {
-    font-size: clamp(0.68rem, 0.85vw, 0.8rem);
-  }
-}
-
-/* Pista de la palabra horizontal: triángulo superior derecho */
-.cg-clue--across {
-  top: 0;
-  right: 0;
-  left: 0;
-  bottom: 0;
-  text-align: right;
-}
-
-/* Pista de la palabra vertical: triángulo inferior izquierdo */
-.cg-clue--down {
-  top: 0;
-  right: 0;
-  left: 0;
-  bottom: 0;
-  text-align: left;
-  align-items: flex-end;
-}
-
-.cg-cell--doble-pista .cg-clue--across {
-  clip-path: polygon(0 0, 100% 0, 100% 100%);
-}
-
-.cg-cell--doble-pista .cg-clue--down {
-  clip-path: polygon(0 0, 0 100%, 100% 100%);
+/* Casilla de definición: una o dos definiciones, cada una con su flecha */
+.ad-def {
   display: flex;
+  flex-direction: column;
+  background: #0b2a86;
 }
 
-.cg-cell--doble-pista::before {
-  content: '';
+.ad-def-item {
+  position: relative;
+  flex: 1 1 0;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1px 2px;
+  border: none;
+  background: transparent;
+  color: #fff;
+  font-family: var(--font-body, 'Source Sans 3', sans-serif);
+  font-weight: 600;
+  font-size: calc(100cqw / var(--ad-cols, 10) * 0.118);
+  line-height: 1.08;
+  text-align: center;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.ad-def--doble .ad-def-item + .ad-def-item {
+  border-top: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.ad-def-item:hover,
+.ad-def-item:focus-visible {
+  background: #1740b8;
+  outline: none;
+}
+
+.ad-def-item.activa {
+  background: #fdb913;
+  color: #001a6e;
+}
+
+.ad-def-texto {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 6;
+  line-clamp: 6;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+.ad-def--doble .ad-def-texto {
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+}
+
+.ad-flecha {
   position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    to bottom right,
-    transparent calc(50% - 1px),
-    rgba(255, 255, 255, 0.5) calc(50% - 1px),
-    rgba(255, 255, 255, 0.5) calc(50% + 1px),
-    transparent calc(50% + 1px)
-  );
+  width: 34%;
+  height: 34%;
+  fill: none;
+  stroke: #fdb913;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
   pointer-events: none;
+  opacity: 0.95;
 }
 
-#cgHiddenInput {
+.ad-def-item.activa .ad-flecha {
+  stroke: #001a6e;
+}
+
+/* La flecha se pega al borde por donde sale la palabra */
+.ad-def-item[data-flecha='derecha'] .ad-flecha {
+  right: -4%;
+  top: 33%;
+  width: 22%;
+  height: 34%;
+}
+
+.ad-def-item[data-flecha='abajo'] .ad-flecha {
+  bottom: -6%;
+  left: 39%;
+  width: 22%;
+  height: 34%;
+}
+
+.ad-def-item[data-flecha='derecha-abajo'] .ad-flecha {
+  right: -3%;
+  top: 0;
+  width: 26%;
+  height: 50%;
+}
+
+.ad-def-item[data-flecha='abajo-derecha'] .ad-flecha {
+  left: 0;
+  bottom: -3%;
+  width: 26%;
+  height: 50%;
+}
+
+.ad-def-item[data-flecha='derecha'],
+.ad-def-item[data-flecha='derecha-abajo'] {
+  padding-right: 18%;
+}
+
+.ad-def-item[data-flecha='abajo'],
+.ad-def-item[data-flecha='abajo-derecha'] {
+  padding-bottom: 14%;
+}
+
+.ad-def--vacia {
+  align-items: center;
+  justify-content: center;
+}
+
+.ad-sello {
+  font-family: var(--font-heading, 'Oswald', sans-serif);
+  color: #fdb913;
+  font-weight: 700;
+  font-size: calc(100cqw / var(--ad-cols, 10) * 0.32);
+}
+
+/* Campo invisible encima de la casilla elegida: así sale el teclado del
+   móvil y se pueden usar las teclas en el ordenador. */
+.ad-entrada {
   position: absolute;
   opacity: 0;
   border: none;
   outline: none;
   padding: 0;
   margin: 0;
-  /* Al menos 16px para que iOS Safari no fuerce zoom al enfocar el campo */
+  /* 16px como mínimo para que el iPhone no haga zoom al tocar */
   font-size: 16px;
   caret-color: transparent;
   background: transparent;
+  color: transparent;
+  pointer-events: none;
 }
 
-/* Modal de victoria (mismo patrón que puzzle.css/calendario.css: cada
-   juego define su propio modal, no hay uno compartido en el sitio) */
-.cg-modal-overlay {
+.ad-cargando {
+  position: absolute;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 200px;
+  background: rgba(255, 255, 255, 0.85);
+  color: var(--primary-color, #001a6e);
+  font-weight: 700;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  z-index: 5;
+}
+
+.ad-cargando.visible {
+  display: flex;
+}
+
+/* ── Listas de definiciones ── */
+.ad-listas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 26, 110, 0.08);
+  padding: 14px;
+}
+
+@media (min-width: 1000px) {
+  .ad-listas {
+    grid-template-columns: 1fr;
+    position: sticky;
+    top: 90px;
+  }
+}
+
+@media (max-width: 600px) {
+  .ad-listas {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ad-listas h3 {
+  margin: 0 0 6px;
+  font-family: var(--font-heading, 'Oswald', sans-serif);
+  color: var(--primary-color, #001a6e);
+  font-size: 1.05rem;
+}
+
+.ad-listas h3 i {
+  color: #fdb913;
+}
+
+.ad-listas ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 340px;
+  overflow-y: auto;
+  position: relative;
+}
+
+@media (min-width: 1000px) {
+  .ad-listas ul {
+    max-height: 32vh;
+  }
+}
+
+.ad-listas li button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 5px 8px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  font-family: inherit;
+  font-size: 0.92rem;
+  line-height: 1.3;
+  color: #2a3247;
+  cursor: pointer;
+}
+
+.ad-listas li button:hover,
+.ad-listas li button:focus-visible {
+  background: #eef2ff;
+  outline: none;
+}
+
+.ad-listas li.activa button {
+  background: #ffe18a;
+  color: #001a6e;
+  font-weight: 700;
+}
+
+.ad-listas li.hecha button {
+  color: #8a93a8;
+  text-decoration: line-through;
+}
+
+.ad-largo {
+  color: #8a93a8;
+  font-weight: 400;
+}
+
+/* ── Cómo se juega ── */
+.ad-ayuda {
+  margin-top: 18px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 12px 16px;
+  box-shadow: 0 4px 18px rgba(0, 26, 110, 0.06);
+  color: #3a4256;
+}
+
+.ad-ayuda summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--primary-color, #001a6e);
+}
+
+.ad-ayuda li {
+  margin: 6px 0;
+}
+
+/* ── Ventana de victoria ── */
+.ad-modal {
   position: fixed;
   inset: 0;
   background: rgba(0, 0, 0, 0.55);
@@ -268,39 +544,72 @@
   align-items: center;
   justify-content: center;
   z-index: 1000;
+  padding: 16px;
 }
 
-.cg-modal-overlay.hidden {
+.ad-modal.hidden {
   display: none;
 }
 
-.cg-modal-content {
+.ad-modal-caja {
   background: #fff;
-  padding: 30px;
+  padding: 28px;
   border-radius: 16px;
   text-align: center;
-  max-width: 90vw;
-  width: 360px;
+  width: min(420px, 100%);
 }
 
-.cg-modal-content h2 {
+.ad-modal-caja h2 {
   font-family: var(--font-heading, 'Oswald', sans-serif);
   color: var(--primary-color, #001a6e);
-  margin-bottom: 10px;
+  margin: 0 0 10px;
 }
 
-#cgWinStats {
-  font-weight: 600;
-  color: #555;
-  margin: 15px 0 20px;
+.ad-modal-caja p {
+  color: #444;
+  margin: 0 0 18px;
+}
+
+.ad-modal-botones {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.ad-confeti {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1001;
 }
 
 @media (max-width: 600px) {
-  .cg-dashboard {
-    padding: 15px;
+  .ad-seccion {
+    padding: 18px 0 36px;
   }
-  .cg-stats {
+  .ad-panel {
+    padding: 14px;
+  }
+  .ad-stats {
     gap: 12px;
-    font-size: 0.9rem;
+    font-size: 0.95rem;
+  }
+  .ad-btn {
+    padding: 8px 10px;
+    font-size: 0.88rem;
+  }
+  .ad-pista {
+    font-size: 0.98rem;
+    padding: 10px 12px;
+  }
+  .ad-tablero {
+    border-width: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ad-letra--mal {
+    animation: none;
   }
 }

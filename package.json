@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "description": "Web de aficionados del Real Oviedo Sangre Carbayona",
   "scripts": {
-    "generar": "node generador/generar-partidos.js && node generador/generar.js && node generador/generar-sitemap.js && node generador/generar-previa-partido.js && node generador/generar-fotos-campos.js && node generador/generar-imagenes-puzzle.js && node generador/generar-ligas-copas.js",
+    "generar": "node generador/generar-partidos.js && node generador/generar.js && node generador/generar-sitemap.js && node generador/generar-previa-partido.js && node generador/generar-fotos-campos.js && node generador/generar-imagenes-puzzle.js && node generador/generar-ligas-copas.js && node generador/generar-autodefinido.js",
+    "probar-autodefinido": "node generador/probar-autodefinido.js",
     "fotos-campos": "node generador/generar-fotos-campos.js",
     "revisar-datos": "node generador/revisar-datos.js",
     "revisar": "node generador/revisar-todo.js",

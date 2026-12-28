@@ -28,7 +28,7 @@
 
     <meta
       name="description"
-      content="Pon a prueba lo que sabes del Real Oviedo con el autodefinido Carbayón: un crucigrama con las pistas dentro de la propia rejilla."
+      content="Autodefinido del Real Oviedo: jugadores, entrenadores, rivales y campos de la historia azul en un autodefinido nuevo cada vez."
     />
     <meta property="og:title" content="Autodefinido Carbayón | Sangre Carbayona" />
     <meta
@@ -82,67 +82,100 @@
     </section>
 
     <!-- ZONA DEL JUEGO -->
-    <section class="puzzle-section">
-      <div class="puzzle-container">
-        <div class="cg-dashboard">
-          <div>
-            <h2 id="cgTitle" style="margin: 0; color: var(--primary-color)">
-              Cargando...
-            </h2>
+    <section class="ad-seccion">
+      <div class="container">
+        <div class="ad-panel">
+          <div class="ad-cabecera">
+            <div>
+              <h2 id="adTitulo">Autodefinido Carbayón</h2>
+              <p class="ad-sub">
+                Jugadores, entrenadores, rivales y campos del Real Oviedo, mezclados con
+                palabras de toda la vida. Cada partida es distinta.
+              </p>
+            </div>
+            <div class="ad-stats" aria-label="Marcador de la partida">
+              <span title="Tiempo"><i class="fas fa-clock" aria-hidden="true"></i> <span id="adTiempo">00:00</span></span>
+              <span title="Casillas rellenas"><i class="fas fa-chart-line" aria-hidden="true"></i> <span id="adProgreso">0%</span></span>
+              <span title="Letras descubiertas con ayuda"><i class="fas fa-lightbulb" aria-hidden="true"></i> <span id="adPistas">0</span></span>
+            </div>
           </div>
-          <div class="cg-controls">
-            <select id="cgPuzzleSelect"></select>
-            <button id="cgCheckBtn">
-              <i class="fas fa-check"></i> Comprobar
-            </button>
-            <button id="cgHintBtn"><i class="fas fa-lightbulb"></i> Pista</button>
-            <button id="cgRestartBtn">
-              <i class="fas fa-redo"></i> Reiniciar
-            </button>
-          </div>
-          <div class="cg-stats">
-            <span
-              ><i class="fas fa-clock"></i> <span id="cgTime">00:00</span></span
-            >
-            <span
-              ><i class="fas fa-chart-line"></i>
-              <span id="cgProgress">0%</span></span
-            >
-            <span
-              ><i class="fas fa-lightbulb"></i>
-              <span id="cgHints">0</span></span
-            >
+          <div class="ad-controles">
+            <label class="ad-tamano">
+              <span>Tamaño</span>
+              <select id="adTamano">
+                <option value="pequeno">Pequeño</option>
+                <option value="mediano" selected>Mediano</option>
+                <option value="grande">Grande</option>
+              </select>
+            </label>
+            <button type="button" id="adNuevo" class="ad-btn ad-btn--oro"><i class="fas fa-shuffle" aria-hidden="true"></i> Nuevo</button>
+            <button type="button" id="adComprobar" class="ad-btn"><i class="fas fa-check" aria-hidden="true"></i> Comprobar</button>
+            <button type="button" id="adLetra" class="ad-btn"><i class="fas fa-lightbulb" aria-hidden="true"></i> Letra</button>
+            <button type="button" id="adPalabra" class="ad-btn"><i class="fas fa-spell-check" aria-hidden="true"></i> Palabra</button>
+            <button type="button" id="adBorrar" class="ad-btn ad-btn--suave"><i class="fas fa-eraser" aria-hidden="true"></i> Borrar</button>
+            <button type="button" id="adSolucion" class="ad-btn ad-btn--suave"><i class="fas fa-eye" aria-hidden="true"></i> Solución</button>
+            <button type="button" id="adCompartir" class="ad-btn ad-btn--suave"><i class="fas fa-share-nodes" aria-hidden="true"></i> Compartir</button>
           </div>
         </div>
 
-        <div id="cgClueBar">Toca una casilla para empezar</div>
+        <div id="adPista" class="ad-pista" aria-live="polite">Preparando el autodefinido…</div>
 
-        <div id="cgBoardWrap">
-          <div id="cgBoard"></div>
-          <input
-            id="cgHiddenInput"
-            type="text"
-            inputmode="text"
-            autocomplete="off"
-            autocorrect="off"
-            autocapitalize="characters"
-            maxlength="1"
-            aria-label="Escribir letra"
-          />
+        <div class="ad-juego">
+          <div id="adTableroCaja" class="ad-tablero-caja">
+            <div id="adTablero" class="ad-tablero" role="grid" aria-label="Autodefinido"></div>
+            <input
+              id="adEntrada"
+              class="ad-entrada"
+              type="text"
+              inputmode="text"
+              autocomplete="off"
+              autocorrect="off"
+              autocapitalize="characters"
+              spellcheck="false"
+              aria-label="Escribir letra"
+            />
+            <div id="adCargando" class="ad-cargando">
+              <i class="fas fa-spinner fa-spin" aria-hidden="true"></i>
+              <span>Preparando el autodefinido…</span>
+            </div>
+          </div>
+          <aside class="ad-listas" aria-label="Definiciones">
+            <div>
+              <h3><i class="fas fa-arrow-right" aria-hidden="true"></i> Horizontales</h3>
+              <ul id="adListaH"></ul>
+            </div>
+            <div>
+              <h3><i class="fas fa-arrow-down" aria-hidden="true"></i> Verticales</h3>
+              <ul id="adListaV"></ul>
+            </div>
+          </aside>
         </div>
+
+        <details class="ad-ayuda">
+          <summary>Cómo se juega</summary>
+          <ul>
+            <li>Cada casilla azul tiene una o dos definiciones. La flecha indica dónde va la palabra: → a la derecha, ↓ hacia abajo; las flechas en ángulo empiezan en la casilla de al lado y luego giran.</li>
+            <li>Toca una casilla o una definición y escribe. Tocando dos veces la misma casilla cambias entre horizontal y vertical.</li>
+            <li>Con teclado: flechas para moverte, Tab o Intro para pasar a la siguiente palabra y la barra espaciadora para cambiar de dirección.</li>
+            <li>No hacen falta tildes. La partida se guarda sola en este navegador.</li>
+            <li>Las palabras del Oviedo salen de los datos de la web: temporadas, goles, campos y las preguntas del Quiz Carbayón.</li>
+          </ul>
+        </details>
       </div>
     </section>
 
-    <!-- Modal de Victoria -->
-    <div id="cgWinModal" class="cg-modal-overlay hidden">
-      <div class="cg-modal-content">
-        <h2>¡Felicidades Carbayón!</h2>
-        <p>Has completado el autodefinido con éxito.</p>
-        <div id="cgWinStats"></div>
-        <button id="cgCloseWinBtn">Cerrar</button>
+    <!-- Ventana de victoria -->
+    <div id="adVictoria" class="ad-modal hidden" role="dialog" aria-modal="true" aria-labelledby="adVictoriaTitulo">
+      <div class="ad-modal-caja">
+        <h2 id="adVictoriaTitulo">¡Enhorabuena, carbayón!</h2>
+        <p id="adVictoriaTexto">Has completado el autodefinido.</p>
+        <div class="ad-modal-botones">
+          <button type="button" id="adOtro" class="ad-btn ad-btn--oro">Otro autodefinido</button>
+          <button type="button" id="adCerrar" class="ad-btn ad-btn--suave">Cerrar</button>
+        </div>
       </div>
     </div>
-    <canvas id="cgConfetti"></canvas>
+    <canvas id="adConfeti" class="ad-confeti"></canvas>
 
     <!-- Compartir página -->
     <div class="container">
@@ -169,11 +202,10 @@
     <script src="../js/compartir-pagina.js?nocache=20261228v3"></script>
     <script src="../js/main.js?nocache=20261228v3"></script>
 
-    <!-- Motor del autodefinido -->
-    <script src="../js/autodefinido/runs.js?nocache=20261228v3"></script>
-    <script type="module">
-      import { init } from '../js/autodefinido/game.js?nocache=20261228v3';
-      init();
-    </script>
+    <!-- Autodefinido: palabras, motor y juego -->
+    <script src="../js/autodefinido/diccionario.js?nocache=20261228v3"></script>
+    <script src="../js/autodefinido/banco-oviedo.js?nocache=20261228v3"></script>
+    <script src="../js/autodefinido/motor.js?nocache=20261228v3"></script>
+    <script type="module" src="../js/autodefinido/game.js?nocache=20261228v3"></script>
   </body>
 </html>
