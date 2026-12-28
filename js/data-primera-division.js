@@ -8309,7 +8309,7 @@ CLUB_DATA.primeraDivisionHistorico = {
             golesVisitante: 1,
             estado: 'finalizado',
             goleadores: [
-              { jugador: 'Janković', minuto: "27'", equipo: 'local', codigo: 'janko-jankovic' },
+              { jugador: 'Francis', minuto: "27'", equipo: 'local', tipo: 'propia' },
               { jugador: 'Janković', minuto: "29'", equipo: 'local', codigo: 'janko-jankovic' },
               { jugador: 'Felipe', minuto: "70'", equipo: 'visitante' },
               { jugador: 'Elcacho', minuto: "80'", equipo: 'local', codigo: 'luis-elcacho-roda' },

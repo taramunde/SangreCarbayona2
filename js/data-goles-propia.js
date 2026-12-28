@@ -37,6 +37,14 @@
 /* global CLUB_DATA */
 
 CLUB_DATA.golesEnPropia = [
+  // ── 1990/91 ───────────────────────────────────────────────
+  {
+    fecha: '1991-04-28',
+    jugador: 'Francis',
+    equipo: 'C.D. Tenerife',
+    minuto: 27,
+    // Fuente: resumen de la temporada del usuario («goles p.p.: Francis»).
+  },
   // ── 1991/92 ───────────────────────────────────────────────
   {
     fecha: '1992-04-12',
