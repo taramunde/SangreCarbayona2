@@ -218,6 +218,12 @@ window.IMAGENES_PUZZLE = [
   "img": "img/temporadas/1991-92.webp"
  },
  {
+  "id": "plantillas-1990-91",
+  "titulo": "Plantilla 1990/91",
+  "categoria": "Plantillas",
+  "img": "img/temporadas/1990-91.webp"
+ },
+ {
   "id": "campos-carlostartiere",
   "titulo": "Estadio Carlos Tartiere",
   "categoria": "Campos",

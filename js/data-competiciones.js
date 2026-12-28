@@ -19281,6 +19281,113 @@ CLUB_DATA.historicoCompeticiones = {
         },
       ],
     },
+    '1990-91': {
+      jornadas: [
+        {
+          numero: 'Tercera Ronda (Ida)',
+          fecha: '8 NOV',
+          partidos: [
+            {
+              local: 'Barakaldo C.F.',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 4,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Janković', minuto: "9'", equipo: 'visitante', codigo: 'janko-jankovic' },
+                { jugador: 'Fermín', minuto: "42'", equipo: 'visitante', codigo: 'fermin-oscar-alvarez-alvarez' },
+                { jugador: 'Sarriugarte', minuto: "65'", equipo: 'visitante', codigo: 'felix-angel-sarriugarte-montoya' },
+                { jugador: 'Sarriugarte', minuto: "72'", equipo: 'visitante', codigo: 'felix-angel-sarriugarte-montoya' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Tercera Ronda (Vuelta)',
+          fecha: '21 NOV',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Barakaldo C.F.',
+              golesLocal: 3,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Fermín', minuto: "36'", equipo: 'local', codigo: 'fermin-oscar-alvarez-alvarez' },
+                { jugador: 'José', minuto: "71'", equipo: 'local', codigo: 'jose-manuel-alvarez-fernandez' },
+                { jugador: 'José', minuto: "80'", equipo: 'local', codigo: 'jose-manuel-alvarez-fernandez' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Treintaidosavos de Final (Ida)',
+          fecha: '13 DIC',
+          partidos: [
+            {
+              local: 'Real Ávila',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Paco', minuto: "73'", equipo: 'visitante', codigo: 'francisco-fernandez-gomez' },
+                { jugador: 'Paco', minuto: "80'", equipo: 'visitante', codigo: 'francisco-fernandez-gomez' },
+                { jugador: 'Álvarez', minuto: "85'", equipo: 'local', tipo: 'penalti' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Treintaidosavos de Final (Vuelta)',
+          fecha: '2 ENE',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Real Ávila',
+              golesLocal: 0,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [],
+            },
+          ],
+        },
+        {
+          numero: 'Dieciseisavos de Final (Ida)',
+          fecha: '9 ENE',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'R.C.D. Mallorca',
+              golesLocal: 1,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Fermín', minuto: "59'", equipo: 'local', codigo: 'fermin-oscar-alvarez-alvarez' },
+                { jugador: 'Hassan Nader', minuto: "90'", equipo: 'visitante' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Dieciseisavos de Final (Vuelta)',
+          fecha: '23 ENE',
+          partidos: [
+            {
+              local: 'R.C.D. Mallorca',
+              visitante: 'Real Oviedo',
+              golesLocal: 2,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Hassan Nader', minuto: "83'", equipo: 'local' },
+                { jugador: 'Vulić', minuto: "89'", equipo: 'local', tipo: 'penalti' },
+              ],
+            },
+          ],
+        },
+      ],
+    },
   },
   'copa-uefa': {
     '1991-92': {

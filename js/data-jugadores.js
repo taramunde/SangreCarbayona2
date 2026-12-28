@@ -633,6 +633,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/X7pKhRLc/Javi-Porron-PNG.webp',
   },
 
+  'jesus-angel-lopez-diaz': {
+    nombre: 'Jesús Ángel',
+    apellidos: 'López Díaz',
+    nombreCompleto: 'Jesús Ángel López Díaz',
+    apodo: 'Jesús',
+    posicion: 'Portero',
+    posicionCorta: 'PO',
+    altura: null,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Oviedo',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1967-09-17',
+    imagen: 'https://i.ibb.co/TM1mFkwt/Jes-s-PNG.webp',
+  },
+
   'jonathan-lopez-perez': {
     nombre: 'Jonathan',
     apellidos: 'López Pérez',
@@ -1845,6 +1860,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '1994-06-10',
     imagen: 'https://i.ibb.co/7NTTwnLK/ngel-Saiz-PNG.webp',
+  },
+
+  'angel-luis-perez-castro': {
+    nombre: 'Ángel Luis',
+    apellidos: 'Pérez Castro',
+    nombreCompleto: 'Ángel Luis Pérez Castro',
+    apodo: 'Ángel Luis',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: 1.82,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'León',
+    provinciaNacimiento: 'León',
+    fechaNacimiento: '1970-10-02',
+    imagen: 'https://i.postimg.cc/fLXHmP3Q/ngel-Luis-PNG.png',
   },
 
   'armando-alvarez-alvarez': {
@@ -10055,6 +10085,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'img/jugadores/Pepin2006.webp',
   },
 
+  'jose-blanco-fanjul': {
+    nombre: 'José',
+    apellidos: 'Blanco Fanjul',
+    nombreCompleto: 'José Blanco Fanjul',
+    apodo: 'Pepín',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: null,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Noreña',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1968-04-16',
+    imagen: 'https://i.postimg.cc/qqzhNL56/Pep-n-PNG.png',
+  },
+
   'francisco-javier-mori-cuesta': {
     nombre: 'Francisco Javier',
     apellidos: 'Mori Cuesta',
@@ -12389,6 +12434,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'img/jugadores/Geni.webp',
   },
 
+  'jesus-hevia-alvarez': {
+    nombre: 'Jesús',
+    apellidos: 'Hevia Álvarez',
+    nombreCompleto: 'Jesús Hevia Álvarez',
+    apodo: 'Hevia',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: 1.78,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Pola de Siero',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1963-12-24',
+    imagen: 'https://i.postimg.cc/m2jkt1C5/Hevia-PNG.png',
+  },
+
   'ibrahima-balde': {
     nombre: 'Ibrahima',
     apellidos: 'Baldé',
@@ -12695,6 +12755,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/L8pgmGR1/Jorge-Rodriguez-PNG.webp',
   },
 
+  'jose-manuel-alvarez-fernandez': {
+    nombre: 'José Manuel',
+    apellidos: 'Álvarez Fernández',
+    nombreCompleto: 'José Manuel Álvarez Fernández',
+    apodo: 'José',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: 1.77,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Granada',
+    provinciaNacimiento: 'Granada',
+    fechaNacimiento: '1967-03-28',
+    imagen: 'https://i.postimg.cc/FK866T0N/Jos-PNG.png',
+  },
+
   'jose-luis-moreno-barroso': {
     nombre: 'José Luis',
     apellidos: 'Moreno Barroso',
@@ -12768,6 +12843,21 @@ CLUB_DATA.jugadoresMaestro = {
         },
       ],
     },
+  },
+
+  'francisco-javier-julia-fontane': {
+    nombre: 'Francisco Javier',
+    apellidos: 'Juliá Fontané',
+    nombreCompleto: 'Francisco Javier Juliá Fontané',
+    apodo: 'Juliá',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: 1.8,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'San Gregorio',
+    provinciaNacimiento: 'Gerona',
+    fechaNacimiento: '1961-07-11',
+    imagen: 'https://i.postimg.cc/HsM9tmwz/Juli%C3%A1_PNG.png',
   },
 
   'francisco-de-borja-lacasa-sancho': {

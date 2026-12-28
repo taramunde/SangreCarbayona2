@@ -12,6 +12,443 @@
 /* global CLUB_DATA */
 
 CLUB_DATA.detallesPartidos = {
+  '1990-09-02': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Calvo Córdova',
+    tarjetas: [
+      { jugador: 'Carlos', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'carlos-antonio-munoz-cobo' },
+      { jugador: 'Janković', minuto: "50'", tipo: 'amarilla', equipo: 'local', codigo: 'janko-jankovic' },
+      { jugador: 'Martagón', minuto: "17'", tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1990-09-09': {
+    estadio: 'Luis Sitjar',
+    arbitro: 'Antonio Jesús López Nieto',
+    tarjetas: [
+      { jugador: 'Nadal', minuto: '', tipo: 'doble-roja', equipo: 'local', minuto2: "31'" },
+      { jugador: 'Guillermo', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Claudio', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Jerkan', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'nikola-jerkan' },
+      { jugador: 'Rivas', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'antonio-rivas-martinez' },
+      { jugador: 'Luis Manuel', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'luis-manuel-arias-vega' },
+      { jugador: 'Bango', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'ricardo-gonzalez-bango' },
+    ],
+  },
+  '1990-09-16': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Panadero Martínez',
+    tarjetas: [
+      { jugador: 'Bango', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'ricardo-gonzalez-bango' },
+      { jugador: 'Gračan', minuto: "32'", tipo: 'amarilla', equipo: 'local', codigo: 'nenad-gracan-stanisic' },
+      { jugador: 'Janković', minuto: "35'", tipo: 'amarilla', equipo: 'local', codigo: 'janko-jankovic' },
+      { jugador: 'Villanova', minuto: "51'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Pablo Alfaro', minuto: "87'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Edison Suárez', minuto: "34'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Higuera', minuto: "63'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Poyet', minuto: "82'", tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1990-09-23': {
+    estadio: 'Ramón de Carranza',
+    arbitro: 'José Manuel Andradas Asurmendi',
+    espectadores: 14000,
+    tarjetas: [
+      { jugador: 'Juan José', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Cortijo', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Luis Manuel', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'luis-manuel-arias-vega' },
+      { jugador: 'Janković', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'janko-jankovic' },
+    ],
+  },
+  '1990-09-29': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Juan Ansuátegui Roca',
+    tarjetas: [
+      { jugador: 'Rivas', minuto: "77'", tipo: 'amarilla', equipo: 'local', codigo: 'antonio-rivas-martinez' },
+      { jugador: 'Gorriarán', minuto: '', tipo: 'doble-roja', equipo: 'local', minuto2: "39'", codigo: 'antonio-gorriaran-laza' },
+      { jugador: 'Bango', minuto: "80'", tipo: 'amarilla', equipo: 'local', codigo: 'ricardo-gonzalez-bango' },
+      { jugador: 'Carlos', minuto: "66'", tipo: 'amarilla', equipo: 'local', codigo: 'carlos-antonio-munoz-cobo' },
+      { jugador: 'Lasa', minuto: "78'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Lumbreras', minuto: "56'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Aldridge', minuto: "41'", tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1990-10-07': {
+    estadio: 'Las Gaunas',
+    arbitro: 'Alfonso Álvarez',
+    tarjetas: [
+      { jugador: 'Lung', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Nelson Gutiérrez', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Sarabia', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Jerkan', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'nikola-jerkan' },
+      { jugador: 'Berto', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'alberto-martinez-diaz' },
+    ],
+  },
+  '1990-10-14': {
+    estadio: 'El Plantío',
+    arbitro: 'Caetano Bueno',
+    espectadores: 13000,
+    tarjetas: [
+      { jugador: 'Ribera', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Barbarić', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Elcacho', minuto: '', tipo: 'doble-roja', equipo: 'visitante', minuto2: "43'", codigo: 'luis-elcacho-roda' },
+      { jugador: 'Carlos', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'carlos-antonio-munoz-cobo' },
+    ],
+  },
+  '1990-10-21': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Urizar Azpitarte',
+    tarjetas: [
+      { jugador: 'Maqueda', minuto: "71'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Míchel', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1990-10-28': {
+    estadio: 'Sarrià',
+    arbitro: 'Pajares Paz',
+    tarjetas: [
+      { jugador: 'Gay', minuto: "14'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Jerkan', minuto: "26'", tipo: 'amarilla', equipo: 'visitante', codigo: 'nikola-jerkan' },
+      { jugador: 'Elcacho', minuto: "42'", tipo: 'amarilla', equipo: 'visitante', codigo: 'luis-elcacho-roda' },
+      { jugador: 'Janković', minuto: "26'", tipo: 'amarilla', equipo: 'visitante', codigo: 'janko-jankovic' },
+    ],
+  },
+  '1990-11-03': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'José María García-Aranda',
+    espectadores: 12000,
+    tarjetas: [
+      { jugador: 'Janković', minuto: "72'", tipo: 'amarilla', equipo: 'local', codigo: 'janko-jankovic' },
+      { jugador: 'Carlos', minuto: "27'", tipo: 'amarilla', equipo: 'local', codigo: 'carlos-antonio-munoz-cobo' },
+      { jugador: 'Quique', minuto: "15'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Arias', minuto: "62'", tipo: 'doble-roja', equipo: 'visitante', minuto2: "89'" },
+    ],
+  },
+  '1990-11-08': {
+    estadio: 'Lasesarre',
+    arbitro: 'Marín López',
+    tarjetas: [
+      { jugador: 'Javi Moro', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Lasheras', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Rivas', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'antonio-rivas-martinez' },
+      { jugador: 'Elcacho', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'luis-elcacho-roda' },
+      { jugador: 'Paco', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'francisco-fernandez-gomez' },
+    ],
+  },
+  '1990-11-18': {
+    estadio: 'Benito Villamarín',
+    arbitro: 'Riera Morro',
+    tarjetas: [
+      { jugador: 'Fernández', minuto: "67'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Miguel Ángel II', minuto: "74'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Vinyals', minuto: "64'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Viti', minuto: "84'", tipo: 'amarilla', equipo: 'visitante', codigo: 'victor-manuel-garcia-rodriguez' },
+      { jugador: 'Elcacho', minuto: "60'", tipo: 'amarilla', equipo: 'visitante', codigo: 'luis-elcacho-roda' },
+      { jugador: 'Berto', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'alberto-martinez-diaz' },
+    ],
+  },
+  '1990-11-21': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'no localizado',
+    tarjetas: [
+      { jugador: 'Beti', minuto: "28'", tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1990-11-25': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Socorro González',
+    tarjetas: [
+      { jugador: 'Fermín', minuto: "68'", tipo: 'amarilla', equipo: 'local', codigo: 'fermin-oscar-alvarez-alvarez' },
+      { jugador: 'Janković', minuto: "84'", tipo: 'amarilla', equipo: 'local', codigo: 'janko-jankovic' },
+      { jugador: 'Minguela', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1990-12-02': {
+    estadio: 'Heliodoro Rodríguez López',
+    arbitro: 'García Prieto',
+    tarjetas: [
+      { jugador: 'Julio Llorente', minuto: "67'", tipo: 'roja', equipo: 'local' },
+      { jugador: 'Toño', minuto: "66'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Francis', minuto: "18'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Paqui', minuto: "61'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Viti', minuto: "16'", tipo: 'amarilla', equipo: 'visitante', codigo: 'victor-manuel-garcia-rodriguez' },
+      { jugador: 'Rivas', minuto: "73'", tipo: 'amarilla', equipo: 'visitante', codigo: 'antonio-rivas-martinez' },
+      { jugador: 'Elcacho', minuto: "72'", tipo: 'amarilla', equipo: 'visitante', codigo: 'luis-elcacho-roda' },
+      { jugador: 'Sarriugarte', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'felix-angel-sarriugarte-montoya' },
+    ],
+  },
+  '1990-12-13': {
+    estadio: 'Adolfo Suárez',
+    arbitro: 'no localizado',
+    tarjetas: [
+      { jugador: 'Álvarez', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Gaspar', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'gaspar-rodriguez-llaneza' },
+      { jugador: 'Gračan', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'nenad-gracan-stanisic' },
+      { jugador: 'Bango', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'ricardo-gonzalez-bango' },
+      { jugador: 'Janković', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'janko-jankovic' },
+      { jugador: 'Carlos', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'carlos-antonio-munoz-cobo' },
+    ],
+  },
+  '1990-12-16': {
+    estadio: 'El Sadar',
+    arbitro: 'Valdés Sánchez',
+    tarjetas: [
+      { jugador: 'Martín González', minuto: "29'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Carlos', minuto: "24'", tipo: 'amarilla', equipo: 'visitante', codigo: 'carlos-antonio-munoz-cobo' },
+    ],
+  },
+  '1990-12-30': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Antonio Jesús López Nieto',
+    tarjetas: [
+      { jugador: 'Gorriarán', minuto: "74'", tipo: 'amarilla', equipo: 'local', codigo: 'antonio-gorriaran-laza' },
+      { jugador: 'Elcacho', minuto: "70'", tipo: 'amarilla', equipo: 'local', codigo: 'luis-elcacho-roda' },
+      { jugador: 'Gračan', minuto: "38'", tipo: 'amarilla', equipo: 'local', codigo: 'nenad-gracan-stanisic' },
+      { jugador: 'Berto', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'alberto-martinez-diaz' },
+      { jugador: 'Carlos', minuto: "10'", tipo: 'doble-roja', equipo: 'local', minuto2: "89'", codigo: 'carlos-antonio-munoz-cobo' },
+      { jugador: 'Janković', minuto: "56'", tipo: 'amarilla', equipo: 'local', codigo: 'janko-jankovic' },
+      { jugador: 'Emilio', minuto: "27'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Juanma', minuto: "59'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Juan Carlos', minuto: "10'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Óscar', minuto: "57'", tipo: 'doble-roja', equipo: 'visitante', minuto2: "69'" },
+    ],
+  },
+  '1991-01-02': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Urízar Azpitarte',
+    tarjetas: [],
+  },
+  '1991-01-06': {
+    estadio: 'Vicente Calderón',
+    arbitro: 'Jiménez Moreno',
+    tarjetas: [
+      { jugador: 'Juanito', minuto: "30'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Zúñiga', minuto: "38'", tipo: 'amarilla', equipo: 'visitante', codigo: 'jose-miguel-zuniga-martiarena' },
+      { jugador: 'Janković', minuto: "46'", tipo: 'amarilla', equipo: 'visitante', codigo: 'janko-jankovic' },
+    ],
+  },
+  '1991-01-09': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Joaquín Ramos Marcos',
+    tarjetas: [
+      { jugador: 'Gorriarán', minuto: "83'", tipo: 'amarilla', equipo: 'local', codigo: 'antonio-gorriaran-laza' },
+      { jugador: 'Fradera', minuto: "38'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Guillermo', minuto: "32'", tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1991-01-13': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Soriano Aladrén',
+    espectadores: 20000,
+    tarjetas: [
+      { jugador: 'Rivas', minuto: "40'", tipo: 'amarilla', equipo: 'local', codigo: 'antonio-rivas-martinez' },
+      { jugador: 'Gorriarán', minuto: "79'", tipo: 'amarilla', equipo: 'local', codigo: 'antonio-gorriaran-laza' },
+      { jugador: 'Bango', minuto: "42'", tipo: 'amarilla', equipo: 'local', codigo: 'ricardo-gonzalez-bango' },
+      { jugador: 'Zubizarreta', minuto: "4'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Nando', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1991-01-20': {
+    estadio: 'Nou Castalia',
+    arbitro: 'García de Loza',
+    espectadores: 11000,
+    tarjetas: [
+      { jugador: 'Manchado', minuto: "69'", tipo: 'amarilla', equipo: 'local' },
+    ],
+  },
+  '1991-01-23': {
+    estadio: 'Luis Sitjar',
+    arbitro: 'José María Enríquez Negreira',
+    espectadores: 2000,
+    tarjetas: [
+      { jugador: 'Sañudo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'juan-antonio-sanudo-herrero' },
+    ],
+  },
+  '1991-01-27': {
+    estadio: 'Ramón Sánchez-Pizjuán',
+    arbitro: 'Yuste González',
+    tarjetas: [
+      { jugador: 'Luis Manuel', minuto: "24'", tipo: 'amarilla', equipo: 'visitante', codigo: 'luis-manuel-arias-vega' },
+      { jugador: 'Sañudo', minuto: "65'", tipo: 'amarilla', equipo: 'visitante', codigo: 'juan-antonio-sanudo-herrero' },
+    ],
+  },
+  '1991-02-03': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Víctor José Esquinas Torres',
+    tarjetas: [
+      { jugador: 'Gorriarán', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'antonio-gorriaran-laza' },
+      { jugador: 'Bango', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'ricardo-gonzalez-bango' },
+      { jugador: 'Marina', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Parra', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1991-02-10': {
+    estadio: 'La Romareda',
+    arbitro: 'Vico Díaz',
+    tarjetas: [
+      { jugador: 'Pablo Alfaro', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Aguado', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Julià', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Pascual Sanz', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Elcacho', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'luis-elcacho-roda' },
+      { jugador: 'Bango', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'ricardo-gonzalez-bango' },
+      { jugador: 'Janković', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'janko-jankovic' },
+    ],
+  },
+  '1991-02-24': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Díaz Agüero',
+    tarjetas: [
+      { jugador: 'Berto', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'alberto-martinez-diaz' },
+      { jugador: 'Janković', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'janko-jankovic' },
+      { jugador: 'Carlos', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'carlos-antonio-munoz-cobo' },
+      { jugador: 'Cortijo', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Barla', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Poli', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1991-02-27': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Juan Manuel Brito Arceo',
+    tarjetas: [
+      { jugador: 'Gallego', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1991-03-03': {
+    estadio: 'Atocha',
+    arbitro: 'Hernández Velázquez',
+    tarjetas: [
+      { jugador: 'Gračan', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'nenad-gracan-stanisic' },
+      { jugador: 'Carlos', minuto: "20'", tipo: 'amarilla', equipo: 'visitante', codigo: 'carlos-antonio-munoz-cobo' },
+    ],
+  },
+  '1991-03-10': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'García de Loza',
+    tarjetas: [],
+  },
+  '1991-03-17': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Sánchez Moreno',
+    tarjetas: [
+      { jugador: 'Gorriarán', minuto: "53'", tipo: 'amarilla', equipo: 'local', codigo: 'antonio-gorriaran-laza' },
+      { jugador: 'Gračan', minuto: "74'", tipo: 'doble-roja', equipo: 'local', minuto2: "89'", codigo: 'nenad-gracan-stanisic' },
+      { jugador: 'Bango', minuto: "46'", tipo: 'amarilla', equipo: 'local', codigo: 'ricardo-gonzalez-bango' },
+      { jugador: 'Janković', minuto: "79'", tipo: 'amarilla', equipo: 'local', codigo: 'janko-jankovic' },
+      { jugador: 'Barbarić', minuto: "49'", tipo: 'doble-roja', equipo: 'visitante', minuto2: "75'" },
+    ],
+  },
+  '1991-03-24': {
+    estadio: 'Santiago Bernabéu',
+    arbitro: 'Calvo Córdova',
+    espectadores: 40000,
+    tarjetas: [
+      { jugador: 'Hugo Sánchez', minuto: "79'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Elcacho', minuto: "12'", tipo: 'doble-roja', equipo: 'visitante', minuto2: "68'", codigo: 'luis-elcacho-roda' },
+    ],
+  },
+  '1991-03-31': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Gómez Barril',
+    tarjetas: [
+      { jugador: 'Gaspar', minuto: "80'", tipo: 'amarilla', equipo: 'local', codigo: 'gaspar-rodriguez-llaneza' },
+      { jugador: 'Bango', minuto: "69'", tipo: 'amarilla', equipo: 'local', codigo: 'ricardo-gonzalez-bango' },
+      { jugador: 'Janković', minuto: "54'", tipo: 'amarilla', equipo: 'local', codigo: 'janko-jankovic' },
+      { jugador: 'Eloy', minuto: "47'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Sergio Morgado', minuto: "69'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Albesa', minuto: "23'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Ogris', minuto: "41'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Gabino', minuto: "70'", tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1991-04-07': {
+    estadio: 'Luis Casanova',
+    arbitro: 'Gómez López',
+    tarjetas: [
+      { jugador: 'Bossio', minuto: "33'", tipo: 'amarilla', equipo: 'local' },
+    ],
+  },
+  '1991-04-14': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Mazorra Freire',
+    tarjetas: [
+      { jugador: 'Julio', minuto: "89'", tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1991-04-21': {
+    estadio: 'José Zorrilla',
+    arbitro: 'Villena Peña',
+    tarjetas: [
+      { jugador: 'Cuaresma', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Minguela', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Onésimo', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Gračan', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'nenad-gracan-stanisic' },
+      { jugador: 'Carlos', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'carlos-antonio-munoz-cobo' },
+    ],
+  },
+  '1991-04-28': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Martín Navarrete',
+    tarjetas: [
+      { jugador: 'Elcacho', minuto: "75'", tipo: 'amarilla', equipo: 'local', codigo: 'luis-elcacho-roda' },
+      { jugador: 'Martino', minuto: "30'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Quique Estebaranz', minuto: "31'", tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1991-05-05': {
+    estadio: 'San Mamés',
+    arbitro: 'Miró Pastor',
+    tarjetas: [
+      { jugador: 'Patxi Salinas', minuto: "61'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Eskurza', minuto: "78'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Gorriarán', minuto: "38'", tipo: 'amarilla', equipo: 'visitante', codigo: 'antonio-gorriaran-laza' },
+      { jugador: 'Bango', minuto: "45'", tipo: 'amarilla', equipo: 'visitante', codigo: 'ricardo-gonzalez-bango' },
+      { jugador: 'Carlos', minuto: "28'", tipo: 'amarilla', equipo: 'visitante', codigo: 'carlos-antonio-munoz-cobo' },
+    ],
+  },
+  '1991-05-12': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Caetano Bueno',
+    tarjetas: [
+      { jugador: 'Jerkan', minuto: "40'", tipo: 'amarilla', equipo: 'local', codigo: 'nikola-jerkan' },
+      { jugador: 'Gorriarán', minuto: "61'", tipo: 'doble-roja', equipo: 'local', minuto2: "80'", codigo: 'antonio-gorriaran-laza' },
+      { jugador: 'Elcacho', minuto: "23'", tipo: 'amarilla', equipo: 'local', codigo: 'luis-elcacho-roda' },
+      { jugador: 'Urban', minuto: "80'", tipo: 'roja', equipo: 'visitante' },
+    ],
+  },
+  '1991-05-19': {
+    estadio: 'El Molinón',
+    arbitro: 'Ramos Marcos',
+    espectadores: 27000,
+    tarjetas: [
+      { jugador: 'Juanma', minuto: "25'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Yordanov', minuto: "52'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Rivas', minuto: "51'", tipo: 'amarilla', equipo: 'visitante', codigo: 'antonio-rivas-martinez' },
+      { jugador: 'Gračan', minuto: "16'", tipo: 'amarilla', equipo: 'visitante', codigo: 'nenad-gracan-stanisic' },
+      { jugador: 'Bango', minuto: "50'", tipo: 'amarilla', equipo: 'visitante', codigo: 'ricardo-gonzalez-bango' },
+    ],
+  },
+  '1991-05-26': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Marín López',
+    tarjetas: [],
+  },
+  '1991-06-02': {
+    estadio: 'Camp Nou',
+    arbitro: 'Riera Morro',
+    espectadores: 65000,
+    tarjetas: [
+      { jugador: 'Koeman', minuto: "80'", tipo: 'roja', equipo: 'local' },
+      { jugador: 'Stoichkov', minuto: "44'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Rivas', minuto: "60'", tipo: 'amarilla', equipo: 'visitante', codigo: 'antonio-rivas-martinez' },
+    ],
+  },
+  '1991-06-09': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Urío Velázquez',
+    tarjetas: [
+      { jugador: 'Ibeas', minuto: "33'", tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
   '1991-09-01': {
     estadio: 'Carlos Tartiere',
     arbitro: 'César Luis Barrenechea Montero',
