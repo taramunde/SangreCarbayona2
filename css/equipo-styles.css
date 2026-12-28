@@ -851,3 +851,18 @@
   color: #e67e22;
   margin-right: 6px;
 }
+
+/* Cabeceras de los juegos (autodefinido, puzzles, quiz): imágenes
+   oscuras con el dibujo abajo, así que se enfoca la parte baja y se ven
+   casi enteras, con un degradado a la izquierda para leer el título. */
+.page-header-bg.jg-cabecera img {
+  object-position: center 80%;
+  opacity: 0.9;
+}
+
+.page-header-bg.jg-cabecera::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(10, 27, 58, 0.85) 0%, rgba(10, 27, 58, 0.45) 45%, rgba(10, 27, 58, 0) 75%);
+}
