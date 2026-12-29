@@ -1377,6 +1377,20 @@
     return { goleadores, masPartidos, totalPartidos: partidos.length };
   }
 
+  // Temporada más antigua con partidos en los datos ("1989/90"): sale
+  // sola, así que cambia al ir añadiendo temporadas al histórico.
+  function primeraTemporadaConDatos() {
+    const temporadas = (window.CLUB_DATA && CLUB_DATA.temporadas) || {};
+    const primera = Object.keys(temporadas)
+      .sort()
+      .find((id) =>
+        (temporadas[id].jugadores || []).some(
+          (j) => (j.partidos || []).length,
+        ),
+      );
+    return primera ? primera.replace('-', '/') : '';
+  }
+
   function textoTemporadas(it) {
     if (!it.primeraTemporada) return '';
     const ini = it.primeraTemporada.replace('-', '/');
@@ -1424,6 +1438,11 @@
       '{n}',
       ranking.totalPartidos,
     );
+    // Solo junto a "toda la historia" (sin filtros en el título).
+    const desde = filtrosTexto ? '' : primeraTemporadaConDatos();
+    const desdeTexto = desde
+      ? ` · ${t('busc_ranking_desde').replace('{t}', desde)}`
+      : '';
     const hayMas =
       ranking.goleadores.length > TOP_RANKING ||
       ranking.masPartidos.length > TOP_RANKING;
@@ -1443,7 +1462,7 @@
           <i class="fas fa-ranking-star"></i>
           <div>
             <b>${t('busc_ranking_titulo')}${filtrosTexto ? ` · ${filtrosTexto}` : ` · ${t('busc_ranking_toda_historia')}`}</b>
-            <span class="busc-resumen-filtros">${totalPartidosTexto}</span>
+            <span class="busc-resumen-filtros">${totalPartidosTexto}${desdeTexto}</span>
           </div>
         </div>
         <div class="busc-ranking-columnas">
