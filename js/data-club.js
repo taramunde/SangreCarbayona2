@@ -263,6 +263,12 @@ const CLUB_DATA = {
       fotoPosition: 'center 30%',
       actual: false,
     },
+    {
+      id: '1989-90',
+      nombre: '1989/90',
+      fotoPosition: 'center 30%',
+      actual: false,
+    },
   ],
 
   // ===================================

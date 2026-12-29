@@ -208,6 +208,7 @@ CLUB_DATA.escudoEnEpoca = function (nombre, cuando) {
 // 'nombre del filial': 'nombre del primer equipo'
 CLUB_DATA.filiales = {
   'Real Madrid Castilla': 'Real Madrid',
+  'Castilla C.F.': 'Real Madrid',
   'Sevilla Atlético': 'Sevilla F.C.',
   'Bilbao Athletic': 'Athletic Club',
   'R.C. Celta Fortuna': 'R.C. Celta de Vigo',

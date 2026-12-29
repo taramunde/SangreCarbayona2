@@ -543,6 +543,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/Y2f1yWLS/Guillermo-PNG.png',
   },
 
+  'jose-enrique-heres-garcia': {
+    nombre: 'José Enrique',
+    apellidos: 'Heres García',
+    nombreCompleto: 'José Enrique Heres García',
+    apodo: 'Heres',
+    posicion: 'Portero',
+    posicionCorta: 'PO',
+    altura: 1.8,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'San Martín de Podes',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1962-07-18',
+    imagen: 'https://i.postimg.cc/1tVvq5vq/Heres-PNG.png',
+  },
+
   'ivan-cosio-martinez': {
     nombre: 'Iván',
     apellidos: 'Cosío Martínez',
@@ -4041,6 +4056,21 @@ CLUB_DATA.jugadoresMaestro = {
     },
   },
 
+  'manuel-montilla-diaz': {
+    nombre: 'Manuel',
+    apellidos: 'Montilla Díaz',
+    nombreCompleto: 'Manuel Montilla Díaz',
+    apodo: 'Lito',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: 1.83,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Moreda',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1968-05-11',
+    imagen: 'https://i.postimg.cc/tRPr0m0b/Lito-PNG.png',
+  },
+
   'ruben-lobato-cabal': {
     nombre: 'Rubén',
     apellidos: 'Lobato Cabal',
@@ -4456,6 +4486,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Valencia',
     fechaNacimiento: '1989-01-24',
     imagen: 'https://i.postimg.cc/tC99TkKf/Mossa-PNG.webp',
+  },
+
+  'edorta-murua-zenarruzabeitia': {
+    nombre: 'Edorta',
+    apellidos: 'Murúa Zenarruzabeitia',
+    nombreCompleto: 'Edorta Murúa Zenarruzabeitia',
+    apodo: 'Murúa',
+    posicion: 'Defensa',
+    posicionCorta: 'LD',
+    altura: 1.72,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Baracaldo',
+    provinciaNacimiento: 'Vizcaya',
+    fechaNacimiento: '1963-02-22',
+    imagen: 'https://i.postimg.cc/J42pMXCg/Murua-PNG.png',
   },
 
   'ignacio-fradejas-garcia': {
@@ -12447,6 +12492,36 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '1963-12-24',
     imagen: 'https://i.postimg.cc/m2jkt1C5/Hevia-PNG.png',
+  },
+
+  'ramon-angel-maria-hicks-caceres': {
+    nombre: 'Ramón Ángel María',
+    apellidos: 'Hicks Cáceres',
+    nombreCompleto: 'Ramón Ángel María Hicks Cáceres',
+    apodo: 'Hicks',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: 1.74,
+    nacionalidad: ['Paraguaya'],
+    lugarNacimiento: 'Asunción',
+    provinciaNacimiento: 'Asunción',
+    fechaNacimiento: '1959-05-30',
+    imagen: 'https://i.postimg.cc/kgsHj4Fp/Hicks-PNG.png',
+    seleccion: {
+      pais: 'Paraguay',
+      bandera: 'https://flagcdn.com/16x12/py.webp',
+      datos: [
+        {
+          categoria: 'Absoluta',
+          partidos: 18,
+          goles: 1,
+          asistencias: 0,
+          minutos: 940,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
   },
 
   'ibrahima-balde': {

@@ -19388,6 +19388,114 @@ CLUB_DATA.historicoCompeticiones = {
         },
       ],
     },
+    '1989-90': {
+      jornadas: [
+        {
+          numero: 'Treintaidosavos de Final (Ida)',
+          fecha: '6 SEP',
+          partidos: [
+            {
+              local: 'Castilla C.F.',
+              visitante: 'Real Oviedo',
+              golesLocal: 2,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Sarriugarte', minuto: "22'", equipo: 'visitante', codigo: 'felix-angel-sarriugarte-montoya' },
+                { jugador: 'Aguilà', minuto: "73'", equipo: 'local' },
+                { jugador: 'Felipe Herrero', minuto: "77'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Treintaidosavos de Final (Vuelta)',
+          fecha: '21 SEP',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Castilla C.F.',
+              golesLocal: 2,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Sarriugarte', minuto: "36'", equipo: 'local', codigo: 'felix-angel-sarriugarte-montoya' },
+                { jugador: 'Sarriugarte', minuto: "74'", equipo: 'local', codigo: 'felix-angel-sarriugarte-montoya' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Dieciseisavos de Final (Ida)',
+          fecha: '4 OCT',
+          partidos: [
+            {
+              local: 'R.C. Recreativo de Huelva',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Alzugaray', minuto: "55'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Dieciseisavos de Final (Vuelta)',
+          fecha: '25 OCT',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'R.C. Recreativo de Huelva',
+              golesLocal: 4,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Hicks', minuto: "23'", equipo: 'local', codigo: 'ramon-angel-maria-hicks-caceres' },
+                { jugador: 'Hicks', minuto: "39'", equipo: 'local', codigo: 'ramon-angel-maria-hicks-caceres' },
+                { jugador: 'Luzardo', minuto: "55'", equipo: 'visitante' },
+                { jugador: 'Zúñiga', minuto: "58'", equipo: 'local', codigo: 'jose-miguel-zuniga-martiarena' },
+                { jugador: 'Hicks', minuto: "66'", equipo: 'local', codigo: 'ramon-angel-maria-hicks-caceres' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Octavos de Final (Ida)',
+          fecha: '8 NOV',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Real Zaragoza',
+              golesLocal: 0,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Juanito', minuto: "22'", equipo: 'visitante', tipo: 'penalti' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Octavos de Final (Vuelta)',
+          fecha: '29 NOV',
+          partidos: [
+            {
+              local: 'Real Zaragoza',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 1,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Zúñiga', minuto: "3'", equipo: 'local', codigo: 'jose-miguel-zuniga-martiarena', tipo: 'propia' },
+                { jugador: 'Hicks', minuto: "75'", equipo: 'visitante', codigo: 'ramon-angel-maria-hicks-caceres' },
+              ],
+            },
+          ],
+        },
+      ],
+    },
   },
   'copa-uefa': {
     '1991-92': {

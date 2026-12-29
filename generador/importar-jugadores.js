@@ -83,6 +83,7 @@ const BANDERAS = {
   macedonia: 'mk',
   dinamarca: 'dk',
   madagascar: 'mg',
+  paraguay: 'py',
   'u.r.s.s.': 'https://upload.wikimedia.org/wikipedia/commons/a/a9/Flag_of_the_Soviet_Union.svg',
   // Yugoslavia: bandera de la R.F. de Yugoslavia (1992-2003), la de los jugadores de esta época.
   yugoslavia: 'https://upload.wikimedia.org/wikipedia/commons/3/3e/Flag_of_Serbia_and_Montenegro_%281992%E2%80%932006%29.svg',

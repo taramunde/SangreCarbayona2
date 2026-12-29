@@ -12,6 +12,400 @@
 /* global CLUB_DATA */
 
 CLUB_DATA.detallesPartidos = {
+  '1989-09-03': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'José María García-Aranda',
+    tarjetas: [
+      { jugador: 'Bango', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'ricardo-gonzalez-bango' },
+      { jugador: 'Alfredo', minuto: '', tipo: 'doble-roja', equipo: 'visitante', minuto2: "69'" },
+      { jugador: 'Escobar', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Fernández', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1989-09-06': {
+    estadio: 'Santiago Bernabéu',
+    arbitro: 'Jiménez Moreno',
+    tarjetas: [
+      { jugador: 'Carlos', minuto: "67'", tipo: 'amarilla', equipo: 'visitante', codigo: 'carlos-antonio-munoz-cobo' },
+    ],
+  },
+  '1989-09-10': {
+    estadio: 'Luis Sitjar',
+    arbitro: 'Mazorra Freire',
+    tarjetas: [
+      { jugador: 'Pedraza', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Vulić', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Parra', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Stojadinović', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Gorriarán', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'antonio-gorriaran-laza' },
+      { jugador: 'Luis Manuel', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'luis-manuel-arias-vega' },
+      { jugador: 'Viñals', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jordi-vinals-martori' },
+    ],
+  },
+  '1989-09-16': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'García de Loza',
+    tarjetas: [
+      { jugador: 'Luis Manuel', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'luis-manuel-arias-vega' },
+      { jugador: 'Gorriarán', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'antonio-gorriaran-laza' },
+      { jugador: 'Carlos', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'carlos-antonio-munoz-cobo' },
+      { jugador: 'Koeman', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1989-09-21': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Taboada Soto',
+    tarjetas: [
+      { jugador: 'Luis Manuel', minuto: "74'", tipo: 'amarilla', equipo: 'local', codigo: 'luis-manuel-arias-vega' },
+      { jugador: 'Bango', minuto: "63'", tipo: 'amarilla', equipo: 'local', codigo: 'ricardo-gonzalez-bango' },
+    ],
+  },
+  '1989-09-24': {
+    estadio: 'Estadio de Vallecas',
+    arbitro: 'Albert Giménez',
+    tarjetas: [
+      { jugador: 'Ibarrondo', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Sánchez Candil', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Rivas', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'antonio-rivas-martinez' },
+      { jugador: 'Bango', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'ricardo-gonzalez-bango' },
+      { jugador: 'Carlos', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'carlos-antonio-munoz-cobo' },
+    ],
+  },
+  '1989-10-01': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Sánchez Moreno',
+    tarjetas: [
+      { jugador: 'Billabona', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Lumbreras', minuto: '', tipo: 'doble-roja', equipo: 'visitante', minuto2: "56'" },
+    ],
+  },
+  '1989-10-04': {
+    estadio: 'Estadio Colombino',
+    arbitro: 'Pajares Paz',
+    tarjetas: [
+      { jugador: 'Quico', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Casado', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Miki', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Márquez', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Paco', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'francisco-fernandez-gomez' },
+    ],
+  },
+  '1989-10-08': {
+    estadio: 'Heliodoro Rodríguez López',
+    arbitro: 'Benavente Garasa',
+    tarjetas: [
+      { jugador: 'Toño', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Isidro García', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Felipe', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Guina', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Rommel', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Murúa', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'edorta-murua-zenarruzabeitia' },
+      { jugador: 'Gorriarán', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'antonio-gorriaran-laza' },
+      { jugador: 'Sarriugarte', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'felix-angel-sarriugarte-montoya' },
+      { jugador: 'Hicks', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'ramon-angel-maria-hicks-caceres' },
+    ],
+  },
+  '1989-10-15': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Jiménez Moreno',
+    tarjetas: [],
+  },
+  '1989-10-22': {
+    estadio: 'Las Gaunas',
+    arbitro: 'Antonio Jesús López Nieto',
+    tarjetas: [
+      { jugador: 'Maqueda', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Quique Setién', minuto: '', tipo: 'amarilla', equipo: 'local' },
+    ],
+  },
+  '1989-10-25': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Juan Ansuátegui Roca',
+    tarjetas: [
+      { jugador: 'Murúa', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'edorta-murua-zenarruzabeitia' },
+      { jugador: 'Luis Manuel', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'luis-manuel-arias-vega' },
+      { jugador: 'Hicks', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'ramon-angel-maria-hicks-caceres' },
+      { jugador: 'Luzardo', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Miguel Ángel', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1989-10-29': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Pes Pérez',
+    tarjetas: [
+      { jugador: 'Luis Manuel', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'luis-manuel-arias-vega' },
+      { jugador: 'Ferreira', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Bustingorri', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Donato', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Futre', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1989-11-05': {
+    estadio: 'El Molinón',
+    arbitro: 'Soriano Aladrén',
+    tarjetas: [
+      { jugador: 'Ablanedo II', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Ablanedo I', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Sañudo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'juan-antonio-sanudo-herrero' },
+      { jugador: 'Luis Manuel', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'luis-manuel-arias-vega' },
+      { jugador: 'Zúñiga', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jose-miguel-zuniga-martiarena' },
+    ],
+  },
+  '1989-11-08': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Martín Navarrete',
+    tarjetas: [
+      { jugador: 'Luis Manuel', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'luis-manuel-arias-vega' },
+      { jugador: 'Berto', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'alberto-martinez-diaz' },
+      { jugador: 'Carlos', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'carlos-antonio-munoz-cobo' },
+      { jugador: 'Rivas', minuto: "61'", tipo: 'amarilla', equipo: 'local', codigo: 'antonio-rivas-martinez' },
+      { jugador: 'Salillas', minuto: "61'", tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1989-11-12': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Urío Velázquez',
+    espectadores: 20000,
+    tarjetas: [
+      { jugador: 'Tomás', minuto: "28'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Penev', minuto: "63'", tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1989-11-19': {
+    estadio: 'Ramón de Carranza',
+    arbitro: 'García de Loza',
+    tarjetas: [
+      { jugador: 'Canillas', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Carlos', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'carlos-antonio-munoz-cobo' },
+    ],
+  },
+  '1989-11-26': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Bello Blanco',
+    tarjetas: [],
+  },
+  '1989-11-29': {
+    estadio: 'La Romareda',
+    arbitro: 'Merino González',
+    tarjetas: [
+      { jugador: 'Villanova', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Pascual Sanz', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Higuera', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Viti', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'victor-manuel-garcia-rodriguez' },
+      { jugador: 'Gaspar', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'gaspar-rodriguez-llaneza' },
+      { jugador: 'Bango', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'ricardo-gonzalez-bango' },
+    ],
+  },
+  '1989-12-03': {
+    estadio: 'Ramón Sánchez-Pizjuán',
+    arbitro: 'Socorro González',
+    tarjetas: [
+      { jugador: 'Martagón', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Rafa Paz', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Bango', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'ricardo-gonzalez-bango' },
+    ],
+  },
+  '1989-12-10': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Pérez Sánchez',
+    tarjetas: [
+      { jugador: 'Viñals', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jordi-vinals-martori' },
+      { jugador: 'Sarriugarte', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'felix-angel-sarriugarte-montoya' },
+      { jugador: 'Patxi Salinas', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1989-12-16': {
+    estadio: 'La Romareda',
+    arbitro: 'Díaz Agüero',
+    tarjetas: [
+      { jugador: 'Juanito', minuto: '', tipo: 'amarilla', equipo: 'local' },
+    ],
+  },
+  '1989-12-30': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Urizar Azpitarte',
+    tarjetas: [
+      { jugador: 'Bango', minuto: "41'", tipo: 'amarilla', equipo: 'local', codigo: 'ricardo-gonzalez-bango' },
+    ],
+  },
+  '1990-01-07': {
+    estadio: 'El Sadar',
+    arbitro: 'Alfonso Álvarez',
+    espectadores: 22000,
+    tarjetas: [
+      { jugador: 'Hicks', minuto: "75'", tipo: 'amarilla', equipo: 'visitante', codigo: 'ramon-angel-maria-hicks-caceres' },
+    ],
+  },
+  '1990-01-13': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Marín López',
+    tarjetas: [
+      { jugador: 'Gorriarán', minuto: "44'", tipo: 'amarilla', equipo: 'local', codigo: 'antonio-gorriaran-laza' },
+      { jugador: 'Hierro', minuto: "59'", tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1990-01-21': {
+    estadio: 'Nou Castalia',
+    arbitro: 'Paz García',
+    espectadores: 12000,
+    tarjetas: [
+      { jugador: 'Javi', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Fernández', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Bango', minuto: '', tipo: 'doble', equipo: 'visitante', minuto2: "89'", codigo: 'ricardo-gonzalez-bango' },
+    ],
+  },
+  '1990-01-28': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Enríquez Negreira',
+    tarjetas: [
+      { jugador: 'Sañudo', minuto: "14'", tipo: 'amarilla', equipo: 'local', codigo: 'juan-antonio-sanudo-herrero' },
+      { jugador: 'Luis Manuel', minuto: "61'", tipo: 'amarilla', equipo: 'local', codigo: 'luis-manuel-arias-vega' },
+      { jugador: 'Nadal', minuto: "66'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Sala', minuto: "54'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Claudio', minuto: "36'", tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1990-01-31': {
+    estadio: 'Camp Nou',
+    arbitro: 'Peraita Ibáñez',
+    espectadores: 50000,
+    tarjetas: [
+      { jugador: 'López Rekarte', minuto: "29'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Zubeldia', minuto: "67'", tipo: 'amarilla', equipo: 'visitante', codigo: 'sabino-zubeldia-carril' },
+      { jugador: 'Sañudo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'juan-antonio-sanudo-herrero' },
+    ],
+  },
+  '1990-02-04': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'González Lecue',
+    espectadores: 20000,
+    tarjetas: [
+      { jugador: 'Juan Díaz', minuto: "36'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Berg', minuto: "40'", tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1990-02-11': {
+    estadio: 'Atocha',
+    arbitro: 'Marín López',
+    espectadores: 18000,
+    tarjetas: [
+      { jugador: 'Viñals', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jordi-vinals-martori' },
+    ],
+  },
+  '1990-02-14': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Antonio Jesús López Nieto',
+    tarjetas: [
+      { jugador: 'Zubeldia', minuto: "44'", tipo: 'amarilla', equipo: 'local', codigo: 'sabino-zubeldia-carril' },
+      { jugador: 'Sañudo', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'juan-antonio-sanudo-herrero' },
+      { jugador: 'Gorriarán', minuto: "20'", tipo: 'doble-roja', equipo: 'local', minuto2: "40'", codigo: 'antonio-gorriaran-laza' },
+      { jugador: 'Berto', minuto: "42'", tipo: 'amarilla', equipo: 'local', codigo: 'alberto-martinez-diaz' },
+      { jugador: 'Carlos', minuto: "53'", tipo: 'amarilla', equipo: 'local', codigo: 'carlos-antonio-munoz-cobo' },
+      { jugador: 'Guina', minuto: "72'", tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1990-02-18': {
+    estadio: 'Balaídos',
+    arbitro: 'Valdés Sánchez',
+    espectadores: 15000,
+    tarjetas: [
+      { jugador: 'Nacho', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Salvador Mejías', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Zubeldia', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'sabino-zubeldia-carril' },
+      { jugador: 'Elcacho', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'luis-elcacho-roda' },
+    ],
+  },
+  '1990-02-25': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Sosa Saavedra',
+    tarjetas: [],
+  },
+  '1990-03-04': {
+    estadio: 'Vicente Calderón',
+    arbitro: 'Merino González',
+    tarjetas: [
+      { jugador: 'Sergio Morgado', minuto: "85'", tipo: 'amarilla', equipo: 'local' },
+    ],
+  },
+  '1990-03-11': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Soriano Aladrén',
+    tarjetas: [
+      { jugador: 'Rivas', minuto: "24'", tipo: 'amarilla', equipo: 'local', codigo: 'antonio-rivas-martinez' },
+    ],
+  },
+  '1990-03-18': {
+    estadio: 'Luis Casanova',
+    arbitro: 'Riera Morro',
+    tarjetas: [
+      { jugador: 'Murúa', minuto: "77'", tipo: 'amarilla', equipo: 'visitante', codigo: 'edorta-murua-zenarruzabeitia' },
+      { jugador: 'Elcacho', minuto: "64'", tipo: 'amarilla', equipo: 'visitante', codigo: 'luis-elcacho-roda' },
+      { jugador: 'Sarriugarte', minuto: "70'", tipo: 'amarilla', equipo: 'visitante', codigo: 'felix-angel-sarriugarte-montoya' },
+    ],
+  },
+  '1990-03-25': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Benavente Garasa',
+    tarjetas: [
+      { jugador: 'Luis Manuel', minuto: "45'", tipo: 'amarilla', equipo: 'local', codigo: 'luis-manuel-arias-vega' },
+      { jugador: 'Oliva', minuto: "92'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Linares', minuto: "73'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Poli', minuto: "13'", tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1990-04-01': {
+    estadio: 'La Rosaleda',
+    arbitro: 'Marín López',
+    espectadores: 14000,
+    tarjetas: [],
+  },
+  '1990-04-08': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Jiménez Moreno',
+    tarjetas: [],
+  },
+  '1990-04-15': {
+    estadio: 'San Mamés',
+    arbitro: 'Pérez Sánchez',
+    tarjetas: [
+      { jugador: 'Garitano', minuto: "28'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Patxi Salinas', minuto: "50'", tipo: 'doble', equipo: 'local', minuto2: "58'" },
+      { jugador: 'Sañudo', minuto: "63'", tipo: 'amarilla', equipo: 'visitante', codigo: 'juan-antonio-sanudo-herrero' },
+    ],
+  },
+  '1990-04-22': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Martínez de la Fuente',
+    tarjetas: [
+      { jugador: 'Villarroya', minuto: "29'", tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1990-04-25': {
+    estadio: 'José Zorrilla',
+    arbitro: 'Urizar Azpitarte',
+    espectadores: 10000,
+    tarjetas: [
+      { jugador: 'Ravnić', minuto: "63'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Janković', minuto: "56'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Viñals', minuto: "39'", tipo: 'amarilla', equipo: 'visitante', codigo: 'jordi-vinals-martori' },
+      { jugador: 'Berto', minuto: "76'", tipo: 'amarilla', equipo: 'visitante', codigo: 'alberto-martinez-diaz' },
+    ],
+  },
+  '1990-04-29': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Ramos Marcos',
+    espectadores: 20000,
+    tarjetas: [],
+  },
+  '1990-05-05': {
+    estadio: 'Santiago Bernabéu',
+    arbitro: 'Vico Díaz',
+    espectadores: 90000,
+    tarjetas: [
+      { jugador: 'Murúa', minuto: "34'", tipo: 'amarilla', equipo: 'visitante', codigo: 'edorta-murua-zenarruzabeitia' },
+      { jugador: 'Carlos', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'carlos-antonio-munoz-cobo' },
+    ],
+  },
   '1990-09-02': {
     estadio: 'Carlos Tartiere',
     arbitro: 'Calvo Córdova',

@@ -128,4 +128,10 @@ CLUB_DATA.equiposHistoricos = [
     notaEn: 'Atlético de Madrid reserve team. It was called Club Atlético de Madrid B from 1991 to 2025, when it went back to its historic name, Atlético Madrileño.',
     otrosNombres: ['Club Atlético de Madrid B'],
   },
+  {
+    nombre: 'Real Madrid Castilla',
+    nota: 'Filial del Real Madrid. En la temporada 1989/90 se llamaba Castilla C.F.',
+    notaEn: 'Real Madrid reserve team. In the 1989/90 season it was called Castilla C.F.',
+    otrosNombres: ['Castilla C.F.'],
+  },
 ];

@@ -325,6 +325,7 @@ CLUB_DATA.camposClubes = {
   'C.D. La Muela': 'campo-la-muela',
   'Real Madrid': 'bernabeu',
   'Real Madrid Castilla': 'alfredo-di-stefano',
+  'Castilla C.F.': 'bernabeu',
   'Real Madrid C': 'alfredo-di-stefano',
   'Club Atlético de Madrid': [{ campo: 'vicente-calderon', hasta: '2017-06-30' }, { campo: 'metropolitano', desde: '2017-07-01' }],
   'C.F. Extremadura': 'francisco-de-la-hera',
