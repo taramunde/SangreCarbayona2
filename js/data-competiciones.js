@@ -19496,6 +19496,118 @@ CLUB_DATA.historicoCompeticiones = {
         },
       ],
     },
+    '1988-89': {
+      jornadas: [
+        {
+          numero: 'Primera Ronda (Ida)',
+          fecha: '28 AGO',
+          partidos: [
+            {
+              local: 'Real Avilés Industrial C.F.',
+              visitante: 'Real Oviedo',
+              golesLocal: 1,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Berto', minuto: "31'", equipo: 'visitante', codigo: 'alberto-martinez-diaz', tipo: 'penalti' },
+                { jugador: 'Bango', minuto: "46'", equipo: 'visitante', codigo: 'ricardo-gonzalez-bango' },
+                { jugador: 'Miguel Soro', minuto: "59'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Primera Ronda (Vuelta)',
+          fecha: '7 SEP',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'Real Avilés Industrial C.F.',
+              golesLocal: 1,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Bango', minuto: "52'", equipo: 'local', codigo: 'ricardo-gonzalez-bango' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Segunda Ronda (Ida)',
+          fecha: '28 SEP',
+          partidos: [
+            {
+              local: 'U.P. de Langreo',
+              visitante: 'Real Oviedo',
+              golesLocal: 0,
+              golesVisitante: 4,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Hevia', minuto: "2'", equipo: 'visitante', codigo: 'jesus-hevia-alvarez' },
+                { jugador: 'De La Torre', minuto: "50'", equipo: 'visitante', codigo: 'jose-manuel-de-la-torre-menchaca' },
+                { jugador: 'De La Torre', minuto: "59'", equipo: 'visitante', codigo: 'jose-manuel-de-la-torre-menchaca' },
+                { jugador: 'Gorriarán', minuto: "68'", equipo: 'visitante', codigo: 'antonio-gorriaran-laza' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Segunda Ronda (Vuelta)',
+          fecha: '19 OCT',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'U.P. de Langreo',
+              golesLocal: 4,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Juliá', minuto: "19'", equipo: 'local', codigo: 'francisco-javier-julia-fontane' },
+                { jugador: 'Hevia', minuto: "60'", equipo: 'local', codigo: 'jesus-hevia-alvarez' },
+                { jugador: 'López López', minuto: "65'", equipo: 'local', codigo: 'francisco-lopez-lopez' },
+                { jugador: 'Hevia', minuto: "81'", equipo: 'local', codigo: 'jesus-hevia-alvarez' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Treintaidosavos de Final (Ida)',
+          fecha: '2 NOV',
+          partidos: [
+            {
+              local: 'C.E. Sabadell',
+              visitante: 'Real Oviedo',
+              golesLocal: 2,
+              golesVisitante: 0,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Andrés Fernández', minuto: "72'", equipo: 'local' },
+                { jugador: 'Alcelay', minuto: "74'", equipo: 'local' },
+              ],
+            },
+          ],
+        },
+        {
+          numero: 'Treintaidosavos de Final (Vuelta)',
+          fecha: '8 DIC',
+          partidos: [
+            {
+              local: 'Real Oviedo',
+              visitante: 'C.E. Sabadell',
+              golesLocal: 2,
+              golesVisitante: 2,
+              estado: 'finalizado',
+              goleadores: [
+                { jugador: 'Barbarà', minuto: "23'", equipo: 'visitante' },
+                { jugador: 'De La Torre', minuto: "30'", equipo: 'local', codigo: 'jose-manuel-de-la-torre-menchaca' },
+                { jugador: 'Andrés Fernández', minuto: "49'", equipo: 'visitante' },
+                { jugador: 'Bango', minuto: "63'", equipo: 'local', codigo: 'ricardo-gonzalez-bango' },
+              ],
+            },
+          ],
+        },
+      ],
+    },
   },
   'copa-uefa': {
     '1991-92': {

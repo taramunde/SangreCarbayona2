@@ -37,6 +37,15 @@
 /* global CLUB_DATA */
 
 CLUB_DATA.golesEnPropia = [
+  // ── 1988/89 ───────────────────────────────────────────────
+  {
+    fecha: '1989-05-07',
+    jugador: 'Benito Sánchez',
+    equipo: 'Elche C.F.',
+    minuto: 88,
+    // Fuente: resumen de la temporada del usuario («goles p.p.: Sánchez
+    // (Elche)») y acta de BDFutbol (minuto 88; la ficha dice 89).
+  },
   // ── 1990/91 ───────────────────────────────────────────────
   {
     fecha: '1991-04-28',

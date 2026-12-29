@@ -429,6 +429,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'img/jugadores/Dorronsoro.webp',
   },
 
+  'javier-echevarria-iruarrizaga': {
+    nombre: 'Javier',
+    apellidos: 'Echevarría Iruarrizaga',
+    nombreCompleto: 'Javier Echevarría Iruarrizaga',
+    apodo: 'Echevarría',
+    posicion: 'Portero',
+    posicionCorta: 'PO',
+    altura: 1.87,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Bilbao',
+    provinciaNacimiento: 'Vizcaya',
+    fechaNacimiento: '1964-07-25',
+    imagen: 'https://i.postimg.cc/hPqy3sXz/Echevarr-a-PNG.png',
+  },
+
   'eneko-loinaz-valle': {
     nombre: 'Eneko',
     apellidos: 'Loinaz Valle',
@@ -2019,6 +2034,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Cantabria',
     fechaNacimiento: '1985-10-15',
     imagen: 'https://i.postimg.cc/0NDQTjR1/Bolano-PNG.webp',
+  },
+
+  'antonio-bolanos-alijas': {
+    nombre: 'Antonio',
+    apellidos: 'Bolaños Alijas',
+    nombreCompleto: 'Antonio Bolaños Alijas',
+    apodo: 'Bolaños',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: null,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Oviedo',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1969-01-28',
+    imagen: 'https://i.postimg.cc/PqR6HgrX/Bola-os-PNG.png',
   },
 
   'sergio-boris-gonzalez-monteagudo': {
@@ -3626,6 +3656,21 @@ CLUB_DATA.jugadoresMaestro = {
         },
       ],
     },
+  },
+
+  'antonio-javier-campos-cabrera': {
+    nombre: 'Antonio Javier',
+    apellidos: 'Campos Cabrera',
+    nombreCompleto: 'Antonio Javier Campos Cabrera',
+    apodo: 'Javier',
+    posicion: 'Defensa',
+    posicionCorta: 'LI',
+    altura: 1.76,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Las Palmas de Gran Canaria',
+    provinciaNacimiento: 'Las Palmas',
+    fechaNacimiento: '1963-05-13',
+    imagen: 'https://i.postimg.cc/J43mtKFZ/Javier-PNG.png',
   },
 
   'nikola-jerkan': {
@@ -5577,6 +5622,21 @@ CLUB_DATA.jugadoresMaestro = {
     },
   },
 
+  'fernando-tocornal-linares': {
+    nombre: 'Fernando',
+    apellidos: 'Tocornal Linares',
+    nombreCompleto: 'Fernando Tocornal Linares',
+    apodo: 'Tocornal',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: 1.91,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Laredo',
+    provinciaNacimiento: 'Cantabria',
+    fechaNacimiento: '1961-06-20',
+    imagen: 'https://i.postimg.cc/L6x3LNX4/Tocornal_PNG.png',
+  },
+
   'tomas-sanchez-martinez': {
     nombre: 'Tomás',
     apellidos: 'Sánchez Martínez',
@@ -5776,6 +5836,21 @@ CLUB_DATA.jugadoresMaestro = {
         },
       ],
     },
+  },
+
+  'evilasio-sanchez-ibarguen': {
+    nombre: 'Evilasio',
+    apellidos: 'Sánchez Ibargüen',
+    nombreCompleto: 'Evilasio Sánchez Ibargüen',
+    apodo: 'Vili',
+    posicion: 'Defensa',
+    posicionCorta: 'LI',
+    altura: 1.77,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Llanes',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1956-05-24',
+    imagen: 'https://i.postimg.cc/RZxXV1Bt/Vili-PNG.png',
   },
 
   'xavi-vicente-jimenez': {
@@ -7228,6 +7303,54 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Cantabria',
     fechaNacimiento: '1992-03-30',
     imagen: 'https://i.postimg.cc/Z5nr38kY/De-La-Hoz-PNG-(3).webp',
+  },
+
+  'jose-manuel-de-la-torre-menchaca': {
+    nombre: 'José Manuel',
+    apellidos: 'de La Torre Menchaca',
+    nombreCompleto: 'José Manuel de La Torre Menchaca',
+    apodo: 'De La Torre',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MCO',
+    altura: 1.76,
+    nacionalidad: ['Mejicana'],
+    lugarNacimiento: 'Guadalajara',
+    provinciaNacimiento: 'Méjico',
+    fechaNacimiento: '1965-11-13',
+    imagen: 'https://i.postimg.cc/wThRw7j4/De_La_Torre_PNG.png',
+    seleccion: {
+      pais: 'Méjico',
+      bandera: 'https://flagcdn.com/16x12/mx.webp',
+      datos: [
+        {
+          categoria: 'Absoluta',
+          partidos: 26,
+          goles: 6,
+          asistencias: 0,
+          minutos: 1676,
+          amarillas: 0,
+          rojas: 1,
+        },
+        {
+          categoria: 'U20',
+          partidos: 4,
+          goles: 0,
+          asistencias: 0,
+          minutos: 332,
+          amarillas: 0,
+          rojas: 0,
+        },
+        {
+          categoria: 'U19',
+          partidos: 1,
+          goles: 0,
+          asistencias: 0,
+          minutos: 67,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
   },
 
   'leander-dendoncker': {
@@ -10175,6 +10298,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'img/jugadores/Piti.webp',
   },
 
+  'placido-rodriguez-rico': {
+    nombre: 'Plácido',
+    apellidos: 'Rodríguez Rico',
+    nombreCompleto: 'Plácido Rodríguez Rico',
+    apodo: 'Plácido',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: null,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Pola de Allande',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1969-08-02',
+    imagen: 'https://i.postimg.cc/JzxHn1PS/Placido-PNG.webp',
+  },
+
   'jorge-marcos-pombo-escobar': {
     nombre: 'Jorge Marcos',
     apellidos: 'Pombo Escobar',
@@ -10985,6 +11123,21 @@ CLUB_DATA.jugadoresMaestro = {
         },
       ],
     },
+  },
+
+  'tomas-gonzalez-rivera': {
+    nombre: 'Tomás',
+    apellidos: 'González Rivera',
+    nombreCompleto: 'Tomás González Rivera',
+    apodo: 'Tomás',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MCD',
+    altura: 1.83,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Madrid',
+    provinciaNacimiento: 'Madrid',
+    fechaNacimiento: '1963-03-03',
+    imagen: 'https://i.postimg.cc/5y1Hd6Lp/Tom%C3%A1s_PNG.png',
   },
 
   'dorde-tomic': {
@@ -13025,6 +13178,65 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.ibb.co/qY5Crvxx/Linares-PNG.webp',
   },
 
+  'francisco-lopez-lopez': {
+    nombre: 'Francisco',
+    apellidos: 'López López',
+    nombreCompleto: 'Francisco López López',
+    apodo: 'López López',
+    posicion: 'Delantero',
+    posicionCorta: 'ED',
+    altura: 1.74,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Barcelona',
+    provinciaNacimiento: 'Barcelona',
+    fechaNacimiento: '1965-11-19',
+    imagen: 'https://i.postimg.cc/FHQgW6G4/L%C3%B3pez_L%C3%B3pez_PNG.png',
+    fallecido: true,
+    fechaFallecimiento: '2024-03-18',
+    seleccion: {
+      pais: 'España',
+      bandera: 'https://flagcdn.com/16x12/es.webp',
+      datos: [
+        {
+          categoria: 'U21',
+          partidos: 1,
+          goles: 0,
+          asistencias: 0,
+          minutos: 19,
+          amarillas: 0,
+          rojas: 0,
+        },
+        {
+          categoria: 'U20',
+          partidos: 2,
+          goles: 0,
+          asistencias: 0,
+          minutos: 64,
+          amarillas: 0,
+          rojas: 0,
+        },
+        {
+          categoria: 'U19',
+          partidos: 1,
+          goles: 0,
+          asistencias: 0,
+          minutos: 90,
+          amarillas: 0,
+          rojas: 0,
+        },
+        {
+          categoria: 'U18',
+          partidos: 3,
+          goles: 0,
+          asistencias: 0,
+          minutos: 186,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
+  },
+
   'roberto-losada-rodriguez': {
     nombre: 'Roberto',
     apellidos: 'Losada Rodríguez',
@@ -13914,6 +14126,21 @@ CLUB_DATA.jugadoresMaestro = {
     },
   },
 
+  'ramon-garcia-lastra': {
+    nombre: 'Ramón',
+    apellidos: 'García Lastra',
+    nombreCompleto: 'Ramón García Lastra',
+    apodo: 'Ramón',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: null,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Villaviciosa',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1967-12-10',
+    imagen: 'https://i.postimg.cc/hG91FjW1/Ram-n-PNG.png',
+  },
+
   'raul-castillo-rubio': {
     nombre: 'Raúl',
     apellidos: 'Castillo Rubio',
@@ -14476,6 +14703,45 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Bahía',
     fechaNacimiento: '1998-10-18',
     imagen: 'https://i.postimg.cc/FzYCs7yD/Vanderson-PNG.webp',
+  },
+
+  'ernesto-vargas-rodriguez': {
+    nombre: 'Ernesto',
+    apellidos: 'Vargas Rodríguez',
+    nombreCompleto: 'Ernesto Vargas Rodríguez',
+    apodo: 'Vargas',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: 1.74,
+    nacionalidad: ['Uruguaya'],
+    lugarNacimiento: 'Montevideo',
+    provinciaNacimiento: 'Montevideo',
+    fechaNacimiento: '1961-05-01',
+    imagen: 'https://i.postimg.cc/Pf9yyNQ7/Vargas-PNG.png',
+    seleccion: {
+      pais: 'Uruguay',
+      bandera: 'https://flagcdn.com/16x12/uy.webp',
+      datos: [
+        {
+          categoria: 'Absoluta',
+          partidos: 8,
+          goles: 1,
+          asistencias: 0,
+          minutos: 472,
+          amarillas: 0,
+          rojas: 0,
+        },
+        {
+          categoria: 'U20',
+          partidos: 6,
+          goles: 2,
+          asistencias: 0,
+          minutos: 512,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
   },
 
   'edgar-yoel-barcenas-herrera': {
@@ -15172,6 +15438,39 @@ CLUB_DATA.entrenadorMaestro = {
     imagen: 'https://i.postimg.cc/VLRfFyYb/Julio-Marigil-PNG.webp',
     fallecido: true,
     fechaFallecimiento: '2013-08-24',
+  },
+  'vicente-miera-campos': {
+    nombre: 'Vicente',
+    apellidos: 'Miera Campos',
+    nombreCompleto: 'Vicente Miera Campos',
+    apodo: 'Vicente Miera',
+    cargo: 'Entrenador Principal',
+    cargoCorto: 'ENT',
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Peñacastillo',
+    provinciaNacimiento: 'Cantabria',
+    fechaNacimiento: '1940-05-10',
+    imagen: 'https://i.postimg.cc/m2zW9PH1/Vicente-Miera-entrenador-PNG.png',
+    seleccionComoEntrenador: {
+      pais: 'España',
+      bandera: 'https://flagcdn.com/16x12/es.webp',
+      datos: [
+        {
+          categoria: 'Absoluta',
+          partidos: 8,
+          victorias: 4,
+          empates: 2,
+          derrotas: 2,
+        },
+        {
+          categoria: 'Sub-23',
+          partidos: 6,
+          victorias: 6,
+          empates: 0,
+          derrotas: 0,
+        },
+      ],
+    },
   },
 };
 
