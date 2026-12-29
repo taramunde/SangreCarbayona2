@@ -30,10 +30,8 @@
 
   // Nombre mostrado → URL de su ficha, para poder enlazar desde la
   // ventana emergente de jugadores de un partido. Se rellena una vez
-  // construido el índice (ver DOMContentLoaded). Si dos jugadores
-  // distintos comparten nombre mostrado (apodo/nombre completo igual),
-  // se queda con uno de los dos: la misma limitación que ya tiene el
-  // filtro "Jugador", que también busca por nombre y no por código.
+  // construido el índice (ver DOMContentLoaded). Cada persona tiene su
+  // propio nombre aunque comparta apodo con otra (ver nombresUnicos).
   let mapaJugadorUrl = {};
 
   // ── HELPERS ────────────────────────────────────────────────
@@ -108,6 +106,48 @@
     return `ficha-jugador.html?tipo=entrenador&id=${codigo}&season=${temporada}`;
   }
 
+  // ── NOMBRES SIN REPETIR ─────────────────────────────────────
+  // Hay jugadores distintos con el mismo apodo (Viti, Mora, Jaime...).
+  // Los partidos, el ranking y los filtros van por nombre, así que con
+  // el apodo solo se sumarían los datos de los dos como si fueran uno.
+  // Devuelve { codigo: nombre }: el apodo a secas si solo lo usa una
+  // persona con partidos, y "Viti (Víctor Álvarez Rozada)" si lo
+  // comparten varias.
+  // lista: 'jugadores' o 'cuerpoTecnico' de cada temporada.
+  function nombresUnicos(maestro, lista) {
+    const conPartidos = new Set();
+    const codigos = new Set(Object.keys(maestro));
+    Object.values(CLUB_DATA.temporadas || {}).forEach((temporada) => {
+      (temporada[lista] || []).forEach((x) => {
+        if (!x.codigo) return;
+        codigos.add(x.codigo);
+        if ((x.partidos || []).length) conPartidos.add(x.codigo);
+      });
+    });
+
+    const porNombre = new Map();
+    codigos.forEach((codigo) => {
+      const d = maestro[codigo] || {};
+      const nombre = d.apodo || d.nombreCompleto || d.nombre || codigo;
+      if (!porNombre.has(nombre)) porNombre.set(nombre, []);
+      porNombre.get(nombre).push(codigo);
+    });
+
+    const nombres = {};
+    porNombre.forEach((grupo, nombre) => {
+      const jugaron = grupo.filter((c) => conPartidos.has(c));
+      grupo.forEach((codigo) => {
+        const unico =
+          grupo.length === 1 || (jugaron.length === 1 && jugaron[0] === codigo);
+        const completo = (maestro[codigo] || {}).nombreCompleto;
+        nombres[codigo] = unico
+          ? nombre
+          : `${nombre} (${completo && completo !== nombre ? completo : codigo})`;
+      });
+    });
+    return nombres;
+  }
+
   // ── MAPA DE TEMPORADAS POR JUGADOR/ENTRENADOR ───────────────
   // (mismo patrón que js/busqueda.js)
 
@@ -169,6 +209,7 @@
     const mapaTemporadas = construirMapaTemporadas();
 
     const maestro = CLUB_DATA.jugadoresMaestro || {};
+    const nombres = nombresUnicos(maestro, 'jugadores');
     Object.entries(maestro).forEach(([codigo, datos]) => {
       const temporadas = mapaTemporadas['j:' + codigo] || [];
       const nombreMostrar =
@@ -177,6 +218,7 @@
       indice.push({
         tipo: 'jugador',
         titulo: nombreMostrar,
+        nombreUnico: nombres[codigo],
         subtitulo:
           datos.nombreCompleto && datos.nombreCompleto !== nombreMostrar
             ? datos.nombreCompleto
@@ -271,6 +313,8 @@
     if (!window.CLUB_DATA || !CLUB_DATA.temporadas) return;
     const maestro = CLUB_DATA.jugadoresMaestro || {};
     const maestroEnt = CLUB_DATA.entrenadorMaestro || {};
+    const nombresJug = nombresUnicos(maestro, 'jugadores');
+    const nombresEnt = nombresUnicos(maestroEnt, 'cuerpoTecnico');
 
     // Primera pasada: agrupar por partido (misma clave que ya usa
     // autoCalcularStatsEquipo en js/app.js) y recoger, para cada uno,
@@ -317,9 +361,7 @@
       (temporada.jugadores || []).forEach((jugadorTemp) => {
         const datosMaestro = maestro[jugadorTemp.codigo] || {};
         const nombreJugador =
-          datosMaestro.apodo ||
-          datosMaestro.nombreCompleto ||
-          jugadorTemp.codigo;
+          nombresJug[jugadorTemp.codigo] || String(jugadorTemp.codigo);
 
         (jugadorTemp.partidos || []).forEach((p) => {
           if (!p.local || !p.visitante || !p.fecha) return;
@@ -364,9 +406,7 @@
       // solo hace falta saber QUIÉN dirigió cada uno (no tienen goles ni
       // tarjetas propias).
       (temporada.cuerpoTecnico || []).forEach((entTemp) => {
-        const datosMaestro = maestroEnt[entTemp.codigo] || {};
-        const nombreEnt =
-          datosMaestro.apodo || datosMaestro.nombreCompleto || entTemp.codigo;
+        const nombreEnt = nombresEnt[entTemp.codigo] || String(entTemp.codigo);
 
         (entTemp.partidos || []).forEach((p) => {
           if (!p.local || !p.visitante || !p.fecha) return;
@@ -1439,7 +1479,7 @@
     poblarFiltros(indice, indice);
 
     indice.forEach((i) => {
-      if (i.tipo === 'jugador' && i.url) mapaJugadorUrl[i.titulo] = i.url;
+      if (i.tipo === 'jugador' && i.url) mapaJugadorUrl[i.nombreUnico] = i.url;
     });
 
     const inputTexto = document.getElementById('buscTexto');
