@@ -163,6 +163,9 @@ CLUB_DATA.campos = [
   { id: 'la-isla-coria', nombres: [{ nombre: "Estadio La Isla" }], ciudad: 'Coria', provincia: 'Cáceres', lat: 39.97936, lon: -6.53771, aprox: true },
   { id: 'campo-cerro-de-reyes', nombres: [{ nombre: "Campo del Cerro de Reyes" }], ciudad: 'Badajoz', provincia: 'Badajoz', lat: 38.86787, lon: -6.96107, aprox: true },
   { id: 'camp-nou', nombres: [{ nombre: "Spotify Camp Nou" }], ciudad: 'Barcelona', provincia: 'Barcelona', lat: 41.38078, lon: 2.11565 },
+  { id: 'vilatenim', nombres: [{ nombre: "Estadi Municipal de Vilatenim" }], ciudad: 'Figueres', provincia: 'Gerona', lat: 42.2667, lon: 2.9617, aprox: true },
+  { id: 'linarejos', nombres: [{ nombre: "Estadio Municipal de Linarejos" }], ciudad: 'Linares', provincia: 'Jaén', lat: 38.0951, lon: -3.6364, aprox: true },
+  { id: 'los-carmenes-antiguo', nombres: [{ nombre: "Estadio de Los Cármenes (antiguo)" }], ciudad: 'Granada', provincia: 'Granada', lat: 37.1773, lon: -3.5986, aprox: true, desaparecido: true },
   { id: 'mini-estadi', nombres: [{ nombre: "Mini Estadi" }], ciudad: 'Barcelona', provincia: 'Barcelona', lat: 41.3783, lon: 2.1186, aprox: true },
   { id: 'rcde-stadium', nombres: [{ nombre: "RCDE Stadium" }], ciudad: 'Cornellá de Llobregat', provincia: 'Barcelona', lat: 41.34786, lon: 2.07646 },
   { id: 'montjuic', nombres: [{ nombre: "Estadi Olímpic Lluís Companys" }], ciudad: 'Barcelona', provincia: 'Barcelona', lat: 41.36472, lon: 2.15556 },
@@ -307,6 +310,7 @@ CLUB_DATA.camposClubes = {
   'Deportivo Alavés': 'mendizorroza',
   'Barakaldo C.F.': 'lasesarre',
   'Sestao River Club': 'las-llanas',
+  'Sestao Sport Club': 'las-llanas',
   'S.D. Lemona': 'arlonagusia',
   'S.D. Amorebieta': 'urritxe',
   'Amurrio Club': 'larrinaga',
@@ -356,6 +360,10 @@ CLUB_DATA.camposClubes = {
   'A.D. Cerro de Reyes Badajoz Atlético': 'campo-cerro-de-reyes',
   'F.C. Barcelona': 'camp-nou',
   'F.C. Barcelona B': 'mini-estadi',
+  'Barcelona Atlético': 'mini-estadi',
+  'U.E. Figueres': 'vilatenim',
+  'Linares C.F.': 'linarejos',
+  'Cartagena F.C.': 'cartagonova',
   'R.C.D. Espanyol': [{ campo: 'sarria', hasta: '1997-06-30' }, { campo: 'montjuic', desde: '1997-07-01', hasta: '2009-06-30' }, { campo: 'rcde-stadium', desde: '2009-07-01' }],
   'Girona F.C.': 'montilivi',
   'Gimnàstic de Tarragona': 'nou-estadi-tarragona',
@@ -433,6 +441,8 @@ CLUB_DATA.camposComunidades = {
 };
 
 CLUB_DATA.camposExcepciones = {
+  '1987-12-13': { campo: 'los-carmenes-antiguo', nota: 'El Granada jugaba en el antiguo Los Cármenes (el nuevo se abrió en 1995).' },
+  '1988-03-13': { campo: 'san-mames-antiguo', nota: 'El Bilbao Athletic jugó este partido en San Mamés.' },
   '1996-05-08': { campo: 'nova-creu-alta', nota: 'Sarrià estaba clausurado; el Espanyol jugó en Sabadell.' },
   '2003-06-28': { campo: 'roman-suarez-puerta', nota: 'El Tartiere estaba clausurado tras la avalancha del derbi de mayo de 2003; el Oviedo jugó en Avilés.' },
   '2021-10-17': { campo: 'anoeta', nota: 'La Real Sociedad B jugaba en Anoeta sus partidos de Segunda.' },

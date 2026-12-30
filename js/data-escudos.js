@@ -211,6 +211,7 @@ CLUB_DATA.filiales = {
   'Castilla C.F.': 'Real Madrid',
   'Sevilla Atlético': 'Sevilla F.C.',
   'Bilbao Athletic': 'Athletic Club',
+  'Barcelona Atlético': 'F.C. Barcelona',
   'R.C. Celta Fortuna': 'R.C. Celta de Vigo',
   'Sporting Atlético': 'Real Sporting de Gijón',
   'Rayo Cantabria': 'Racing de Santander',

@@ -12,6 +12,381 @@
 /* global CLUB_DATA */
 
 CLUB_DATA.detallesPartidos = {
+  '1987-08-29': {
+    estadio: 'Santiago Bernabéu',
+    arbitro: 'García Delgado',
+    tarjetas: [
+      { jugador: 'Vílchez', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Tocornal', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'fernando-tocornal-linares' },
+      { jugador: 'Elcacho', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'luis-elcacho-roda' },
+      { jugador: 'Hicks', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'ramon-angel-maria-hicks-caceres' },
+    ],
+  },
+  '1987-09-06': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Vico Díaz',
+    tarjetas: [
+      { jugador: 'Hicks', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'ramon-angel-maria-hicks-caceres' },
+      { jugador: 'Toño', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Quique Medina', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Mínguez', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1987-09-13': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Rubio Valdivieso',
+    tarjetas: [
+      { jugador: 'Tomás', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'tomas-gonzalez-rivera' },
+      { jugador: 'Robi', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Cartagena', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Pedro Pablo', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Boria', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Sixto', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1987-09-20': {
+    estadio: 'La Rosaleda',
+    arbitro: 'Juan Ansuátegui Roca',
+    tarjetas: [
+      { jugador: 'Tomás', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'tomas-gonzalez-rivera' },
+      { jugador: 'Hicks', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'ramon-angel-maria-hicks-caceres' },
+    ],
+  },
+  '1987-09-27': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Garagorri Lángara',
+    tarjetas: [
+      { jugador: 'Gorriarán', minuto: "86'", tipo: 'amarilla', equipo: 'local', codigo: 'antonio-gorriaran-laza' },
+      { jugador: 'Medina', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Mata', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1987-10-04': {
+    estadio: 'El Sardinero',
+    arbitro: 'Yuste González',
+    tarjetas: [
+      { jugador: 'Cantudo', minuto: "15'", tipo: 'doble', equipo: 'local', minuto2: "15'" },
+      { jugador: 'Benito', minuto: "31'", tipo: 'amarilla', equipo: 'local' },
+    ],
+  },
+  '1987-10-07': {
+    estadio: 'Ipurua',
+    arbitro: 'González Lecue',
+    tarjetas: [
+      { jugador: 'Álvarez', minuto: '', tipo: 'amarilla', equipo: 'local' },
+    ],
+  },
+  '1987-10-18': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'García Prieto',
+    tarjetas: [
+      { jugador: 'Carlos', minuto: "21'", tipo: 'amarilla', equipo: 'local', codigo: 'carlos-antonio-munoz-cobo' },
+    ],
+  },
+  '1987-10-20': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Sánchez Marín',
+    tarjetas: [
+      { jugador: 'Rodríguez', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Iñaki', minuto: "83'", tipo: 'roja', equipo: 'visitante' },
+      { jugador: 'Carrillo', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1987-10-25': {
+    estadio: 'Nou Castalia',
+    arbitro: 'Díez Frías',
+    tarjetas: [
+      { jugador: 'Sañudo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'juan-antonio-sanudo-herrero' },
+      { jugador: 'Carlos', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'carlos-antonio-munoz-cobo' },
+    ],
+  },
+  '1987-10-27': {
+    estadio: 'Linarejos',
+    arbitro: 'Rivera Pastor',
+    tarjetas: [
+      { jugador: 'Carles', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Hicks', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'ramon-angel-maria-hicks-caceres' },
+    ],
+  },
+  '1987-11-01': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Sánchez Cazorla',
+    tarjetas: [
+      { jugador: 'Viti', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'victor-manuel-garcia-rodriguez' },
+      { jugador: 'Elcacho', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'luis-elcacho-roda' },
+      { jugador: 'Berto', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'alberto-martinez-diaz' },
+      { jugador: 'Hicks', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'ramon-angel-maria-hicks-caceres' },
+      { jugador: 'Carlos', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'carlos-antonio-munoz-cobo' },
+      { jugador: 'Lobato', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Agirretxu', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Lázaro', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1987-11-03': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Alzola Magallón',
+    tarjetas: [
+      { jugador: 'Gorriarán', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'antonio-gorriaran-laza' },
+      { jugador: 'Expósito', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1987-11-08': {
+    estadio: 'Las Llanas',
+    arbitro: 'Abucide Ferreiro',
+    tarjetas: [
+      { jugador: 'Elcacho', minuto: "37'", tipo: 'amarilla', equipo: 'visitante', codigo: 'luis-elcacho-roda' },
+    ],
+  },
+  '1987-11-22': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Casajuana Rifà',
+    tarjetas: [
+      { jugador: 'Luis Manuel', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'luis-manuel-arias-vega' },
+      { jugador: 'Juliá', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'francisco-javier-julia-fontane' },
+      { jugador: 'Hicks', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'ramon-angel-maria-hicks-caceres' },
+      { jugador: 'Luzardo', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Manolo Peña', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1987-11-29': {
+    estadio: 'Estadio Domecq',
+    arbitro: 'Gómez Barril',
+    tarjetas: [
+      { jugador: 'Fabregat', minuto: '', tipo: 'amarilla', equipo: 'local' },
+    ],
+  },
+  '1987-12-06': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Filgueira González',
+    tarjetas: [
+      { jugador: 'Villaescusa', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1987-12-13': {
+    estadio: 'Los Cármenes',
+    arbitro: 'Delgado Santacruz',
+    tarjetas: [
+      { jugador: 'Miguel Villaverde', minuto: '', tipo: 'amarilla', equipo: 'local' },
+    ],
+  },
+  '1987-12-20': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Ceballos Borrego',
+    tarjetas: [
+      { jugador: 'Gorriarán', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'antonio-gorriaran-laza' },
+      { jugador: 'Donowa', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1988-01-03': {
+    estadio: 'Estadio de Vallecas',
+    arbitro: 'Bello Blanco',
+    tarjetas: [
+      { jugador: 'Capón', minuto: '', tipo: 'amarilla', equipo: 'local' },
+    ],
+  },
+  '1988-01-10': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Díez Frías',
+    tarjetas: [
+      { jugador: 'Berto', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'alberto-martinez-diaz' },
+      { jugador: 'Hicks', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'ramon-angel-maria-hicks-caceres' },
+      { jugador: 'Valentín', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Valor', minuto: "44'", tipo: 'roja', equipo: 'visitante' },
+      { jugador: 'Mentxaka', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1988-01-17': {
+    estadio: 'Cartagonova',
+    arbitro: 'De Burgos Núñez',
+    tarjetas: [],
+  },
+  '1988-01-24': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Martínez Guirao',
+    tarjetas: [
+      { jugador: 'Murúa', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'edorta-murua-zenarruzabeitia' },
+      { jugador: 'Tomás', minuto: '', tipo: 'doble', equipo: 'local', minuto2: "75'", codigo: 'tomas-gonzalez-rivera' },
+      { jugador: 'Verdejo', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Bernad', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Palau', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1988-01-31': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Ferrer Andión',
+    tarjetas: [
+      { jugador: 'Vili', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'evilasio-sanchez-ibarguen' },
+      { jugador: 'Conde', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'carlos-conde-guardino' },
+      { jugador: 'León', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1988-02-07': {
+    estadio: 'Heliodoro Rodríguez López',
+    arbitro: 'Miró Pastor',
+    tarjetas: [
+      { jugador: 'Toño', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Guina', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Conde', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'carlos-conde-guardino' },
+    ],
+  },
+  '1988-02-10': {
+    estadio: 'Manuel Martínez Valero',
+    arbitro: 'Hernández Velázquez',
+    tarjetas: [
+      { jugador: 'Javi', minuto: '', tipo: 'doble', equipo: 'local', minuto2: "83'" },
+      { jugador: 'Bračun', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Juliá', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'francisco-javier-julia-fontane' },
+    ],
+  },
+  '1988-02-14': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Bello Blanco',
+    tarjetas: [
+      { jugador: 'Elcacho', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'luis-elcacho-roda' },
+    ],
+  },
+  '1988-02-21': {
+    estadio: 'El Plantío',
+    arbitro: 'Quiralte Simón',
+    tarjetas: [
+      { jugador: 'Geni', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Vilches', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Blanco Vila', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Mata', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Elcacho', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'luis-elcacho-roda' },
+    ],
+  },
+  '1988-02-28': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'De Burgos Núñez',
+    tarjetas: [
+      { jugador: 'Mauri', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1988-03-06': {
+    estadio: 'Miniestadi',
+    arbitro: 'Rubio Valdivieso',
+    tarjetas: [
+      { jugador: 'Tocornal', minuto: "50'", tipo: 'amarilla', equipo: 'visitante', codigo: 'fernando-tocornal-linares' },
+    ],
+  },
+  '1988-03-09': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Yuste González',
+    tarjetas: [
+      { jugador: 'Javi', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1988-03-13': {
+    estadio: 'San Mamés',
+    arbitro: 'Juan Ansuátegui Roca',
+    tarjetas: [
+      { jugador: 'Alfonso', minuto: '', tipo: 'amarilla', equipo: 'local' },
+    ],
+  },
+  '1988-03-20': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'José Manuel Andradas Asurmendi',
+    tarjetas: [
+      { jugador: 'Carlos', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'carlos-antonio-munoz-cobo' },
+    ],
+  },
+  '1988-03-27': {
+    estadio: 'Colombino',
+    arbitro: 'Casajuana Rifà',
+    tarjetas: [
+      { jugador: 'Alex', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Gorriarán', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'antonio-gorriaran-laza' },
+    ],
+  },
+  '1988-04-03': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Sánchez Marín',
+    tarjetas: [
+      { jugador: 'Sañudo', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'juan-antonio-sanudo-herrero' },
+      { jugador: 'Carlos', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'carlos-antonio-munoz-cobo' },
+      { jugador: 'Fabregat', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Eizmendi', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Sanabria', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1988-04-10': {
+    estadio: 'José Rico Pérez',
+    arbitro: 'Delgado Santacruz',
+    tarjetas: [
+      { jugador: 'Albaladejo', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Gorriarán', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'antonio-gorriaran-laza' },
+      { jugador: 'Berto', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'alberto-martinez-diaz' },
+    ],
+  },
+  '1988-04-17': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Gómez Barril',
+    tarjetas: [
+      { jugador: 'Berto', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'alberto-martinez-diaz' },
+      { jugador: 'Hicks', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'ramon-angel-maria-hicks-caceres' },
+      { jugador: 'Espejo', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Trigueros', minuto: '', tipo: 'doble', equipo: 'visitante', minuto2: "79'" },
+      { jugador: 'Choya', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Márquez', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1988-04-24': {
+    estadio: 'Riazor',
+    arbitro: 'Yuste González',
+    tarjetas: [
+      { jugador: 'Blesa', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Vili', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'evilasio-sanchez-ibarguen' },
+    ],
+  },
+  '1988-05-01': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Juan Ansuátegui Roca',
+    tarjetas: [],
+  },
+  '1988-05-08': {
+    estadio: 'Municipal de Vilatenim',
+    arbitro: 'Díaz Rodríguez',
+    tarjetas: [
+      { jugador: 'Sañudo', minuto: "37'", tipo: 'amarilla', equipo: 'visitante', codigo: 'juan-antonio-sanudo-herrero' },
+      { jugador: 'Gorriarán', minuto: "80'", tipo: 'amarilla', equipo: 'visitante', codigo: 'antonio-gorriaran-laza' },
+      { jugador: 'Blanco', minuto: "65'", tipo: 'amarilla', equipo: 'visitante', codigo: 'vicente-blanco-brazales' },
+    ],
+  },
+  '1988-05-15': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Abucide Ferreiro',
+    tarjetas: [
+      { jugador: 'Lucas', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1988-05-22': {
+    estadio: "Camp d'Esports",
+    arbitro: 'Sánchez Cáceres',
+    tarjetas: [],
+  },
+  '1988-05-29': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Enríquez Negreira',
+    tarjetas: [
+      { jugador: 'Bonet', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Bernal', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Vicente Miera (entrenador)', minuto: '', tipo: 'amarilla', equipo: 'local', banquillo: true },
+      { jugador: 'Jaime Pedrós (masajista)', minuto: '', tipo: 'amarilla', equipo: 'visitante', banquillo: true },
+    ],
+  },
+  '1988-06-04': {
+    estadio: 'Luis Sitjar',
+    arbitro: 'Sánchez Arminio',
+    espectadores: 25000,
+    tarjetas: [
+      { jugador: 'Álvaro Cervera', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Higuera', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Murúa', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'edorta-murua-zenarruzabeitia' },
+      { jugador: 'Sañudo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'juan-antonio-sanudo-herrero' },
+      { jugador: 'Juliá', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'francisco-javier-julia-fontane' },
+    ],
+  },
   '1988-08-28': {
     estadio: 'Suárez Puerta',
     arbitro: 'Díaz Agüero',

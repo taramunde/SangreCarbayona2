@@ -130,8 +130,13 @@ CLUB_DATA.equiposHistoricos = [
   },
   {
     nombre: 'Real Madrid Castilla',
-    nota: 'Filial del Real Madrid. En la temporada 1989/90 se llamaba Castilla C.F.',
-    notaEn: 'Real Madrid reserve team. In the 1989/90 season it was called Castilla C.F.',
+    nota: 'Filial del Real Madrid. En las temporadas 1987/88 y 1989/90 se llamaba Castilla C.F.',
+    notaEn: 'Real Madrid reserve team. In the 1987/88 and 1989/90 seasons it was called Castilla C.F.',
     otrosNombres: ['Castilla C.F.'],
+  },  {
+    nombre: 'F.C. Barcelona B',
+    nota: 'Filial del F.C. Barcelona. En la temporada 1987/88 se llamaba Barcelona Atlético.',
+    notaEn: 'F.C. Barcelona reserve team. In the 1987/88 season it was called Barcelona Atlético.',
+    otrosNombres: ['Barcelona Atlético'],
   },
 ];

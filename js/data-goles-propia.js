@@ -37,6 +37,15 @@
 /* global CLUB_DATA */
 
 CLUB_DATA.golesEnPropia = [
+  // ── 1987/88 ───────────────────────────────────────────────
+  {
+    fecha: '1988-02-07',
+    jugador: 'Julio Suárez',
+    equipo: 'C.D. Tenerife',
+    minuto: 28,
+    // Fuente: resumen de la temporada del usuario («goles p.p.: Julio
+    // (Tenerife)») y ficha retrospectiva de Deportes con Historia.
+  },
   // ── 1988/89 ───────────────────────────────────────────────
   {
     fecha: '1989-05-07',

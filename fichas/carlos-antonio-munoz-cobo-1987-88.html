@@ -1,0 +1,552 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carlos (Carlos Antonio Muñoz Cobo) – Delantero Centro del Real Oviedo | Sangre Carbayona</title>
+
+    <!-- Rutas ajustadas con ../ para salir de la carpeta fichas -->
+    <link
+      rel="icon"
+      type="image/webp"
+      href="../img/varios/LogoSangreCarbayona.webp"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/ficha-jugador-styles.css" />
+    <link rel="stylesheet" href="../css/partidos.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Ajuste uniforme de fotos de jugadores -->
+    <style>
+      .player-main-photo,
+      .squad-image img,
+      .player-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 15%;
+        filter: brightness(1.08) contrast(0.95); /* compensa el oscurecimiento visual por scale + sombras */
+      }
+
+      .player-photo-wrapper {
+        overflow: hidden;
+      }
+
+      .player-main-photo {
+        height: 100%;
+      }
+    </style>
+
+    <!-- ============================================================
+         META OPEN GRAPH — URLs ABSOLUTAS para WhatsApp / Telegram
+         ============================================================ -->
+    <meta
+      name="description"
+      content="Carlos (Carlos Antonio Muñoz Cobo), delantero centro del Real Oviedo (1987/88 a 1995/96): 303 partidos, 133 goles. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta property="og:title" content="Carlos - Real Oviedo" />
+    <meta
+      property="og:description"
+      content="Carlos (Carlos Antonio Muñoz Cobo), delantero centro del Real Oviedo (1987/88 a 1995/96): 303 partidos, 133 goles. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta property="og:image" content="https://i.postimg.cc/fRHpczL3/Carlos-PNG.png" />
+    <meta property="og:image:alt" content="Foto de Carlos - Real Oviedo" />
+    <meta
+      property="og:url"
+      content="https://taramunde.github.io/SangreCarbayona2/fichas/carlos-antonio-munoz-cobo.html"
+    />
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Sangre Carbayona" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Carlos - Real Oviedo" />
+    <meta
+      name="twitter:description"
+      content="Carlos (Carlos Antonio Muñoz Cobo), delantero centro del Real Oviedo (1987/88 a 1995/96): 303 partidos, 133 goles. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta name="twitter:image" content="https://i.postimg.cc/fRHpczL3/Carlos-PNG.png" />
+
+    <!-- ============================================================
+         CANONICAL: las fichas históricas con sufijo de temporada
+         (ej: alvaro-lemos-2024-25.html) tienen el mismo contenido que
+         la ficha sin sufijo del mismo jugador. Sin esta etiqueta,
+         Google las trataría como contenido duplicado. https://taramunde.github.io/SangreCarbayona2/fichas/carlos-antonio-munoz-cobo.html
+         siempre apunta a la versión sin sufijo, tanto si esta página
+         ES esa versión canónica como si es una variante histórica.
+         ============================================================ -->
+    <link rel="canonical" href="https://taramunde.github.io/SangreCarbayona2/fichas/carlos-antonio-munoz-cobo.html" />
+
+    <!-- Datos estructurados (JSON-LD) para resultados enriquecidos
+         de Google al buscar el nombre del jugador. El objeto completo
+         lo construye generador/generar.js (ver construirJsonLdPersona),
+         para poder omitir con seguridad los campos que no tengamos
+         confirmados en vez de dejarlos vacíos o inventados. -->
+    <script type="application/ld+json">
+      {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Carlos Antonio Muñoz Cobo",
+  "url": "https://taramunde.github.io/SangreCarbayona2/fichas/carlos-antonio-munoz-cobo.html",
+  "image": "https://i.postimg.cc/fRHpczL3/Carlos-PNG.png",
+  "jobTitle": "Delantero Centro",
+  "birthDate": "1961-08-25",
+  "height": "1.75 m",
+  "nationality": "Española",
+  "birthPlace": {
+    "@type": "Place",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Úbeda",
+      "addressRegion": "Jaén"
+    }
+  },
+  "memberOf": {
+    "@type": "SportsTeam",
+    "name": "Real Oviedo",
+    "sport": "Fútbol"
+  }
+}
+    </script>
+
+    <link rel="preconnect" href="https://i.postimg.cc/fRHpczL3/Carlos-PNG.png" />
+
+    <!-- Datos inyectados para que app.js funcione -->
+    <script>
+      window.PLAYER_DATA_STATIC = {
+        id: 'carlos-antonio-munoz-cobo',
+        season: '1987-88',
+        nombre: 'Carlos Antonio Muñoz Cobo',
+        imagen: 'https://i.postimg.cc/fRHpczL3/Carlos-PNG.png',
+        posicion: 'Delantero Centro',
+        codigo: 'carlos-antonio-munoz-cobo-1987-88',
+      };
+    </script>
+  </head>
+  <body>
+    <!-- Título real en el HTML servido, para que los buscadores lo vean
+         sin depender de que se ejecute el JavaScript: app.js reemplaza
+         todo el contenedor de la foto/nombre por su cuenta, así que aquí
+         no puede vivir el <h1> visible normal — se oculta visualmente
+         con .sr-only (sigue siendo legible por lectores de pantalla y
+         buscadores). -->
+    <h1 class="sr-only">
+      Carlos Antonio Muñoz Cobo — Ficha del Real Oviedo | Sangre Carbayona
+    </h1>
+
+    <!-- Header (Rutas con ../) -->
+    <header class="main-header" id="header-placeholder"></header>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+      <div class="search-container">
+        <form class="search-form">
+          <input
+            type="text"
+            data-i18n="buscar"
+            placeholder="Buscar en la web..."
+            aria-label="Buscar en la web"
+          />
+          <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <button class="close-search" id="closeSearch">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Player Hero -->
+    <section class="player-hero">
+      <div class="player-hero-bg"><div class="bg-pattern"></div></div>
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="../index.html" data-i18n="nav_inicio">Inicio</a
+          ><span>/</span> <a href="#" data-i18n="nav_equipo">Equipo</a><span>/</span>
+          <a href="../primer-equipo.html" data-i18n="nav_primer_equipo"
+            >Primer Equipo</a
+          ><span>/</span>
+          <span class="current">Carlos Antonio Muñoz Cobo</span>
+        </div>
+        <div class="player-hero-content" id="fichaJugadorContent"></div>
+      </div>
+    </section>
+
+    <!-- Stats Tabs -->
+    <section class="player-stats-section">
+      <div class="container">
+        <div class="stats-tabs">
+          <button
+            class="stats-tab active"
+            data-tab="Overview"
+            data-i18n="rendimiento"
+          >
+            Resumen
+          </button>
+          <button class="stats-tab" data-tab="Matches" data-i18n="partidos">
+            Partidos
+          </button>
+          <button class="stats-tab" data-tab="Career" data-i18n="historial">
+            Trayectoria
+          </button>
+        </div>
+        <div class="tab-content active" id="tabOverview"></div>
+        <div class="tab-content" id="tabMatches"></div>
+        <div class="tab-content" id="tabCareer"></div>
+      </div>
+    </section>
+
+    <!-- Lista ESTÁTICA de partidos (la escribe generador/generar.js a
+         partir de los datos). Está en el HTML servido para que Google la
+         lea sin ejecutar JavaScript y siga los enlaces a /partidos/. -->
+    <!-- Resumen ESTÁTICO en texto (lo escribe generador/generar.js).
+         Es contenido visible en el HTML servido: sin él, Google solo ve
+         una página casi vacía hasta ejecutar el JavaScript y suele
+         dejarla como "rastreada, actualmente sin indexar". -->
+    <section class="ficha-resumen-estatico">
+      <div class="container">
+        <div class="ficha-resumen-caja">
+          <h2><span data-en="Carlos (Carlos Antonio Muñoz Cobo) at Real Oviedo">Carlos (Carlos Antonio Muñoz Cobo) en el Real Oviedo</span></h2>
+          <p><span data-en="<strong>Carlos Antonio Muñoz Cobo</strong>, known as <strong>Carlos</strong>, was part of Real Oviedo's squad as centre forward in 8 seasons (1987/88–1995/96). With the club: 303 matches, 133 goals. Born in Úbeda (Jaén) on August 25, 1961."><strong>Carlos Antonio Muñoz Cobo</strong>, conocido como <strong>Carlos</strong>, formó parte de la plantilla del Real Oviedo como delantero centro en 8 temporadas (1987/88 a 1995/96). Con el club suma 303 partidos, 133 goles. Nació en Úbeda (Jaén) el 25 de agosto de 1961.</span></p>
+          <p class="ficha-resumen-enlaces"><a href="../partidos/jugadores.html"><span data-en="All players and managers from A to Z">Todos los jugadores y entrenadores de la A a la Z</span></a> · <a href="../partidos/index.html"><span data-en="Real Oviedo results">Resultados del Real Oviedo</span></a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ficha-partidos-estaticos">
+      <div class="container">
+        <details>
+          <summary><span data-en="Matches by Carlos Antonio Muñoz Cobo with Real Oviedo (303)">Partidos de Carlos Antonio Muñoz Cobo con el Real Oviedo (303)</span></summary>
+          <ul>
+          <li><small data-en="19 May 1996">19 may 1996</small><a href="../partidos/real-oviedo-real-valladolid-1996-05-19.html">Real Oviedo 3-8 Real Valladolid</a></li>
+          <li><small data-en="12 May 1996">12 may 1996</small><a href="../partidos/rc-deportivo-de-la-coruna-real-oviedo-1996-05-12.html">R.C. Deportivo de La Coruña 0-4 Real Oviedo</a></li>
+          <li><small data-en="8 May 1996">8 may 1996</small><a href="../partidos/rcd-espanyol-real-oviedo-1996-05-08.html">R.C.D. Espanyol 5-0 Real Oviedo</a></li>
+          <li><small data-en="5 May 1996">5 may 1996</small><a href="../partidos/real-oviedo-rc-celta-de-vigo-1996-05-05.html">Real Oviedo 1-1 R.C. Celta de Vigo</a></li>
+          <li><small data-en="14 Apr 1996">14 abr 1996</small><a href="../partidos/real-sporting-de-gijon-real-oviedo-1996-04-14.html">Real Sporting de Gijón 0-1 Real Oviedo</a></li>
+          <li><small data-en="6 Apr 1996">6 abr 1996</small><a href="../partidos/real-oviedo-club-atletico-de-madrid-1996-04-06.html">Real Oviedo 1-1 Club Atlético de Madrid</a></li>
+          <li><small data-en="31 Mar 1996">31 mar 1996</small><a href="../partidos/racing-de-santander-real-oviedo-1996-03-31.html">Racing de Santander 0-0 Real Oviedo</a></li>
+          <li><small data-en="28 Mar 1996">28 mar 1996</small><a href="../partidos/real-oviedo-real-sociedad-1996-03-28.html">Real Oviedo 0-0 Real Sociedad</a></li>
+          <li><small data-en="24 Mar 1996">24 mar 1996</small><a href="../partidos/albacete-balompie-real-oviedo-1996-03-24.html">Albacete Balompié 0-1 Real Oviedo</a></li>
+          <li><small data-en="17 Mar 1996">17 mar 1996</small><a href="../partidos/real-oviedo-cd-tenerife-1996-03-17.html">Real Oviedo 1-3 C.D. Tenerife</a></li>
+          <li><small data-en="10 Mar 1996">10 mar 1996</small><a href="../partidos/ud-salamanca-real-oviedo-1996-03-10.html">U.D. Salamanca 0-1 Real Oviedo</a></li>
+          <li><small data-en="3 Mar 1996">3 mar 1996</small><a href="../partidos/real-oviedo-sd-compostela-1996-03-03.html">Real Oviedo 3-1 S.D. Compostela</a></li>
+          <li><small data-en="25 Feb 1996">25 feb 1996</small><a href="../partidos/valencia-cf-real-oviedo-1996-02-25.html">Valencia C.F. 3-1 Real Oviedo</a></li>
+          <li><small data-en="18 Feb 1996">18 feb 1996</small><a href="../partidos/real-oviedo-fc-barcelona-1996-02-18.html">Real Oviedo 1-2 F.C. Barcelona</a></li>
+          <li><small data-en="4 Feb 1996">4 feb 1996</small><a href="../partidos/athletic-club-real-oviedo-1996-02-04.html">Athletic Club 0-1 Real Oviedo</a></li>
+          <li><small data-en="28 Jan 1996">28 ene 1996</small><a href="../partidos/real-oviedo-real-madrid-1996-01-28.html">Real Oviedo 1-2 Real Madrid</a></li>
+          <li><small data-en="24 Jan 1996">24 ene 1996</small><a href="../partidos/rayo-vallecano-real-oviedo-1996-01-24.html">Rayo Vallecano 1-2 Real Oviedo</a></li>
+          <li><small data-en="21 Jan 1996">21 ene 1996</small><a href="../partidos/real-oviedo-real-zaragoza-1996-01-21.html">Real Oviedo 1-1 Real Zaragoza</a></li>
+          <li><small data-en="14 Jan 1996">14 ene 1996</small><a href="../partidos/real-oviedo-cp-merida-1996-01-14.html">Real Oviedo 0-0 C.P. Mérida</a></li>
+          <li><small data-en="7 Jan 1996">7 ene 1996</small><a href="../partidos/real-valladolid-real-oviedo-1996-01-07.html">Real Valladolid 2-2 Real Oviedo</a></li>
+          <li><small data-en="3 Jan 1996">3 ene 1996</small><a href="../partidos/real-oviedo-rc-deportivo-de-la-coruna-1996-01-03.html">Real Oviedo 0-2 R.C. Deportivo de La Coruña</a></li>
+          <li><small data-en="17 Dec 1995">17 dic 1995</small><a href="../partidos/real-oviedo-rcd-espanyol-1995-12-17.html">Real Oviedo 1-2 R.C.D. Espanyol</a></li>
+          <li><small data-en="12 Dec 1995">12 dic 1995</small><a href="../partidos/valencia-cf-real-oviedo-1995-12-12.html">Valencia C.F. 1-0 Real Oviedo</a></li>
+          <li><small data-en="10 Dec 1995">10 dic 1995</small><a href="../partidos/sevilla-fc-real-oviedo-1995-12-10.html">Sevilla F.C. 1-1 Real Oviedo</a></li>
+          <li><small data-en="3 Dec 1995">3 dic 1995</small><a href="../partidos/real-oviedo-real-sporting-de-gijon-1995-12-03.html">Real Oviedo 1-0 Real Sporting de Gijón</a></li>
+          <li><small data-en="30 Nov 1995">30 nov 1995</small><a href="../partidos/real-oviedo-valencia-cf-1995-11-30.html">Real Oviedo 1-1 Valencia C.F.</a></li>
+          <li><small data-en="26 Nov 1995">26 nov 1995</small><a href="../partidos/club-atletico-de-madrid-real-oviedo-1995-11-26.html">Club Atlético de Madrid 3-0 Real Oviedo</a></li>
+          <li><small data-en="19 Nov 1995">19 nov 1995</small><a href="../partidos/real-oviedo-racing-de-santander-1995-11-19.html">Real Oviedo 2-1 Racing de Santander</a></li>
+          <li><small data-en="8 Nov 1995">8 nov 1995</small><a href="../partidos/real-oviedo-ca-osasuna-1995-11-08.html">Real Oviedo 4-1 C.A. Osasuna</a></li>
+          <li><small data-en="5 Nov 1995">5 nov 1995</small><a href="../partidos/real-oviedo-albacete-balompie-1995-11-05.html">Real Oviedo 1-0 Albacete Balompié</a></li>
+          <li><small data-en="29 Oct 1995">29 oct 1995</small><a href="../partidos/cd-tenerife-real-oviedo-1995-10-29.html">C.D. Tenerife 3-3 Real Oviedo</a></li>
+          <li><small data-en="25 Oct 1995">25 oct 1995</small><a href="../partidos/ca-osasuna-real-oviedo-1995-10-25.html">C.A. Osasuna 3-3 Real Oviedo</a></li>
+          <li><small data-en="22 Oct 1995">22 oct 1995</small><a href="../partidos/real-oviedo-ud-salamanca-1995-10-22.html">Real Oviedo 2-2 U.D. Salamanca</a></li>
+          <li><small data-en="15 Oct 1995">15 oct 1995</small><a href="../partidos/sd-compostela-real-oviedo-1995-10-15.html">S.D. Compostela 4-1 Real Oviedo</a></li>
+          <li><small data-en="8 Oct 1995">8 oct 1995</small><a href="../partidos/real-oviedo-valencia-cf-1995-10-08.html">Real Oviedo 0-1 Valencia C.F.</a></li>
+          <li><small data-en="4 Oct 1995">4 oct 1995</small><a href="../partidos/fc-barcelona-real-oviedo-1995-10-04.html">F.C. Barcelona 4-1 Real Oviedo</a></li>
+          <li><small data-en="1 Oct 1995">1 oct 1995</small><a href="../partidos/real-oviedo-real-betis-1995-10-01.html">Real Oviedo 0-1 Real Betis</a></li>
+          <li><small data-en="24 Sep 1995">24 sep 1995</small><a href="../partidos/real-oviedo-athletic-club-1995-09-24.html">Real Oviedo 0-0 Athletic Club</a></li>
+          <li><small data-en="10 Sep 1995">10 sep 1995</small><a href="../partidos/real-oviedo-rayo-vallecano-1995-09-10.html">Real Oviedo 2-0 Rayo Vallecano</a></li>
+          <li><small data-en="3 Sep 1995">3 sep 1995</small><a href="../partidos/real-zaragoza-real-oviedo-1995-09-03.html">Real Zaragoza 1-0 Real Oviedo</a></li>
+          <li><small data-en="18 Jun 1995">18 jun 1995</small><a href="../partidos/racing-de-santander-real-oviedo-1995-06-18.html">Racing de Santander 2-0 Real Oviedo</a></li>
+          <li><small data-en="11 Jun 1995">11 jun 1995</small><a href="../partidos/real-oviedo-real-sporting-de-gijon-1995-06-11.html">Real Oviedo 1-0 Real Sporting de Gijón</a></li>
+          <li><small data-en="4 Jun 1995">4 jun 1995</small><a href="../partidos/athletic-club-real-oviedo-1995-06-04.html">Athletic Club 1-0 Real Oviedo</a></li>
+          <li><small data-en="27 May 1995">27 may 1995</small><a href="../partidos/real-oviedo-albacete-balompie-1995-05-27.html">Real Oviedo 1-3 Albacete Balompié</a></li>
+          <li><small data-en="21 May 1995">21 may 1995</small><a href="../partidos/cd-logrones-real-oviedo-1995-05-21.html">C.D. Logroñés 0-2 Real Oviedo</a></li>
+          <li><small data-en="14 May 1995">14 may 1995</small><a href="../partidos/real-oviedo-real-madrid-1995-05-14.html">Real Oviedo 3-2 Real Madrid</a></li>
+          <li><small data-en="30 Apr 1995">30 abr 1995</small><a href="../partidos/real-oviedo-rc-celta-de-vigo-1995-04-30.html">Real Oviedo 2-2 R.C. Celta de Vigo</a></li>
+          <li><small data-en="16 Apr 1995">16 abr 1995</small><a href="../partidos/real-oviedo-fc-barcelona-1995-04-16.html">Real Oviedo 0-0 F.C. Barcelona</a></li>
+          <li><small data-en="9 Apr 1995">9 abr 1995</small><a href="../partidos/real-valladolid-real-oviedo-1995-04-09.html">Real Valladolid 2-1 Real Oviedo</a></li>
+          <li><small data-en="2 Apr 1995">2 abr 1995</small><a href="../partidos/sevilla-fc-real-oviedo-1995-04-02.html">Sevilla F.C. 1-1 Real Oviedo</a></li>
+          <li><small data-en="12 Mar 1995">12 mar 1995</small><a href="../partidos/cd-tenerife-real-oviedo-1995-03-12.html">C.D. Tenerife 1-1 Real Oviedo</a></li>
+          <li><small data-en="4 Mar 1995">4 mar 1995</small><a href="../partidos/real-oviedo-valencia-cf-1995-03-04.html">Real Oviedo 1-0 Valencia C.F.</a></li>
+          <li><small data-en="26 Feb 1995">26 feb 1995</small><a href="../partidos/club-atletico-de-madrid-real-oviedo-1995-02-26.html">Club Atlético de Madrid 3-3 Real Oviedo</a></li>
+          <li><small data-en="19 Feb 1995">19 feb 1995</small><a href="../partidos/real-oviedo-real-zaragoza-1995-02-19.html">Real Oviedo 2-1 Real Zaragoza</a></li>
+          <li><small data-en="12 Feb 1995">12 feb 1995</small><a href="../partidos/sd-compostela-real-oviedo-1995-02-12.html">S.D. Compostela 1-1 Real Oviedo</a></li>
+          <li><small data-en="5 Feb 1995">5 feb 1995</small><a href="../partidos/real-oviedo-rcd-espanyol-1995-02-05.html">Real Oviedo 3-0 R.C.D. Espanyol</a></li>
+          <li><small data-en="29 Jan 1995">29 ene 1995</small><a href="../partidos/real-oviedo-racing-de-santander-1995-01-29.html">Real Oviedo 3-1 Racing de Santander</a></li>
+          <li><small data-en="22 Jan 1995">22 ene 1995</small><a href="../partidos/real-sporting-de-gijon-real-oviedo-1995-01-22.html">Real Sporting de Gijón 1-1 Real Oviedo</a></li>
+          <li><small data-en="15 Jan 1995">15 ene 1995</small><a href="../partidos/real-oviedo-athletic-club-1995-01-15.html">Real Oviedo 1-1 Athletic Club</a></li>
+          <li><small data-en="11 Jan 1995">11 ene 1995</small><a href="../partidos/sd-compostela-real-oviedo-1995-01-11.html">S.D. Compostela 1-0 Real Oviedo</a></li>
+          <li><small data-en="8 Jan 1995">8 ene 1995</small><a href="../partidos/albacete-balompie-real-oviedo-1995-01-08.html">Albacete Balompié 1-0 Real Oviedo</a></li>
+          <li><small data-en="21 Dec 1994">21 dic 1994</small><a href="../partidos/real-oviedo-cd-logrones-1994-12-21.html">Real Oviedo 1-0 C.D. Logroñés</a></li>
+          <li><small data-en="11 Dec 1994">11 dic 1994</small><a href="../partidos/real-madrid-real-oviedo-1994-12-11.html">Real Madrid 2-0 Real Oviedo</a></li>
+          <li><small data-en="4 Dec 1994">4 dic 1994</small><a href="../partidos/real-oviedo-real-betis-1994-12-04.html">Real Oviedo 0-0 Real Betis</a></li>
+          <li><small data-en="27 Nov 1994">27 nov 1994</small><a href="../partidos/rc-celta-de-vigo-real-oviedo-1994-11-27.html">R.C. Celta de Vigo 0-0 Real Oviedo</a></li>
+          <li><small data-en="19 Nov 1994">19 nov 1994</small><a href="../partidos/real-oviedo-rc-deportivo-de-la-coruna-1994-11-19.html">Real Oviedo 2-0 R.C. Deportivo de La Coruña</a></li>
+          <li><small data-en="6 Nov 1994">6 nov 1994</small><a href="../partidos/fc-barcelona-real-oviedo-1994-11-06.html">F.C. Barcelona 1-0 Real Oviedo</a></li>
+          <li><small data-en="30 Oct 1994">30 oct 1994</small><a href="../partidos/real-oviedo-real-valladolid-1994-10-30.html">Real Oviedo 1-0 Real Valladolid</a></li>
+          <li><small data-en="23 Oct 1994">23 oct 1994</small><a href="../partidos/real-oviedo-sevilla-fc-1994-10-23.html">Real Oviedo 1-0 Sevilla F.C.</a></li>
+          <li><small data-en="16 Oct 1994">16 oct 1994</small><a href="../partidos/real-sociedad-real-oviedo-1994-10-16.html">Real Sociedad 3-1 Real Oviedo</a></li>
+          <li><small data-en="9 Oct 1994">9 oct 1994</small><a href="../partidos/real-oviedo-cd-tenerife-1994-10-09.html">Real Oviedo 1-2 C.D. Tenerife</a></li>
+          <li><small data-en="1 Oct 1994">1 oct 1994</small><a href="../partidos/valencia-cf-real-oviedo-1994-10-01.html">Valencia C.F. 1-0 Real Oviedo</a></li>
+          <li><small data-en="25 Sep 1994">25 sep 1994</small><a href="../partidos/real-oviedo-club-atletico-de-madrid-1994-09-25.html">Real Oviedo 1-0 Club Atlético de Madrid</a></li>
+          <li><small data-en="18 Sep 1994">18 sep 1994</small><a href="../partidos/real-zaragoza-real-oviedo-1994-09-18.html">Real Zaragoza 2-1 Real Oviedo</a></li>
+          <li><small data-en="11 Sep 1994">11 sep 1994</small><a href="../partidos/real-oviedo-sd-compostela-1994-09-11.html">Real Oviedo 2-2 S.D. Compostela</a></li>
+          <li><small data-en="4 Sep 1994">4 sep 1994</small><a href="../partidos/rcd-espanyol-real-oviedo-1994-09-04.html">R.C.D. Espanyol 4-2 Real Oviedo</a></li>
+          <li><small data-en="15 May 1994">15 may 1994</small><a href="../partidos/real-oviedo-cd-logrones-1994-05-15.html">Real Oviedo 1-2 C.D. Logroñés</a></li>
+          <li><small data-en="8 May 1994">8 may 1994</small><a href="../partidos/rayo-vallecano-real-oviedo-1994-05-08.html">Rayo Vallecano 0-0 Real Oviedo</a></li>
+          <li><small data-en="1 May 1994">1 may 1994</small><a href="../partidos/real-oviedo-ue-lleida-1994-05-01.html">Real Oviedo 0-0 U.E. Lleida</a></li>
+          <li><small data-en="24 Apr 1994">24 abr 1994</small><a href="../partidos/cd-tenerife-real-oviedo-1994-04-24.html">C.D. Tenerife 2-2 Real Oviedo</a></li>
+          <li><small data-en="17 Apr 1994">17 abr 1994</small><a href="../partidos/real-oviedo-racing-de-santander-1994-04-17.html">Real Oviedo 3-0 Racing de Santander</a></li>
+          <li><small data-en="10 Apr 1994">10 abr 1994</small><a href="../partidos/club-atletico-de-madrid-real-oviedo-1994-04-10.html">Club Atlético de Madrid 0-3 Real Oviedo</a></li>
+          <li><small data-en="6 Apr 1994">6 abr 1994</small><a href="../partidos/real-oviedo-athletic-club-1994-04-06.html">Real Oviedo 3-0 Athletic Club</a></li>
+          <li><small data-en="3 Apr 1994">3 abr 1994</small><a href="../partidos/real-oviedo-rc-deportivo-de-la-coruna-1994-04-03.html">Real Oviedo 2-5 R.C. Deportivo de La Coruña</a></li>
+          <li><small data-en="27 Mar 1994">27 mar 1994</small><a href="../partidos/real-valladolid-real-oviedo-1994-03-27.html">Real Valladolid 0-0 Real Oviedo</a></li>
+          <li><small data-en="20 Mar 1994">20 mar 1994</small><a href="../partidos/real-oviedo-ca-osasuna-1994-03-20.html">Real Oviedo 1-0 C.A. Osasuna</a></li>
+          <li><small data-en="13 Mar 1994">13 mar 1994</small><a href="../partidos/real-zaragoza-real-oviedo-1994-03-13.html">Real Zaragoza 2-1 Real Oviedo</a></li>
+          <li><small data-en="6 Mar 1994">6 mar 1994</small><a href="../partidos/real-oviedo-fc-barcelona-1994-03-06.html">Real Oviedo 1-3 F.C. Barcelona</a></li>
+          <li><small data-en="27 Feb 1994">27 feb 1994</small><a href="../partidos/albacete-balompie-real-oviedo-1994-02-27.html">Albacete Balompié 5-0 Real Oviedo</a></li>
+          <li><small data-en="23 Feb 1994">23 feb 1994</small><a href="../partidos/real-oviedo-real-sociedad-1994-02-23.html">Real Oviedo 2-1 Real Sociedad</a></li>
+          <li><small data-en="13 Feb 1994">13 feb 1994</small><a href="../partidos/real-oviedo-real-madrid-1994-02-13.html">Real Oviedo 0-1 Real Madrid</a></li>
+          <li><small data-en="2 Feb 1994">2 feb 1994</small><a href="../partidos/rc-celta-de-vigo-real-oviedo-1994-02-02.html">R.C. Celta de Vigo 5-0 Real Oviedo</a></li>
+          <li><small data-en="30 Jan 1994">30 ene 1994</small><a href="../partidos/real-oviedo-rc-celta-de-vigo-1994-01-30.html">Real Oviedo 1-0 R.C. Celta de Vigo</a></li>
+          <li><small data-en="27 Jan 1994">27 ene 1994</small><a href="../partidos/real-oviedo-rc-celta-de-vigo-1994-01-27.html">Real Oviedo 1-0 R.C. Celta de Vigo</a></li>
+          <li><small data-en="23 Jan 1994">23 ene 1994</small><a href="../partidos/valencia-cf-real-oviedo-1994-01-23.html">Valencia C.F. 2-2 Real Oviedo</a></li>
+          <li><small data-en="16 Jan 1994">16 ene 1994</small><a href="../partidos/cd-logrones-real-oviedo-1994-01-16.html">C.D. Logroñés 2-2 Real Oviedo</a></li>
+          <li><small data-en="9 Jan 1994">9 ene 1994</small><a href="../partidos/real-oviedo-rayo-vallecano-1994-01-09.html">Real Oviedo 5-0 Rayo Vallecano</a></li>
+          <li><small data-en="2 Jan 1994">2 ene 1994</small><a href="../partidos/ue-lleida-real-oviedo-1994-01-02.html">U.E. Lleida 1-1 Real Oviedo</a></li>
+          <li><small data-en="19 Dec 1993">19 dic 1993</small><a href="../partidos/real-oviedo-cd-tenerife-1993-12-19.html">Real Oviedo 1-0 C.D. Tenerife</a></li>
+          <li><small data-en="12 Dec 1993">12 dic 1993</small><a href="../partidos/racing-de-santander-real-oviedo-1993-12-12.html">Racing de Santander 1-2 Real Oviedo</a></li>
+          <li><small data-en="4 Dec 1993">4 dic 1993</small><a href="../partidos/real-oviedo-club-atletico-de-madrid-1993-12-04.html">Real Oviedo 1-1 Club Atlético de Madrid</a></li>
+          <li><small data-en="28 Nov 1993">28 nov 1993</small><a href="../partidos/athletic-club-real-oviedo-1993-11-28.html">Athletic Club 1-1 Real Oviedo</a></li>
+          <li><small data-en="10 Nov 1993">10 nov 1993</small><a href="../partidos/real-oviedo-real-valladolid-1993-11-10.html">Real Oviedo 1-0 Real Valladolid</a></li>
+          <li><small data-en="7 Nov 1993">7 nov 1993</small><a href="../partidos/ca-osasuna-real-oviedo-1993-11-07.html">C.A. Osasuna 2-0 Real Oviedo</a></li>
+          <li><small data-en="31 Oct 1993">31 oct 1993</small><a href="../partidos/real-oviedo-real-zaragoza-1993-10-31.html">Real Oviedo 2-1 Real Zaragoza</a></li>
+          <li><small data-en="26 Oct 1993">26 oct 1993</small><a href="../partidos/cadiz-cf-real-oviedo-1993-10-26.html">Cádiz C.F. 0-2 Real Oviedo</a></li>
+          <li><small data-en="24 Oct 1993">24 oct 1993</small><a href="../partidos/fc-barcelona-real-oviedo-1993-10-24.html">F.C. Barcelona 1-0 Real Oviedo</a></li>
+          <li><small data-en="17 Oct 1993">17 oct 1993</small><a href="../partidos/real-oviedo-albacete-balompie-1993-10-17.html">Real Oviedo 1-1 Albacete Balompié</a></li>
+          <li><small data-en="6 Oct 1993">6 oct 1993</small><a href="../partidos/real-sociedad-real-oviedo-1993-10-06.html">Real Sociedad 2-2 Real Oviedo</a></li>
+          <li><small data-en="3 Oct 1993">3 oct 1993</small><a href="../partidos/real-oviedo-sevilla-fc-1993-10-03.html">Real Oviedo 0-2 Sevilla F.C.</a></li>
+          <li><small data-en="19 Sep 1993">19 sep 1993</small><a href="../partidos/real-oviedo-real-sporting-de-gijon-1993-09-19.html">Real Oviedo 0-1 Real Sporting de Gijón</a></li>
+          <li><small data-en="12 Sep 1993">12 sep 1993</small><a href="../partidos/rc-celta-de-vigo-real-oviedo-1993-09-12.html">R.C. Celta de Vigo 1-1 Real Oviedo</a></li>
+          <li><small data-en="5 Sep 1993">5 sep 1993</small><a href="../partidos/real-oviedo-valencia-cf-1993-09-05.html">Real Oviedo 0-3 Valencia C.F.</a></li>
+          <li><small data-en="20 Jun 1993">20 jun 1993</small><a href="../partidos/valencia-cf-real-oviedo-1993-06-20.html">Valencia C.F. 3-0 Real Oviedo</a></li>
+          <li><small data-en="13 Jun 1993">13 jun 1993</small><a href="../partidos/real-oviedo-rc-deportivo-de-la-coruna-1993-06-13.html">Real Oviedo 3-3 R.C. Deportivo de La Coruña</a></li>
+          <li><small data-en="6 Jun 1993">6 jun 1993</small><a href="../partidos/albacete-balompie-real-oviedo-1993-06-06.html">Albacete Balompié 2-0 Real Oviedo</a></li>
+          <li><small data-en="29 May 1993">29 may 1993</small><a href="../partidos/real-oviedo-real-sporting-de-gijon-1993-05-29.html">Real Oviedo 2-1 Real Sporting de Gijón</a></li>
+          <li><small data-en="23 May 1993">23 may 1993</small><a href="../partidos/real-burgos-cf-real-oviedo-1993-05-23.html">Real Burgos C.F. 1-1 Real Oviedo</a></li>
+          <li><small data-en="15 May 1993">15 may 1993</small><a href="../partidos/real-oviedo-fc-barcelona-1993-05-15.html">Real Oviedo 1-0 F.C. Barcelona</a></li>
+          <li><small data-en="9 May 1993">9 may 1993</small><a href="../partidos/cd-tenerife-real-oviedo-1993-05-09.html">C.D. Tenerife 1-2 Real Oviedo</a></li>
+          <li><small data-en="1 May 1993">1 may 1993</small><a href="../partidos/real-oviedo-real-madrid-1993-05-01.html">Real Oviedo 0-4 Real Madrid</a></li>
+          <li><small data-en="18 Apr 1993">18 abr 1993</small><a href="../partidos/real-sociedad-real-oviedo-1993-04-18.html">Real Sociedad 1-0 Real Oviedo</a></li>
+          <li><small data-en="14 Apr 1993">14 abr 1993</small><a href="../partidos/real-oviedo-real-zaragoza-1993-04-14.html">Real Oviedo 1-2 Real Zaragoza</a></li>
+          <li><small data-en="11 Apr 1993">11 abr 1993</small><a href="../partidos/real-oviedo-ca-osasuna-1993-04-11.html">Real Oviedo 1-2 C.A. Osasuna</a></li>
+          <li><small data-en="4 Apr 1993">4 abr 1993</small><a href="../partidos/sevilla-fc-real-oviedo-1993-04-04.html">Sevilla F.C. 0-1 Real Oviedo</a></li>
+          <li><small data-en="24 Mar 1993">24 mar 1993</small><a href="../partidos/real-zaragoza-real-oviedo-1993-03-24.html">Real Zaragoza 1-1 Real Oviedo</a></li>
+          <li><small data-en="21 Mar 1993">21 mar 1993</small><a href="../partidos/real-oviedo-rc-celta-de-vigo-1993-03-21.html">Real Oviedo 3-1 R.C. Celta de Vigo</a></li>
+          <li><small data-en="14 Mar 1993">14 mar 1993</small><a href="../partidos/rayo-vallecano-real-oviedo-1993-03-14.html">Rayo Vallecano 2-2 Real Oviedo</a></li>
+          <li><small data-en="11 Mar 1993">11 mar 1993</small><a href="../partidos/real-oviedo-cadiz-cf-1993-03-11.html">Real Oviedo 2-1 Cádiz C.F.</a></li>
+          <li><small data-en="7 Mar 1993">7 mar 1993</small><a href="../partidos/club-atletico-de-madrid-real-oviedo-1993-03-07.html">Club Atlético de Madrid 2-1 Real Oviedo</a></li>
+          <li><small data-en="3 Mar 1993">3 mar 1993</small><a href="../partidos/fc-barcelona-real-oviedo-1993-03-03.html">F.C. Barcelona 2-0 Real Oviedo</a></li>
+          <li><small data-en="21 Feb 1993">21 feb 1993</small><a href="../partidos/rcd-espanyol-real-oviedo-1993-02-21.html">R.C.D. Espanyol 2-0 Real Oviedo</a></li>
+          <li><small data-en="17 Feb 1993">17 feb 1993</small><a href="../partidos/real-oviedo-cf-extremadura-1993-02-17.html">Real Oviedo 2-1 C.F. Extremadura</a></li>
+          <li><small data-en="14 Feb 1993">14 feb 1993</small><a href="../partidos/real-oviedo-real-zaragoza-1993-02-14.html">Real Oviedo 4-1 Real Zaragoza</a></li>
+          <li><small data-en="7 Feb 1993">7 feb 1993</small><a href="../partidos/athletic-club-real-oviedo-1993-02-07.html">Athletic Club 1-0 Real Oviedo</a></li>
+          <li><small data-en="3 Feb 1993">3 feb 1993</small><a href="../partidos/cf-extremadura-real-oviedo-1993-02-03.html">C.F. Extremadura 0-2 Real Oviedo</a></li>
+          <li><small data-en="31 Jan 1993">31 ene 1993</small><a href="../partidos/real-oviedo-cd-logrones-1993-01-31.html">Real Oviedo 0-0 C.D. Logroñés</a></li>
+          <li><small data-en="24 Jan 1993">24 ene 1993</small><a href="../partidos/real-oviedo-valencia-cf-1993-01-24.html">Real Oviedo 0-1 Valencia C.F.</a></li>
+          <li><small data-en="20 Jan 1993">20 ene 1993</small><a href="../partidos/real-oviedo-real-betis-1993-01-20.html">Real Oviedo 5-0 Real Betis</a></li>
+          <li><small data-en="3 Jan 1993">3 ene 1993</small><a href="../partidos/real-sporting-de-gijon-real-oviedo-1993-01-03.html">Real Sporting de Gijón 0-1 Real Oviedo</a></li>
+          <li><small data-en="20 Dec 1992">20 dic 1992</small><a href="../partidos/real-oviedo-real-burgos-cf-1992-12-20.html">Real Oviedo 3-0 Real Burgos C.F.</a></li>
+          <li><small data-en="6 Dec 1992">6 dic 1992</small><a href="../partidos/real-oviedo-cd-tenerife-1992-12-06.html">Real Oviedo 1-2 C.D. Tenerife</a></li>
+          <li><small data-en="2 Dec 1992">2 dic 1992</small><a href="../partidos/racing-de-santander-real-oviedo-1992-12-02.html">Racing de Santander 1-5 Real Oviedo</a></li>
+          <li><small data-en="29 Nov 1992">29 nov 1992</small><a href="../partidos/real-madrid-real-oviedo-1992-11-29.html">Real Madrid 3-2 Real Oviedo</a></li>
+          <li><small data-en="22 Nov 1992">22 nov 1992</small><a href="../partidos/real-oviedo-real-sociedad-1992-11-22.html">Real Oviedo 2-2 Real Sociedad</a></li>
+          <li><small data-en="8 Nov 1992">8 nov 1992</small><a href="../partidos/ca-osasuna-real-oviedo-1992-11-08.html">C.A. Osasuna 2-1 Real Oviedo</a></li>
+          <li><small data-en="1 Nov 1992">1 nov 1992</small><a href="../partidos/real-oviedo-sevilla-fc-1992-11-01.html">Real Oviedo 1-1 Sevilla F.C.</a></li>
+          <li><small data-en="18 Oct 1992">18 oct 1992</small><a href="../partidos/real-oviedo-rayo-vallecano-1992-10-18.html">Real Oviedo 1-1 Rayo Vallecano</a></li>
+          <li><small data-en="7 Oct 1992">7 oct 1992</small><a href="../partidos/real-oviedo-club-atletico-de-madrid-1992-10-07.html">Real Oviedo 1-4 Club Atlético de Madrid</a></li>
+          <li><small data-en="4 Oct 1992">4 oct 1992</small><a href="../partidos/cadiz-cf-real-oviedo-1992-10-04.html">Cádiz C.F. 0-2 Real Oviedo</a></li>
+          <li><small data-en="27 Sep 1992">27 sep 1992</small><a href="../partidos/real-oviedo-rcd-espanyol-1992-09-27.html">Real Oviedo 2-2 R.C.D. Espanyol</a></li>
+          <li><small data-en="20 Sep 1992">20 sep 1992</small><a href="../partidos/real-zaragoza-real-oviedo-1992-09-20.html">Real Zaragoza 1-0 Real Oviedo</a></li>
+          <li><small data-en="13 Sep 1992">13 sep 1992</small><a href="../partidos/real-oviedo-athletic-club-1992-09-13.html">Real Oviedo 1-0 Athletic Club</a></li>
+          <li><small data-en="6 Sep 1992">6 sep 1992</small><a href="../partidos/cd-logrones-real-oviedo-1992-09-06.html">C.D. Logroñés 1-0 Real Oviedo</a></li>
+          <li><small data-en="7 Jun 1992">7 jun 1992</small><a href="../partidos/real-oviedo-real-burgos-cf-1992-06-07.html">Real Oviedo 3-1 Real Burgos C.F.</a></li>
+          <li><small data-en="31 May 1992">31 may 1992</small><a href="../partidos/albacete-balompie-real-oviedo-1992-05-31.html">Albacete Balompié 2-0 Real Oviedo</a></li>
+          <li><small data-en="24 May 1992">24 may 1992</small><a href="../partidos/real-oviedo-rc-deportivo-de-la-coruna-1992-05-24.html">Real Oviedo 2-1 R.C. Deportivo de La Coruña</a></li>
+          <li><small data-en="17 May 1992">17 may 1992</small><a href="../partidos/cd-logrones-real-oviedo-1992-05-17.html">C.D. Logroñés 2-0 Real Oviedo</a></li>
+          <li><small data-en="9 May 1992">9 may 1992</small><a href="../partidos/real-oviedo-real-madrid-1992-05-09.html">Real Oviedo 1-0 Real Madrid</a></li>
+          <li><small data-en="3 May 1992">3 may 1992</small><a href="../partidos/real-sporting-de-gijon-real-oviedo-1992-05-03.html">Real Sporting de Gijón 1-0 Real Oviedo</a></li>
+          <li><small data-en="26 Apr 1992">26 abr 1992</small><a href="../partidos/real-oviedo-sevilla-fc-1992-04-26.html">Real Oviedo 1-0 Sevilla F.C.</a></li>
+          <li><small data-en="19 Apr 1992">19 abr 1992</small><a href="../partidos/athletic-club-real-oviedo-1992-04-19.html">Athletic Club 0-0 Real Oviedo</a></li>
+          <li><small data-en="12 Apr 1992">12 abr 1992</small><a href="../partidos/real-oviedo-real-valladolid-1992-04-12.html">Real Oviedo 2-1 Real Valladolid</a></li>
+          <li><small data-en="15 Mar 1992">15 mar 1992</small><a href="../partidos/real-oviedo-ca-osasuna-1992-03-15.html">Real Oviedo 3-1 C.A. Osasuna</a></li>
+          <li><small data-en="8 Mar 1992">8 mar 1992</small><a href="../partidos/club-atletico-de-madrid-real-oviedo-1992-03-08.html">Club Atlético de Madrid 3-1 Real Oviedo</a></li>
+          <li><small data-en="29 Feb 1992">29 feb 1992</small><a href="../partidos/real-oviedo-fc-barcelona-1992-02-29.html">Real Oviedo 0-2 F.C. Barcelona</a></li>
+          <li><small data-en="23 Feb 1992">23 feb 1992</small><a href="../partidos/real-oviedo-real-zaragoza-1992-02-23.html">Real Oviedo 2-1 Real Zaragoza</a></li>
+          <li><small data-en="16 Feb 1992">16 feb 1992</small><a href="../partidos/real-sociedad-real-oviedo-1992-02-16.html">Real Sociedad 2-1 Real Oviedo</a></li>
+          <li><small data-en="9 Feb 1992">9 feb 1992</small><a href="../partidos/real-oviedo-rcd-espanyol-1992-02-09.html">Real Oviedo 1-0 R.C.D. Espanyol</a></li>
+          <li><small data-en="2 Feb 1992">2 feb 1992</small><a href="../partidos/rcd-mallorca-real-oviedo-1992-02-02.html">R.C.D. Mallorca 2-1 Real Oviedo</a></li>
+          <li><small data-en="26 Jan 1992">26 ene 1992</small><a href="../partidos/real-burgos-cf-real-oviedo-1992-01-26.html">Real Burgos C.F. 1-0 Real Oviedo</a></li>
+          <li><small data-en="22 Jan 1992">22 ene 1992</small><a href="../partidos/club-atletico-de-madrid-real-oviedo-1992-01-22.html">Club Atlético de Madrid 5-0 Real Oviedo</a></li>
+          <li><small data-en="19 Jan 1992">19 ene 1992</small><a href="../partidos/real-oviedo-albacete-balompie-1992-01-19.html">Real Oviedo 0-1 Albacete Balompié</a></li>
+          <li><small data-en="22 Dec 1991">22 dic 1991</small><a href="../partidos/real-madrid-real-oviedo-1991-12-22.html">Real Madrid 0-0 Real Oviedo</a></li>
+          <li><small data-en="15 Dec 1991">15 dic 1991</small><a href="../partidos/real-oviedo-real-sporting-de-gijon-1991-12-15.html">Real Oviedo 1-0 Real Sporting de Gijón</a></li>
+          <li><small data-en="8 Dec 1991">8 dic 1991</small><a href="../partidos/sevilla-fc-real-oviedo-1991-12-08.html">Sevilla F.C. 1-1 Real Oviedo</a></li>
+          <li><small data-en="1 Dec 1991">1 dic 1991</small><a href="../partidos/real-oviedo-athletic-club-1991-12-01.html">Real Oviedo 1-1 Athletic Club</a></li>
+          <li><small data-en="24 Nov 1991">24 nov 1991</small><a href="../partidos/real-valladolid-real-oviedo-1991-11-24.html">Real Valladolid 1-1 Real Oviedo</a></li>
+          <li><small data-en="17 Nov 1991">17 nov 1991</small><a href="../partidos/real-oviedo-cadiz-cf-1991-11-17.html">Real Oviedo 2-1 Cádiz C.F.</a></li>
+          <li><small data-en="3 Nov 1991">3 nov 1991</small><a href="../partidos/real-oviedo-valencia-cf-1991-11-03.html">Real Oviedo 2-2 Valencia C.F.</a></li>
+          <li><small data-en="27 Oct 1991">27 oct 1991</small><a href="../partidos/ca-osasuna-real-oviedo-1991-10-27.html">C.A. Osasuna 1-0 Real Oviedo</a></li>
+          <li><small data-en="19 Oct 1991">19 oct 1991</small><a href="../partidos/real-oviedo-club-atletico-de-madrid-1991-10-19.html">Real Oviedo 0-1 Club Atlético de Madrid</a></li>
+          <li><small data-en="6 Oct 1991">6 oct 1991</small><a href="../partidos/fc-barcelona-real-oviedo-1991-10-06.html">F.C. Barcelona 1-2 Real Oviedo</a></li>
+          <li><small data-en="3 Oct 1991">3 oct 1991</small><a href="../partidos/genoa-cfc-real-oviedo-1991-10-03.html">Genoa C.F.C. 3-1 Real Oviedo</a></li>
+          <li><small data-en="28 Sep 1991">28 sep 1991</small><a href="../partidos/real-zaragoza-real-oviedo-1991-09-28.html">Real Zaragoza 3-2 Real Oviedo</a></li>
+          <li><small data-en="19 Sep 1991">19 sep 1991</small><a href="../partidos/real-oviedo-genoa-cfc-1991-09-19.html">Real Oviedo 1-0 Genoa C.F.C.</a></li>
+          <li><small data-en="14 Sep 1991">14 sep 1991</small><a href="../partidos/real-oviedo-real-sociedad-1991-09-14.html">Real Oviedo 2-0 Real Sociedad</a></li>
+          <li><small data-en="8 Sep 1991">8 sep 1991</small><a href="../partidos/rcd-espanyol-real-oviedo-1991-09-08.html">R.C.D. Espanyol 0-1 Real Oviedo</a></li>
+          <li><small data-en="1 Sep 1991">1 sep 1991</small><a href="../partidos/real-oviedo-rcd-mallorca-1991-09-01.html">Real Oviedo 0-0 R.C.D. Mallorca</a></li>
+          <li><small data-en="9 Jun 1991">9 jun 1991</small><a href="../partidos/real-oviedo-cd-castellon-1991-06-09.html">Real Oviedo 3-0 C.D. Castellón</a></li>
+          <li><small data-en="2 Jun 1991">2 jun 1991</small><a href="../partidos/fc-barcelona-real-oviedo-1991-06-02.html">F.C. Barcelona 0-0 Real Oviedo</a></li>
+          <li><small data-en="26 May 1991">26 may 1991</small><a href="../partidos/real-oviedo-club-atletico-de-madrid-1991-05-26.html">Real Oviedo 3-0 Club Atlético de Madrid</a></li>
+          <li><small data-en="19 May 1991">19 may 1991</small><a href="../partidos/real-sporting-de-gijon-real-oviedo-1991-05-19.html">Real Sporting de Gijón 0-0 Real Oviedo</a></li>
+          <li><small data-en="12 May 1991">12 may 1991</small><a href="../partidos/real-oviedo-ca-osasuna-1991-05-12.html">Real Oviedo 0-0 C.A. Osasuna</a></li>
+          <li><small data-en="5 May 1991">5 may 1991</small><a href="../partidos/athletic-club-real-oviedo-1991-05-05.html">Athletic Club 2-1 Real Oviedo</a></li>
+          <li><small data-en="28 Apr 1991">28 abr 1991</small><a href="../partidos/real-oviedo-cd-tenerife-1991-04-28.html">Real Oviedo 3-1 C.D. Tenerife</a></li>
+          <li><small data-en="21 Apr 1991">21 abr 1991</small><a href="../partidos/real-valladolid-real-oviedo-1991-04-21.html">Real Valladolid 1-0 Real Oviedo</a></li>
+          <li><small data-en="14 Apr 1991">14 abr 1991</small><a href="../partidos/real-oviedo-real-betis-1991-04-14.html">Real Oviedo 1-0 Real Betis</a></li>
+          <li><small data-en="7 Apr 1991">7 abr 1991</small><a href="../partidos/valencia-cf-real-oviedo-1991-04-07.html">Valencia C.F. 1-1 Real Oviedo</a></li>
+          <li><small data-en="31 Mar 1991">31 mar 1991</small><a href="../partidos/real-oviedo-rcd-espanyol-1991-03-31.html">Real Oviedo 4-1 R.C.D. Espanyol</a></li>
+          <li><small data-en="24 Mar 1991">24 mar 1991</small><a href="../partidos/real-madrid-real-oviedo-1991-03-24.html">Real Madrid 1-1 Real Oviedo</a></li>
+          <li><small data-en="17 Mar 1991">17 mar 1991</small><a href="../partidos/real-oviedo-real-burgos-cf-1991-03-17.html">Real Oviedo 1-1 Real Burgos C.F.</a></li>
+          <li><small data-en="10 Mar 1991">10 mar 1991</small><a href="../partidos/real-oviedo-cd-logrones-1991-03-10.html">Real Oviedo 0-0 C.D. Logroñés</a></li>
+          <li><small data-en="3 Mar 1991">3 mar 1991</small><a href="../partidos/real-sociedad-real-oviedo-1991-03-03.html">Real Sociedad 3-1 Real Oviedo</a></li>
+          <li><small data-en="27 Feb 1991">27 feb 1991</small><a href="../partidos/real-oviedo-athletic-club-1991-02-27.html">Real Oviedo 1-1 Athletic Club</a></li>
+          <li><small data-en="24 Feb 1991">24 feb 1991</small><a href="../partidos/real-oviedo-cadiz-cf-1991-02-24.html">Real Oviedo 1-1 Cádiz C.F.</a></li>
+          <li><small data-en="10 Feb 1991">10 feb 1991</small><a href="../partidos/real-zaragoza-real-oviedo-1991-02-10.html">Real Zaragoza 0-1 Real Oviedo</a></li>
+          <li><small data-en="3 Feb 1991">3 feb 1991</small><a href="../partidos/real-oviedo-rcd-mallorca-1991-02-03.html">Real Oviedo 1-0 R.C.D. Mallorca</a></li>
+          <li><small data-en="23 Jan 1991">23 ene 1991</small><a href="../partidos/rcd-mallorca-real-oviedo-1991-01-23.html">R.C.D. Mallorca 2-0 Real Oviedo</a></li>
+          <li><small data-en="20 Jan 1991">20 ene 1991</small><a href="../partidos/cd-castellon-real-oviedo-1991-01-20.html">C.D. Castellón 1-0 Real Oviedo</a></li>
+          <li><small data-en="13 Jan 1991">13 ene 1991</small><a href="../partidos/real-oviedo-fc-barcelona-1991-01-13.html">Real Oviedo 1-0 F.C. Barcelona</a></li>
+          <li><small data-en="9 Jan 1991">9 ene 1991</small><a href="../partidos/real-oviedo-rcd-mallorca-1991-01-09.html">Real Oviedo 1-1 R.C.D. Mallorca</a></li>
+          <li><small data-en="6 Jan 1991">6 ene 1991</small><a href="../partidos/club-atletico-de-madrid-real-oviedo-1991-01-06.html">Club Atlético de Madrid 0-0 Real Oviedo</a></li>
+          <li><small data-en="30 Dec 1990">30 dic 1990</small><a href="../partidos/real-oviedo-real-sporting-de-gijon-1990-12-30.html">Real Oviedo 0-0 Real Sporting de Gijón</a></li>
+          <li><small data-en="16 Dec 1990">16 dic 1990</small><a href="../partidos/ca-osasuna-real-oviedo-1990-12-16.html">C.A. Osasuna 0-0 Real Oviedo</a></li>
+          <li><small data-en="13 Dec 1990">13 dic 1990</small><a href="../partidos/real-avila-real-oviedo-1990-12-13.html">Real Ávila 1-2 Real Oviedo</a></li>
+          <li><small data-en="25 Nov 1990">25 nov 1990</small><a href="../partidos/real-oviedo-real-valladolid-1990-11-25.html">Real Oviedo 1-0 Real Valladolid</a></li>
+          <li><small data-en="18 Nov 1990">18 nov 1990</small><a href="../partidos/real-betis-real-oviedo-1990-11-18.html">Real Betis 1-1 Real Oviedo</a></li>
+          <li><small data-en="3 Nov 1990">3 nov 1990</small><a href="../partidos/real-oviedo-valencia-cf-1990-11-03.html">Real Oviedo 2-1 Valencia C.F.</a></li>
+          <li><small data-en="28 Oct 1990">28 oct 1990</small><a href="../partidos/rcd-espanyol-real-oviedo-1990-10-28.html">R.C.D. Espanyol 5-0 Real Oviedo</a></li>
+          <li><small data-en="21 Oct 1990">21 oct 1990</small><a href="../partidos/real-oviedo-real-madrid-1990-10-21.html">Real Oviedo 0-0 Real Madrid</a></li>
+          <li><small data-en="14 Oct 1990">14 oct 1990</small><a href="../partidos/real-burgos-cf-real-oviedo-1990-10-14.html">Real Burgos C.F. 4-0 Real Oviedo</a></li>
+          <li><small data-en="7 Oct 1990">7 oct 1990</small><a href="../partidos/cd-logrones-real-oviedo-1990-10-07.html">C.D. Logroñés 1-0 Real Oviedo</a></li>
+          <li><small data-en="29 Sep 1990">29 sep 1990</small><a href="../partidos/real-oviedo-real-sociedad-1990-09-29.html">Real Oviedo 2-1 Real Sociedad</a></li>
+          <li><small data-en="23 Sep 1990">23 sep 1990</small><a href="../partidos/cadiz-cf-real-oviedo-1990-09-23.html">Cádiz C.F. 2-1 Real Oviedo</a></li>
+          <li><small data-en="16 Sep 1990">16 sep 1990</small><a href="../partidos/real-oviedo-real-zaragoza-1990-09-16.html">Real Oviedo 2-1 Real Zaragoza</a></li>
+          <li><small data-en="9 Sep 1990">9 sep 1990</small><a href="../partidos/rcd-mallorca-real-oviedo-1990-09-09.html">R.C.D. Mallorca 1-1 Real Oviedo</a></li>
+          <li><small data-en="2 Sep 1990">2 sep 1990</small><a href="../partidos/real-oviedo-sevilla-fc-1990-09-02.html">Real Oviedo 0-0 Sevilla F.C.</a></li>
+          <li><small data-en="5 May 1990">5 may 1990</small><a href="../partidos/real-madrid-real-oviedo-1990-05-05.html">Real Madrid 5-2 Real Oviedo</a></li>
+          <li><small data-en="29 Apr 1990">29 abr 1990</small><a href="../partidos/real-oviedo-ca-osasuna-1990-04-29.html">Real Oviedo 2-0 C.A. Osasuna</a></li>
+          <li><small data-en="25 Apr 1990">25 abr 1990</small><a href="../partidos/real-valladolid-real-oviedo-1990-04-25.html">Real Valladolid 1-1 Real Oviedo</a></li>
+          <li><small data-en="22 Apr 1990">22 abr 1990</small><a href="../partidos/real-oviedo-real-zaragoza-1990-04-22.html">Real Oviedo 2-2 Real Zaragoza</a></li>
+          <li><small data-en="15 Apr 1990">15 abr 1990</small><a href="../partidos/athletic-club-real-oviedo-1990-04-15.html">Athletic Club 0-0 Real Oviedo</a></li>
+          <li><small data-en="8 Apr 1990">8 abr 1990</small><a href="../partidos/real-oviedo-sevilla-fc-1990-04-08.html">Real Oviedo 0-3 Sevilla F.C.</a></li>
+          <li><small data-en="1 Apr 1990">1 abr 1990</small><a href="../partidos/cd-malaga-real-oviedo-1990-04-01.html">C.D. Málaga 1-0 Real Oviedo</a></li>
+          <li><small data-en="25 Mar 1990">25 mar 1990</small><a href="../partidos/real-oviedo-cadiz-cf-1990-03-25.html">Real Oviedo 4-3 Cádiz C.F.</a></li>
+          <li><small data-en="14 Feb 1990">14 feb 1990</small><a href="../partidos/real-oviedo-cd-tenerife-1990-02-14.html">Real Oviedo 2-1 C.D. Tenerife</a></li>
+          <li><small data-en="11 Feb 1990">11 feb 1990</small><a href="../partidos/real-sociedad-real-oviedo-1990-02-11.html">Real Sociedad 1-1 Real Oviedo</a></li>
+          <li><small data-en="4 Feb 1990">4 feb 1990</small><a href="../partidos/real-oviedo-rayo-vallecano-1990-02-04.html">Real Oviedo 3-2 Rayo Vallecano</a></li>
+          <li><small data-en="31 Jan 1990">31 ene 1990</small><a href="../partidos/fc-barcelona-real-oviedo-1990-01-31.html">F.C. Barcelona 0-0 Real Oviedo</a></li>
+          <li><small data-en="28 Jan 1990">28 ene 1990</small><a href="../partidos/real-oviedo-rcd-mallorca-1990-01-28.html">Real Oviedo 0-2 R.C.D. Mallorca</a></li>
+          <li><small data-en="21 Jan 1990">21 ene 1990</small><a href="../partidos/cd-castellon-real-oviedo-1990-01-21.html">C.D. Castellón 1-1 Real Oviedo</a></li>
+          <li><small data-en="13 Jan 1990">13 ene 1990</small><a href="../partidos/real-oviedo-real-madrid-1990-01-13.html">Real Oviedo 0-1 Real Madrid</a></li>
+          <li><small data-en="7 Jan 1990">7 ene 1990</small><a href="../partidos/ca-osasuna-real-oviedo-1990-01-07.html">C.A. Osasuna 4-0 Real Oviedo</a></li>
+          <li><small data-en="30 Dec 1989">30 dic 1989</small><a href="../partidos/real-oviedo-real-valladolid-1989-12-30.html">Real Oviedo 0-0 Real Valladolid</a></li>
+          <li><small data-en="16 Dec 1989">16 dic 1989</small><a href="../partidos/real-zaragoza-real-oviedo-1989-12-16.html">Real Zaragoza 2-0 Real Oviedo</a></li>
+          <li><small data-en="10 Dec 1989">10 dic 1989</small><a href="../partidos/real-oviedo-athletic-club-1989-12-10.html">Real Oviedo 1-0 Athletic Club</a></li>
+          <li><small data-en="3 Dec 1989">3 dic 1989</small><a href="../partidos/sevilla-fc-real-oviedo-1989-12-03.html">Sevilla F.C. 1-2 Real Oviedo</a></li>
+          <li><small data-en="29 Nov 1989">29 nov 1989</small><a href="../partidos/real-zaragoza-real-oviedo-1989-11-29.html">Real Zaragoza 1-1 Real Oviedo</a></li>
+          <li><small data-en="26 Nov 1989">26 nov 1989</small><a href="../partidos/real-oviedo-cd-malaga-1989-11-26.html">Real Oviedo 0-0 C.D. Málaga</a></li>
+          <li><small data-en="19 Nov 1989">19 nov 1989</small><a href="../partidos/cadiz-cf-real-oviedo-1989-11-19.html">Cádiz C.F. 1-0 Real Oviedo</a></li>
+          <li><small data-en="12 Nov 1989">12 nov 1989</small><a href="../partidos/real-oviedo-valencia-cf-1989-11-12.html">Real Oviedo 0-0 Valencia C.F.</a></li>
+          <li><small data-en="8 Nov 1989">8 nov 1989</small><a href="../partidos/real-oviedo-real-zaragoza-1989-11-08.html">Real Oviedo 0-1 Real Zaragoza</a></li>
+          <li><small data-en="5 Nov 1989">5 nov 1989</small><a href="../partidos/real-sporting-de-gijon-real-oviedo-1989-11-05.html">Real Sporting de Gijón 0-0 Real Oviedo</a></li>
+          <li><small data-en="29 Oct 1989">29 oct 1989</small><a href="../partidos/real-oviedo-club-atletico-de-madrid-1989-10-29.html">Real Oviedo 3-0 Club Atlético de Madrid</a></li>
+          <li><small data-en="25 Oct 1989">25 oct 1989</small><a href="../partidos/real-oviedo-rc-recreativo-de-huelva-1989-10-25.html">Real Oviedo 4-1 R.C. Recreativo de Huelva</a></li>
+          <li><small data-en="22 Oct 1989">22 oct 1989</small><a href="../partidos/cd-logrones-real-oviedo-1989-10-22.html">C.D. Logroñés 1-1 Real Oviedo</a></li>
+          <li><small data-en="15 Oct 1989">15 oct 1989</small><a href="../partidos/real-oviedo-rc-celta-de-vigo-1989-10-15.html">Real Oviedo 1-0 R.C. Celta de Vigo</a></li>
+          <li><small data-en="1 Oct 1989">1 oct 1989</small><a href="../partidos/real-oviedo-real-sociedad-1989-10-01.html">Real Oviedo 5-0 Real Sociedad</a></li>
+          <li><small data-en="24 Sep 1989">24 sep 1989</small><a href="../partidos/rayo-vallecano-real-oviedo-1989-09-24.html">Rayo Vallecano 1-1 Real Oviedo</a></li>
+          <li><small data-en="21 Sep 1989">21 sep 1989</small><a href="../partidos/real-oviedo-castilla-cf-1989-09-21.html">Real Oviedo 2-0 Castilla C.F.</a></li>
+          <li><small data-en="16 Sep 1989">16 sep 1989</small><a href="../partidos/real-oviedo-fc-barcelona-1989-09-16.html">Real Oviedo 2-0 F.C. Barcelona</a></li>
+          <li><small data-en="10 Sep 1989">10 sep 1989</small><a href="../partidos/rcd-mallorca-real-oviedo-1989-09-10.html">R.C.D. Mallorca 2-2 Real Oviedo</a></li>
+          <li><small data-en="6 Sep 1989">6 sep 1989</small><a href="../partidos/castilla-cf-real-oviedo-1989-09-06.html">Castilla C.F. 2-1 Real Oviedo</a></li>
+          <li><small data-en="3 Sep 1989">3 sep 1989</small><a href="../partidos/real-oviedo-cd-castellon-1989-09-03.html">Real Oviedo 1-1 C.D. Castellón</a></li>
+          <li><small data-en="4 Jun 1988">4 jun 1988</small><a href="../partidos/rcd-mallorca-real-oviedo-1988-06-04.html">R.C.D. Mallorca 0-0 Real Oviedo</a></li>
+          <li><small data-en="29 May 1988">29 may 1988</small><a href="../partidos/real-oviedo-rcd-mallorca-1988-05-29.html">Real Oviedo 2-1 R.C.D. Mallorca</a></li>
+          <li><small data-en="15 May 1988">15 may 1988</small><a href="../partidos/real-oviedo-cartagena-fc-1988-05-15.html">Real Oviedo 3-0 Cartagena F.C.</a></li>
+          <li><small data-en="8 May 1988">8 may 1988</small><a href="../partidos/ue-figueres-real-oviedo-1988-05-08.html">U.E. Figueres 2-2 Real Oviedo</a></li>
+          <li><small data-en="1 May 1988">1 may 1988</small><a href="../partidos/real-oviedo-rayo-vallecano-1988-05-01.html">Real Oviedo 3-0 Rayo Vallecano</a></li>
+          <li><small data-en="24 Apr 1988">24 abr 1988</small><a href="../partidos/rc-deportivo-de-la-coruna-real-oviedo-1988-04-24.html">R.C. Deportivo de La Coruña 2-2 Real Oviedo</a></li>
+          <li><small data-en="17 Apr 1988">17 abr 1988</small><a href="../partidos/real-oviedo-granada-cf-1988-04-17.html">Real Oviedo 3-1 Granada C.F.</a></li>
+          <li><small data-en="10 Apr 1988">10 abr 1988</small><a href="../partidos/hercules-cf-real-oviedo-1988-04-10.html">Hércules C.F. 1-0 Real Oviedo</a></li>
+          <li><small data-en="3 Apr 1988">3 abr 1988</small><a href="../partidos/real-oviedo-xerez-cd-1988-04-03.html">Real Oviedo 1-0 Xerez C.D.</a></li>
+          <li><small data-en="20 Mar 1988">20 mar 1988</small><a href="../partidos/real-oviedo-sestao-sport-club-1988-03-20.html">Real Oviedo 0-1 Sestao Sport Club</a></li>
+          <li><small data-en="9 Mar 1988">9 mar 1988</small><a href="../partidos/real-oviedo-cd-castellon-1988-03-09.html">Real Oviedo 2-0 C.D. Castellón</a></li>
+          <li><small data-en="28 Feb 1988">28 feb 1988</small><a href="../partidos/real-oviedo-racing-de-santander-1988-02-28.html">Real Oviedo 1-0 Racing de Santander</a></li>
+          <li><small data-en="21 Feb 1988">21 feb 1988</small><a href="../partidos/real-burgos-cf-real-oviedo-1988-02-21.html">Real Burgos C.F. 0-1 Real Oviedo</a></li>
+          <li><small data-en="14 Feb 1988">14 feb 1988</small><a href="../partidos/real-oviedo-cd-malaga-1988-02-14.html">Real Oviedo 3-3 C.D. Málaga</a></li>
+          <li><small data-en="10 Feb 1988">10 feb 1988</small><a href="../partidos/elche-cf-real-oviedo-1988-02-10.html">Elche C.F. 1-0 Real Oviedo</a></li>
+          <li><small data-en="7 Feb 1988">7 feb 1988</small><a href="../partidos/cd-tenerife-real-oviedo-1988-02-07.html">C.D. Tenerife 1-3 Real Oviedo</a></li>
+          <li><small data-en="31 Jan 1988">31 ene 1988</small><a href="../partidos/real-oviedo-castilla-cf-1988-01-31.html">Real Oviedo 0-1 Castilla C.F.</a></li>
+          <li><small data-en="24 Jan 1988">24 ene 1988</small><a href="../partidos/real-oviedo-ue-lleida-1988-01-24.html">Real Oviedo 3-0 U.E. Lleida</a></li>
+          <li><small data-en="17 Jan 1988">17 ene 1988</small><a href="../partidos/cartagena-fc-real-oviedo-1988-01-17.html">Cartagena F.C. 1-0 Real Oviedo</a></li>
+          <li><small data-en="10 Jan 1988">10 ene 1988</small><a href="../partidos/real-oviedo-ue-figueres-1988-01-10.html">Real Oviedo 1-0 U.E. Figueres</a></li>
+          <li><small data-en="3 Jan 1988">3 ene 1988</small><a href="../partidos/rayo-vallecano-real-oviedo-1988-01-03.html">Rayo Vallecano 1-2 Real Oviedo</a></li>
+          <li><small data-en="20 Dec 1987">20 dic 1987</small><a href="../partidos/real-oviedo-rc-deportivo-de-la-coruna-1987-12-20.html">Real Oviedo 1-1 R.C. Deportivo de La Coruña</a></li>
+          <li><small data-en="13 Dec 1987">13 dic 1987</small><a href="../partidos/granada-cf-real-oviedo-1987-12-13.html">Granada C.F. 2-4 Real Oviedo</a></li>
+          <li><small data-en="6 Dec 1987">6 dic 1987</small><a href="../partidos/real-oviedo-hercules-cf-1987-12-06.html">Real Oviedo 4-0 Hércules C.F.</a></li>
+          <li><small data-en="29 Nov 1987">29 nov 1987</small><a href="../partidos/xerez-cd-real-oviedo-1987-11-29.html">Xerez C.D. 0-1 Real Oviedo</a></li>
+          <li><small data-en="22 Nov 1987">22 nov 1987</small><a href="../partidos/real-oviedo-rc-recreativo-de-huelva-1987-11-22.html">Real Oviedo 5-2 R.C. Recreativo de Huelva</a></li>
+          <li><small data-en="8 Nov 1987">8 nov 1987</small><a href="../partidos/sestao-sport-club-real-oviedo-1987-11-08.html">Sestao Sport Club 0-2 Real Oviedo</a></li>
+          <li><small data-en="3 Nov 1987">3 nov 1987</small><a href="../partidos/real-oviedo-linares-cf-1987-11-03.html">Real Oviedo 2-2 Linares C.F.</a></li>
+          <li><small data-en="1 Nov 1987">1 nov 1987</small><a href="../partidos/real-oviedo-bilbao-athletic-1987-11-01.html">Real Oviedo 2-2 Bilbao Athletic</a></li>
+          <li><small data-en="25 Oct 1987">25 oct 1987</small><a href="../partidos/cd-castellon-real-oviedo-1987-10-25.html">C.D. Castellón 1-0 Real Oviedo</a></li>
+          <li><small data-en="20 Oct 1987">20 oct 1987</small><a href="../partidos/real-oviedo-sd-eibar-1987-10-20.html">Real Oviedo 5-0 S.D. Eibar</a></li>
+          <li><small data-en="18 Oct 1987">18 oct 1987</small><a href="../partidos/real-oviedo-barcelona-atletico-1987-10-18.html">Real Oviedo 1-3 Barcelona Atlético</a></li>
+          <li><small data-en="4 Oct 1987">4 oct 1987</small><a href="../partidos/racing-de-santander-real-oviedo-1987-10-04.html">Racing de Santander 4-1 Real Oviedo</a></li>
+          <li><small data-en="27 Sep 1987">27 sep 1987</small><a href="../partidos/real-oviedo-real-burgos-cf-1987-09-27.html">Real Oviedo 1-0 Real Burgos C.F.</a></li>
+          <li><small data-en="20 Sep 1987">20 sep 1987</small><a href="../partidos/cd-malaga-real-oviedo-1987-09-20.html">C.D. Málaga 2-2 Real Oviedo</a></li>
+          <li><small data-en="13 Sep 1987">13 sep 1987</small><a href="../partidos/real-oviedo-elche-cf-1987-09-13.html">Real Oviedo 1-0 Elche C.F.</a></li>
+          <li><small data-en="6 Sep 1987">6 sep 1987</small><a href="../partidos/real-oviedo-cd-tenerife-1987-09-06.html">Real Oviedo 3-0 C.D. Tenerife</a></li>
+          <li><small data-en="29 Aug 1987">29 ago 1987</small><a href="../partidos/castilla-cf-real-oviedo-1987-08-29.html">Castilla C.F. 0-0 Real Oviedo</a></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer" id="footer-placeholder"></footer>
+
+    <!-- Scripts (Rutas con ../) -->
+    <script src="../js/i18n.js?nocache=20261229v5"></script>
+    <script src="../js/data-club.js?nocache=20261229v5"></script>
+    <script src="../js/data-jugadores.js?nocache=20261229v5"></script>
+    <script src="../js/busqueda.js?nocache=20261229v5"></script>
+    <script src="../js/data-temporada-actual.js?nocache=20261229v5"></script>
+    <script src="../js/data-historico.js?nocache=20261229v5"></script>
+    <script src="../js/data-utils.js?nocache=20261229v5"></script>
+    <script src="../js/data-indice-partidos.js?nocache=20261229v5"></script>
+    <script src="../js/data-resumenes.js?nocache=20261229v5"></script>
+    <script src="../js/app.js?nocache=20261229v5"></script>
+    <script src="../js/script.js?nocache=20261229v5"></script>
+    <script src="../js/main.js?nocache=20261229v5"></script>
+  </body>
+</html>
