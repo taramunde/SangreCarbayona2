@@ -37,6 +37,15 @@
 /* global CLUB_DATA */
 
 CLUB_DATA.golesEnPropia = [
+  // ── 1986/87 ───────────────────────────────────────────────
+  {
+    fecha: '1987-02-15',
+    jugador: 'Adriano Cano',
+    equipo: 'C.D. Logroñés',
+    minuto: 40,
+    // Fuente: acta de BDFutbol y resumen de la temporada del usuario
+    // («goles p.p.: Adriano (C.D. Logroñés)»).
+  },
   // ── 1987/88 ───────────────────────────────────────────────
   {
     fecha: '1988-02-07',

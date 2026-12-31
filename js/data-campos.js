@@ -166,6 +166,9 @@ CLUB_DATA.campos = [
   { id: 'vilatenim', nombres: [{ nombre: "Estadi Municipal de Vilatenim" }], ciudad: 'Figueres', provincia: 'Gerona', lat: 42.2667, lon: 2.9617, aprox: true },
   { id: 'linarejos', nombres: [{ nombre: "Estadio Municipal de Linarejos" }], ciudad: 'Linares', provincia: 'Jaén', lat: 38.0951, lon: -3.6364, aprox: true },
   { id: 'los-carmenes-antiguo', nombres: [{ nombre: "Estadio de Los Cármenes (antiguo)" }], ciudad: 'Granada', provincia: 'Granada', lat: 37.1773, lon: -3.5986, aprox: true, desaparecido: true },
+  { id: 'ciudad-deportiva-real-madrid', nombres: [{ nombre: "Ciudad Deportiva del Real Madrid" }], ciudad: 'Madrid', provincia: 'Madrid', lat: 40.4775, lon: -3.688056, desaparecido: true },
+  { id: 'el-almarjal', nombres: [{ nombre: "Estadio de El Almarjal" }], ciudad: 'Cartagena', provincia: 'Murcia', lat: 37.6075, lon: -0.9845, aprox: true, desaparecido: true },
+  { id: 'javier-marquina', nombres: [{ nombre: "Campo Javier Marquina" }], ciudad: 'El Grao (Castellón de la Plana)', provincia: 'Castellón', lat: 39.9735, lon: 0.0135, aprox: true },
   { id: 'mini-estadi', nombres: [{ nombre: "Mini Estadi" }], ciudad: 'Barcelona', provincia: 'Barcelona', lat: 41.3783, lon: 2.1186, aprox: true },
   { id: 'rcde-stadium', nombres: [{ nombre: "RCDE Stadium" }], ciudad: 'Cornellá de Llobregat', provincia: 'Barcelona', lat: 41.34786, lon: 2.07646 },
   { id: 'montjuic', nombres: [{ nombre: "Estadi Olímpic Lluís Companys" }], ciudad: 'Barcelona', provincia: 'Barcelona', lat: 41.36472, lon: 2.15556 },
@@ -441,6 +444,13 @@ CLUB_DATA.camposComunidades = {
 };
 
 CLUB_DATA.camposExcepciones = {
+  '1986-08-31': { campo: 'san-mames-antiguo', nota: 'El Bilbao Athletic jugó este partido en San Mamés.' },
+  '1986-09-21': { campo: 'el-almarjal', nota: 'El Cartagena jugaba en El Almarjal (el Cartagonova se abrió en 1988).' },
+  '1986-10-01': { campo: 'el-sardinero', nota: 'El Rayo Cantabria jugó este partido en El Sardinero.' },
+  '1986-10-22': { campo: 'estadio-insular', nota: 'El Las Palmas Atlético jugó este partido en el Estadio Insular.' },
+  '1987-01-04': { campo: 'javier-marquina', nota: 'Según el acta de BDFutbol, el Castellón jugó este partido en el Javier Marquina.' },
+  '1987-01-17': { campo: 'ciudad-deportiva-real-madrid', nota: 'El Castilla jugó este partido en el campo principal de la Ciudad Deportiva del Real Madrid (Paseo de la Castellana, 259), demolida en 2004.' },
+  '1987-05-17': { campo: 'el-almarjal', nota: 'El Cartagena jugaba en El Almarjal (el Cartagonova se abrió en 1988).' },
   '1987-12-13': { campo: 'los-carmenes-antiguo', nota: 'El Granada jugaba en el antiguo Los Cármenes (el nuevo se abrió en 1995).' },
   '1988-03-13': { campo: 'san-mames-antiguo', nota: 'El Bilbao Athletic jugó este partido en San Mamés.' },
   '1996-05-08': { campo: 'nova-creu-alta', nota: 'Sarrià estaba clausurado; el Espanyol jugó en Sabadell.' },

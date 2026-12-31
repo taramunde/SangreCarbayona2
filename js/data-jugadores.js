@@ -1125,6 +1125,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.ibb.co/MyvJdTvK/Orlando-Quintana-PNG.webp',
   },
 
+  'marco-antonio-pernas-mendez': {
+    nombre: 'Marco Antonio',
+    apellidos: 'Pernas Méndez',
+    nombreCompleto: 'Marco Antonio Pernas Méndez',
+    apodo: 'Pernas',
+    posicion: 'Portero',
+    posicionCorta: 'PO',
+    altura: null,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Carbayín',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1966-11-10',
+    imagen: 'https://i.postimg.cc/nh57QKg3/Pernas-PNG.png',
+  },
+
   'gaston-fernando-pezzuti': {
     nombre: 'Gastón Fernando',
     apellidos: 'Pezzuti',
@@ -1920,6 +1935,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'León',
     fechaNacimiento: '1970-10-02',
     imagen: 'https://i.postimg.cc/fLXHmP3Q/ngel-Luis-PNG.png',
+  },
+
+  'joaquin-martinez-arguelles': {
+    nombre: 'Joaquín',
+    apellidos: 'Martínez Argüelles',
+    nombreCompleto: 'Joaquín Martínez Argüelles',
+    apodo: 'Argüelles',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: 1.82,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Oviedo',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1966-01-02',
+    imagen: 'https://i.postimg.cc/Pqx6BXHV/Joaqu-n-Arg-elles-PNG.png',
   },
 
   'armando-alvarez-alvarez': {
@@ -2906,6 +2936,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '1992-06-21',
     imagen: 'https://i.ibb.co/chsgzwRN/Efr-n-PNG.webp',
+  },
+
+  'jose-ramon-eizmendi-urdangarin': {
+    nombre: 'José Ramón',
+    apellidos: 'Eizmendi Urdangarín',
+    nombreCompleto: 'José Ramón Eizmendi Urdangarín',
+    apodo: 'Eizmendi',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: 1.79,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Icazteguieta',
+    provinciaNacimiento: 'Guipúzcoa',
+    fechaNacimiento: '1960-08-29',
+    imagen: 'https://i.postimg.cc/wM4LVTDv/Eizmendi-PNG.png',
   },
 
   'emilio-morilla-losada': {
@@ -4018,6 +4063,72 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Madrid',
     fechaNacimiento: '1988-09-11',
     imagen: 'https://i.postimg.cc/4yqnC9dZ/Juanfran-PNG.webp',
+  },
+
+  'juan-antonio-felipe-gallego': {
+    nombre: 'Juan Antonio',
+    apellidos: 'Felipe Gallego',
+    nombreCompleto: 'Juan Antonio Felipe Gallego',
+    apodo: 'Juanito',
+    posicion: 'Defensa',
+    posicionCorta: 'LD',
+    altura: 1.72,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Madrid',
+    provinciaNacimiento: 'Madrid',
+    fechaNacimiento: '1961-08-26',
+    imagen: 'https://i.postimg.cc/dQBjPcNP/Juanito_PNG.png',
+    seleccion: {
+      pais: 'España',
+      bandera: 'https://flagcdn.com/16x12/es.webp',
+      datos: [
+        {
+          categoria: 'U23',
+          partidos: 1,
+          goles: 0,
+          asistencias: 0,
+          minutos: 24,
+          amarillas: 0,
+          rojas: 0,
+        },
+        {
+          categoria: 'U21',
+          partidos: 4,
+          goles: 0,
+          asistencias: 0,
+          minutos: 314,
+          amarillas: 0,
+          rojas: 0,
+        },
+        {
+          categoria: 'U20',
+          partidos: 0,
+          goles: 0,
+          asistencias: 0,
+          minutos: 0,
+          amarillas: 0,
+          rojas: 0,
+        },
+        {
+          categoria: 'U19',
+          partidos: 2,
+          goles: 1,
+          asistencias: 0,
+          minutos: 100,
+          amarillas: 0,
+          rojas: 0,
+        },
+        {
+          categoria: 'U18',
+          partidos: 6,
+          goles: 0,
+          asistencias: 0,
+          minutos: 475,
+          amarillas: 0,
+          rojas: 0,
+        },
+      ],
+    },
   },
 
   'juan-jose-nieto-zarzoso': {
@@ -5446,6 +5557,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Vizcaya',
     fechaNacimiento: '1972-03-18',
     imagen: 'https://i.postimg.cc/Gt3XhJ20/Saras-a-PNG.png',
+  },
+
+  'segundo-garcia-cordero': {
+    nombre: 'Segundo',
+    apellidos: 'García Cordero',
+    nombreCompleto: 'Segundo García Cordero',
+    apodo: 'Segundo',
+    posicion: 'Defensa',
+    posicionCorta: 'LD',
+    altura: 1.78,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Piedeloro',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1962-07-24',
+    imagen: 'https://i.postimg.cc/yd2rmwwQ/Segundo-PNG.png',
   },
 
   'sergio-alejandro-diaz': {
@@ -8049,6 +8175,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/7LtVFRhT/Fran-Sosa-PNG.png',
   },
 
+  'santiago-garcia-barrero': {
+    nombre: 'Santiago',
+    apellidos: 'García Barrero',
+    nombreCompleto: 'Santiago García Barrero',
+    apodo: 'García Barrero',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: 1.8,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Oviedo',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1961-08-29',
+    imagen: 'https://i.postimg.cc/JnBQhZ8M/Garc-a-Barrero-PNG.png',
+  },
+
   'jose-aurelio-gay-lopez': {
     nombre: 'José Aurelio',
     apellidos: 'Gay López',
@@ -9609,6 +9750,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'img/jugadores/Lanzarote.webp',
   },
 
+  'antonio-leiva-galisteo': {
+    nombre: 'Antonio',
+    apellidos: 'Leiva Galisteo',
+    nombreCompleto: 'Antonio Leiva Galisteo',
+    apodo: 'Leiva',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: 1.76,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Aguilar de la Frontera',
+    provinciaNacimiento: 'Córdoba',
+    fechaNacimiento: '1961-02-25',
+    imagen: 'https://i.postimg.cc/GtmzDs3W/Leiva-PNG.png',
+  },
+
   'emmanuel-gonzalez-rodriguez': {
     nombre: 'Emmanuel',
     apellidos: 'González Rodríguez',
@@ -10759,6 +10915,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/jqXTnNQF/Rober-Sierra-PNG.webp',
   },
 
+  'jose-roberto-norniella-rodriguez': {
+    nombre: 'José Roberto',
+    apellidos: 'Norniella Rodríguez',
+    nombreCompleto: 'José Roberto Norniella Rodríguez',
+    apodo: 'Robert',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: null,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Granda',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1965-03-22',
+    imagen: 'https://i.postimg.cc/bJrqTP0v/Robert-PNG-1986.webp',
+  },
+
   'sergio-santolaya-rojas': {
     nombre: 'Sergio',
     apellidos: 'Santolaya Rojas',
@@ -11318,6 +11489,21 @@ CLUB_DATA.jugadoresMaestro = {
         },
       ],
     },
+  },
+
+  'jose-tomas-garcia-flores': {
+    nombre: 'José Tomás',
+    apellidos: 'García Flores',
+    nombreCompleto: 'José Tomás García Flores',
+    apodo: 'Tomy',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: 1.8,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Riosequino de Torío',
+    provinciaNacimiento: 'León',
+    fechaNacimiento: '1964-04-06',
+    imagen: 'https://i.postimg.cc/wvYXgrW2/Tomy_PNG.png',
   },
 
   'ton-ripoll-i-solera': {
@@ -13102,6 +13288,21 @@ CLUB_DATA.jugadoresMaestro = {
     },
   },
 
+  'joaquin-alonso-vazquez': {
+    nombre: 'Joaquín',
+    apellidos: 'Alonso Vázquez',
+    nombreCompleto: 'Joaquín Alonso Vázquez',
+    apodo: 'Joaquín',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: 1.75,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Oviedo',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1964-05-23',
+    imagen: 'https://i.postimg.cc/yxrFh3cs/Joaqu-n-PNG.png',
+  },
+
   'jonathan-pereira-rodriguez': {
     nombre: 'Jonathan',
     apellidos: 'Pereira Rodríguez',
@@ -13193,6 +13394,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Huelva',
     fechaNacimiento: '1991-03-03',
     imagen: 'https://i.postimg.cc/ydtWtbvW/Joselu-PNG.webp',
+  },
+
+  'juan-luis-rodriguez-naredo': {
+    nombre: 'Juan Luis',
+    apellidos: 'Rodríguez Naredo',
+    nombreCompleto: 'Juan Luis Rodríguez Naredo',
+    apodo: 'Juan Luis',
+    posicion: 'Delantero',
+    posicionCorta: 'EI',
+    altura: 1.66,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Valdesoto',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1963-09-11',
+    imagen: 'https://i.postimg.cc/rFz999NY/Juan-Luis-PNG-1984.webp',
   },
 
   'juan-steven-ospina': {
@@ -13522,6 +13738,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Barcelona',
     fechaNacimiento: '1971-01-18',
     imagen: 'https://i.postimg.cc/NGSxTFHL/Maqueda_PNG.png',
+  },
+
+  'daniel-marcelo-marcucci-marin': {
+    nombre: 'Daniel Marcelo',
+    apellidos: 'Marcucci Marín',
+    nombreCompleto: 'Daniel Marcelo Marcucci Marín',
+    apodo: 'Marcucci',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: 1.79,
+    nacionalidad: ['Argentina'],
+    lugarNacimiento: 'Mendoza',
+    provinciaNacimiento: 'Mendoza',
+    fechaNacimiento: '1963-10-12',
+    imagen: 'https://i.postimg.cc/43MVzJ3P/Marcucci-PNG.png',
   },
 
   'mario-fuente-fernandez': {
@@ -14336,6 +14567,21 @@ CLUB_DATA.jugadoresMaestro = {
         },
       ],
     },
+  },
+
+  'andres-ramirez-gandullo': {
+    nombre: 'Andrés',
+    apellidos: 'Ramírez Gandullo',
+    nombreCompleto: 'Andrés Ramírez Gandullo',
+    apodo: 'Ramírez',
+    posicion: 'Delantero',
+    posicionCorta: 'ED',
+    altura: 1.75,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'El Garrobo',
+    provinciaNacimiento: 'Sevilla',
+    fechaNacimiento: '1956-07-08',
+    imagen: 'https://i.postimg.cc/gkHf0qbH/Ram-rez-PNG.png',
   },
 
   'ramon-garcia-lastra': {
@@ -15698,6 +15944,34 @@ CLUB_DATA.entrenadorMaestro = {
         },
       ],
     },
+  },
+  'antonio-ruiz-cervilla': {
+    nombre: 'Antonio',
+    apellidos: 'Ruiz Cervilla',
+    nombreCompleto: 'Antonio Ruiz Cervilla',
+    apodo: 'Antonio Ruiz',
+    cargo: 'Entrenador Principal',
+    cargoCorto: 'ENT',
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Guadalupe de Maciascoque',
+    provinciaNacimiento: 'Murcia',
+    fechaNacimiento: '1937-01-31',
+    imagen: 'https://i.postimg.cc/J0pdV8FJ/Antonio-Ruiz-PNG.png',
+    fallecido: true,
+    fechaFallecimiento: '2018-10-12',
+  },
+  'jose-carrete-de-julian': {
+    nombre: 'José',
+    apellidos: 'Carrete de Julián',
+    nombreCompleto: 'José Carrete de Julián',
+    apodo: 'José Carrete',
+    cargo: 'Entrenador Principal',
+    cargoCorto: 'ENT',
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Cabojal',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1951-04-05',
+    imagen: 'https://i.postimg.cc/Twzj2gkM/Carrete-entrenador-PNG.png',
   },
 };
 

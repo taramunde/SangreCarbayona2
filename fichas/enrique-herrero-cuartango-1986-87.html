@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Herrero (Enrique Herrero Cuartango) – Central del Real Oviedo | Sangre Carbayona</title>
+
+    <!-- Rutas ajustadas con ../ para salir de la carpeta fichas -->
+    <link
+      rel="icon"
+      type="image/webp"
+      href="../img/varios/LogoSangreCarbayona.webp"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/ficha-jugador-styles.css" />
+    <link rel="stylesheet" href="../css/partidos.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Ajuste uniforme de fotos de jugadores -->
+    <style>
+      .player-main-photo,
+      .squad-image img,
+      .player-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 15%;
+        filter: brightness(1.08) contrast(0.95); /* compensa el oscurecimiento visual por scale + sombras */
+      }
+
+      .player-photo-wrapper {
+        overflow: hidden;
+      }
+
+      .player-main-photo {
+        height: 100%;
+      }
+    </style>
+
+    <!-- ============================================================
+         META OPEN GRAPH — URLs ABSOLUTAS para WhatsApp / Telegram
+         ============================================================ -->
+    <meta
+      name="description"
+      content="Herrero (Enrique Herrero Cuartango), central del Real Oviedo (1986/87 a 1987/88): 62 partidos, 2 goles. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta property="og:title" content="Herrero - Real Oviedo" />
+    <meta
+      property="og:description"
+      content="Herrero (Enrique Herrero Cuartango), central del Real Oviedo (1986/87 a 1987/88): 62 partidos, 2 goles. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta property="og:image" content="https://i.postimg.cc/8z0w3GMV/Herrero-PNG.png" />
+    <meta property="og:image:alt" content="Foto de Herrero - Real Oviedo" />
+    <meta
+      property="og:url"
+      content="https://taramunde.github.io/SangreCarbayona2/fichas/enrique-herrero-cuartango.html"
+    />
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Sangre Carbayona" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Herrero - Real Oviedo" />
+    <meta
+      name="twitter:description"
+      content="Herrero (Enrique Herrero Cuartango), central del Real Oviedo (1986/87 a 1987/88): 62 partidos, 2 goles. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta name="twitter:image" content="https://i.postimg.cc/8z0w3GMV/Herrero-PNG.png" />
+
+    <!-- ============================================================
+         CANONICAL: las fichas históricas con sufijo de temporada
+         (ej: alvaro-lemos-2024-25.html) tienen el mismo contenido que
+         la ficha sin sufijo del mismo jugador. Sin esta etiqueta,
+         Google las trataría como contenido duplicado. https://taramunde.github.io/SangreCarbayona2/fichas/enrique-herrero-cuartango.html
+         siempre apunta a la versión sin sufijo, tanto si esta página
+         ES esa versión canónica como si es una variante histórica.
+         ============================================================ -->
+    <link rel="canonical" href="https://taramunde.github.io/SangreCarbayona2/fichas/enrique-herrero-cuartango.html" />
+
+    <!-- Datos estructurados (JSON-LD) para resultados enriquecidos
+         de Google al buscar el nombre del jugador. El objeto completo
+         lo construye generador/generar.js (ver construirJsonLdPersona),
+         para poder omitir con seguridad los campos que no tengamos
+         confirmados en vez de dejarlos vacíos o inventados. -->
+    <script type="application/ld+json">
+      {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Enrique Herrero Cuartango",
+  "url": "https://taramunde.github.io/SangreCarbayona2/fichas/enrique-herrero-cuartango.html",
+  "image": "https://i.postimg.cc/8z0w3GMV/Herrero-PNG.png",
+  "jobTitle": "Central",
+  "birthDate": "1959-10-31",
+  "height": "1.86 m",
+  "nationality": "Española",
+  "birthPlace": {
+    "@type": "Place",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Miranda de Ebro",
+      "addressRegion": "Burgos"
+    }
+  },
+  "memberOf": {
+    "@type": "SportsTeam",
+    "name": "Real Oviedo",
+    "sport": "Fútbol"
+  }
+}
+    </script>
+
+    <link rel="preconnect" href="https://i.postimg.cc/8z0w3GMV/Herrero-PNG.png" />
+
+    <!-- Datos inyectados para que app.js funcione -->
+    <script>
+      window.PLAYER_DATA_STATIC = {
+        id: 'enrique-herrero-cuartango',
+        season: '1986-87',
+        nombre: 'Enrique Herrero Cuartango',
+        imagen: 'https://i.postimg.cc/8z0w3GMV/Herrero-PNG.png',
+        posicion: 'Central',
+        codigo: 'enrique-herrero-cuartango-1986-87',
+      };
+    </script>
+  </head>
+  <body>
+    <!-- Título real en el HTML servido, para que los buscadores lo vean
+         sin depender de que se ejecute el JavaScript: app.js reemplaza
+         todo el contenedor de la foto/nombre por su cuenta, así que aquí
+         no puede vivir el <h1> visible normal — se oculta visualmente
+         con .sr-only (sigue siendo legible por lectores de pantalla y
+         buscadores). -->
+    <h1 class="sr-only">
+      Enrique Herrero Cuartango — Ficha del Real Oviedo | Sangre Carbayona
+    </h1>
+
+    <!-- Header (Rutas con ../) -->
+    <header class="main-header" id="header-placeholder"></header>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+      <div class="search-container">
+        <form class="search-form">
+          <input
+            type="text"
+            data-i18n="buscar"
+            placeholder="Buscar en la web..."
+            aria-label="Buscar en la web"
+          />
+          <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <button class="close-search" id="closeSearch">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Player Hero -->
+    <section class="player-hero">
+      <div class="player-hero-bg"><div class="bg-pattern"></div></div>
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="../index.html" data-i18n="nav_inicio">Inicio</a
+          ><span>/</span> <a href="#" data-i18n="nav_equipo">Equipo</a><span>/</span>
+          <a href="../primer-equipo.html" data-i18n="nav_primer_equipo"
+            >Primer Equipo</a
+          ><span>/</span>
+          <span class="current">Enrique Herrero Cuartango</span>
+        </div>
+        <div class="player-hero-content" id="fichaJugadorContent"></div>
+      </div>
+    </section>
+
+    <!-- Stats Tabs -->
+    <section class="player-stats-section">
+      <div class="container">
+        <div class="stats-tabs">
+          <button
+            class="stats-tab active"
+            data-tab="Overview"
+            data-i18n="rendimiento"
+          >
+            Resumen
+          </button>
+          <button class="stats-tab" data-tab="Matches" data-i18n="partidos">
+            Partidos
+          </button>
+          <button class="stats-tab" data-tab="Career" data-i18n="historial">
+            Trayectoria
+          </button>
+        </div>
+        <div class="tab-content active" id="tabOverview"></div>
+        <div class="tab-content" id="tabMatches"></div>
+        <div class="tab-content" id="tabCareer"></div>
+      </div>
+    </section>
+
+    <!-- Lista ESTÁTICA de partidos (la escribe generador/generar.js a
+         partir de los datos). Está en el HTML servido para que Google la
+         lea sin ejecutar JavaScript y siga los enlaces a /partidos/. -->
+    <!-- Resumen ESTÁTICO en texto (lo escribe generador/generar.js).
+         Es contenido visible en el HTML servido: sin él, Google solo ve
+         una página casi vacía hasta ejecutar el JavaScript y suele
+         dejarla como "rastreada, actualmente sin indexar". -->
+    <section class="ficha-resumen-estatico">
+      <div class="container">
+        <div class="ficha-resumen-caja">
+          <h2><span data-en="Herrero (Enrique Herrero Cuartango) at Real Oviedo">Herrero (Enrique Herrero Cuartango) en el Real Oviedo</span></h2>
+          <p><span data-en="<strong>Enrique Herrero Cuartango</strong>, known as <strong>Herrero</strong>, was part of Real Oviedo's squad as centre back in 2 seasons (1986/87–1987/88). With the club: 62 matches, 2 goals. Born in Miranda de Ebro (Burgos) on October 31, 1959."><strong>Enrique Herrero Cuartango</strong>, conocido como <strong>Herrero</strong>, formó parte de la plantilla del Real Oviedo como central en 2 temporadas (1986/87 a 1987/88). Con el club suma 62 partidos, 2 goles. Nació en Miranda de Ebro (Burgos) el 31 de octubre de 1959.</span></p>
+          <p class="ficha-resumen-enlaces"><a href="../partidos/jugadores.html"><span data-en="All players and managers from A to Z">Todos los jugadores y entrenadores de la A a la Z</span></a> · <a href="../partidos/index.html"><span data-en="Real Oviedo results">Resultados del Real Oviedo</span></a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ficha-partidos-estaticos">
+      <div class="container">
+        <details>
+          <summary><span data-en="Matches by Enrique Herrero Cuartango with Real Oviedo (62)">Partidos de Enrique Herrero Cuartango con el Real Oviedo (62)</span></summary>
+          <ul>
+          <li><small data-en="22 May 1988">22 may 1988</small><a href="../partidos/ue-lleida-real-oviedo-1988-05-22.html">U.E. Lleida 1-0 Real Oviedo</a></li>
+          <li><small data-en="15 May 1988">15 may 1988</small><a href="../partidos/real-oviedo-cartagena-fc-1988-05-15.html">Real Oviedo 3-0 Cartagena F.C.</a></li>
+          <li><small data-en="27 Mar 1988">27 mar 1988</small><a href="../partidos/rc-recreativo-de-huelva-real-oviedo-1988-03-27.html">R.C. Recreativo de Huelva 1-0 Real Oviedo</a></li>
+          <li><small data-en="20 Mar 1988">20 mar 1988</small><a href="../partidos/real-oviedo-sestao-sport-club-1988-03-20.html">Real Oviedo 0-1 Sestao Sport Club</a></li>
+          <li><small data-en="13 Mar 1988">13 mar 1988</small><a href="../partidos/bilbao-athletic-real-oviedo-1988-03-13.html">Bilbao Athletic 2-0 Real Oviedo</a></li>
+          <li><small data-en="9 Mar 1988">9 mar 1988</small><a href="../partidos/real-oviedo-cd-castellon-1988-03-09.html">Real Oviedo 2-0 C.D. Castellón</a></li>
+          <li><small data-en="6 Mar 1988">6 mar 1988</small><a href="../partidos/barcelona-atletico-real-oviedo-1988-03-06.html">Barcelona Atlético 1-0 Real Oviedo</a></li>
+          <li><small data-en="28 Feb 1988">28 feb 1988</small><a href="../partidos/real-oviedo-racing-de-santander-1988-02-28.html">Real Oviedo 1-0 Racing de Santander</a></li>
+          <li><small data-en="21 Feb 1988">21 feb 1988</small><a href="../partidos/real-burgos-cf-real-oviedo-1988-02-21.html">Real Burgos C.F. 0-1 Real Oviedo</a></li>
+          <li><small data-en="14 Feb 1988">14 feb 1988</small><a href="../partidos/real-oviedo-cd-malaga-1988-02-14.html">Real Oviedo 3-3 C.D. Málaga</a></li>
+          <li><small data-en="10 Feb 1988">10 feb 1988</small><a href="../partidos/elche-cf-real-oviedo-1988-02-10.html">Elche C.F. 1-0 Real Oviedo</a></li>
+          <li><small data-en="7 Feb 1988">7 feb 1988</small><a href="../partidos/cd-tenerife-real-oviedo-1988-02-07.html">C.D. Tenerife 1-3 Real Oviedo</a></li>
+          <li><small data-en="31 Jan 1988">31 ene 1988</small><a href="../partidos/real-oviedo-castilla-cf-1988-01-31.html">Real Oviedo 0-1 Castilla C.F.</a></li>
+          <li><small data-en="24 Jan 1988">24 ene 1988</small><a href="../partidos/real-oviedo-ue-lleida-1988-01-24.html">Real Oviedo 3-0 U.E. Lleida</a></li>
+          <li><small data-en="17 Jan 1988">17 ene 1988</small><a href="../partidos/cartagena-fc-real-oviedo-1988-01-17.html">Cartagena F.C. 1-0 Real Oviedo</a></li>
+          <li><small data-en="10 Jan 1988">10 ene 1988</small><a href="../partidos/real-oviedo-ue-figueres-1988-01-10.html">Real Oviedo 1-0 U.E. Figueres</a></li>
+          <li><small data-en="3 Jan 1988">3 ene 1988</small><a href="../partidos/rayo-vallecano-real-oviedo-1988-01-03.html">Rayo Vallecano 1-2 Real Oviedo</a></li>
+          <li><small data-en="20 Dec 1987">20 dic 1987</small><a href="../partidos/real-oviedo-rc-deportivo-de-la-coruna-1987-12-20.html">Real Oviedo 1-1 R.C. Deportivo de La Coruña</a></li>
+          <li><small data-en="13 Dec 1987">13 dic 1987</small><a href="../partidos/granada-cf-real-oviedo-1987-12-13.html">Granada C.F. 2-4 Real Oviedo</a></li>
+          <li><small data-en="6 Dec 1987">6 dic 1987</small><a href="../partidos/real-oviedo-hercules-cf-1987-12-06.html">Real Oviedo 4-0 Hércules C.F.</a></li>
+          <li><small data-en="29 Nov 1987">29 nov 1987</small><a href="../partidos/xerez-cd-real-oviedo-1987-11-29.html">Xerez C.D. 0-1 Real Oviedo</a></li>
+          <li><small data-en="22 Nov 1987">22 nov 1987</small><a href="../partidos/real-oviedo-rc-recreativo-de-huelva-1987-11-22.html">Real Oviedo 5-2 R.C. Recreativo de Huelva</a></li>
+          <li><small data-en="8 Nov 1987">8 nov 1987</small><a href="../partidos/sestao-sport-club-real-oviedo-1987-11-08.html">Sestao Sport Club 0-2 Real Oviedo</a></li>
+          <li><small data-en="1 Nov 1987">1 nov 1987</small><a href="../partidos/real-oviedo-bilbao-athletic-1987-11-01.html">Real Oviedo 2-2 Bilbao Athletic</a></li>
+          <li><small data-en="20 Oct 1987">20 oct 1987</small><a href="../partidos/real-oviedo-sd-eibar-1987-10-20.html">Real Oviedo 5-0 S.D. Eibar</a></li>
+          <li><small data-en="19 Apr 1987">19 abr 1987</small><a href="../partidos/barcelona-atletico-real-oviedo-1987-04-19.html">Barcelona Atlético 2-0 Real Oviedo</a></li>
+          <li><small data-en="12 Apr 1987">12 abr 1987</small><a href="../partidos/real-oviedo-castilla-cf-1987-04-12.html">Real Oviedo 3-1 Castilla C.F.</a></li>
+          <li><small data-en="5 Apr 1987">5 abr 1987</small><a href="../partidos/elche-cf-real-oviedo-1987-04-05.html">Elche C.F. 2-0 Real Oviedo</a></li>
+          <li><small data-en="25 Mar 1987">25 mar 1987</small><a href="../partidos/real-oviedo-rayo-vallecano-1987-03-25.html">Real Oviedo 1-1 Rayo Vallecano</a></li>
+          <li><small data-en="22 Mar 1987">22 mar 1987</small><a href="../partidos/xerez-cd-real-oviedo-1987-03-22.html">Xerez C.D. 0-0 Real Oviedo</a></li>
+          <li><small data-en="15 Mar 1987">15 mar 1987</small><a href="../partidos/real-oviedo-rc-celta-de-vigo-1987-03-15.html">Real Oviedo 1-0 R.C. Celta de Vigo</a></li>
+          <li><small data-en="8 Mar 1987">8 mar 1987</small><a href="../partidos/valencia-cf-real-oviedo-1987-03-08.html">Valencia C.F. 4-1 Real Oviedo</a></li>
+          <li><small data-en="1 Mar 1987">1 mar 1987</small><a href="../partidos/real-oviedo-ue-figueres-1987-03-01.html">Real Oviedo 1-0 U.E. Figueres</a></li>
+          <li><small data-en="22 Feb 1987">22 feb 1987</small><a href="../partidos/cd-malaga-real-oviedo-1987-02-22.html">C.D. Málaga 2-3 Real Oviedo</a></li>
+          <li><small data-en="15 Feb 1987">15 feb 1987</small><a href="../partidos/real-oviedo-cd-logrones-1987-02-15.html">Real Oviedo 2-1 C.D. Logroñés</a></li>
+          <li><small data-en="8 Feb 1987">8 feb 1987</small><a href="../partidos/rc-recreativo-de-huelva-real-oviedo-1987-02-08.html">R.C. Recreativo de Huelva 2-0 Real Oviedo</a></li>
+          <li><small data-en="1 Feb 1987">1 feb 1987</small><a href="../partidos/real-oviedo-hercules-cf-1987-02-01.html">Real Oviedo 0-1 Hércules C.F.</a></li>
+          <li><small data-en="25 Jan 1987">25 ene 1987</small><a href="../partidos/rc-deportivo-de-la-coruna-real-oviedo-1987-01-25.html">R.C. Deportivo de La Coruña 1-1 Real Oviedo</a></li>
+          <li><small data-en="17 Jan 1987">17 ene 1987</small><a href="../partidos/castilla-cf-real-oviedo-1987-01-17.html">Castilla C.F. 1-0 Real Oviedo</a></li>
+          <li><small data-en="11 Jan 1987">11 ene 1987</small><a href="../partidos/real-oviedo-cartagena-fc-1987-01-11.html">Real Oviedo 4-0 Cartagena F.C.</a></li>
+          <li><small data-en="4 Jan 1987">4 ene 1987</small><a href="../partidos/cd-castellon-real-oviedo-1987-01-04.html">C.D. Castellón 1-1 Real Oviedo</a></li>
+          <li><small data-en="28 Dec 1986">28 dic 1986</small><a href="../partidos/real-oviedo-barcelona-atletico-1986-12-28.html">Real Oviedo 0-1 Barcelona Atlético</a></li>
+          <li><small data-en="21 Dec 1986">21 dic 1986</small><a href="../partidos/sestao-sport-club-real-oviedo-1986-12-21.html">Sestao Sport Club 1-0 Real Oviedo</a></li>
+          <li><small data-en="14 Dec 1986">14 dic 1986</small><a href="../partidos/real-oviedo-elche-cf-1986-12-14.html">Real Oviedo 0-0 Elche C.F.</a></li>
+          <li><small data-en="7 Dec 1986">7 dic 1986</small><a href="../partidos/rayo-vallecano-real-oviedo-1986-12-07.html">Rayo Vallecano 0-0 Real Oviedo</a></li>
+          <li><small data-en="23 Nov 1986">23 nov 1986</small><a href="../partidos/real-oviedo-xerez-cd-1986-11-23.html">Real Oviedo 1-1 Xerez C.D.</a></li>
+          <li><small data-en="16 Nov 1986">16 nov 1986</small><a href="../partidos/rc-celta-de-vigo-real-oviedo-1986-11-16.html">R.C. Celta de Vigo 3-1 Real Oviedo</a></li>
+          <li><small data-en="9 Nov 1986">9 nov 1986</small><a href="../partidos/real-oviedo-valencia-cf-1986-11-09.html">Real Oviedo 0-2 Valencia C.F.</a></li>
+          <li><small data-en="2 Nov 1986">2 nov 1986</small><a href="../partidos/ue-figueres-real-oviedo-1986-11-02.html">U.E. Figueres 3-1 Real Oviedo</a></li>
+          <li><small data-en="26 Oct 1986">26 oct 1986</small><a href="../partidos/real-oviedo-cd-malaga-1986-10-26.html">Real Oviedo 1-0 C.D. Málaga</a></li>
+          <li><small data-en="22 Oct 1986">22 oct 1986</small><a href="../partidos/ud-las-palmas-atletico-real-oviedo-1986-10-22.html">U.D. Las Palmas Atlético 1-0 Real Oviedo</a></li>
+          <li><small data-en="19 Oct 1986">19 oct 1986</small><a href="../partidos/cd-logrones-real-oviedo-1986-10-19.html">C.D. Logroñés 2-0 Real Oviedo</a></li>
+          <li><small data-en="12 Oct 1986">12 oct 1986</small><a href="../partidos/real-oviedo-rc-recreativo-de-huelva-1986-10-12.html">Real Oviedo 2-1 R.C. Recreativo de Huelva</a></li>
+          <li><small data-en="8 Oct 1986">8 oct 1986</small><a href="../partidos/hercules-cf-real-oviedo-1986-10-08.html">Hércules C.F. 4-0 Real Oviedo</a></li>
+          <li><small data-en="4 Oct 1986">4 oct 1986</small><a href="../partidos/real-oviedo-rc-deportivo-de-la-coruna-1986-10-04.html">Real Oviedo 3-1 R.C. Deportivo de La Coruña</a></li>
+          <li><small data-en="1 Oct 1986">1 oct 1986</small><a href="../partidos/rayo-cantabria-real-oviedo-1986-10-01.html">Rayo Cantabria 0-1 Real Oviedo</a></li>
+          <li><small data-en="28 Sep 1986">28 sep 1986</small><a href="../partidos/real-oviedo-castilla-cf-1986-09-28.html">Real Oviedo 1-1 Castilla C.F.</a></li>
+          <li><small data-en="21 Sep 1986">21 sep 1986</small><a href="../partidos/cartagena-fc-real-oviedo-1986-09-21.html">Cartagena F.C. 3-3 Real Oviedo</a></li>
+          <li><small data-en="17 Sep 1986">17 sep 1986</small><a href="../partidos/caudal-deportivo-real-oviedo-1986-09-17.html">Caudal Deportivo 0-1 Real Oviedo</a></li>
+          <li><small data-en="14 Sep 1986">14 sep 1986</small><a href="../partidos/real-oviedo-cd-castellon-1986-09-14.html">Real Oviedo 2-1 C.D. Castellón</a></li>
+          <li><small data-en="6 Sep 1986">6 sep 1986</small><a href="../partidos/real-oviedo-sestao-sport-club-1986-09-06.html">Real Oviedo 0-3 Sestao Sport Club</a></li>
+          <li><small data-en="31 Aug 1986">31 ago 1986</small><a href="../partidos/bilbao-athletic-real-oviedo-1986-08-31.html">Bilbao Athletic 2-2 Real Oviedo</a></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer" id="footer-placeholder"></footer>
+
+    <!-- Scripts (Rutas con ../) -->
+    <script src="../js/i18n.js?nocache=20261231v1"></script>
+    <script src="../js/data-club.js?nocache=20261231v1"></script>
+    <script src="../js/data-jugadores.js?nocache=20261231v1"></script>
+    <script src="../js/busqueda.js?nocache=20261231v1"></script>
+    <script src="../js/data-temporada-actual.js?nocache=20261231v1"></script>
+    <script src="../js/data-historico.js?nocache=20261231v1"></script>
+    <script src="../js/data-utils.js?nocache=20261231v1"></script>
+    <script src="../js/data-indice-partidos.js?nocache=20261231v1"></script>
+    <script src="../js/data-resumenes.js?nocache=20261231v1"></script>
+    <script src="../js/app.js?nocache=20261231v1"></script>
+    <script src="../js/script.js?nocache=20261231v1"></script>
+    <script src="../js/main.js?nocache=20261231v1"></script>
+  </body>
+</html>
