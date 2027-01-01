@@ -1110,6 +1110,36 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'img/jugadores/Narvaez.webp',
   },
 
+  'manuel-noval-sanchez': {
+    nombre: 'Manuel',
+    apellidos: 'Noval Sánchez',
+    nombreCompleto: 'Manuel Noval Sánchez',
+    apodo: 'Noval',
+    posicion: 'Portero',
+    posicionCorta: 'PO',
+    altura: null,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Pola de Siero',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1965-01-01',
+    imagen: 'https://i.postimg.cc/2yzzT8Gm/Noval.webp',
+  },
+
+  'roberto-orlando-vazquez-artime': {
+    nombre: 'Roberto Orlando',
+    apellidos: 'Vázquez Artime',
+    nombreCompleto: 'Roberto Orlando Vázquez Artime',
+    apodo: 'Orlando',
+    posicion: 'Portero',
+    posicionCorta: 'PO',
+    altura: null,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Gijón',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1963-02-02',
+    imagen: 'https://i.postimg.cc/vZSZvnNd/Orlando-2-PNG.png',
+  },
+
   'orlando-quintana-garcia': {
     nombre: 'Orlando',
     apellidos: 'Quintana García',
@@ -2186,6 +2216,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/sfwXdb8x/Bravo-PNG.webp',
   },
 
+  'alejandro-gustavo-camano-tolosa': {
+    nombre: 'Alejandro Gustavo',
+    apellidos: 'Camaño Tolosa',
+    nombreCompleto: 'Alejandro Gustavo Camaño Tolosa',
+    apodo: 'Camaño',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: 1.78,
+    nacionalidad: ['Argentina'],
+    lugarNacimiento: 'Mar del Plata',
+    provinciaNacimiento: 'Buenos Aires',
+    fechaNacimiento: '1959-03-03',
+    imagen: 'https://i.postimg.cc/D0t4SR2y/Cama-o-PNG.png',
+  },
+
   'ivan-menendez-candela': {
     nombre: 'Iván',
     apellidos: 'Menéndez Candela',
@@ -2244,6 +2289,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Cáceres',
     fechaNacimiento: '1998-04-30',
     imagen: 'https://i.postimg.cc/SNHmm4GS/Carlos-Isaac-PNG.webp',
+  },
+
+  'carlos-mario-alvarez-garcia': {
+    nombre: 'Carlos Mario',
+    apellidos: 'Álvarez García',
+    nombreCompleto: 'Carlos Mario Álvarez García',
+    apodo: 'Carlos Mario',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: null,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Oviedo',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1966-03-18',
+    imagen: 'https://i.postimg.cc/3rDq8xvP/Carlos-Mario-PNG.png',
   },
 
   'carlos-martinez-diez': {
@@ -2636,6 +2696,21 @@ CLUB_DATA.jugadoresMaestro = {
     },
   },
 
+  'rafael-gonzalez-cruz': {
+    nombre: 'Rafael',
+    apellidos: 'González Cruz',
+    nombreCompleto: 'Rafael González Cruz',
+    apodo: 'Cruz',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: 1.82,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'San Sebastián',
+    provinciaNacimiento: 'Guipúzcoa',
+    fechaNacimiento: '1963-07-19',
+    imagen: 'https://i.postimg.cc/GpY7MmNf/Cruz-PNG.png',
+  },
+
   'daniel-bautista-pina': {
     nombre: 'Daniel',
     apellidos: 'Bautista Pina',
@@ -2921,6 +2996,21 @@ CLUB_DATA.jugadoresMaestro = {
         },
       ],
     },
+  },
+
+  'jose-miguel-del-riego-villaverde': {
+    nombre: 'José Miguel',
+    apellidos: 'del Riego Villaverde',
+    nombreCompleto: 'José Miguel del Riego Villaverde',
+    apodo: 'Del Riego',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: 1.79,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Gijón',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1961-06-21',
+    imagen: 'https://i.postimg.cc/fRspgQk1/Del-Riego-1981-PNG.png',
   },
 
   'diego-barcena-alvarez': {
@@ -3527,6 +3617,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Vizcaya',
     fechaNacimiento: '1979-07-01',
     imagen: 'https://i.postimg.cc/1RHHx5sF/Iker-Lasarte-PNG.webp',
+  },
+
+  'ignacio-marigil-echevarria': {
+    nombre: 'Ignacio',
+    apellidos: 'Marigil Echevarría',
+    nombreCompleto: 'Ignacio Marigil Echevarría',
+    apodo: 'Iñaqui Marigil',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: 1.75,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'San Sebastián',
+    provinciaNacimiento: 'Guipúzcoa',
+    fechaNacimiento: '1964-03-25',
+    imagen: 'https://i.postimg.cc/9MYxhNct/I-aki-Marigil.png',
   },
 
   'ivan-casquero-cosio': {
@@ -4662,6 +4767,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/Gmh3MKzY/Mateo-Corbo-PNG.webp',
   },
 
+  'oscar-alberto-meneses-roa': {
+    nombre: 'Óscar Alberto',
+    apellidos: 'Meneses Roa',
+    nombreCompleto: 'Óscar Alberto Meneses Roa',
+    apodo: 'Meneses',
+    posicion: 'Defensa',
+    posicionCorta: 'DC',
+    altura: 1.8,
+    nacionalidad: ['Chilena'],
+    lugarNacimiento: 'Santiago de Chile',
+    provinciaNacimiento: 'Región Metropolitana de Santiago de Chile',
+    fechaNacimiento: '1961-03-07',
+    imagen: 'https://i.postimg.cc/R06DJZ0y/Meneses-PNG.png',
+  },
+
   'juan-andres-merino-barrero': {
     nombre: 'Juan Andrés',
     apellidos: 'Merino Barrero',
@@ -5240,6 +5360,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Valencia',
     fechaNacimiento: '1992-12-05',
     imagen: 'https://i.postimg.cc/yN4Q1Q53/Pomares-PNG.webp',
+  },
+
+  'jose-luis-prados-ramirez': {
+    nombre: 'José Luis',
+    apellidos: 'Prados Ramírez',
+    nombreCompleto: 'José Luis Prados Ramírez',
+    apodo: 'Prados',
+    posicion: 'Defensa',
+    posicionCorta: 'LD',
+    altura: 1.8,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Logroño',
+    provinciaNacimiento: 'La Rioja',
+    fechaNacimiento: '1955-03-01',
+    imagen: 'https://i.postimg.cc/RFFgmjGF/Prados-PNG.png',
   },
 
   'alejandro-prendes-reina': {
@@ -6610,6 +6745,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'img/jugadores/Anibal.webp',
   },
 
+  'jose-antonio-alonso-arias': {
+    nombre: 'José Antonio',
+    apellidos: 'Alonso Arias',
+    nombreCompleto: 'José Antonio Alonso Arias',
+    apodo: 'Arias',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: 1.7,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'La Torre',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1961-11-12',
+    imagen: 'https://i.postimg.cc/rsXNRsyW/Arias-PNG.png',
+  },
+
   'armando-barbon-rodriguez': {
     nombre: 'Armando',
     apellidos: 'Barbón Rodríguez',
@@ -7119,6 +7269,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.ibb.co/WNX46BWV/Capelete-PNG.webp',
   },
 
+  'jose-luis-garcia-cardeno': {
+    nombre: 'José Luis',
+    apellidos: 'García Cárdeno',
+    nombreCompleto: 'José Luis García Cárdeno',
+    apodo: 'Cárdeno',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: 1.75,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Madrid',
+    provinciaNacimiento: 'Madrid',
+    fechaNacimiento: '1960-08-16',
+    imagen: 'https://i.postimg.cc/5thYgPth/C%C3%A1rdeno_PNG.png',
+  },
+
   'carlos-maria-de-pena-bonino': {
     nombre: 'Carlos María',
     apellidos: 'de Pena Bonino',
@@ -7474,6 +7639,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '1992-02-22',
     imagen: 'https://i.ibb.co/w36fbzB/Coutado-PNG.webp',
+  },
+
+  'fernando-agueria-cueva': {
+    nombre: 'Fernando',
+    apellidos: 'Agüeria Cueva',
+    nombreCompleto: 'Fernando Agüeria Cueva',
+    apodo: 'Cueva',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: null,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Avilés',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1962-10-16',
+    imagen: 'https://i.postimg.cc/PqQ89NDJ/Cueva-PNG.png',
   },
 
   'antonio-jose-gonzalez-garcia': {
@@ -10076,6 +10256,36 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/3N6DF6QK/Mario-Prieto-PNG.webp',
   },
 
+  'carlos-merayo-delgado': {
+    nombre: 'Carlos',
+    apellidos: 'Merayo Delgado',
+    nombreCompleto: 'Carlos Merayo Delgado',
+    apodo: 'Merayo',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: 1.7,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Baracaldo',
+    provinciaNacimiento: 'Vizcaya',
+    fechaNacimiento: '1960-05-27',
+    imagen: 'https://i.postimg.cc/8czLMrJ9/Merayo-PNG.png',
+    seleccion: {
+      pais: 'España',
+      bandera: 'https://flagcdn.com/16x12/es.webp',
+      datos: [
+        {
+          categoria: 'U20',
+          partidos: 1,
+          goles: 0,
+          asistencias: 0,
+          minutos: 0,
+          amarillas: 90,
+          rojas: 0,
+        },
+      ],
+    },
+  },
+
   'miguel-alfonso-herrero-javaloyas': {
     nombre: 'Miguel Alfonso',
     apellidos: 'Herrero Javaloyas',
@@ -10885,6 +11095,21 @@ CLUB_DATA.jugadoresMaestro = {
     },
   },
 
+  'enrique-marigil-echevarria': {
+    nombre: 'Enrique',
+    apellidos: 'Marigil Echevarría',
+    nombreCompleto: 'Enrique Marigil Echevarría',
+    apodo: 'Quique Marigil',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: 1.76,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'San Sebastián',
+    provinciaNacimiento: 'Guipúzcoa',
+    fechaNacimiento: '1961-06-27',
+    imagen: 'https://i.postimg.cc/bYmx8L4h/Quique-Marigil-PNG.png',
+  },
+
   'jose-antonio-quiroga-fernandez': {
     nombre: 'José Antonio',
     apellidos: 'Quiroga Fernández',
@@ -11611,6 +11836,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.postimg.cc/V6J7fxgw/Valdera-PNG.webp',
   },
 
+  'gino-alberto-valentini-cuadra': {
+    nombre: 'Gino Alberto',
+    apellidos: 'Valentini Cuadra',
+    nombreCompleto: 'Gino Alberto Valentini Cuadra',
+    apodo: 'Valentini',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: null,
+    nacionalidad: ['Chilena'],
+    lugarNacimiento: 'Santiago de Chile',
+    provinciaNacimiento: 'Región Metropolitana de Santiago de Chile',
+    fechaNacimiento: '1958-10-10',
+    imagen: 'https://i.postimg.cc/2S5JmwNz/Valentini-PNG.png',
+  },
+
   'victor-blanco-sanchez': {
     nombre: 'Víctor',
     apellidos: 'Blanco Sánchez',
@@ -12255,6 +12495,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.ibb.co/HTqt71wp/Borja-Rubiato-PNG.webp',
   },
 
+  'pedro-pablo-braojos-de-santiago': {
+    nombre: 'Pedro Pablo',
+    apellidos: 'Braojos de Santiago',
+    nombreCompleto: 'Pedro Pablo Braojos de Santiago',
+    apodo: 'Braojos',
+    posicion: 'Delantero',
+    posicionCorta: 'ED',
+    altura: 1.82,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Toledo',
+    provinciaNacimiento: 'Toledo',
+    fechaNacimiento: '1957-01-08',
+    imagen: 'https://i.postimg.cc/mDqMKqLS/Braojos_PNG.png',
+  },
+
   'bruno-filipe-alves-ferreiro': {
     nombre: 'Bruno Filipe',
     apellidos: 'Alves Ferreiro',
@@ -12517,6 +12772,21 @@ CLUB_DATA.jugadoresMaestro = {
         },
       ],
     },
+  },
+
+  'jose-corsino-cuervo-arias': {
+    nombre: 'José Corsino',
+    apellidos: 'Cuervo Arias',
+    nombreCompleto: 'José Corsino Cuervo Arias',
+    apodo: 'Corsino',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: null,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Verdicio',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1963-01-10',
+    imagen: 'https://i.postimg.cc/PxTzdjds/Corsino-PNG.png',
   },
 
   'jose-dario-aliaga-ballesteros': {
@@ -13681,6 +13951,23 @@ CLUB_DATA.jugadoresMaestro = {
     },
   },
 
+  'cristobal-lope-acosta-lorenzo': {
+    nombre: 'Cristóbal',
+    apellidos: 'Lope Acosta Lorenzo',
+    nombreCompleto: 'Cristóbal Lope Acosta Lorenzo',
+    apodo: 'Lope Acosta',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: 1.72,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Tazacorte',
+    provinciaNacimiento: 'Santa Cruz de Tenerife',
+    fechaNacimiento: '1958-10-25',
+    imagen: 'https://i.postimg.cc/ncXSjb9n/Lope_Acosta_PNG.png',
+    fallecido: true,
+    fechaFallecimiento: '2021-04-08',
+  },
+
   'francisco-lopez-lopez': {
     nombre: 'Francisco',
     apellidos: 'López López',
@@ -14021,6 +14308,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'img/jugadores/VictorMingo.webp',
   },
 
+  'jesus-miranda-martinez': {
+    nombre: 'Jesús',
+    apellidos: 'Miranda Martínez',
+    nombreCompleto: 'Jesús Miranda Martínez',
+    apodo: 'Miranda',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: null,
+    nacionalidad: ['Alemana', 'Española'],
+    lugarNacimiento: 'Essen',
+    provinciaNacimiento: 'Renania del Norte - Westfalia',
+    fechaNacimiento: '1966-04-05',
+    imagen: 'https://i.postimg.cc/Nfv4vmsb/Miranda-PNG.png',
+  },
+
   'moises-suarez-perez': {
     nombre: 'Moisés',
     apellidos: 'Suárez Pérez',
@@ -14298,6 +14600,21 @@ CLUB_DATA.jugadoresMaestro = {
         },
       ],
     },
+  },
+
+  'jose-antonio-ballina-aviles': {
+    nombre: 'José Antonio',
+    apellidos: 'Ballina Avilés',
+    nombreCompleto: 'José Antonio Ballina Avilés',
+    apodo: 'Nené Ballina',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: 1.8,
+    nacionalidad: ['Ecuatoguineana', 'Española'],
+    lugarNacimiento: 'Santa Isabel',
+    provinciaNacimiento: 'Fernando Poo',
+    fechaNacimiento: '1964-04-29',
+    imagen: 'https://i.postimg.cc/RC6MGKr3/Nen%C3%A9_Ballina_PNG.png',
   },
 
   'samuel-obeng-gyabaa': {
@@ -14836,6 +15153,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'img/jugadores/RubenSuarez.webp',
   },
 
+  'eliseo-salamanca-franco': {
+    nombre: 'Eliseo',
+    apellidos: 'Salamanca Franco',
+    nombreCompleto: 'Eliseo Salamanca Franco',
+    apodo: 'Salamanca',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: 1.82,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Madrid',
+    provinciaNacimiento: 'Madrid',
+    fechaNacimiento: '1953-04-03',
+    imagen: 'https://i.postimg.cc/xCxZh7TX/Salamanca_PNG.png',
+  },
+
   'daniel-sandoval-fernandez': {
     nombre: 'Daniel',
     apellidos: 'Sandoval Fernández',
@@ -14897,6 +15229,21 @@ CLUB_DATA.jugadoresMaestro = {
         },
       ],
     },
+  },
+
+  'santiago-llorente-galvez': {
+    nombre: 'Santiago',
+    apellidos: 'Llorente Gálvez',
+    nombreCompleto: 'Santiago Llorente Gálvez',
+    apodo: 'Santi',
+    posicion: 'Delantero',
+    posicionCorta: 'EI',
+    altura: 1.68,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Málaga',
+    provinciaNacimiento: 'Málaga',
+    fechaNacimiento: '1956-05-29',
+    imagen: 'https://i.postimg.cc/cL1Ptgsy/Santi-PNG.png',
   },
 
   'santiago-miguelez-sanchez': {
@@ -15290,6 +15637,21 @@ CLUB_DATA.jugadoresMaestro = {
         },
       ],
     },
+  },
+
+  'jose-antonio-velazquez-garcia': {
+    nombre: 'José Antonio',
+    apellidos: 'Velázquez García',
+    nombreCompleto: 'José Antonio Velázquez García',
+    apodo: 'Velázquez',
+    posicion: 'Delantero',
+    posicionCorta: 'DL',
+    altura: 1.69,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Salas',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1963-06-01',
+    imagen: 'https://i.postimg.cc/5NTB6vfm/Vel-zquez-PNG.png',
   },
 
   'edgar-yoel-barcenas-herrera': {

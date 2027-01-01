@@ -181,6 +181,7 @@ const COMPETICIONES_BASE = [
   'Copa R.F.E.F.',
   'Copa de la U.E.F.A.',
   'Copa de la Liga',
+  'Copa de la Liga de Segunda División',
 ];
 
 // Tarjetas: un solo desplegable que cubre todos los casos de app.js.

@@ -170,6 +170,8 @@ CLUB_DATA.campos = [
   { id: 'el-almarjal', nombres: [{ nombre: "Estadio de El Almarjal" }], ciudad: 'Cartagena', provincia: 'Murcia', lat: 37.6075, lon: -0.9845, aprox: true, desaparecido: true },
   { id: 'javier-marquina', nombres: [{ nombre: "Campo Javier Marquina" }], ciudad: 'El Grao (Castellón de la Plana)', provincia: 'Castellón', lat: 39.9735, lon: 0.0135, aprox: true },
   { id: 'ciudad-deportiva-real-zaragoza', nombres: [{ nombre: "Ciudad Deportiva del Real Zaragoza" }], ciudad: 'Cuarte de Huerva', provincia: 'Zaragoza', lat: 41.594625, lon: -0.94899722 },
+  { id: 'los-carmenes-antiguo', nombres: [{ nombre: "Estadio de Los Cármenes" }], ciudad: 'Granada', provincia: 'Granada', lat: 37.1773, lon: -3.5986, aprox: true, desaparecido: true },
+  { id: 'empetrol-puertollano', nombres: [{ nombre: "Campo de Deportes Empetrol" }], ciudad: 'Puertollano', provincia: 'Ciudad Real', lat: 38.6871, lon: -4.1073, aprox: true },
   { id: 'mini-estadi', nombres: [{ nombre: "Mini Estadi" }], ciudad: 'Barcelona', provincia: 'Barcelona', lat: 41.3783, lon: 2.1186, aprox: true },
   { id: 'rcde-stadium', nombres: [{ nombre: "RCDE Stadium" }], ciudad: 'Cornellá de Llobregat', provincia: 'Barcelona', lat: 41.34786, lon: 2.07646 },
   { id: 'montjuic', nombres: [{ nombre: "Estadi Olímpic Lluís Companys" }], ciudad: 'Barcelona', provincia: 'Barcelona', lat: 41.36472, lon: 2.15556 },
@@ -395,6 +397,10 @@ CLUB_DATA.camposClubes = {
   'U.C.A.M. Murcia': 'la-condomina',
   'Lorca F.C.': 'artes-carrasco',
   'Lorca C.F.': 'san-jose-lorca',
+  'C.F. Lorca Deportiva': 'san-jose-lorca',
+  'C.F. Calvo Sotelo': 'empetrol-puertollano',
+  'Deportivo Turón': 'hermanos-antuna',
+  'Atlético Madrileño': 'vicente-calderon',
   'C.P. Mérida': 'estadio-romano',
   'Hércules C.F.': 'jose-rico-perez',
   'C.F. Atlético Ciudad': 'artes-carrasco',
@@ -445,6 +451,11 @@ CLUB_DATA.camposComunidades = {
 };
 
 CLUB_DATA.camposExcepciones = {
+  '1984-11-18': { campo: 'el-almarjal', nota: 'El Cartagena jugaba en El Almarjal (el Cartagonova se abrió en 1988).' },
+  '1985-01-14': { campo: 'san-mames-antiguo', nota: 'El Bilbao Athletic jugó este partido en San Mamés.' },
+  '1985-01-26': { campo: 'ciudad-deportiva-real-madrid', nota: 'El Castilla jugó este partido en la Ciudad Deportiva del Real Madrid (Paseo de la Castellana, 259), demolida en 2004.' },
+  '1985-04-07': { campo: 'los-carmenes-antiguo', nota: 'El Granada jugaba en el antiguo Los Cármenes (el nuevo se abrió en 1995).' },
+  '1985-05-30': { campo: 'san-mames-antiguo', nota: 'El Bilbao Athletic jugó este partido en San Mamés.' },
   '1985-09-18': { campo: 'el-molinon', nota: 'El Sporting de Gijón Atlético jugó este partido en El Molinón.' },
   '1985-10-06': { campo: 'ciudad-deportiva-real-zaragoza', nota: 'El Deportivo Aragón jugó este partido en la Ciudad Deportiva del Real Zaragoza (carretera de Valencia, km 8).' },
   '1985-12-01': { campo: 'el-almarjal', nota: 'El Cartagena jugaba en El Almarjal (el Cartagonova se abrió en 1988).' },

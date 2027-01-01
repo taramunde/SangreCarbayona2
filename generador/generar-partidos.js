@@ -241,6 +241,7 @@ function idLigasYCopas(competicion) {
   if (c === 'Promoción de Permanencia') return 'promocion-permanencia';
   if (c === 'Copa de la U.E.F.A.') return 'copa-uefa';
   if (c === 'Copa de la Liga') return 'copa-de-la-liga';
+  if (c === 'Copa de la Liga de Segunda División') return 'copa-de-la-liga-segunda';
   return null;
 }
 

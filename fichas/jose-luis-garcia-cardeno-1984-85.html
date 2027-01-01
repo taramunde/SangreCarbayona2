@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cárdeno (José Luis García Cárdeno) – Mediocentro del Real Oviedo | Sangre Carbayona</title>
+
+    <!-- Rutas ajustadas con ../ para salir de la carpeta fichas -->
+    <link
+      rel="icon"
+      type="image/webp"
+      href="../img/varios/LogoSangreCarbayona.webp"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/ficha-jugador-styles.css" />
+    <link rel="stylesheet" href="../css/partidos.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Ajuste uniforme de fotos de jugadores -->
+    <style>
+      .player-main-photo,
+      .squad-image img,
+      .player-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 15%;
+        filter: brightness(1.08) contrast(0.95); /* compensa el oscurecimiento visual por scale + sombras */
+      }
+
+      .player-photo-wrapper {
+        overflow: hidden;
+      }
+
+      .player-main-photo {
+        height: 100%;
+      }
+    </style>
+
+    <!-- ============================================================
+         META OPEN GRAPH — URLs ABSOLUTAS para WhatsApp / Telegram
+         ============================================================ -->
+    <meta
+      name="description"
+      content="Cárdeno (José Luis García Cárdeno), mediocentro del Real Oviedo (1984/85): 29 partidos, 2 goles. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta property="og:title" content="Cárdeno - Real Oviedo" />
+    <meta
+      property="og:description"
+      content="Cárdeno (José Luis García Cárdeno), mediocentro del Real Oviedo (1984/85): 29 partidos, 2 goles. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta property="og:image" content="https://i.postimg.cc/5thYgPth/C%25C3%25A1rdeno_PNG.png" />
+    <meta property="og:image:alt" content="Foto de Cárdeno - Real Oviedo" />
+    <meta
+      property="og:url"
+      content="https://taramunde.github.io/SangreCarbayona2/fichas/jose-luis-garcia-cardeno.html"
+    />
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Sangre Carbayona" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Cárdeno - Real Oviedo" />
+    <meta
+      name="twitter:description"
+      content="Cárdeno (José Luis García Cárdeno), mediocentro del Real Oviedo (1984/85): 29 partidos, 2 goles. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta name="twitter:image" content="https://i.postimg.cc/5thYgPth/C%25C3%25A1rdeno_PNG.png" />
+
+    <!-- ============================================================
+         CANONICAL: las fichas históricas con sufijo de temporada
+         (ej: alvaro-lemos-2024-25.html) tienen el mismo contenido que
+         la ficha sin sufijo del mismo jugador. Sin esta etiqueta,
+         Google las trataría como contenido duplicado. https://taramunde.github.io/SangreCarbayona2/fichas/jose-luis-garcia-cardeno.html
+         siempre apunta a la versión sin sufijo, tanto si esta página
+         ES esa versión canónica como si es una variante histórica.
+         ============================================================ -->
+    <link rel="canonical" href="https://taramunde.github.io/SangreCarbayona2/fichas/jose-luis-garcia-cardeno.html" />
+
+    <!-- Datos estructurados (JSON-LD) para resultados enriquecidos
+         de Google al buscar el nombre del jugador. El objeto completo
+         lo construye generador/generar.js (ver construirJsonLdPersona),
+         para poder omitir con seguridad los campos que no tengamos
+         confirmados en vez de dejarlos vacíos o inventados. -->
+    <script type="application/ld+json">
+      {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "José Luis García Cárdeno",
+  "url": "https://taramunde.github.io/SangreCarbayona2/fichas/jose-luis-garcia-cardeno.html",
+  "image": "https://i.postimg.cc/5thYgPth/C%25C3%25A1rdeno_PNG.png",
+  "jobTitle": "Mediocentro",
+  "birthDate": "1960-08-16",
+  "height": "1.75 m",
+  "nationality": "Española",
+  "birthPlace": {
+    "@type": "Place",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Madrid"
+    }
+  },
+  "memberOf": {
+    "@type": "SportsTeam",
+    "name": "Real Oviedo",
+    "sport": "Fútbol"
+  }
+}
+    </script>
+
+    <link rel="preconnect" href="https://i.postimg.cc/5thYgPth/C%25C3%25A1rdeno_PNG.png" />
+
+    <!-- Datos inyectados para que app.js funcione -->
+    <script>
+      window.PLAYER_DATA_STATIC = {
+        id: 'jose-luis-garcia-cardeno',
+        season: '1984-85',
+        nombre: 'José Luis García Cárdeno',
+        imagen: 'https://i.postimg.cc/5thYgPth/C%25C3%25A1rdeno_PNG.png',
+        posicion: 'Mediocentro',
+        codigo: 'jose-luis-garcia-cardeno-1984-85',
+      };
+    </script>
+  </head>
+  <body>
+    <!-- Título real en el HTML servido, para que los buscadores lo vean
+         sin depender de que se ejecute el JavaScript: app.js reemplaza
+         todo el contenedor de la foto/nombre por su cuenta, así que aquí
+         no puede vivir el <h1> visible normal — se oculta visualmente
+         con .sr-only (sigue siendo legible por lectores de pantalla y
+         buscadores). -->
+    <h1 class="sr-only">
+      José Luis García Cárdeno — Ficha del Real Oviedo | Sangre Carbayona
+    </h1>
+
+    <!-- Header (Rutas con ../) -->
+    <header class="main-header" id="header-placeholder"></header>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+      <div class="search-container">
+        <form class="search-form">
+          <input
+            type="text"
+            data-i18n="buscar"
+            placeholder="Buscar en la web..."
+            aria-label="Buscar en la web"
+          />
+          <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <button class="close-search" id="closeSearch">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Player Hero -->
+    <section class="player-hero">
+      <div class="player-hero-bg"><div class="bg-pattern"></div></div>
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="../index.html" data-i18n="nav_inicio">Inicio</a
+          ><span>/</span> <a href="#" data-i18n="nav_equipo">Equipo</a><span>/</span>
+          <a href="../primer-equipo.html" data-i18n="nav_primer_equipo"
+            >Primer Equipo</a
+          ><span>/</span>
+          <span class="current">José Luis García Cárdeno</span>
+        </div>
+        <div class="player-hero-content" id="fichaJugadorContent"></div>
+      </div>
+    </section>
+
+    <!-- Stats Tabs -->
+    <section class="player-stats-section">
+      <div class="container">
+        <div class="stats-tabs">
+          <button
+            class="stats-tab active"
+            data-tab="Overview"
+            data-i18n="rendimiento"
+          >
+            Resumen
+          </button>
+          <button class="stats-tab" data-tab="Matches" data-i18n="partidos">
+            Partidos
+          </button>
+          <button class="stats-tab" data-tab="Career" data-i18n="historial">
+            Trayectoria
+          </button>
+        </div>
+        <div class="tab-content active" id="tabOverview"></div>
+        <div class="tab-content" id="tabMatches"></div>
+        <div class="tab-content" id="tabCareer"></div>
+      </div>
+    </section>
+
+    <!-- Lista ESTÁTICA de partidos (la escribe generador/generar.js a
+         partir de los datos). Está en el HTML servido para que Google la
+         lea sin ejecutar JavaScript y siga los enlaces a /partidos/. -->
+    <!-- Resumen ESTÁTICO en texto (lo escribe generador/generar.js).
+         Es contenido visible en el HTML servido: sin él, Google solo ve
+         una página casi vacía hasta ejecutar el JavaScript y suele
+         dejarla como "rastreada, actualmente sin indexar". -->
+    <section class="ficha-resumen-estatico">
+      <div class="container">
+        <div class="ficha-resumen-caja">
+          <h2><span data-en="Cárdeno (José Luis García Cárdeno) at Real Oviedo">Cárdeno (José Luis García Cárdeno) en el Real Oviedo</span></h2>
+          <p><span data-en="<strong>José Luis García Cárdeno</strong>, known as <strong>Cárdeno</strong>, was part of Real Oviedo's squad as central midfielder in the 1984/85 season. With the club: 29 matches, 2 goals. Born in Madrid on August 16, 1960."><strong>José Luis García Cárdeno</strong>, conocido como <strong>Cárdeno</strong>, formó parte de la plantilla del Real Oviedo como mediocentro en la temporada 1984/85. Con el club suma 29 partidos, 2 goles. Nació en Madrid el 16 de agosto de 1960.</span></p>
+          <p class="ficha-resumen-enlaces"><a href="../partidos/jugadores.html"><span data-en="All players and managers from A to Z">Todos los jugadores y entrenadores de la A a la Z</span></a> · <a href="../partidos/index.html"><span data-en="Real Oviedo results">Resultados del Real Oviedo</span></a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ficha-partidos-estaticos">
+      <div class="container">
+        <details>
+          <summary><span data-en="Matches by José Luis García Cárdeno with Real Oviedo (29)">Partidos de José Luis García Cárdeno con el Real Oviedo (29)</span></summary>
+          <ul>
+          <li><small data-en="30 Jun 1985">30 jun 1985</small><a href="../partidos/atletico-madrileno-real-oviedo-1985-06-30.html">Atlético Madrileño 1-1 Real Oviedo</a></li>
+          <li><small data-en="26 Jun 1985">26 jun 1985</small><a href="../partidos/real-oviedo-atletico-madrileno-1985-06-26.html">Real Oviedo 1-0 Atlético Madrileño</a></li>
+          <li><small data-en="5 Jun 1985">5 jun 1985</small><a href="../partidos/real-oviedo-cf-lorca-deportiva-1985-06-05.html">Real Oviedo 7-2 C.F. Lorca Deportiva</a></li>
+          <li><small data-en="30 May 1985">30 may 1985</small><a href="../partidos/bilbao-athletic-real-oviedo-1985-05-30.html">Bilbao Athletic 1-2 Real Oviedo</a></li>
+          <li><small data-en="25 May 1985">25 may 1985</small><a href="../partidos/real-oviedo-bilbao-athletic-1985-05-25.html">Real Oviedo 2-0 Bilbao Athletic</a></li>
+          <li><small data-en="21 May 1985">21 may 1985</small><a href="../partidos/ud-salamanca-real-oviedo-1985-05-21.html">U.D. Salamanca 2-3 Real Oviedo</a></li>
+          <li><small data-en="13 Apr 1985">13 abr 1985</small><a href="../partidos/real-oviedo-atletico-madrileno-1985-04-13.html">Real Oviedo 1-1 Atlético Madrileño</a></li>
+          <li><small data-en="31 Mar 1985">31 mar 1985</small><a href="../partidos/real-oviedo-cartagena-fc-1985-03-31.html">Real Oviedo 1-1 Cartagena F.C.</a></li>
+          <li><small data-en="24 Mar 1985">24 mar 1985</small><a href="../partidos/cf-calvo-sotelo-real-oviedo-1985-03-24.html">C.F. Calvo Sotelo 3-1 Real Oviedo</a></li>
+          <li><small data-en="10 Mar 1985">10 mar 1985</small><a href="../partidos/cadiz-cf-real-oviedo-1985-03-10.html">Cádiz C.F. 1-1 Real Oviedo</a></li>
+          <li><small data-en="3 Mar 1985">3 mar 1985</small><a href="../partidos/real-oviedo-cf-lorca-deportiva-1985-03-03.html">Real Oviedo 8-0 C.F. Lorca Deportiva</a></li>
+          <li><small data-en="23 Feb 1985">23 feb 1985</small><a href="../partidos/ud-las-palmas-real-oviedo-1985-02-23.html">U.D. Las Palmas 4-2 Real Oviedo</a></li>
+          <li><small data-en="10 Feb 1985">10 feb 1985</small><a href="../partidos/cd-logrones-real-oviedo-1985-02-10.html">C.D. Logroñés 2-0 Real Oviedo</a></li>
+          <li><small data-en="6 Feb 1985">6 feb 1985</small><a href="../partidos/real-betis-real-oviedo-1985-02-06.html">Real Betis 3-1 Real Oviedo</a></li>
+          <li><small data-en="8 Dec 1984">8 dic 1984</small><a href="../partidos/real-oviedo-ce-sabadell-1984-12-08.html">Real Oviedo 0-1 C.E. Sabadell</a></li>
+          <li><small data-en="2 Dec 1984">2 dic 1984</small><a href="../partidos/atletico-madrileno-real-oviedo-1984-12-02.html">Atlético Madrileño 1-1 Real Oviedo</a></li>
+          <li><small data-en="28 Nov 1984">28 nov 1984</small><a href="../partidos/real-oviedo-caudal-deportivo-1984-11-28.html">Real Oviedo 1-0 Caudal Deportivo</a></li>
+          <li><small data-en="18 Nov 1984">18 nov 1984</small><a href="../partidos/cartagena-fc-real-oviedo-1984-11-18.html">Cartagena F.C. 3-2 Real Oviedo</a></li>
+          <li><small data-en="11 Nov 1984">11 nov 1984</small><a href="../partidos/real-oviedo-cf-calvo-sotelo-1984-11-11.html">Real Oviedo 4-0 C.F. Calvo Sotelo</a></li>
+          <li><small data-en="8 Nov 1984">8 nov 1984</small><a href="../partidos/caudal-deportivo-real-oviedo-1984-11-08.html">Caudal Deportivo 0-0 Real Oviedo</a></li>
+          <li><small data-en="4 Nov 1984">4 nov 1984</small><a href="../partidos/rc-celta-de-vigo-real-oviedo-1984-11-04.html">R.C. Celta de Vigo 0-0 Real Oviedo</a></li>
+          <li><small data-en="1 Nov 1984">1 nov 1984</small><a href="../partidos/real-oviedo-castilla-cf-1984-11-01.html">Real Oviedo 0-0 Castilla C.F.</a></li>
+          <li><small data-en="28 Oct 1984">28 oct 1984</small><a href="../partidos/real-oviedo-cadiz-cf-1984-10-28.html">Real Oviedo 1-1 Cádiz C.F.</a></li>
+          <li><small data-en="21 Oct 1984">21 oct 1984</small><a href="../partidos/cf-lorca-deportiva-real-oviedo-1984-10-21.html">C.F. Lorca Deportiva 2-0 Real Oviedo</a></li>
+          <li><small data-en="14 Oct 1984">14 oct 1984</small><a href="../partidos/real-oviedo-ud-las-palmas-1984-10-14.html">Real Oviedo 0-1 U.D. Las Palmas</a></li>
+          <li><small data-en="7 Oct 1984">7 oct 1984</small><a href="../partidos/rcd-mallorca-real-oviedo-1984-10-07.html">R.C.D. Mallorca 2-0 Real Oviedo</a></li>
+          <li><small data-en="3 Oct 1984">3 oct 1984</small><a href="../partidos/real-oviedo-deportivo-turon-1984-10-03.html">Real Oviedo 1-1 Deportivo Turón</a></li>
+          <li><small data-en="30 Sep 1984">30 sep 1984</small><a href="../partidos/real-oviedo-cd-logrones-1984-09-30.html">Real Oviedo 2-1 C.D. Logroñés</a></li>
+          <li><small data-en="27 Sep 1984">27 sep 1984</small><a href="../partidos/deportivo-turon-real-oviedo-1984-09-27.html">Deportivo Turón 0-1 Real Oviedo</a></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer" id="footer-placeholder"></footer>
+
+    <!-- Scripts (Rutas con ../) -->
+    <script src="../js/i18n.js?nocache=20270101v4"></script>
+    <script src="../js/data-club.js?nocache=20270101v4"></script>
+    <script src="../js/data-jugadores.js?nocache=20270101v4"></script>
+    <script src="../js/busqueda.js?nocache=20270101v4"></script>
+    <script src="../js/data-temporada-actual.js?nocache=20270101v4"></script>
+    <script src="../js/data-historico.js?nocache=20270101v4"></script>
+    <script src="../js/data-utils.js?nocache=20270101v4"></script>
+    <script src="../js/data-indice-partidos.js?nocache=20270101v4"></script>
+    <script src="../js/data-resumenes.js?nocache=20270101v4"></script>
+    <script src="../js/app.js?nocache=20270101v4"></script>
+    <script src="../js/script.js?nocache=20270101v4"></script>
+    <script src="../js/main.js?nocache=20270101v4"></script>
+  </body>
+</html>

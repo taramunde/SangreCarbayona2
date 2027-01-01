@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Juanito (Juan Antonio Felipe Gallego) – Central del Real Oviedo | Sangre Carbayona</title>
+
+    <!-- Rutas ajustadas con ../ para salir de la carpeta fichas -->
+    <link
+      rel="icon"
+      type="image/webp"
+      href="../img/varios/LogoSangreCarbayona.webp"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/ficha-jugador-styles.css" />
+    <link rel="stylesheet" href="../css/partidos.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Ajuste uniforme de fotos de jugadores -->
+    <style>
+      .player-main-photo,
+      .squad-image img,
+      .player-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 15%;
+        filter: brightness(1.08) contrast(0.95); /* compensa el oscurecimiento visual por scale + sombras */
+      }
+
+      .player-photo-wrapper {
+        overflow: hidden;
+      }
+
+      .player-main-photo {
+        height: 100%;
+      }
+    </style>
+
+    <!-- ============================================================
+         META OPEN GRAPH — URLs ABSOLUTAS para WhatsApp / Telegram
+         ============================================================ -->
+    <meta
+      name="description"
+      content="Juanito (Juan Antonio Felipe Gallego), central del Real Oviedo (1984/85 a 1986/87): 138 partidos, 5 goles. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta property="og:title" content="Juanito - Real Oviedo" />
+    <meta
+      property="og:description"
+      content="Juanito (Juan Antonio Felipe Gallego), central del Real Oviedo (1984/85 a 1986/87): 138 partidos, 5 goles. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta property="og:image" content="https://i.postimg.cc/dQBjPcNP/Juanito_PNG.png" />
+    <meta property="og:image:alt" content="Foto de Juanito - Real Oviedo" />
+    <meta
+      property="og:url"
+      content="https://taramunde.github.io/SangreCarbayona2/fichas/juan-antonio-felipe-gallego.html"
+    />
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Sangre Carbayona" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Juanito - Real Oviedo" />
+    <meta
+      name="twitter:description"
+      content="Juanito (Juan Antonio Felipe Gallego), central del Real Oviedo (1984/85 a 1986/87): 138 partidos, 5 goles. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta name="twitter:image" content="https://i.postimg.cc/dQBjPcNP/Juanito_PNG.png" />
+
+    <!-- ============================================================
+         CANONICAL: las fichas históricas con sufijo de temporada
+         (ej: alvaro-lemos-2024-25.html) tienen el mismo contenido que
+         la ficha sin sufijo del mismo jugador. Sin esta etiqueta,
+         Google las trataría como contenido duplicado. https://taramunde.github.io/SangreCarbayona2/fichas/juan-antonio-felipe-gallego.html
+         siempre apunta a la versión sin sufijo, tanto si esta página
+         ES esa versión canónica como si es una variante histórica.
+         ============================================================ -->
+    <link rel="canonical" href="https://taramunde.github.io/SangreCarbayona2/fichas/juan-antonio-felipe-gallego.html" />
+
+    <!-- Datos estructurados (JSON-LD) para resultados enriquecidos
+         de Google al buscar el nombre del jugador. El objeto completo
+         lo construye generador/generar.js (ver construirJsonLdPersona),
+         para poder omitir con seguridad los campos que no tengamos
+         confirmados en vez de dejarlos vacíos o inventados. -->
+    <script type="application/ld+json">
+      {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Juan Antonio Felipe Gallego",
+  "url": "https://taramunde.github.io/SangreCarbayona2/fichas/juan-antonio-felipe-gallego.html",
+  "image": "https://i.postimg.cc/dQBjPcNP/Juanito_PNG.png",
+  "jobTitle": "Central",
+  "birthDate": "1961-08-26",
+  "height": "1.72 m",
+  "nationality": "Española",
+  "birthPlace": {
+    "@type": "Place",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Madrid"
+    }
+  },
+  "memberOf": {
+    "@type": "SportsTeam",
+    "name": "Real Oviedo",
+    "sport": "Fútbol"
+  }
+}
+    </script>
+
+    <link rel="preconnect" href="https://i.postimg.cc/dQBjPcNP/Juanito_PNG.png" />
+
+    <!-- Datos inyectados para que app.js funcione -->
+    <script>
+      window.PLAYER_DATA_STATIC = {
+        id: 'juan-antonio-felipe-gallego',
+        season: '1984-85',
+        nombre: 'Juan Antonio Felipe Gallego',
+        imagen: 'https://i.postimg.cc/dQBjPcNP/Juanito_PNG.png',
+        posicion: 'Central',
+        codigo: 'juan-antonio-felipe-gallego-1984-85',
+      };
+    </script>
+  </head>
+  <body>
+    <!-- Título real en el HTML servido, para que los buscadores lo vean
+         sin depender de que se ejecute el JavaScript: app.js reemplaza
+         todo el contenedor de la foto/nombre por su cuenta, así que aquí
+         no puede vivir el <h1> visible normal — se oculta visualmente
+         con .sr-only (sigue siendo legible por lectores de pantalla y
+         buscadores). -->
+    <h1 class="sr-only">
+      Juan Antonio Felipe Gallego — Ficha del Real Oviedo | Sangre Carbayona
+    </h1>
+
+    <!-- Header (Rutas con ../) -->
+    <header class="main-header" id="header-placeholder"></header>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+      <div class="search-container">
+        <form class="search-form">
+          <input
+            type="text"
+            data-i18n="buscar"
+            placeholder="Buscar en la web..."
+            aria-label="Buscar en la web"
+          />
+          <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <button class="close-search" id="closeSearch">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Player Hero -->
+    <section class="player-hero">
+      <div class="player-hero-bg"><div class="bg-pattern"></div></div>
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="../index.html" data-i18n="nav_inicio">Inicio</a
+          ><span>/</span> <a href="#" data-i18n="nav_equipo">Equipo</a><span>/</span>
+          <a href="../primer-equipo.html" data-i18n="nav_primer_equipo"
+            >Primer Equipo</a
+          ><span>/</span>
+          <span class="current">Juan Antonio Felipe Gallego</span>
+        </div>
+        <div class="player-hero-content" id="fichaJugadorContent"></div>
+      </div>
+    </section>
+
+    <!-- Stats Tabs -->
+    <section class="player-stats-section">
+      <div class="container">
+        <div class="stats-tabs">
+          <button
+            class="stats-tab active"
+            data-tab="Overview"
+            data-i18n="rendimiento"
+          >
+            Resumen
+          </button>
+          <button class="stats-tab" data-tab="Matches" data-i18n="partidos">
+            Partidos
+          </button>
+          <button class="stats-tab" data-tab="Career" data-i18n="historial">
+            Trayectoria
+          </button>
+        </div>
+        <div class="tab-content active" id="tabOverview"></div>
+        <div class="tab-content" id="tabMatches"></div>
+        <div class="tab-content" id="tabCareer"></div>
+      </div>
+    </section>
+
+    <!-- Lista ESTÁTICA de partidos (la escribe generador/generar.js a
+         partir de los datos). Está en el HTML servido para que Google la
+         lea sin ejecutar JavaScript y siga los enlaces a /partidos/. -->
+    <!-- Resumen ESTÁTICO en texto (lo escribe generador/generar.js).
+         Es contenido visible en el HTML servido: sin él, Google solo ve
+         una página casi vacía hasta ejecutar el JavaScript y suele
+         dejarla como "rastreada, actualmente sin indexar". -->
+    <section class="ficha-resumen-estatico">
+      <div class="container">
+        <div class="ficha-resumen-caja">
+          <h2><span data-en="Juanito (Juan Antonio Felipe Gallego) at Real Oviedo">Juanito (Juan Antonio Felipe Gallego) en el Real Oviedo</span></h2>
+          <p><span data-en="<strong>Juan Antonio Felipe Gallego</strong>, known as <strong>Juanito</strong>, was part of Real Oviedo's squad as centre back in 3 seasons (1984/85–1986/87). With the club: 138 matches, 5 goals. Born in Madrid on August 26, 1961."><strong>Juan Antonio Felipe Gallego</strong>, conocido como <strong>Juanito</strong>, formó parte de la plantilla del Real Oviedo como central en 3 temporadas (1984/85 a 1986/87). Con el club suma 138 partidos, 5 goles. Nació en Madrid el 26 de agosto de 1961.</span></p>
+          <p class="ficha-resumen-enlaces"><a href="../partidos/jugadores.html"><span data-en="All players and managers from A to Z">Todos los jugadores y entrenadores de la A a la Z</span></a> · <a href="../partidos/index.html"><span data-en="Real Oviedo results">Resultados del Real Oviedo</span></a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ficha-partidos-estaticos">
+      <div class="container">
+        <details>
+          <summary><span data-en="Matches by Juan Antonio Felipe Gallego with Real Oviedo (138)">Partidos de Juan Antonio Felipe Gallego con el Real Oviedo (138)</span></summary>
+          <ul>
+          <li><small data-en="21 Jun 1987">21 jun 1987</small><a href="../partidos/real-oviedo-cartagena-fc-1987-06-21.html">Real Oviedo 4-4 Cartagena F.C.</a></li>
+          <li><small data-en="13 Jun 1987">13 jun 1987</small><a href="../partidos/ue-figueres-real-oviedo-1987-06-13.html">U.E. Figueres 3-0 Real Oviedo</a></li>
+          <li><small data-en="7 Jun 1987">7 jun 1987</small><a href="../partidos/real-oviedo-xerez-cd-1987-06-07.html">Real Oviedo 2-1 Xerez C.D.</a></li>
+          <li><small data-en="31 May 1987">31 may 1987</small><a href="../partidos/real-oviedo-barcelona-atletico-1987-05-31.html">Real Oviedo 2-1 Barcelona Atlético</a></li>
+          <li><small data-en="23 May 1987">23 may 1987</small><a href="../partidos/castilla-cf-real-oviedo-1987-05-23.html">Castilla C.F. 2-5 Real Oviedo</a></li>
+          <li><small data-en="10 May 1987">10 may 1987</small><a href="../partidos/real-oviedo-ue-figueres-1987-05-10.html">Real Oviedo 0-2 U.E. Figueres</a></li>
+          <li><small data-en="3 May 1987">3 may 1987</small><a href="../partidos/xerez-cd-real-oviedo-1987-05-03.html">Xerez C.D. 1-1 Real Oviedo</a></li>
+          <li><small data-en="19 Apr 1987">19 abr 1987</small><a href="../partidos/barcelona-atletico-real-oviedo-1987-04-19.html">Barcelona Atlético 2-0 Real Oviedo</a></li>
+          <li><small data-en="12 Apr 1987">12 abr 1987</small><a href="../partidos/real-oviedo-castilla-cf-1987-04-12.html">Real Oviedo 3-1 Castilla C.F.</a></li>
+          <li><small data-en="5 Apr 1987">5 abr 1987</small><a href="../partidos/elche-cf-real-oviedo-1987-04-05.html">Elche C.F. 2-0 Real Oviedo</a></li>
+          <li><small data-en="25 Mar 1987">25 mar 1987</small><a href="../partidos/real-oviedo-rayo-vallecano-1987-03-25.html">Real Oviedo 1-1 Rayo Vallecano</a></li>
+          <li><small data-en="22 Mar 1987">22 mar 1987</small><a href="../partidos/xerez-cd-real-oviedo-1987-03-22.html">Xerez C.D. 0-0 Real Oviedo</a></li>
+          <li><small data-en="15 Mar 1987">15 mar 1987</small><a href="../partidos/real-oviedo-rc-celta-de-vigo-1987-03-15.html">Real Oviedo 1-0 R.C. Celta de Vigo</a></li>
+          <li><small data-en="1 Mar 1987">1 mar 1987</small><a href="../partidos/real-oviedo-ue-figueres-1987-03-01.html">Real Oviedo 1-0 U.E. Figueres</a></li>
+          <li><small data-en="8 Feb 1987">8 feb 1987</small><a href="../partidos/rc-recreativo-de-huelva-real-oviedo-1987-02-08.html">R.C. Recreativo de Huelva 2-0 Real Oviedo</a></li>
+          <li><small data-en="1 Feb 1987">1 feb 1987</small><a href="../partidos/real-oviedo-hercules-cf-1987-02-01.html">Real Oviedo 0-1 Hércules C.F.</a></li>
+          <li><small data-en="25 Jan 1987">25 ene 1987</small><a href="../partidos/rc-deportivo-de-la-coruna-real-oviedo-1987-01-25.html">R.C. Deportivo de La Coruña 1-1 Real Oviedo</a></li>
+          <li><small data-en="28 Dec 1986">28 dic 1986</small><a href="../partidos/real-oviedo-barcelona-atletico-1986-12-28.html">Real Oviedo 0-1 Barcelona Atlético</a></li>
+          <li><small data-en="17 Dec 1986">17 dic 1986</small><a href="../partidos/real-oviedo-bilbao-athletic-1986-12-17.html">Real Oviedo 0-0 Bilbao Athletic</a></li>
+          <li><small data-en="16 Nov 1986">16 nov 1986</small><a href="../partidos/rc-celta-de-vigo-real-oviedo-1986-11-16.html">R.C. Celta de Vigo 3-1 Real Oviedo</a></li>
+          <li><small data-en="9 Nov 1986">9 nov 1986</small><a href="../partidos/real-oviedo-valencia-cf-1986-11-09.html">Real Oviedo 0-2 Valencia C.F.</a></li>
+          <li><small data-en="2 Nov 1986">2 nov 1986</small><a href="../partidos/ue-figueres-real-oviedo-1986-11-02.html">U.E. Figueres 3-1 Real Oviedo</a></li>
+          <li><small data-en="26 Oct 1986">26 oct 1986</small><a href="../partidos/real-oviedo-cd-malaga-1986-10-26.html">Real Oviedo 1-0 C.D. Málaga</a></li>
+          <li><small data-en="19 Oct 1986">19 oct 1986</small><a href="../partidos/cd-logrones-real-oviedo-1986-10-19.html">C.D. Logroñés 2-0 Real Oviedo</a></li>
+          <li><small data-en="12 Oct 1986">12 oct 1986</small><a href="../partidos/real-oviedo-rc-recreativo-de-huelva-1986-10-12.html">Real Oviedo 2-1 R.C. Recreativo de Huelva</a></li>
+          <li><small data-en="8 Oct 1986">8 oct 1986</small><a href="../partidos/hercules-cf-real-oviedo-1986-10-08.html">Hércules C.F. 4-0 Real Oviedo</a></li>
+          <li><small data-en="4 Oct 1986">4 oct 1986</small><a href="../partidos/real-oviedo-rc-deportivo-de-la-coruna-1986-10-04.html">Real Oviedo 3-1 R.C. Deportivo de La Coruña</a></li>
+          <li><small data-en="1 Oct 1986">1 oct 1986</small><a href="../partidos/rayo-cantabria-real-oviedo-1986-10-01.html">Rayo Cantabria 0-1 Real Oviedo</a></li>
+          <li><small data-en="28 Sep 1986">28 sep 1986</small><a href="../partidos/real-oviedo-castilla-cf-1986-09-28.html">Real Oviedo 1-1 Castilla C.F.</a></li>
+          <li><small data-en="21 Sep 1986">21 sep 1986</small><a href="../partidos/cartagena-fc-real-oviedo-1986-09-21.html">Cartagena F.C. 3-3 Real Oviedo</a></li>
+          <li><small data-en="14 Sep 1986">14 sep 1986</small><a href="../partidos/real-oviedo-cd-castellon-1986-09-14.html">Real Oviedo 2-1 C.D. Castellón</a></li>
+          <li><small data-en="10 Sep 1986">10 sep 1986</small><a href="../partidos/barcelona-atletico-real-oviedo-1986-09-10.html">Barcelona Atlético 1-1 Real Oviedo</a></li>
+          <li><small data-en="6 Sep 1986">6 sep 1986</small><a href="../partidos/real-oviedo-sestao-sport-club-1986-09-06.html">Real Oviedo 0-3 Sestao Sport Club</a></li>
+          <li><small data-en="31 Aug 1986">31 ago 1986</small><a href="../partidos/bilbao-athletic-real-oviedo-1986-08-31.html">Bilbao Athletic 2-2 Real Oviedo</a></li>
+          <li><small data-en="21 May 1986">21 may 1986</small><a href="../partidos/real-sociedad-real-oviedo-1986-05-21.html">Real Sociedad 4-0 Real Oviedo</a></li>
+          <li><small data-en="18 May 1986">18 may 1986</small><a href="../partidos/albacete-balompie-real-oviedo-1986-05-18.html">Albacete Balompié 0-0 Real Oviedo</a></li>
+          <li><small data-en="14 May 1986">14 may 1986</small><a href="../partidos/real-oviedo-real-sociedad-1986-05-14.html">Real Oviedo 2-1 Real Sociedad</a></li>
+          <li><small data-en="11 May 1986">11 may 1986</small><a href="../partidos/real-oviedo-rc-deportivo-de-la-coruna-1986-05-11.html">Real Oviedo 1-0 R.C. Deportivo de La Coruña</a></li>
+          <li><small data-en="4 May 1986">4 may 1986</small><a href="../partidos/castilla-cf-real-oviedo-1986-05-04.html">Castilla C.F. 2-3 Real Oviedo</a></li>
+          <li><small data-en="1 May 1986">1 may 1986</small><a href="../partidos/real-oviedo-racing-de-santander-1986-05-01.html">Real Oviedo 3-0 Racing de Santander</a></li>
+          <li><small data-en="27 Apr 1986">27 abr 1986</small><a href="../partidos/real-oviedo-rayo-vallecano-1986-04-27.html">Real Oviedo 2-1 Rayo Vallecano</a></li>
+          <li><small data-en="20 Apr 1986">20 abr 1986</small><a href="../partidos/rc-recreativo-de-huelva-real-oviedo-1986-04-20.html">R.C. Recreativo de Huelva 1-0 Real Oviedo</a></li>
+          <li><small data-en="13 Apr 1986">13 abr 1986</small><a href="../partidos/real-oviedo-cartagena-fc-1986-04-13.html">Real Oviedo 2-0 Cartagena F.C.</a></li>
+          <li><small data-en="6 Apr 1986">6 abr 1986</small><a href="../partidos/elche-cf-real-oviedo-1986-04-06.html">Elche C.F. 0-0 Real Oviedo</a></li>
+          <li><small data-en="30 Mar 1986">30 mar 1986</small><a href="../partidos/real-oviedo-ce-sabadell-1986-03-30.html">Real Oviedo 0-0 C.E. Sabadell</a></li>
+          <li><small data-en="23 Mar 1986">23 mar 1986</small><a href="../partidos/bilbao-athletic-real-oviedo-1986-03-23.html">Bilbao Athletic 2-1 Real Oviedo</a></li>
+          <li><small data-en="16 Mar 1986">16 mar 1986</small><a href="../partidos/real-oviedo-cd-logrones-1986-03-16.html">Real Oviedo 2-1 C.D. Logroñés</a></li>
+          <li><small data-en="9 Mar 1986">9 mar 1986</small><a href="../partidos/rcd-mallorca-real-oviedo-1986-03-09.html">R.C.D. Mallorca 2-0 Real Oviedo</a></li>
+          <li><small data-en="2 Mar 1986">2 mar 1986</small><a href="../partidos/real-oviedo-sestao-sport-club-1986-03-02.html">Real Oviedo 1-0 Sestao Sport Club</a></li>
+          <li><small data-en="23 Feb 1986">23 feb 1986</small><a href="../partidos/atletico-madrileno-real-oviedo-1986-02-23.html">Atlético Madrileño 0-3 Real Oviedo</a></li>
+          <li><small data-en="16 Feb 1986">16 feb 1986</small><a href="../partidos/real-oviedo-deportivo-aragon-1986-02-16.html">Real Oviedo 1-0 Deportivo Aragón</a></li>
+          <li><small data-en="9 Feb 1986">9 feb 1986</small><a href="../partidos/cd-malaga-real-oviedo-1986-02-09.html">C.D. Málaga 1-1 Real Oviedo</a></li>
+          <li><small data-en="5 Feb 1986">5 feb 1986</small><a href="../partidos/rc-celta-de-vigo-real-oviedo-1986-02-05.html">R.C. Celta de Vigo 1-0 (4-1 pen.) Real Oviedo</a></li>
+          <li><small data-en="2 Feb 1986">2 feb 1986</small><a href="../partidos/real-oviedo-barcelona-atletico-1986-02-02.html">Real Oviedo 3-1 Barcelona Atlético</a></li>
+          <li><small data-en="26 Jan 1986">26 ene 1986</small><a href="../partidos/cd-castellon-real-oviedo-1986-01-26.html">C.D. Castellón 2-0 Real Oviedo</a></li>
+          <li><small data-en="19 Jan 1986">19 ene 1986</small><a href="../partidos/real-oviedo-real-murcia-1986-01-19.html">Real Oviedo 1-1 Real Murcia</a></li>
+          <li><small data-en="15 Jan 1986">15 ene 1986</small><a href="../partidos/real-oviedo-rc-celta-de-vigo-1986-01-15.html">Real Oviedo 1-0 R.C. Celta de Vigo</a></li>
+          <li><small data-en="8 Jan 1986">8 ene 1986</small><a href="../partidos/rcd-espanyol-real-oviedo-1986-01-08.html">R.C.D. Espanyol 3-2 Real Oviedo</a></li>
+          <li><small data-en="5 Jan 1986">5 ene 1986</small><a href="../partidos/real-oviedo-albacete-balompie-1986-01-05.html">Real Oviedo 5-1 Albacete Balompié</a></li>
+          <li><small data-en="29 Dec 1985">29 dic 1985</small><a href="../partidos/rc-deportivo-de-la-coruna-real-oviedo-1985-12-29.html">R.C. Deportivo de La Coruña 2-2 Real Oviedo</a></li>
+          <li><small data-en="22 Dec 1985">22 dic 1985</small><a href="../partidos/real-oviedo-castilla-cf-1985-12-22.html">Real Oviedo 3-0 Castilla C.F.</a></li>
+          <li><small data-en="15 Dec 1985">15 dic 1985</small><a href="../partidos/rayo-vallecano-real-oviedo-1985-12-15.html">Rayo Vallecano 3-0 Real Oviedo</a></li>
+          <li><small data-en="11 Dec 1985">11 dic 1985</small><a href="../partidos/real-oviedo-rcd-espanyol-1985-12-11.html">Real Oviedo 2-0 R.C.D. Espanyol</a></li>
+          <li><small data-en="8 Dec 1985">8 dic 1985</small><a href="../partidos/real-oviedo-rc-recreativo-de-huelva-1985-12-08.html">Real Oviedo 1-1 R.C. Recreativo de Huelva</a></li>
+          <li><small data-en="1 Dec 1985">1 dic 1985</small><a href="../partidos/cartagena-fc-real-oviedo-1985-12-01.html">Cartagena F.C. 0-0 Real Oviedo</a></li>
+          <li><small data-en="27 Nov 1985">27 nov 1985</small><a href="../partidos/real-sociedad-real-oviedo-1985-11-27.html">Real Sociedad 2-2 Real Oviedo</a></li>
+          <li><small data-en="24 Nov 1985">24 nov 1985</small><a href="../partidos/real-oviedo-elche-cf-1985-11-24.html">Real Oviedo 3-0 Elche C.F.</a></li>
+          <li><small data-en="17 Nov 1985">17 nov 1985</small><a href="../partidos/ce-sabadell-real-oviedo-1985-11-17.html">C.E. Sabadell 0-1 Real Oviedo</a></li>
+          <li><small data-en="13 Nov 1985">13 nov 1985</small><a href="../partidos/real-oviedo-real-sociedad-1985-11-13.html">Real Oviedo 2-1 Real Sociedad</a></li>
+          <li><small data-en="10 Nov 1985">10 nov 1985</small><a href="../partidos/real-oviedo-bilbao-athletic-1985-11-10.html">Real Oviedo 1-1 Bilbao Athletic</a></li>
+          <li><small data-en="6 Nov 1985">6 nov 1985</small><a href="../partidos/real-oviedo-up-de-langreo-1985-11-06.html">Real Oviedo 4-0 U.P. de Langreo</a></li>
+          <li><small data-en="3 Nov 1985">3 nov 1985</small><a href="../partidos/cd-logrones-real-oviedo-1985-11-03.html">C.D. Logroñés 2-0 Real Oviedo</a></li>
+          <li><small data-en="27 Oct 1985">27 oct 1985</small><a href="../partidos/real-oviedo-rcd-mallorca-1985-10-27.html">Real Oviedo 1-2 R.C.D. Mallorca</a></li>
+          <li><small data-en="23 Oct 1985">23 oct 1985</small><a href="../partidos/up-de-langreo-real-oviedo-1985-10-23.html">U.P. de Langreo 1-2 Real Oviedo</a></li>
+          <li><small data-en="20 Oct 1985">20 oct 1985</small><a href="../partidos/sestao-sport-club-real-oviedo-1985-10-20.html">Sestao Sport Club 0-2 Real Oviedo</a></li>
+          <li><small data-en="13 Oct 1985">13 oct 1985</small><a href="../partidos/real-oviedo-atletico-madrileno-1985-10-13.html">Real Oviedo 1-0 Atlético Madrileño</a></li>
+          <li><small data-en="6 Oct 1985">6 oct 1985</small><a href="../partidos/deportivo-aragon-real-oviedo-1985-10-06.html">Deportivo Aragón 1-0 Real Oviedo</a></li>
+          <li><small data-en="29 Sep 1985">29 sep 1985</small><a href="../partidos/real-oviedo-cd-malaga-1985-09-29.html">Real Oviedo 1-0 C.D. Málaga</a></li>
+          <li><small data-en="22 Sep 1985">22 sep 1985</small><a href="../partidos/barcelona-atletico-real-oviedo-1985-09-22.html">Barcelona Atlético 1-0 Real Oviedo</a></li>
+          <li><small data-en="18 Sep 1985">18 sep 1985</small><a href="../partidos/sporting-de-gijon-atletico-real-oviedo-1985-09-18.html">Sporting de Gijón Atlético 0-5 Real Oviedo</a></li>
+          <li><small data-en="15 Sep 1985">15 sep 1985</small><a href="../partidos/real-oviedo-cd-castellon-1985-09-15.html">Real Oviedo 0-1 C.D. Castellón</a></li>
+          <li><small data-en="8 Sep 1985">8 sep 1985</small><a href="../partidos/real-murcia-real-oviedo-1985-09-08.html">Real Murcia 5-0 Real Oviedo</a></li>
+          <li><small data-en="1 Sep 1985">1 sep 1985</small><a href="../partidos/real-oviedo-cd-tenerife-1985-09-01.html">Real Oviedo 2-1 C.D. Tenerife</a></li>
+          <li><small data-en="30 Jun 1985">30 jun 1985</small><a href="../partidos/atletico-madrileno-real-oviedo-1985-06-30.html">Atlético Madrileño 1-1 Real Oviedo</a></li>
+          <li><small data-en="26 Jun 1985">26 jun 1985</small><a href="../partidos/real-oviedo-atletico-madrileno-1985-06-26.html">Real Oviedo 1-0 Atlético Madrileño</a></li>
+          <li><small data-en="23 Jun 1985">23 jun 1985</small><a href="../partidos/real-oviedo-ce-sabadell-1985-06-23.html">Real Oviedo 3-1 C.E. Sabadell</a></li>
+          <li><small data-en="15 Jun 1985">15 jun 1985</small><a href="../partidos/ce-sabadell-real-oviedo-1985-06-15.html">C.E. Sabadell 1-1 Real Oviedo</a></li>
+          <li><small data-en="8 Jun 1985">8 jun 1985</small><a href="../partidos/cf-lorca-deportiva-real-oviedo-1985-06-08.html">C.F. Lorca Deportiva 2-3 Real Oviedo</a></li>
+          <li><small data-en="5 Jun 1985">5 jun 1985</small><a href="../partidos/real-oviedo-cf-lorca-deportiva-1985-06-05.html">Real Oviedo 7-2 C.F. Lorca Deportiva</a></li>
+          <li><small data-en="30 May 1985">30 may 1985</small><a href="../partidos/bilbao-athletic-real-oviedo-1985-05-30.html">Bilbao Athletic 1-2 Real Oviedo</a></li>
+          <li><small data-en="25 May 1985">25 may 1985</small><a href="../partidos/real-oviedo-bilbao-athletic-1985-05-25.html">Real Oviedo 2-0 Bilbao Athletic</a></li>
+          <li><small data-en="21 May 1985">21 may 1985</small><a href="../partidos/ud-salamanca-real-oviedo-1985-05-21.html">U.D. Salamanca 2-3 Real Oviedo</a></li>
+          <li><small data-en="19 May 1985">19 may 1985</small><a href="../partidos/real-oviedo-rc-deportivo-de-la-coruna-1985-05-19.html">Real Oviedo 1-1 R.C. Deportivo de La Coruña</a></li>
+          <li><small data-en="12 May 1985">12 may 1985</small><a href="../partidos/ud-salamanca-real-oviedo-1985-05-12.html">U.D. Salamanca 2-1 Real Oviedo</a></li>
+          <li><small data-en="5 May 1985">5 may 1985</small><a href="../partidos/real-oviedo-cd-tenerife-1985-05-05.html">Real Oviedo 1-1 C.D. Tenerife</a></li>
+          <li><small data-en="1 May 1985">1 may 1985</small><a href="../partidos/real-oviedo-ud-salamanca-1985-05-01.html">Real Oviedo 1-0 U.D. Salamanca</a></li>
+          <li><small data-en="28 Apr 1985">28 abr 1985</small><a href="../partidos/real-oviedo-barcelona-atletico-1985-04-28.html">Real Oviedo 1-0 Barcelona Atlético</a></li>
+          <li><small data-en="21 Apr 1985">21 abr 1985</small><a href="../partidos/ce-sabadell-real-oviedo-1985-04-21.html">C.E. Sabadell 0-0 Real Oviedo</a></li>
+          <li><small data-en="13 Apr 1985">13 abr 1985</small><a href="../partidos/real-oviedo-atletico-madrileno-1985-04-13.html">Real Oviedo 1-1 Atlético Madrileño</a></li>
+          <li><small data-en="7 Apr 1985">7 abr 1985</small><a href="../partidos/granada-cf-real-oviedo-1985-04-07.html">Granada C.F. 2-1 Real Oviedo</a></li>
+          <li><small data-en="31 Mar 1985">31 mar 1985</small><a href="../partidos/real-oviedo-cartagena-fc-1985-03-31.html">Real Oviedo 1-1 Cartagena F.C.</a></li>
+          <li><small data-en="24 Mar 1985">24 mar 1985</small><a href="../partidos/cf-calvo-sotelo-real-oviedo-1985-03-24.html">C.F. Calvo Sotelo 3-1 Real Oviedo</a></li>
+          <li><small data-en="17 Mar 1985">17 mar 1985</small><a href="../partidos/real-oviedo-rc-celta-de-vigo-1985-03-17.html">Real Oviedo 1-1 R.C. Celta de Vigo</a></li>
+          <li><small data-en="10 Mar 1985">10 mar 1985</small><a href="../partidos/cadiz-cf-real-oviedo-1985-03-10.html">Cádiz C.F. 1-1 Real Oviedo</a></li>
+          <li><small data-en="3 Mar 1985">3 mar 1985</small><a href="../partidos/real-oviedo-cf-lorca-deportiva-1985-03-03.html">Real Oviedo 8-0 C.F. Lorca Deportiva</a></li>
+          <li><small data-en="23 Feb 1985">23 feb 1985</small><a href="../partidos/ud-las-palmas-real-oviedo-1985-02-23.html">U.D. Las Palmas 4-2 Real Oviedo</a></li>
+          <li><small data-en="17 Feb 1985">17 feb 1985</small><a href="../partidos/real-oviedo-rcd-mallorca-1985-02-17.html">Real Oviedo 0-0 R.C.D. Mallorca</a></li>
+          <li><small data-en="10 Feb 1985">10 feb 1985</small><a href="../partidos/cd-logrones-real-oviedo-1985-02-10.html">C.D. Logroñés 2-0 Real Oviedo</a></li>
+          <li><small data-en="6 Feb 1985">6 feb 1985</small><a href="../partidos/real-betis-real-oviedo-1985-02-06.html">Real Betis 3-1 Real Oviedo</a></li>
+          <li><small data-en="3 Feb 1985">3 feb 1985</small><a href="../partidos/real-oviedo-cd-castellon-1985-02-03.html">Real Oviedo 1-0 C.D. Castellón</a></li>
+          <li><small data-en="30 Jan 1985">30 ene 1985</small><a href="../partidos/real-oviedo-real-betis-1985-01-30.html">Real Oviedo 0-1 Real Betis</a></li>
+          <li><small data-en="26 Jan 1985">26 ene 1985</small><a href="../partidos/castilla-cf-real-oviedo-1985-01-26.html">Castilla C.F. 0-2 Real Oviedo</a></li>
+          <li><small data-en="20 Jan 1985">20 ene 1985</small><a href="../partidos/real-oviedo-rc-recreativo-de-huelva-1985-01-20.html">Real Oviedo 1-0 R.C. Recreativo de Huelva</a></li>
+          <li><small data-en="14 Jan 1985">14 ene 1985</small><a href="../partidos/bilbao-athletic-real-oviedo-1985-01-14.html">Bilbao Athletic 1-1 Real Oviedo</a></li>
+          <li><small data-en="9 Jan 1985">9 ene 1985</small><a href="../partidos/real-oviedo-cd-badajoz-1985-01-09.html">Real Oviedo 1-0 C.D. Badajoz</a></li>
+          <li><small data-en="6 Jan 1985">6 ene 1985</small><a href="../partidos/rc-deportivo-de-la-coruna-real-oviedo-1985-01-06.html">R.C. Deportivo de La Coruña 1-0 Real Oviedo</a></li>
+          <li><small data-en="30 Dec 1984">30 dic 1984</small><a href="../partidos/real-oviedo-ud-salamanca-1984-12-30.html">Real Oviedo 1-0 U.D. Salamanca</a></li>
+          <li><small data-en="22 Dec 1984">22 dic 1984</small><a href="../partidos/cd-tenerife-real-oviedo-1984-12-22.html">C.D. Tenerife 1-1 Real Oviedo</a></li>
+          <li><small data-en="16 Dec 1984">16 dic 1984</small><a href="../partidos/barcelona-atletico-real-oviedo-1984-12-16.html">Barcelona Atlético 1-1 Real Oviedo</a></li>
+          <li><small data-en="12 Dec 1984">12 dic 1984</small><a href="../partidos/cd-badajoz-real-oviedo-1984-12-12.html">C.D. Badajoz 1-1 Real Oviedo</a></li>
+          <li><small data-en="8 Dec 1984">8 dic 1984</small><a href="../partidos/real-oviedo-ce-sabadell-1984-12-08.html">Real Oviedo 0-1 C.E. Sabadell</a></li>
+          <li><small data-en="2 Dec 1984">2 dic 1984</small><a href="../partidos/atletico-madrileno-real-oviedo-1984-12-02.html">Atlético Madrileño 1-1 Real Oviedo</a></li>
+          <li><small data-en="28 Nov 1984">28 nov 1984</small><a href="../partidos/real-oviedo-caudal-deportivo-1984-11-28.html">Real Oviedo 1-0 Caudal Deportivo</a></li>
+          <li><small data-en="25 Nov 1984">25 nov 1984</small><a href="../partidos/real-oviedo-granada-cf-1984-11-25.html">Real Oviedo 1-0 Granada C.F.</a></li>
+          <li><small data-en="18 Nov 1984">18 nov 1984</small><a href="../partidos/cartagena-fc-real-oviedo-1984-11-18.html">Cartagena F.C. 3-2 Real Oviedo</a></li>
+          <li><small data-en="11 Nov 1984">11 nov 1984</small><a href="../partidos/real-oviedo-cf-calvo-sotelo-1984-11-11.html">Real Oviedo 4-0 C.F. Calvo Sotelo</a></li>
+          <li><small data-en="8 Nov 1984">8 nov 1984</small><a href="../partidos/caudal-deportivo-real-oviedo-1984-11-08.html">Caudal Deportivo 0-0 Real Oviedo</a></li>
+          <li><small data-en="4 Nov 1984">4 nov 1984</small><a href="../partidos/rc-celta-de-vigo-real-oviedo-1984-11-04.html">R.C. Celta de Vigo 0-0 Real Oviedo</a></li>
+          <li><small data-en="1 Nov 1984">1 nov 1984</small><a href="../partidos/real-oviedo-castilla-cf-1984-11-01.html">Real Oviedo 0-0 Castilla C.F.</a></li>
+          <li><small data-en="28 Oct 1984">28 oct 1984</small><a href="../partidos/real-oviedo-cadiz-cf-1984-10-28.html">Real Oviedo 1-1 Cádiz C.F.</a></li>
+          <li><small data-en="21 Oct 1984">21 oct 1984</small><a href="../partidos/cf-lorca-deportiva-real-oviedo-1984-10-21.html">C.F. Lorca Deportiva 2-0 Real Oviedo</a></li>
+          <li><small data-en="14 Oct 1984">14 oct 1984</small><a href="../partidos/real-oviedo-ud-las-palmas-1984-10-14.html">Real Oviedo 0-1 U.D. Las Palmas</a></li>
+          <li><small data-en="7 Oct 1984">7 oct 1984</small><a href="../partidos/rcd-mallorca-real-oviedo-1984-10-07.html">R.C.D. Mallorca 2-0 Real Oviedo</a></li>
+          <li><small data-en="3 Oct 1984">3 oct 1984</small><a href="../partidos/real-oviedo-deportivo-turon-1984-10-03.html">Real Oviedo 1-1 Deportivo Turón</a></li>
+          <li><small data-en="30 Sep 1984">30 sep 1984</small><a href="../partidos/real-oviedo-cd-logrones-1984-09-30.html">Real Oviedo 2-1 C.D. Logroñés</a></li>
+          <li><small data-en="27 Sep 1984">27 sep 1984</small><a href="../partidos/deportivo-turon-real-oviedo-1984-09-27.html">Deportivo Turón 0-1 Real Oviedo</a></li>
+          <li><small data-en="23 Sep 1984">23 sep 1984</small><a href="../partidos/cd-castellon-real-oviedo-1984-09-23.html">C.D. Castellón 5-1 Real Oviedo</a></li>
+          <li><small data-en="2 Sep 1984">2 sep 1984</small><a href="../partidos/real-oviedo-bilbao-athletic-1984-09-02.html">Real Oviedo 2-3 Bilbao Athletic</a></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer" id="footer-placeholder"></footer>
+
+    <!-- Scripts (Rutas con ../) -->
+    <script src="../js/i18n.js?nocache=20270101v4"></script>
+    <script src="../js/data-club.js?nocache=20270101v4"></script>
+    <script src="../js/data-jugadores.js?nocache=20270101v4"></script>
+    <script src="../js/busqueda.js?nocache=20270101v4"></script>
+    <script src="../js/data-temporada-actual.js?nocache=20270101v4"></script>
+    <script src="../js/data-historico.js?nocache=20270101v4"></script>
+    <script src="../js/data-utils.js?nocache=20270101v4"></script>
+    <script src="../js/data-indice-partidos.js?nocache=20270101v4"></script>
+    <script src="../js/data-resumenes.js?nocache=20270101v4"></script>
+    <script src="../js/app.js?nocache=20270101v4"></script>
+    <script src="../js/script.js?nocache=20270101v4"></script>
+    <script src="../js/main.js?nocache=20270101v4"></script>
+  </body>
+</html>

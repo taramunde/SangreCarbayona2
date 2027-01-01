@@ -12,6 +12,500 @@
 /* global CLUB_DATA */
 
 CLUB_DATA.detallesPartidos = {
+  '1984-09-02': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Taboada Soto',
+    tarjetas: [
+      { jugador: 'Txirri', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1984-09-09': {
+    estadio: 'Colombino',
+    arbitro: 'Gramage Ferrando',
+    espectadores: 1500,
+    tarjetas: [
+      { jugador: 'Da Silva', minuto: '', tipo: 'doble', equipo: 'local', minuto2: "87'" },
+      { jugador: 'Cruz', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'rafael-gonzalez-cruz' },
+      { jugador: 'Segundo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'segundo-garcia-cordero' },
+      { jugador: 'Corsino', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jose-corsino-cuervo-arias' },
+    ],
+  },
+  '1984-09-23': {
+    estadio: 'Castalia',
+    arbitro: 'Gómez Ramírez',
+    tarjetas: [
+      { jugador: 'Botella', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Fontana', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'García Hernández', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Beltrán', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Viti', minuto: '', tipo: 'doble-roja', equipo: 'visitante', minuto2: "70'", codigo: 'victor-manuel-garcia-rodriguez' },
+      { jugador: 'Vili', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'evilasio-sanchez-ibarguen' },
+      { jugador: 'Merayo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'carlos-merayo-delgado' },
+      { jugador: 'Santi', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'santiago-llorente-galvez' },
+      { jugador: 'Juan Luis', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'juan-luis-rodriguez-naredo' },
+    ],
+  },
+  '1984-09-27': {
+    estadio: 'Hermanos Antuña',
+    arbitro: 'Gómez Barril',
+    tarjetas: [
+      { jugador: 'Rueda', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Rubén', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Blanco', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'vicente-blanco-brazales' },
+    ],
+  },
+  '1984-09-30': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Díaz Agüero',
+    tarjetas: [
+      { jugador: 'Segundo', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'segundo-garcia-cordero' },
+    ],
+  },
+  '1984-10-03': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Isturiz Martínez',
+    tarjetas: [
+      { jugador: 'Hevia', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jesus-hevia-alvarez' },
+      { jugador: 'Ricardo', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Roberto', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1984-10-07': {
+    estadio: 'Luis Sitjar',
+    arbitro: 'Paz García',
+    tarjetas: [
+      { jugador: 'Dacosta', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Juani', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Riado', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Juanito', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'juan-antonio-felipe-gallego' },
+      { jugador: 'Lope Acosta', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'cristobal-lope-acosta-lorenzo' },
+    ],
+  },
+  '1984-10-14': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Mazorra Freire',
+    tarjetas: [
+      { jugador: 'Juanito', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'juan-antonio-felipe-gallego' },
+      { jugador: 'Cárdeno', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jose-luis-garcia-cardeno' },
+      { jugador: 'Javier Campos', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Juanito', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Saavedra', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1984-10-21': {
+    estadio: 'San José',
+    arbitro: 'Esquerdo Guerrero',
+    tarjetas: [
+      { jugador: 'Bea', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Bautista', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'García Barrero', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'santiago-garcia-barrero' },
+    ],
+  },
+  '1984-10-28': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Martín Díez',
+    tarjetas: [
+      { jugador: 'García Barrero', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'santiago-garcia-barrero' },
+      { jugador: 'Santi', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'santiago-llorente-galvez' },
+      { jugador: 'Velázquez', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jose-antonio-velazquez-garcia' },
+      { jugador: 'Arreitu', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Vilches', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Benito', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1984-11-01': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'González Lecue',
+    tarjetas: [
+      { jugador: 'Camaño', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'alejandro-gustavo-camano-tolosa' },
+      { jugador: 'Muñoz', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'fernando-munoz-rodriguez' },
+      { jugador: 'Santi', minuto: '', tipo: 'doble', equipo: 'local', minuto2: "80'", codigo: 'santiago-llorente-galvez' },
+      { jugador: 'Gálvez', minuto: "65'", tipo: 'roja', equipo: 'visitante' },
+    ],
+  },
+  '1984-11-04': {
+    estadio: 'Balaídos',
+    arbitro: 'Pérez Sánchez',
+    espectadores: 16000,
+    tarjetas: [
+      { jugador: 'Gelo', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Lemos', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Alvelo', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Camaño', minuto: '', tipo: 'doble', equipo: 'visitante', minuto2: "59'", codigo: 'alejandro-gustavo-camano-tolosa' },
+      { jugador: 'Blanco', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'vicente-blanco-brazales' },
+    ],
+  },
+  '1984-11-08': {
+    estadio: 'Hermanos Antuña',
+    arbitro: 'Sánchez Marín',
+    tarjetas: [
+      { jugador: 'Corbato', minuto: "68'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Hevia', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jesus-hevia-alvarez' },
+    ],
+  },
+  '1984-11-11': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Rico Guerra',
+    tarjetas: [
+      { jugador: 'Vili', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'evilasio-sanchez-ibarguen' },
+      { jugador: 'Santi', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'santiago-llorente-galvez' },
+      { jugador: 'Lope Acosta', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'cristobal-lope-acosta-lorenzo' },
+      { jugador: 'Villacreces', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1984-11-18': {
+    estadio: 'El Almarjal',
+    arbitro: 'Morales Manrique',
+    tarjetas: [
+      { jugador: 'Valle', minuto: "85'", tipo: 'roja', equipo: 'local' },
+      { jugador: 'Andrés Fernández', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Casimiro López', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Camaño', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'alejandro-gustavo-camano-tolosa' },
+      { jugador: 'Santi', minuto: "85'", tipo: 'roja', equipo: 'visitante', codigo: 'santiago-llorente-galvez' },
+    ],
+  },
+  '1984-11-25': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Jiménez Muñoz',
+    tarjetas: [
+      { jugador: 'Julio', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1984-11-28': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'De Burgos Núñez',
+    tarjetas: [],
+  },
+  '1984-12-02': {
+    estadio: 'Vicente Calderón',
+    arbitro: 'García Gallardo',
+    tarjetas: [
+      { jugador: 'Prados', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jose-luis-prados-ramirez' },
+    ],
+  },
+  '1984-12-08': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Alcaide Crespín',
+    tarjetas: [
+      { jugador: 'Camaño', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'alejandro-gustavo-camano-tolosa' },
+      { jugador: 'Costa', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1984-12-12': {
+    estadio: 'El Vivero',
+    arbitro: 'Montes Espigares',
+    tarjetas: [
+      { jugador: 'Rafi', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Merayo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'carlos-merayo-delgado' },
+    ],
+  },
+  '1984-12-16': {
+    estadio: 'Miniestadi',
+    arbitro: 'Martínez Guirao',
+    tarjetas: [
+      { jugador: 'Covelo', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'García Barrero', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'santiago-garcia-barrero' },
+      { jugador: 'Berto', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'alberto-martinez-diaz' },
+    ],
+  },
+  '1984-12-22': {
+    estadio: 'Heliodoro Rodríguez López',
+    arbitro: 'Navarro Lebrón',
+    tarjetas: [
+      { jugador: 'Toño', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Voro', minuto: '', tipo: 'doble', equipo: 'local', minuto2: "77'" },
+      { jugador: 'Paco', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Manolo', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'García Barrero', minuto: '', tipo: 'doble', equipo: 'visitante', minuto2: "22'", codigo: 'santiago-garcia-barrero' },
+      { jugador: 'Berto', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'alberto-martinez-diaz' },
+      { jugador: 'Hevia', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jesus-hevia-alvarez' },
+    ],
+  },
+  '1984-12-30': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Gómez Barril',
+    tarjetas: [
+      { jugador: 'Juanito', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'juan-antonio-felipe-gallego' },
+      { jugador: 'Blanco', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'vicente-blanco-brazales' },
+      { jugador: 'Lozano', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Abajo', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1985-01-06': {
+    estadio: 'Riazor',
+    arbitro: 'Moreda Alejandre',
+    tarjetas: [
+      { jugador: 'Ballesta', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Silvi', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'García', minuto: '', tipo: 'amarilla', equipo: 'local' },
+    ],
+  },
+  '1985-01-09': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Yébenes López',
+    tarjetas: [],
+  },
+  '1985-01-14': {
+    estadio: 'San Mamés',
+    arbitro: 'García Prieto',
+    tarjetas: [
+      { jugador: 'Elgezabal', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Prados', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jose-luis-prados-ramirez' },
+      { jugador: 'Lope Acosta', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'cristobal-lope-acosta-lorenzo' },
+    ],
+  },
+  '1985-01-20': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Riera Morro',
+    tarjetas: [
+      { jugador: 'Vili', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'evilasio-sanchez-ibarguen' },
+      { jugador: 'Blanco', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'vicente-blanco-brazales' },
+      { jugador: 'Lope Acosta', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'cristobal-lope-acosta-lorenzo' },
+      { jugador: 'Linares', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Márquez', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Zacharski', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Javi', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1985-01-26': {
+    estadio: 'Ciudad Deportiva del Real Madrid',
+    arbitro: 'Bello Blanco',
+    tarjetas: [
+      { jugador: 'Eizmendi', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jose-ramon-eizmendi-urdangarin' },
+    ],
+  },
+  '1985-01-30': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Urío Velázquez',
+    tarjetas: [
+      { jugador: 'Prados', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jose-luis-prados-ramirez' },
+      { jugador: 'Alex', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Carmelo', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Suárez', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1985-02-03': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Jiménez Muñoz',
+    tarjetas: [
+      { jugador: 'Vili', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'evilasio-sanchez-ibarguen' },
+      { jugador: 'Prados', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jose-luis-prados-ramirez' },
+      { jugador: 'García Barrero', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'santiago-garcia-barrero' },
+      { jugador: 'Lope Acosta', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'cristobal-lope-acosta-lorenzo' },
+      { jugador: 'Verdú', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1985-02-06': {
+    estadio: 'Benito Villamarín',
+    arbitro: 'Guruceta Muro',
+    tarjetas: [],
+  },
+  '1985-02-10': {
+    estadio: 'Las Gaunas',
+    arbitro: 'Díez Frías',
+    tarjetas: [
+      { jugador: 'Vili', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'evilasio-sanchez-ibarguen' },
+      { jugador: 'Lope Acosta', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'cristobal-lope-acosta-lorenzo' },
+      { jugador: 'Urdaci', minuto: '', tipo: 'amarilla', equipo: 'local' },
+    ],
+  },
+  '1985-02-17': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Mazorra Freire',
+    tarjetas: [
+      { jugador: 'Lope Acosta', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'cristobal-lope-acosta-lorenzo' },
+      { jugador: 'Gallardo', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Pepe Bonet', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1985-02-23': {
+    estadio: 'Estadio Insular',
+    arbitro: 'Sus Barluenga',
+    tarjetas: [
+      { jugador: 'Julio Durán', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Félix', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Vili', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'evilasio-sanchez-ibarguen' },
+      { jugador: 'García Barrero', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'santiago-garcia-barrero' },
+      { jugador: 'Meneses', minuto: '', tipo: 'doble', equipo: 'visitante', minuto2: "63'", codigo: 'oscar-alberto-meneses-roa' },
+      { jugador: 'Felipe', minuto: '', tipo: 'amarilla', equipo: 'local' },
+    ],
+  },
+  '1985-03-03': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Taboada Soto',
+    tarjetas: [
+      { jugador: 'Vili', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'evilasio-sanchez-ibarguen' },
+      { jugador: 'Campuzano', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1985-03-10': {
+    estadio: 'Ramón de Carranza',
+    arbitro: 'Gramage Ferrando',
+    tarjetas: [
+      { jugador: 'Arreitu', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Escobar', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Benito', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Juanito', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'juan-antonio-felipe-gallego' },
+      { jugador: 'Salamanca', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'eliseo-salamanca-franco' },
+    ],
+  },
+  '1985-03-17': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Hernández Velázquez',
+    tarjetas: [
+      { jugador: 'Vili', minuto: "75'", tipo: 'amarilla', equipo: 'local', codigo: 'evilasio-sanchez-ibarguen' },
+      { jugador: 'Atilano', minuto: "27'", tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1985-03-24': {
+    estadio: 'Campo de Deportes Empetrol',
+    arbitro: 'Sánchez Marín',
+    tarjetas: [
+      { jugador: 'Toni', minuto: '', tipo: 'amarilla', equipo: 'local' },
+    ],
+  },
+  '1985-03-31': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Yébenes López',
+    tarjetas: [
+      { jugador: 'Prados', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jose-luis-prados-ramirez' },
+      { jugador: 'Valle', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Huezo', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1985-04-07': {
+    estadio: 'Los Cármenes',
+    arbitro: 'Paz García',
+    tarjetas: [
+      { jugador: 'Paquito', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Pérez Durán', minuto: '', tipo: 'amarilla', equipo: 'local' },
+    ],
+  },
+  '1985-04-13': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Caetano Bueno',
+    tarjetas: [
+      { jugador: 'Heres', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jose-enrique-heres-garcia' },
+      { jugador: 'Santi', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'santiago-llorente-galvez' },
+      { jugador: 'Trigueros', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1985-04-21': {
+    estadio: 'Nova Creu Alta',
+    arbitro: 'González Lecue',
+    tarjetas: [
+      { jugador: 'Morilla', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Diosdado', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Lope Acosta', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'cristobal-lope-acosta-lorenzo' },
+    ],
+  },
+  '1985-04-28': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Martín Díez',
+    tarjetas: [],
+  },
+  '1985-05-01': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Abucide Ferreiro',
+    tarjetas: [
+      { jugador: 'Blanco', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'vicente-blanco-brazales' },
+      { jugador: 'Canosa', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1985-05-05': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Alfonso Álvarez',
+    tarjetas: [
+      { jugador: 'Arias', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jose-antonio-alonso-arias' },
+      { jugador: 'Voro', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1985-05-12': {
+    estadio: 'Helmántico',
+    arbitro: 'García Auñón',
+    tarjetas: [
+      { jugador: 'Prados', minuto: '', tipo: 'doble', equipo: 'visitante', minuto2: "58'", codigo: 'jose-luis-prados-ramirez' },
+      { jugador: 'García Barrero', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'santiago-garcia-barrero' },
+    ],
+  },
+  '1985-05-19': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Gómez Ramírez',
+    tarjetas: [
+      { jugador: 'García Barrero', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'santiago-garcia-barrero' },
+    ],
+  },
+  '1985-05-21': {
+    estadio: 'Helmántico',
+    arbitro: 'Garagorri Lángara',
+    tarjetas: [
+      { jugador: 'Bezares', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Serafín', minuto: '', tipo: 'amarilla', equipo: 'local' },
+    ],
+  },
+  '1985-05-25': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Díaz Agüero',
+    tarjetas: [],
+  },
+  '1985-05-30': {
+    estadio: 'San Mamés',
+    arbitro: 'Filgueira González',
+    tarjetas: [
+      { jugador: 'Luis Fernando', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Juanito', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'juan-antonio-felipe-gallego' },
+    ],
+  },
+  '1985-06-05': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Sánchez Marín',
+    tarjetas: [
+      { jugador: 'Juanito', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'juan-antonio-felipe-gallego' },
+      { jugador: 'Hevia', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jesus-hevia-alvarez' },
+    ],
+  },
+  '1985-06-08': {
+    estadio: 'San José',
+    arbitro: 'Flores Muñoz',
+    tarjetas: [
+      { jugador: 'Angulo', minuto: '', tipo: 'amarilla', equipo: 'local' },
+    ],
+  },
+  '1985-06-15': {
+    estadio: 'Nova Creu Alta',
+    arbitro: 'Díez Frías',
+    tarjetas: [
+      { jugador: 'Romera', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Lino', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Manolo', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'García Barrero', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'santiago-garcia-barrero' },
+    ],
+  },
+  '1985-06-23': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'De Burgos Núñez',
+    tarjetas: [
+      { jugador: 'Vili', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'evilasio-sanchez-ibarguen' },
+      { jugador: 'Eizmendi', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jose-ramon-eizmendi-urdangarin' },
+      { jugador: 'Zunzunegui', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Samper', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Brasi', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Morilla', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1985-06-26': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Garagorri Lángara',
+    tarjetas: [],
+  },
+  '1985-06-30': {
+    estadio: 'Vicente Calderón',
+    arbitro: 'García Prieto',
+    espectadores: 6000,
+    tarjetas: [
+      { jugador: 'Berto', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'alberto-martinez-diaz' },
+    ],
+  },
   '1985-09-01': {
     estadio: 'Carlos Tartiere',
     arbitro: 'De Burgos Núñez',

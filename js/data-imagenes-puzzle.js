@@ -254,6 +254,12 @@ window.IMAGENES_PUZZLE = [
   "img": "img/temporadas/1985-86.webp"
  },
  {
+  "id": "plantillas-1984-85",
+  "titulo": "Plantilla 1984/85",
+  "categoria": "Plantillas",
+  "img": "img/temporadas/1984-85.webp"
+ },
+ {
   "id": "campos-carlostartiere",
   "titulo": "Estadio Carlos Tartiere",
   "categoria": "Campos",
