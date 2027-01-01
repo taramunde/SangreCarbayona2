@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Herrera (Juan Carlos López Pérez) – Delantero Centro del Real Oviedo | Sangre Carbayona</title>
+
+    <!-- Rutas ajustadas con ../ para salir de la carpeta fichas -->
+    <link
+      rel="icon"
+      type="image/webp"
+      href="../img/varios/LogoSangreCarbayona.webp"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/ficha-jugador-styles.css" />
+    <link rel="stylesheet" href="../css/partidos.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Ajuste uniforme de fotos de jugadores -->
+    <style>
+      .player-main-photo,
+      .squad-image img,
+      .player-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 15%;
+        filter: brightness(1.08) contrast(0.95); /* compensa el oscurecimiento visual por scale + sombras */
+      }
+
+      .player-photo-wrapper {
+        overflow: hidden;
+      }
+
+      .player-main-photo {
+        height: 100%;
+      }
+    </style>
+
+    <!-- ============================================================
+         META OPEN GRAPH — URLs ABSOLUTAS para WhatsApp / Telegram
+         ============================================================ -->
+    <meta
+      name="description"
+      content="Herrera (Juan Carlos López Pérez), delantero centro del Real Oviedo (1985/86 a 1987/88): 51 partidos, 9 goles. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta property="og:title" content="Herrera - Real Oviedo" />
+    <meta
+      property="og:description"
+      content="Herrera (Juan Carlos López Pérez), delantero centro del Real Oviedo (1985/86 a 1987/88): 51 partidos, 9 goles. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta property="og:image" content="https://i.postimg.cc/Tw0jw4Py/Herrera-PNG.png" />
+    <meta property="og:image:alt" content="Foto de Herrera - Real Oviedo" />
+    <meta
+      property="og:url"
+      content="https://taramunde.github.io/SangreCarbayona2/fichas/juan-carlos-lopez-perez.html"
+    />
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Sangre Carbayona" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Herrera - Real Oviedo" />
+    <meta
+      name="twitter:description"
+      content="Herrera (Juan Carlos López Pérez), delantero centro del Real Oviedo (1985/86 a 1987/88): 51 partidos, 9 goles. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta name="twitter:image" content="https://i.postimg.cc/Tw0jw4Py/Herrera-PNG.png" />
+
+    <!-- ============================================================
+         CANONICAL: las fichas históricas con sufijo de temporada
+         (ej: alvaro-lemos-2024-25.html) tienen el mismo contenido que
+         la ficha sin sufijo del mismo jugador. Sin esta etiqueta,
+         Google las trataría como contenido duplicado. https://taramunde.github.io/SangreCarbayona2/fichas/juan-carlos-lopez-perez.html
+         siempre apunta a la versión sin sufijo, tanto si esta página
+         ES esa versión canónica como si es una variante histórica.
+         ============================================================ -->
+    <link rel="canonical" href="https://taramunde.github.io/SangreCarbayona2/fichas/juan-carlos-lopez-perez.html" />
+
+    <!-- Datos estructurados (JSON-LD) para resultados enriquecidos
+         de Google al buscar el nombre del jugador. El objeto completo
+         lo construye generador/generar.js (ver construirJsonLdPersona),
+         para poder omitir con seguridad los campos que no tengamos
+         confirmados en vez de dejarlos vacíos o inventados. -->
+    <script type="application/ld+json">
+      {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Juan Carlos López Pérez",
+  "url": "https://taramunde.github.io/SangreCarbayona2/fichas/juan-carlos-lopez-perez.html",
+  "image": "https://i.postimg.cc/Tw0jw4Py/Herrera-PNG.png",
+  "jobTitle": "Delantero Centro",
+  "birthDate": "1961-02-07",
+  "height": "1.66 m",
+  "nationality": "Española",
+  "birthPlace": {
+    "@type": "Place",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Barredos",
+      "addressRegion": "Asturias"
+    }
+  },
+  "memberOf": {
+    "@type": "SportsTeam",
+    "name": "Real Oviedo",
+    "sport": "Fútbol"
+  }
+}
+    </script>
+
+    <link rel="preconnect" href="https://i.postimg.cc/Tw0jw4Py/Herrera-PNG.png" />
+
+    <!-- Datos inyectados para que app.js funcione -->
+    <script>
+      window.PLAYER_DATA_STATIC = {
+        id: 'juan-carlos-lopez-perez',
+        season: '1985-86',
+        nombre: 'Juan Carlos López Pérez',
+        imagen: 'https://i.postimg.cc/Tw0jw4Py/Herrera-PNG.png',
+        posicion: 'Delantero Centro',
+        codigo: 'juan-carlos-lopez-perez-1985-86',
+      };
+    </script>
+  </head>
+  <body>
+    <!-- Título real en el HTML servido, para que los buscadores lo vean
+         sin depender de que se ejecute el JavaScript: app.js reemplaza
+         todo el contenedor de la foto/nombre por su cuenta, así que aquí
+         no puede vivir el <h1> visible normal — se oculta visualmente
+         con .sr-only (sigue siendo legible por lectores de pantalla y
+         buscadores). -->
+    <h1 class="sr-only">
+      Juan Carlos López Pérez — Ficha del Real Oviedo | Sangre Carbayona
+    </h1>
+
+    <!-- Header (Rutas con ../) -->
+    <header class="main-header" id="header-placeholder"></header>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+      <div class="search-container">
+        <form class="search-form">
+          <input
+            type="text"
+            data-i18n="buscar"
+            placeholder="Buscar en la web..."
+            aria-label="Buscar en la web"
+          />
+          <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <button class="close-search" id="closeSearch">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Player Hero -->
+    <section class="player-hero">
+      <div class="player-hero-bg"><div class="bg-pattern"></div></div>
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="../index.html" data-i18n="nav_inicio">Inicio</a
+          ><span>/</span> <a href="#" data-i18n="nav_equipo">Equipo</a><span>/</span>
+          <a href="../primer-equipo.html" data-i18n="nav_primer_equipo"
+            >Primer Equipo</a
+          ><span>/</span>
+          <span class="current">Juan Carlos López Pérez</span>
+        </div>
+        <div class="player-hero-content" id="fichaJugadorContent"></div>
+      </div>
+    </section>
+
+    <!-- Stats Tabs -->
+    <section class="player-stats-section">
+      <div class="container">
+        <div class="stats-tabs">
+          <button
+            class="stats-tab active"
+            data-tab="Overview"
+            data-i18n="rendimiento"
+          >
+            Resumen
+          </button>
+          <button class="stats-tab" data-tab="Matches" data-i18n="partidos">
+            Partidos
+          </button>
+          <button class="stats-tab" data-tab="Career" data-i18n="historial">
+            Trayectoria
+          </button>
+        </div>
+        <div class="tab-content active" id="tabOverview"></div>
+        <div class="tab-content" id="tabMatches"></div>
+        <div class="tab-content" id="tabCareer"></div>
+      </div>
+    </section>
+
+    <!-- Lista ESTÁTICA de partidos (la escribe generador/generar.js a
+         partir de los datos). Está en el HTML servido para que Google la
+         lea sin ejecutar JavaScript y siga los enlaces a /partidos/. -->
+    <!-- Resumen ESTÁTICO en texto (lo escribe generador/generar.js).
+         Es contenido visible en el HTML servido: sin él, Google solo ve
+         una página casi vacía hasta ejecutar el JavaScript y suele
+         dejarla como "rastreada, actualmente sin indexar". -->
+    <section class="ficha-resumen-estatico">
+      <div class="container">
+        <div class="ficha-resumen-caja">
+          <h2><span data-en="Herrera (Juan Carlos López Pérez) at Real Oviedo">Herrera (Juan Carlos López Pérez) en el Real Oviedo</span></h2>
+          <p><span data-en="<strong>Juan Carlos López Pérez</strong>, known as <strong>Herrera</strong>, was part of Real Oviedo's squad as centre forward in 3 seasons (1985/86–1987/88). With the club: 51 matches, 9 goals. Born in Barredos (Asturias) on February 7, 1961."><strong>Juan Carlos López Pérez</strong>, conocido como <strong>Herrera</strong>, formó parte de la plantilla del Real Oviedo como delantero centro en 3 temporadas (1985/86 a 1987/88). Con el club suma 51 partidos, 9 goles. Nació en Barredos (Asturias) el 7 de febrero de 1961.</span></p>
+          <p class="ficha-resumen-enlaces"><a href="../partidos/jugadores.html"><span data-en="All players and managers from A to Z">Todos los jugadores y entrenadores de la A a la Z</span></a> · <a href="../partidos/index.html"><span data-en="Real Oviedo results">Resultados del Real Oviedo</span></a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ficha-partidos-estaticos">
+      <div class="container">
+        <details>
+          <summary><span data-en="Matches by Juan Carlos López Pérez with Real Oviedo (51)">Partidos de Juan Carlos López Pérez con el Real Oviedo (51)</span></summary>
+          <ul>
+          <li><small data-en="21 Jun 1987">21 jun 1987</small><a href="../partidos/real-oviedo-cartagena-fc-1987-06-21.html">Real Oviedo 4-4 Cartagena F.C.</a></li>
+          <li><small data-en="13 Jun 1987">13 jun 1987</small><a href="../partidos/ue-figueres-real-oviedo-1987-06-13.html">U.E. Figueres 3-0 Real Oviedo</a></li>
+          <li><small data-en="7 Jun 1987">7 jun 1987</small><a href="../partidos/real-oviedo-xerez-cd-1987-06-07.html">Real Oviedo 2-1 Xerez C.D.</a></li>
+          <li><small data-en="19 Apr 1987">19 abr 1987</small><a href="../partidos/barcelona-atletico-real-oviedo-1987-04-19.html">Barcelona Atlético 2-0 Real Oviedo</a></li>
+          <li><small data-en="8 Mar 1987">8 mar 1987</small><a href="../partidos/valencia-cf-real-oviedo-1987-03-08.html">Valencia C.F. 4-1 Real Oviedo</a></li>
+          <li><small data-en="1 Feb 1987">1 feb 1987</small><a href="../partidos/real-oviedo-hercules-cf-1987-02-01.html">Real Oviedo 0-1 Hércules C.F.</a></li>
+          <li><small data-en="25 Jan 1987">25 ene 1987</small><a href="../partidos/rc-deportivo-de-la-coruna-real-oviedo-1987-01-25.html">R.C. Deportivo de La Coruña 1-1 Real Oviedo</a></li>
+          <li><small data-en="28 Dec 1986">28 dic 1986</small><a href="../partidos/real-oviedo-barcelona-atletico-1986-12-28.html">Real Oviedo 0-1 Barcelona Atlético</a></li>
+          <li><small data-en="14 Dec 1986">14 dic 1986</small><a href="../partidos/real-oviedo-elche-cf-1986-12-14.html">Real Oviedo 0-0 Elche C.F.</a></li>
+          <li><small data-en="7 Dec 1986">7 dic 1986</small><a href="../partidos/rayo-vallecano-real-oviedo-1986-12-07.html">Rayo Vallecano 0-0 Real Oviedo</a></li>
+          <li><small data-en="23 Nov 1986">23 nov 1986</small><a href="../partidos/real-oviedo-xerez-cd-1986-11-23.html">Real Oviedo 1-1 Xerez C.D.</a></li>
+          <li><small data-en="16 Nov 1986">16 nov 1986</small><a href="../partidos/rc-celta-de-vigo-real-oviedo-1986-11-16.html">R.C. Celta de Vigo 3-1 Real Oviedo</a></li>
+          <li><small data-en="9 Nov 1986">9 nov 1986</small><a href="../partidos/real-oviedo-valencia-cf-1986-11-09.html">Real Oviedo 0-2 Valencia C.F.</a></li>
+          <li><small data-en="2 Nov 1986">2 nov 1986</small><a href="../partidos/ue-figueres-real-oviedo-1986-11-02.html">U.E. Figueres 3-1 Real Oviedo</a></li>
+          <li><small data-en="26 Oct 1986">26 oct 1986</small><a href="../partidos/real-oviedo-cd-malaga-1986-10-26.html">Real Oviedo 1-0 C.D. Málaga</a></li>
+          <li><small data-en="22 Oct 1986">22 oct 1986</small><a href="../partidos/ud-las-palmas-atletico-real-oviedo-1986-10-22.html">U.D. Las Palmas Atlético 1-0 Real Oviedo</a></li>
+          <li><small data-en="19 Oct 1986">19 oct 1986</small><a href="../partidos/cd-logrones-real-oviedo-1986-10-19.html">C.D. Logroñés 2-0 Real Oviedo</a></li>
+          <li><small data-en="1 Oct 1986">1 oct 1986</small><a href="../partidos/rayo-cantabria-real-oviedo-1986-10-01.html">Rayo Cantabria 0-1 Real Oviedo</a></li>
+          <li><small data-en="17 Sep 1986">17 sep 1986</small><a href="../partidos/caudal-deportivo-real-oviedo-1986-09-17.html">Caudal Deportivo 0-1 Real Oviedo</a></li>
+          <li><small data-en="14 Sep 1986">14 sep 1986</small><a href="../partidos/real-oviedo-cd-castellon-1986-09-14.html">Real Oviedo 2-1 C.D. Castellón</a></li>
+          <li><small data-en="18 May 1986">18 may 1986</small><a href="../partidos/albacete-balompie-real-oviedo-1986-05-18.html">Albacete Balompié 0-0 Real Oviedo</a></li>
+          <li><small data-en="11 May 1986">11 may 1986</small><a href="../partidos/real-oviedo-rc-deportivo-de-la-coruna-1986-05-11.html">Real Oviedo 1-0 R.C. Deportivo de La Coruña</a></li>
+          <li><small data-en="8 May 1986">8 may 1986</small><a href="../partidos/racing-de-santander-real-oviedo-1986-05-08.html">Racing de Santander 3-0 (3-4 pen.) Real Oviedo</a></li>
+          <li><small data-en="4 May 1986">4 may 1986</small><a href="../partidos/castilla-cf-real-oviedo-1986-05-04.html">Castilla C.F. 2-3 Real Oviedo</a></li>
+          <li><small data-en="27 Apr 1986">27 abr 1986</small><a href="../partidos/real-oviedo-rayo-vallecano-1986-04-27.html">Real Oviedo 2-1 Rayo Vallecano</a></li>
+          <li><small data-en="13 Apr 1986">13 abr 1986</small><a href="../partidos/real-oviedo-cartagena-fc-1986-04-13.html">Real Oviedo 2-0 Cartagena F.C.</a></li>
+          <li><small data-en="30 Mar 1986">30 mar 1986</small><a href="../partidos/real-oviedo-ce-sabadell-1986-03-30.html">Real Oviedo 0-0 C.E. Sabadell</a></li>
+          <li><small data-en="23 Mar 1986">23 mar 1986</small><a href="../partidos/bilbao-athletic-real-oviedo-1986-03-23.html">Bilbao Athletic 2-1 Real Oviedo</a></li>
+          <li><small data-en="16 Mar 1986">16 mar 1986</small><a href="../partidos/real-oviedo-cd-logrones-1986-03-16.html">Real Oviedo 2-1 C.D. Logroñés</a></li>
+          <li><small data-en="9 Mar 1986">9 mar 1986</small><a href="../partidos/rcd-mallorca-real-oviedo-1986-03-09.html">R.C.D. Mallorca 2-0 Real Oviedo</a></li>
+          <li><small data-en="2 Mar 1986">2 mar 1986</small><a href="../partidos/real-oviedo-sestao-sport-club-1986-03-02.html">Real Oviedo 1-0 Sestao Sport Club</a></li>
+          <li><small data-en="23 Feb 1986">23 feb 1986</small><a href="../partidos/atletico-madrileno-real-oviedo-1986-02-23.html">Atlético Madrileño 0-3 Real Oviedo</a></li>
+          <li><small data-en="16 Feb 1986">16 feb 1986</small><a href="../partidos/real-oviedo-deportivo-aragon-1986-02-16.html">Real Oviedo 1-0 Deportivo Aragón</a></li>
+          <li><small data-en="9 Feb 1986">9 feb 1986</small><a href="../partidos/cd-malaga-real-oviedo-1986-02-09.html">C.D. Málaga 1-1 Real Oviedo</a></li>
+          <li><small data-en="5 Feb 1986">5 feb 1986</small><a href="../partidos/rc-celta-de-vigo-real-oviedo-1986-02-05.html">R.C. Celta de Vigo 1-0 (4-1 pen.) Real Oviedo</a></li>
+          <li><small data-en="2 Feb 1986">2 feb 1986</small><a href="../partidos/real-oviedo-barcelona-atletico-1986-02-02.html">Real Oviedo 3-1 Barcelona Atlético</a></li>
+          <li><small data-en="24 Nov 1985">24 nov 1985</small><a href="../partidos/real-oviedo-elche-cf-1985-11-24.html">Real Oviedo 3-0 Elche C.F.</a></li>
+          <li><small data-en="17 Nov 1985">17 nov 1985</small><a href="../partidos/ce-sabadell-real-oviedo-1985-11-17.html">C.E. Sabadell 0-1 Real Oviedo</a></li>
+          <li><small data-en="13 Nov 1985">13 nov 1985</small><a href="../partidos/real-oviedo-real-sociedad-1985-11-13.html">Real Oviedo 2-1 Real Sociedad</a></li>
+          <li><small data-en="10 Nov 1985">10 nov 1985</small><a href="../partidos/real-oviedo-bilbao-athletic-1985-11-10.html">Real Oviedo 1-1 Bilbao Athletic</a></li>
+          <li><small data-en="3 Nov 1985">3 nov 1985</small><a href="../partidos/cd-logrones-real-oviedo-1985-11-03.html">C.D. Logroñés 2-0 Real Oviedo</a></li>
+          <li><small data-en="27 Oct 1985">27 oct 1985</small><a href="../partidos/real-oviedo-rcd-mallorca-1985-10-27.html">Real Oviedo 1-2 R.C.D. Mallorca</a></li>
+          <li><small data-en="20 Oct 1985">20 oct 1985</small><a href="../partidos/sestao-sport-club-real-oviedo-1985-10-20.html">Sestao Sport Club 0-2 Real Oviedo</a></li>
+          <li><small data-en="13 Oct 1985">13 oct 1985</small><a href="../partidos/real-oviedo-atletico-madrileno-1985-10-13.html">Real Oviedo 1-0 Atlético Madrileño</a></li>
+          <li><small data-en="6 Oct 1985">6 oct 1985</small><a href="../partidos/deportivo-aragon-real-oviedo-1985-10-06.html">Deportivo Aragón 1-0 Real Oviedo</a></li>
+          <li><small data-en="29 Sep 1985">29 sep 1985</small><a href="../partidos/real-oviedo-cd-malaga-1985-09-29.html">Real Oviedo 1-0 C.D. Málaga</a></li>
+          <li><small data-en="22 Sep 1985">22 sep 1985</small><a href="../partidos/barcelona-atletico-real-oviedo-1985-09-22.html">Barcelona Atlético 1-0 Real Oviedo</a></li>
+          <li><small data-en="18 Sep 1985">18 sep 1985</small><a href="../partidos/sporting-de-gijon-atletico-real-oviedo-1985-09-18.html">Sporting de Gijón Atlético 0-5 Real Oviedo</a></li>
+          <li><small data-en="15 Sep 1985">15 sep 1985</small><a href="../partidos/real-oviedo-cd-castellon-1985-09-15.html">Real Oviedo 0-1 C.D. Castellón</a></li>
+          <li><small data-en="8 Sep 1985">8 sep 1985</small><a href="../partidos/real-murcia-real-oviedo-1985-09-08.html">Real Murcia 5-0 Real Oviedo</a></li>
+          <li><small data-en="1 Sep 1985">1 sep 1985</small><a href="../partidos/real-oviedo-cd-tenerife-1985-09-01.html">Real Oviedo 2-1 C.D. Tenerife</a></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer" id="footer-placeholder"></footer>
+
+    <!-- Scripts (Rutas con ../) -->
+    <script src="../js/i18n.js?nocache=20270101v1"></script>
+    <script src="../js/data-club.js?nocache=20270101v1"></script>
+    <script src="../js/data-jugadores.js?nocache=20270101v1"></script>
+    <script src="../js/busqueda.js?nocache=20270101v1"></script>
+    <script src="../js/data-temporada-actual.js?nocache=20270101v1"></script>
+    <script src="../js/data-historico.js?nocache=20270101v1"></script>
+    <script src="../js/data-utils.js?nocache=20270101v1"></script>
+    <script src="../js/data-indice-partidos.js?nocache=20270101v1"></script>
+    <script src="../js/data-resumenes.js?nocache=20270101v1"></script>
+    <script src="../js/app.js?nocache=20270101v1"></script>
+    <script src="../js/script.js?nocache=20270101v1"></script>
+    <script src="../js/main.js?nocache=20270101v1"></script>
+  </body>
+</html>

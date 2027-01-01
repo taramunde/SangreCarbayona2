@@ -2066,6 +2066,21 @@ CLUB_DATA.jugadoresMaestro = {
     imagen: 'https://i.ibb.co/rR4304C6/Baquero-PNG.webp',
   },
 
+  'jose-aurelio-bobes-alvarez': {
+    nombre: 'José Aurelio',
+    apellidos: 'Bobes Álvarez',
+    nombreCompleto: 'José Aurelio Bobes Álvarez',
+    apodo: 'Bobes',
+    posicion: 'Defensa',
+    posicionCorta: 'LD',
+    altura: null,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'San Claudio',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1965-06-17',
+    imagen: 'https://i.postimg.cc/VLqHtZ4g/Bobes-PNG.png',
+  },
+
   'christian-fernandez-salas': {
     nombre: 'Christian',
     apellidos: 'Fernández Salas',
@@ -2259,6 +2274,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Badajoz',
     fechaNacimiento: '1985-06-03',
     imagen: 'https://i.postimg.cc/k4MmTg7c/Carmona-PNG.webp',
+  },
+
+  'jorge-luis-garcia-carneiro': {
+    nombre: 'Jorge Luis',
+    apellidos: 'García Carneiro',
+    nombreCompleto: 'Jorge Luis García Carneiro',
+    apodo: 'Carneiro',
+    posicion: 'Defensa',
+    posicionCorta: 'LI',
+    altura: 1.75,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'San Claudio',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1965-11-23',
+    imagen: 'https://i.postimg.cc/wjFfftCs/Carneiro-PNG.png',
   },
 
   'luis-carreras-ferrer': {
@@ -10016,6 +10046,21 @@ CLUB_DATA.jugadoresMaestro = {
     },
   },
 
+  'mario-de-la-roca-pascual': {
+    nombre: 'Mario',
+    apellidos: 'de La Roca Pascual',
+    nombreCompleto: 'Mario de La Roca Pascual',
+    apodo: 'Mario de La Roca',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: 1.77,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Gijón',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1965-12-30',
+    imagen: 'https://i.postimg.cc/vB86sM7z/Mario-de-La-Roca-PNG.png',
+  },
+
   'mario-prieto-garcia': {
     nombre: 'Mario',
     apellidos: 'Prieto García',
@@ -10137,6 +10182,21 @@ CLUB_DATA.jugadoresMaestro = {
         },
       ],
     },
+  },
+
+  'fernando-munoz-rodriguez': {
+    nombre: 'Fernando',
+    apellidos: 'Muñoz Rodríguez',
+    nombreCompleto: 'Fernando Muñoz Rodríguez',
+    apodo: 'Muñoz',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: 1.73,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Sabadell',
+    provinciaNacimiento: 'Barcelona',
+    fechaNacimiento: '1957-04-24',
+    imagen: 'https://i.postimg.cc/5NyCd141/Mu%C3%B1oz_PNG.png',
   },
 
   'ignacio-matador-aguilera': {
@@ -11579,6 +11639,21 @@ CLUB_DATA.jugadoresMaestro = {
     provinciaNacimiento: 'Barcelona',
     fechaNacimiento: '2001-01-02',
     imagen: 'img/jugadores/DaniVillahermosa.webp',
+  },
+
+  'jose-francisco-perez-mayo': {
+    nombre: 'José Francisco',
+    apellidos: 'Pérez Mayo',
+    nombreCompleto: 'José Francisco Pérez Mayo',
+    apodo: 'Villayón',
+    posicion: 'Centrocampista',
+    posicionCorta: 'MC',
+    altura: null,
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Villayón',
+    provinciaNacimiento: 'Asturias',
+    fechaNacimiento: '1965-08-28',
+    imagen: 'https://i.postimg.cc/ZqJthfPY/Villayon-1985-PNG.webp',
   },
 
   'jordi-vinals-martori': {
@@ -15972,6 +16047,19 @@ CLUB_DATA.entrenadorMaestro = {
     provinciaNacimiento: 'Asturias',
     fechaNacimiento: '1951-04-05',
     imagen: 'https://i.postimg.cc/Twzj2gkM/Carrete-entrenador-PNG.png',
+  },
+  'jose-luis-romero-robledo': {
+    nombre: 'José Luis',
+    apellidos: 'Romero Robledo',
+    nombreCompleto: 'José Luis Romero Robledo',
+    apodo: 'José Luis Romero',
+    cargo: 'Entrenador Principal',
+    cargoCorto: 'ENT',
+    nacionalidad: ['Española'],
+    lugarNacimiento: 'Madrid',
+    provinciaNacimiento: 'Madrid',
+    fechaNacimiento: '1945-01-05',
+    imagen: 'https://i.postimg.cc/0QjtCgVG/Romero-entrenador-PNG.png',
   },
 };
 

@@ -123,6 +123,12 @@ CLUB_DATA.equiposHistoricos = [
     otrosNombres: ['Racing de Santander B', 'Real Racing Club de Santander B'],
   },
   {
+    nombre: 'Real Zaragoza B',
+    nota: 'Filial del Real Zaragoza. En la temporada 1985/86 se llamaba Deportivo Aragón.',
+    notaEn: 'Real Zaragoza reserve team. In the 1985/86 season it was called Deportivo Aragón.',
+    otrosNombres: ['Deportivo Aragón'],
+  },
+  {
     nombre: 'Atlético Madrileño',
     nota: 'Filial del Atlético de Madrid. Se llamó Club Atlético de Madrid B entre 1991 y 2025, cuando recuperó su nombre histórico de Atlético Madrileño.',
     notaEn: 'Atlético de Madrid reserve team. It was called Club Atlético de Madrid B from 1991 to 2025, when it went back to its historic name, Atlético Madrileño.',
@@ -130,13 +136,13 @@ CLUB_DATA.equiposHistoricos = [
   },
   {
     nombre: 'Real Madrid Castilla',
-    nota: 'Filial del Real Madrid. En las temporadas 1986/87, 1987/88 y 1989/90 se llamaba Castilla C.F.',
-    notaEn: 'Real Madrid reserve team. In the 1986/87, 1987/88 and 1989/90 seasons it was called Castilla C.F.',
+    nota: 'Filial del Real Madrid. En las temporadas 1985/86, 1986/87, 1987/88 y 1989/90 se llamaba Castilla C.F.',
+    notaEn: 'Real Madrid reserve team. In the 1985/86, 1986/87, 1987/88 and 1989/90 seasons it was called Castilla C.F.',
     otrosNombres: ['Castilla C.F.'],
   },  {
     nombre: 'F.C. Barcelona B',
-    nota: 'Filial del F.C. Barcelona. En las temporadas 1986/87 y 1987/88 se llamaba Barcelona Atlético.',
-    notaEn: 'F.C. Barcelona reserve team. In the 1986/87 and 1987/88 seasons it was called Barcelona Atlético.',
+    nota: 'Filial del F.C. Barcelona. Entre 1985/86 y 1987/88 se llamaba Barcelona Atlético.',
+    notaEn: 'F.C. Barcelona reserve team. From 1985/86 to 1987/88 it was called Barcelona Atlético.',
     otrosNombres: ['Barcelona Atlético'],
   },
 ];

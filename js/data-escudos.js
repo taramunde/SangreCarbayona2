@@ -165,6 +165,7 @@ CLUB_DATA.escudosEpoca = {
   'Real Sporting de Gijón B': ESCUDOS_FILIAL_SPORTING,
   'Sporting de Gijón B': ESCUDOS_FILIAL_SPORTING,
   'Sporting de Gijón Atlético': ESCUDOS_FILIAL_SPORTING,
+  'Sporting de Gijón Atlético': ESCUDOS_FILIAL_SPORTING,
   'C.D. Gijón': ESCUDOS_FILIAL_SPORTING,
   'Real Oviedo': [
     { desde: '1926-27', hasta: '1930-31', escudo: 'img/escudos/realoviedofc-1926-1930.webp' },
@@ -213,6 +214,8 @@ CLUB_DATA.filiales = {
   'Bilbao Athletic': 'Athletic Club',
   'Barcelona Atlético': 'F.C. Barcelona',
   'U.D. Las Palmas Atlético': 'U.D. Las Palmas',
+  'Sporting de Gijón Atlético': 'Real Sporting de Gijón',
+  'Deportivo Aragón': 'Real Zaragoza',
   'R.C. Celta Fortuna': 'R.C. Celta de Vigo',
   'Sporting Atlético': 'Real Sporting de Gijón',
   'Rayo Cantabria': 'Racing de Santander',

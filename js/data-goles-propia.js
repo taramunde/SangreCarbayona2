@@ -37,6 +37,15 @@
 /* global CLUB_DATA */
 
 CLUB_DATA.golesEnPropia = [
+  // ── 1985/86 ───────────────────────────────────────────────
+  {
+    fecha: '1985-09-18',
+    jugador: 'Miguel',
+    equipo: 'Sporting de Gijón Atlético',
+    minuto: 42,
+    // Fuente: acta de BDFutbol y resumen de la temporada del usuario
+    // («goles p.p. (COPA): Miguel (Sporting At.)»).
+  },
   // ── 1986/87 ───────────────────────────────────────────────
   {
     fecha: '1987-02-15',

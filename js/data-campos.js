@@ -169,6 +169,7 @@ CLUB_DATA.campos = [
   { id: 'ciudad-deportiva-real-madrid', nombres: [{ nombre: "Ciudad Deportiva del Real Madrid" }], ciudad: 'Madrid', provincia: 'Madrid', lat: 40.4775, lon: -3.688056, desaparecido: true },
   { id: 'el-almarjal', nombres: [{ nombre: "Estadio de El Almarjal" }], ciudad: 'Cartagena', provincia: 'Murcia', lat: 37.6075, lon: -0.9845, aprox: true, desaparecido: true },
   { id: 'javier-marquina', nombres: [{ nombre: "Campo Javier Marquina" }], ciudad: 'El Grao (Castellón de la Plana)', provincia: 'Castellón', lat: 39.9735, lon: 0.0135, aprox: true },
+  { id: 'ciudad-deportiva-real-zaragoza', nombres: [{ nombre: "Ciudad Deportiva del Real Zaragoza" }], ciudad: 'Cuarte de Huerva', provincia: 'Zaragoza', lat: 41.594625, lon: -0.94899722 },
   { id: 'mini-estadi', nombres: [{ nombre: "Mini Estadi" }], ciudad: 'Barcelona', provincia: 'Barcelona', lat: 41.3783, lon: 2.1186, aprox: true },
   { id: 'rcde-stadium', nombres: [{ nombre: "RCDE Stadium" }], ciudad: 'Cornellá de Llobregat', provincia: 'Barcelona', lat: 41.34786, lon: 2.07646 },
   { id: 'montjuic', nombres: [{ nombre: "Estadi Olímpic Lluís Companys" }], ciudad: 'Barcelona', provincia: 'Barcelona', lat: 41.36472, lon: 2.15556 },
@@ -444,6 +445,12 @@ CLUB_DATA.camposComunidades = {
 };
 
 CLUB_DATA.camposExcepciones = {
+  '1985-09-18': { campo: 'el-molinon', nota: 'El Sporting de Gijón Atlético jugó este partido en El Molinón.' },
+  '1985-10-06': { campo: 'ciudad-deportiva-real-zaragoza', nota: 'El Deportivo Aragón jugó este partido en la Ciudad Deportiva del Real Zaragoza (carretera de Valencia, km 8).' },
+  '1985-12-01': { campo: 'el-almarjal', nota: 'El Cartagena jugaba en El Almarjal (el Cartagonova se abrió en 1988).' },
+  '1986-02-23': { campo: 'vicente-calderon', nota: 'En esa época el Atlético Madrileño jugaba en el Vicente Calderón.' },
+  '1986-03-23': { campo: 'san-mames-antiguo', nota: 'El Bilbao Athletic jugó este partido en San Mamés.' },
+  '1986-05-04': { campo: 'ciudad-deportiva-real-madrid', nota: 'El Castilla jugó este partido en el campo principal de la Ciudad Deportiva del Real Madrid (Paseo de la Castellana, 259), demolida en 2004.' },
   '1986-08-31': { campo: 'san-mames-antiguo', nota: 'El Bilbao Athletic jugó este partido en San Mamés.' },
   '1986-09-21': { campo: 'el-almarjal', nota: 'El Cartagena jugaba en El Almarjal (el Cartagonova se abrió en 1988).' },
   '1986-10-01': { campo: 'el-sardinero', nota: 'El Rayo Cantabria jugó este partido en El Sardinero.' },
