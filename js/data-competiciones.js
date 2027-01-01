@@ -15959,7 +15959,7 @@ CLUB_DATA.historicoCompeticiones = {
           partidos: [
             {
               local: 'Real Oviedo',
-              visitante: 'Athletic Club B',
+              visitante: 'Bilbao Athletic',
               golesLocal: 2,
               golesVisitante: 2,
               estado: 'finalizado',
@@ -16275,7 +16275,7 @@ CLUB_DATA.historicoCompeticiones = {
           fecha: '30 ABR',
           partidos: [
             {
-              local: 'Athletic Club B',
+              local: 'Bilbao Athletic',
               visitante: 'Real Oviedo',
               golesLocal: 3,
               golesVisitante: 1,
@@ -21842,8 +21842,9 @@ CLUB_DATA.historicoCompeticiones = {
               golesLocal: 0,
               golesVisitante: 1,
               estado: 'finalizado',
+              prorroga: true,
               goleadores: [
-                { jugador: 'Gorriarán', minuto: "117'", equipo: 'visitante', codigo: 'antonio-gorriaran-laza' },
+                { jugador: 'Gorriarán', minuto: "102'", equipo: 'visitante', codigo: 'antonio-gorriaran-laza' },
               ],
             },
           ],

@@ -165,7 +165,6 @@ CLUB_DATA.escudosEpoca = {
   'Real Sporting de Gijón B': ESCUDOS_FILIAL_SPORTING,
   'Sporting de Gijón B': ESCUDOS_FILIAL_SPORTING,
   'Sporting de Gijón Atlético': ESCUDOS_FILIAL_SPORTING,
-  'Sporting de Gijón Atlético': ESCUDOS_FILIAL_SPORTING,
   'C.D. Gijón': ESCUDOS_FILIAL_SPORTING,
   'Real Oviedo': [
     { desde: '1926-27', hasta: '1930-31', escudo: 'img/escudos/realoviedofc-1926-1930.webp' },

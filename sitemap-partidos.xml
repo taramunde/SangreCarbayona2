@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://taramunde.github.io/SangreCarbayona2/partidos/temporada-1986-87.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -122,7 +122,7 @@
   </url>
   <url>
     <loc>https://taramunde.github.io/SangreCarbayona2/partidos/temporada-2005-06.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -921,12 +921,6 @@
   <url>
     <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-real-sociedad-b.html</loc>
     <lastmod>2026-12-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rival-athletic-club-b.html</loc>
-    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1730,7 +1724,7 @@
   </url>
   <url>
     <loc>https://taramunde.github.io/SangreCarbayona2/partidos/rayo-cantabria-real-oviedo-1986-10-01.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -6829,8 +6823,8 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-athletic-club-b-2005-12-04.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-bilbao-athletic-2005-12-04.html</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -6943,8 +6937,8 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/athletic-club-b-real-oviedo-2006-04-30.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <loc>https://taramunde.github.io/SangreCarbayona2/partidos/bilbao-athletic-real-oviedo-2006-04-30.html</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>

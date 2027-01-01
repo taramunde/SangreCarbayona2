@@ -525,10 +525,12 @@ CLUB_DATA.detallesPartidos = {
   '1986-10-01': {
     estadio: 'El Sardinero',
     arbitro: 'Bello Blanco',
+    espectadores: 1500,
     tarjetas: [
       { jugador: 'Juan', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Villanueva', minuto: '', tipo: 'amarilla', equipo: 'local' },
       { jugador: 'Juanito', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'juan-antonio-felipe-gallego' },
-      { jugador: 'Eizmendi', minuto: "68'", tipo: 'roja', equipo: 'visitante', codigo: 'jose-ramon-eizmendi-urdangarin' },
+      { jugador: 'Eizmendi', minuto: "67'", tipo: 'roja', equipo: 'visitante', codigo: 'jose-ramon-eizmendi-urdangarin' },
     ],
   },
   '1986-10-04': {

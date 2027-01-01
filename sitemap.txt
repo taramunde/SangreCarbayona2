@@ -883,7 +883,6 @@ https://taramunde.github.io/SangreCarbayona2/partidos/rival-sd-lemona.html
 https://taramunde.github.io/SangreCarbayona2/partidos/rival-zalla-uc.html
 https://taramunde.github.io/SangreCarbayona2/partidos/rival-cultural-y-deportiva-leonesa.html
 https://taramunde.github.io/SangreCarbayona2/partidos/rival-real-sociedad-b.html
-https://taramunde.github.io/SangreCarbayona2/partidos/rival-athletic-club-b.html
 https://taramunde.github.io/SangreCarbayona2/partidos/rival-real-valladolid-b.html
 https://taramunde.github.io/SangreCarbayona2/partidos/rival-club-portugalete.html
 https://taramunde.github.io/SangreCarbayona2/partidos/rival-real-union-club.html
@@ -1867,7 +1866,7 @@ https://taramunde.github.io/SangreCarbayona2/partidos/ud-salamanca-real-oviedo-2
 https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-cultural-y-deportiva-leonesa-2005-11-13.html
 https://taramunde.github.io/SangreCarbayona2/partidos/burgos-cf-real-oviedo-2005-11-20.html
 https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-real-sociedad-b-2005-11-27.html
-https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-athletic-club-b-2005-12-04.html
+https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-bilbao-athletic-2005-12-04.html
 https://taramunde.github.io/SangreCarbayona2/partidos/amurrio-club-real-oviedo-2005-12-10.html
 https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-real-valladolid-b-2005-12-18.html
 https://taramunde.github.io/SangreCarbayona2/partidos/club-portugalete-real-oviedo-2006-01-08.html
@@ -1886,7 +1885,7 @@ https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-ud-salamanca-2
 https://taramunde.github.io/SangreCarbayona2/partidos/cultural-y-deportiva-leonesa-real-oviedo-2006-04-08.html
 https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-burgos-cf-2006-04-16.html
 https://taramunde.github.io/SangreCarbayona2/partidos/real-sociedad-b-real-oviedo-2006-04-23.html
-https://taramunde.github.io/SangreCarbayona2/partidos/athletic-club-b-real-oviedo-2006-04-30.html
+https://taramunde.github.io/SangreCarbayona2/partidos/bilbao-athletic-real-oviedo-2006-04-30.html
 https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-amurrio-club-2006-05-07.html
 https://taramunde.github.io/SangreCarbayona2/partidos/real-valladolid-b-real-oviedo-2006-05-14.html
 https://taramunde.github.io/SangreCarbayona2/partidos/real-oviedo-club-portugalete-2006-05-21.html
