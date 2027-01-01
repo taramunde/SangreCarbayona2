@@ -21803,6 +21803,9 @@ CLUB_DATA.historicoCompeticiones = {
               golesLocal: 2,
               golesVisitante: 2,
               estado: 'finalizado',
+              prorroga: true,
+              penaltisLocal: 1,
+              penaltisVisitante: 3,
               goleadores: [
                 { jugador: 'Elcacho', minuto: "10'", equipo: 'local', codigo: 'luis-elcacho-roda' },
                 { jugador: 'Carles', minuto: "75'", equipo: 'visitante' },
