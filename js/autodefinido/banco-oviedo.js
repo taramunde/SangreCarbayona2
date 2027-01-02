@@ -166,7 +166,7 @@
     {"p":"CARDENO","d":["Marcó 4 goles con el Oviedo en la 1983/84","Centrocampista azul nacido en Madrid","Marcó 2 goles con el Oviedo en la 1984/85","Centrocampista del Oviedo en la 1983/84","Centrocampista del Oviedo en la 1984/85"]},
     {"p":"CARLITOS","d":["Centrocampista azul nacido en Montevideo","Centrocampista del Oviedo en la 2016/17"]},
     {"p":"CARLOS","d":["Marcó 29 goles con el Oviedo en la 1987/88","Delantero azul nacido en Úbeda","Marcó 14 goles con el Oviedo en la 1989/90","Marcó 12 goles con el Oviedo en la 1990/91","Delantero del Oviedo en la 1987/88","Delantero del Oviedo en la 1995/96"]},
-    {"p":"CARMENES","d":["Estadio de Granada","Campo del Granada C.F."]},
+    {"p":"CARMENES","d":["Campo del Granada C.F.","Estadio de Granada"]},
     {"p":"CARMONA","d":["Marcó 2 goles con el Oviedo en la 2007/08","Defensa azul nacido en Almendralejo","Defensa del Oviedo en la 2007/08"]},
     {"p":"CARNEIRO","d":["Defensa azul nacido en San Claudio","Defensa del Oviedo en la 1985/86"]},
     {"p":"CARNERO","d":["Delantero azul nacido en Vigo","Delantero del Oviedo en la 2010/11"]},

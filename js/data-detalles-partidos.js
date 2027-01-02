@@ -33,7 +33,7 @@ CLUB_DATA.detallesPartidos = {
     ],
   },
   '1983-09-14': {
-    estadio: 'Santa Bárbara, Avilés',
+    estadio: 'Muro de Zaro',
     arbitro: 'Bello Blanco',
     tarjetas: [],
   },

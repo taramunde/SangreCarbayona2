@@ -170,7 +170,6 @@ CLUB_DATA.campos = [
   { id: 'el-almarjal', nombres: [{ nombre: "Estadio de El Almarjal" }], ciudad: 'Cartagena', provincia: 'Murcia', lat: 37.6075, lon: -0.9845, aprox: true, desaparecido: true },
   { id: 'javier-marquina', nombres: [{ nombre: "Campo Javier Marquina" }], ciudad: 'El Grao (Castellón de la Plana)', provincia: 'Castellón', lat: 39.9735, lon: 0.0135, aprox: true },
   { id: 'ciudad-deportiva-real-zaragoza', nombres: [{ nombre: "Ciudad Deportiva del Real Zaragoza" }], ciudad: 'Cuarte de Huerva', provincia: 'Zaragoza', lat: 41.594625, lon: -0.94899722 },
-  { id: 'los-carmenes-antiguo', nombres: [{ nombre: "Estadio de Los Cármenes" }], ciudad: 'Granada', provincia: 'Granada', lat: 37.19049, lon: -3.60586, desaparecido: true },
   { id: 'el-mirador-antiguo', nombres: [{ nombre: "Estadio El Mirador" }], ciudad: 'Algeciras', provincia: 'Cádiz', lat: 36.1408, lon: -5.4562, aprox: true, desaparecido: true },
   { id: 'la-balastera-antigua', nombres: [{ nombre: "Estadio La Balastera" }], ciudad: 'Palencia', provincia: 'Palencia', lat: 42.0096, lon: -4.5288, aprox: true, desaparecido: true },
   { id: 'empetrol-puertollano', nombres: [{ nombre: "Campo de Deportes Empetrol" }], ciudad: 'Puertollano', provincia: 'Ciudad Real', lat: 38.6871, lon: -4.1073, aprox: true },
