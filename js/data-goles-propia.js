@@ -37,6 +37,15 @@
 /* global CLUB_DATA */
 
 CLUB_DATA.golesEnPropia = [
+  // ── 1983/84 ───────────────────────────────────────────────
+  {
+    fecha: '1984-05-12',
+    jugador: 'Juanito',
+    equipo: 'Castilla C.F.',
+    minuto: 75,
+    // Fuente: resumen de la temporada del usuario («goles p.p.:
+    // "JUANITO" (CASTILLA)»); el acta de BDFutbol se lo da a Boro.
+  },
   // ── 1985/86 ───────────────────────────────────────────────
   {
     fecha: '1985-09-18',

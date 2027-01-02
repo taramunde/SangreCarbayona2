@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Heres (José Enrique Heres García) – Portero del Real Oviedo | Sangre Carbayona</title>
+
+    <!-- Rutas ajustadas con ../ para salir de la carpeta fichas -->
+    <link
+      rel="icon"
+      type="image/webp"
+      href="../img/varios/LogoSangreCarbayona.webp"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/ficha-jugador-styles.css" />
+    <link rel="stylesheet" href="../css/partidos.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Ajuste uniforme de fotos de jugadores -->
+    <style>
+      .player-main-photo,
+      .squad-image img,
+      .player-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 15%;
+        filter: brightness(1.08) contrast(0.95); /* compensa el oscurecimiento visual por scale + sombras */
+      }
+
+      .player-photo-wrapper {
+        overflow: hidden;
+      }
+
+      .player-main-photo {
+        height: 100%;
+      }
+    </style>
+
+    <!-- ============================================================
+         META OPEN GRAPH — URLs ABSOLUTAS para WhatsApp / Telegram
+         ============================================================ -->
+    <meta
+      name="description"
+      content="Heres (José Enrique Heres García), portero del Real Oviedo (1983/84 a 1989/90): 53 partidos. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta property="og:title" content="Heres - Real Oviedo" />
+    <meta
+      property="og:description"
+      content="Heres (José Enrique Heres García), portero del Real Oviedo (1983/84 a 1989/90): 53 partidos. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta property="og:image" content="https://i.postimg.cc/1tVvq5vq/Heres-PNG.png" />
+    <meta property="og:image:alt" content="Foto de Heres - Real Oviedo" />
+    <meta
+      property="og:url"
+      content="https://taramunde.github.io/SangreCarbayona2/fichas/jose-enrique-heres-garcia.html"
+    />
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Sangre Carbayona" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Heres - Real Oviedo" />
+    <meta
+      name="twitter:description"
+      content="Heres (José Enrique Heres García), portero del Real Oviedo (1983/84 a 1989/90): 53 partidos. Estadísticas, partidos y trayectoria en Sangre Carbayona."
+    />
+    <meta name="twitter:image" content="https://i.postimg.cc/1tVvq5vq/Heres-PNG.png" />
+
+    <!-- ============================================================
+         CANONICAL: las fichas históricas con sufijo de temporada
+         (ej: alvaro-lemos-2024-25.html) tienen el mismo contenido que
+         la ficha sin sufijo del mismo jugador. Sin esta etiqueta,
+         Google las trataría como contenido duplicado. https://taramunde.github.io/SangreCarbayona2/fichas/jose-enrique-heres-garcia.html
+         siempre apunta a la versión sin sufijo, tanto si esta página
+         ES esa versión canónica como si es una variante histórica.
+         ============================================================ -->
+    <link rel="canonical" href="https://taramunde.github.io/SangreCarbayona2/fichas/jose-enrique-heres-garcia.html" />
+
+    <!-- Datos estructurados (JSON-LD) para resultados enriquecidos
+         de Google al buscar el nombre del jugador. El objeto completo
+         lo construye generador/generar.js (ver construirJsonLdPersona),
+         para poder omitir con seguridad los campos que no tengamos
+         confirmados en vez de dejarlos vacíos o inventados. -->
+    <script type="application/ld+json">
+      {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "José Enrique Heres García",
+  "url": "https://taramunde.github.io/SangreCarbayona2/fichas/jose-enrique-heres-garcia.html",
+  "image": "https://i.postimg.cc/1tVvq5vq/Heres-PNG.png",
+  "jobTitle": "Portero",
+  "birthDate": "1962-07-18",
+  "height": "1.8 m",
+  "nationality": "Española",
+  "birthPlace": {
+    "@type": "Place",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "San Martín de Podes",
+      "addressRegion": "Asturias"
+    }
+  },
+  "memberOf": {
+    "@type": "SportsTeam",
+    "name": "Real Oviedo",
+    "sport": "Fútbol"
+  }
+}
+    </script>
+
+    <link rel="preconnect" href="https://i.postimg.cc/1tVvq5vq/Heres-PNG.png" />
+
+    <!-- Datos inyectados para que app.js funcione -->
+    <script>
+      window.PLAYER_DATA_STATIC = {
+        id: 'jose-enrique-heres-garcia',
+        season: '1983-84',
+        nombre: 'José Enrique Heres García',
+        imagen: 'https://i.postimg.cc/1tVvq5vq/Heres-PNG.png',
+        posicion: 'Portero',
+        codigo: 'jose-enrique-heres-garcia-1983-84',
+      };
+    </script>
+  </head>
+  <body>
+    <!-- Título real en el HTML servido, para que los buscadores lo vean
+         sin depender de que se ejecute el JavaScript: app.js reemplaza
+         todo el contenedor de la foto/nombre por su cuenta, así que aquí
+         no puede vivir el <h1> visible normal — se oculta visualmente
+         con .sr-only (sigue siendo legible por lectores de pantalla y
+         buscadores). -->
+    <h1 class="sr-only">
+      José Enrique Heres García — Ficha del Real Oviedo | Sangre Carbayona
+    </h1>
+
+    <!-- Header (Rutas con ../) -->
+    <header class="main-header" id="header-placeholder"></header>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+      <div class="search-container">
+        <form class="search-form">
+          <input
+            type="text"
+            data-i18n="buscar"
+            placeholder="Buscar en la web..."
+            aria-label="Buscar en la web"
+          />
+          <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <button class="close-search" id="closeSearch">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Player Hero -->
+    <section class="player-hero">
+      <div class="player-hero-bg"><div class="bg-pattern"></div></div>
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="../index.html" data-i18n="nav_inicio">Inicio</a
+          ><span>/</span> <a href="#" data-i18n="nav_equipo">Equipo</a><span>/</span>
+          <a href="../primer-equipo.html" data-i18n="nav_primer_equipo"
+            >Primer Equipo</a
+          ><span>/</span>
+          <span class="current">José Enrique Heres García</span>
+        </div>
+        <div class="player-hero-content" id="fichaJugadorContent"></div>
+      </div>
+    </section>
+
+    <!-- Stats Tabs -->
+    <section class="player-stats-section">
+      <div class="container">
+        <div class="stats-tabs">
+          <button
+            class="stats-tab active"
+            data-tab="Overview"
+            data-i18n="rendimiento"
+          >
+            Resumen
+          </button>
+          <button class="stats-tab" data-tab="Matches" data-i18n="partidos">
+            Partidos
+          </button>
+          <button class="stats-tab" data-tab="Career" data-i18n="historial">
+            Trayectoria
+          </button>
+        </div>
+        <div class="tab-content active" id="tabOverview"></div>
+        <div class="tab-content" id="tabMatches"></div>
+        <div class="tab-content" id="tabCareer"></div>
+      </div>
+    </section>
+
+    <!-- Lista ESTÁTICA de partidos (la escribe generador/generar.js a
+         partir de los datos). Está en el HTML servido para que Google la
+         lea sin ejecutar JavaScript y siga los enlaces a /partidos/. -->
+    <!-- Resumen ESTÁTICO en texto (lo escribe generador/generar.js).
+         Es contenido visible en el HTML servido: sin él, Google solo ve
+         una página casi vacía hasta ejecutar el JavaScript y suele
+         dejarla como "rastreada, actualmente sin indexar". -->
+    <section class="ficha-resumen-estatico">
+      <div class="container">
+        <div class="ficha-resumen-caja">
+          <h2><span data-en="Heres (José Enrique Heres García) at Real Oviedo">Heres (José Enrique Heres García) en el Real Oviedo</span></h2>
+          <p><span data-en="<strong>José Enrique Heres García</strong>, known as <strong>Heres</strong>, was part of Real Oviedo's squad as goalkeeper in 7 seasons (1983/84–1989/90). With the club: 53 matches. Born in San Martín de Podes (Asturias) on July 18, 1962."><strong>José Enrique Heres García</strong>, conocido como <strong>Heres</strong>, formó parte de la plantilla del Real Oviedo como portero en 7 temporadas (1983/84 a 1989/90). Con el club suma 53 partidos. Nació en San Martín de Podes (Asturias) el 18 de julio de 1962.</span></p>
+          <p class="ficha-resumen-enlaces"><a href="../partidos/jugadores.html"><span data-en="All players and managers from A to Z">Todos los jugadores y entrenadores de la A a la Z</span></a> · <a href="../partidos/index.html"><span data-en="Real Oviedo results">Resultados del Real Oviedo</span></a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ficha-partidos-estaticos">
+      <div class="container">
+        <details>
+          <summary><span data-en="Matches by José Enrique Heres García with Real Oviedo (53)">Partidos de José Enrique Heres García con el Real Oviedo (53)</span></summary>
+          <ul>
+          <li><small data-en="5 May 1990">5 may 1990</small><a href="../partidos/real-madrid-real-oviedo-1990-05-05.html">Real Madrid 5-2 Real Oviedo</a></li>
+          <li><small data-en="1 May 1986">1 may 1986</small><a href="../partidos/real-oviedo-racing-de-santander-1986-05-01.html">Real Oviedo 3-0 Racing de Santander</a></li>
+          <li><small data-en="27 Apr 1986">27 abr 1986</small><a href="../partidos/real-oviedo-rayo-vallecano-1986-04-27.html">Real Oviedo 2-1 Rayo Vallecano</a></li>
+          <li><small data-en="20 Apr 1986">20 abr 1986</small><a href="../partidos/rc-recreativo-de-huelva-real-oviedo-1986-04-20.html">R.C. Recreativo de Huelva 1-0 Real Oviedo</a></li>
+          <li><small data-en="21 Apr 1985">21 abr 1985</small><a href="../partidos/ce-sabadell-real-oviedo-1985-04-21.html">C.E. Sabadell 0-0 Real Oviedo</a></li>
+          <li><small data-en="13 Apr 1985">13 abr 1985</small><a href="../partidos/real-oviedo-atletico-madrileno-1985-04-13.html">Real Oviedo 1-1 Atlético Madrileño</a></li>
+          <li><small data-en="7 Apr 1985">7 abr 1985</small><a href="../partidos/granada-cf-real-oviedo-1985-04-07.html">Granada C.F. 2-1 Real Oviedo</a></li>
+          <li><small data-en="31 Mar 1985">31 mar 1985</small><a href="../partidos/real-oviedo-cartagena-fc-1985-03-31.html">Real Oviedo 1-1 Cartagena F.C.</a></li>
+          <li><small data-en="24 Mar 1985">24 mar 1985</small><a href="../partidos/cf-calvo-sotelo-real-oviedo-1985-03-24.html">C.F. Calvo Sotelo 3-1 Real Oviedo</a></li>
+          <li><small data-en="17 Mar 1985">17 mar 1985</small><a href="../partidos/real-oviedo-rc-celta-de-vigo-1985-03-17.html">Real Oviedo 1-1 R.C. Celta de Vigo</a></li>
+          <li><small data-en="10 Mar 1985">10 mar 1985</small><a href="../partidos/cadiz-cf-real-oviedo-1985-03-10.html">Cádiz C.F. 1-1 Real Oviedo</a></li>
+          <li><small data-en="3 Mar 1985">3 mar 1985</small><a href="../partidos/real-oviedo-cf-lorca-deportiva-1985-03-03.html">Real Oviedo 8-0 C.F. Lorca Deportiva</a></li>
+          <li><small data-en="23 Feb 1985">23 feb 1985</small><a href="../partidos/ud-las-palmas-real-oviedo-1985-02-23.html">U.D. Las Palmas 4-2 Real Oviedo</a></li>
+          <li><small data-en="17 Feb 1985">17 feb 1985</small><a href="../partidos/real-oviedo-rcd-mallorca-1985-02-17.html">Real Oviedo 0-0 R.C.D. Mallorca</a></li>
+          <li><small data-en="10 Feb 1985">10 feb 1985</small><a href="../partidos/cd-logrones-real-oviedo-1985-02-10.html">C.D. Logroñés 2-0 Real Oviedo</a></li>
+          <li><small data-en="6 Feb 1985">6 feb 1985</small><a href="../partidos/real-betis-real-oviedo-1985-02-06.html">Real Betis 3-1 Real Oviedo</a></li>
+          <li><small data-en="3 Feb 1985">3 feb 1985</small><a href="../partidos/real-oviedo-cd-castellon-1985-02-03.html">Real Oviedo 1-0 C.D. Castellón</a></li>
+          <li><small data-en="30 Jan 1985">30 ene 1985</small><a href="../partidos/real-oviedo-real-betis-1985-01-30.html">Real Oviedo 0-1 Real Betis</a></li>
+          <li><small data-en="26 Jan 1985">26 ene 1985</small><a href="../partidos/castilla-cf-real-oviedo-1985-01-26.html">Castilla C.F. 0-2 Real Oviedo</a></li>
+          <li><small data-en="20 Jan 1985">20 ene 1985</small><a href="../partidos/real-oviedo-rc-recreativo-de-huelva-1985-01-20.html">Real Oviedo 1-0 R.C. Recreativo de Huelva</a></li>
+          <li><small data-en="14 Jan 1985">14 ene 1985</small><a href="../partidos/bilbao-athletic-real-oviedo-1985-01-14.html">Bilbao Athletic 1-1 Real Oviedo</a></li>
+          <li><small data-en="9 Jan 1985">9 ene 1985</small><a href="../partidos/real-oviedo-cd-badajoz-1985-01-09.html">Real Oviedo 1-0 C.D. Badajoz</a></li>
+          <li><small data-en="6 Jan 1985">6 ene 1985</small><a href="../partidos/rc-deportivo-de-la-coruna-real-oviedo-1985-01-06.html">R.C. Deportivo de La Coruña 1-0 Real Oviedo</a></li>
+          <li><small data-en="30 Dec 1984">30 dic 1984</small><a href="../partidos/real-oviedo-ud-salamanca-1984-12-30.html">Real Oviedo 1-0 U.D. Salamanca</a></li>
+          <li><small data-en="22 Dec 1984">22 dic 1984</small><a href="../partidos/cd-tenerife-real-oviedo-1984-12-22.html">C.D. Tenerife 1-1 Real Oviedo</a></li>
+          <li><small data-en="16 Dec 1984">16 dic 1984</small><a href="../partidos/barcelona-atletico-real-oviedo-1984-12-16.html">Barcelona Atlético 1-1 Real Oviedo</a></li>
+          <li><small data-en="12 Dec 1984">12 dic 1984</small><a href="../partidos/cd-badajoz-real-oviedo-1984-12-12.html">C.D. Badajoz 1-1 Real Oviedo</a></li>
+          <li><small data-en="8 Dec 1984">8 dic 1984</small><a href="../partidos/real-oviedo-ce-sabadell-1984-12-08.html">Real Oviedo 0-1 C.E. Sabadell</a></li>
+          <li><small data-en="2 Dec 1984">2 dic 1984</small><a href="../partidos/atletico-madrileno-real-oviedo-1984-12-02.html">Atlético Madrileño 1-1 Real Oviedo</a></li>
+          <li><small data-en="28 Nov 1984">28 nov 1984</small><a href="../partidos/real-oviedo-caudal-deportivo-1984-11-28.html">Real Oviedo 1-0 Caudal Deportivo</a></li>
+          <li><small data-en="25 Nov 1984">25 nov 1984</small><a href="../partidos/real-oviedo-granada-cf-1984-11-25.html">Real Oviedo 1-0 Granada C.F.</a></li>
+          <li><small data-en="18 Nov 1984">18 nov 1984</small><a href="../partidos/cartagena-fc-real-oviedo-1984-11-18.html">Cartagena F.C. 3-2 Real Oviedo</a></li>
+          <li><small data-en="11 Nov 1984">11 nov 1984</small><a href="../partidos/real-oviedo-cf-calvo-sotelo-1984-11-11.html">Real Oviedo 4-0 C.F. Calvo Sotelo</a></li>
+          <li><small data-en="8 Nov 1984">8 nov 1984</small><a href="../partidos/caudal-deportivo-real-oviedo-1984-11-08.html">Caudal Deportivo 0-0 Real Oviedo</a></li>
+          <li><small data-en="4 Nov 1984">4 nov 1984</small><a href="../partidos/rc-celta-de-vigo-real-oviedo-1984-11-04.html">R.C. Celta de Vigo 0-0 Real Oviedo</a></li>
+          <li><small data-en="1 Nov 1984">1 nov 1984</small><a href="../partidos/real-oviedo-castilla-cf-1984-11-01.html">Real Oviedo 0-0 Castilla C.F.</a></li>
+          <li><small data-en="28 Oct 1984">28 oct 1984</small><a href="../partidos/real-oviedo-cadiz-cf-1984-10-28.html">Real Oviedo 1-1 Cádiz C.F.</a></li>
+          <li><small data-en="21 Oct 1984">21 oct 1984</small><a href="../partidos/cf-lorca-deportiva-real-oviedo-1984-10-21.html">C.F. Lorca Deportiva 2-0 Real Oviedo</a></li>
+          <li><small data-en="14 Oct 1984">14 oct 1984</small><a href="../partidos/real-oviedo-ud-las-palmas-1984-10-14.html">Real Oviedo 0-1 U.D. Las Palmas</a></li>
+          <li><small data-en="7 Oct 1984">7 oct 1984</small><a href="../partidos/rcd-mallorca-real-oviedo-1984-10-07.html">R.C.D. Mallorca 2-0 Real Oviedo</a></li>
+          <li><small data-en="3 Oct 1984">3 oct 1984</small><a href="../partidos/real-oviedo-deportivo-turon-1984-10-03.html">Real Oviedo 1-1 Deportivo Turón</a></li>
+          <li><small data-en="30 Sep 1984">30 sep 1984</small><a href="../partidos/real-oviedo-cd-logrones-1984-09-30.html">Real Oviedo 2-1 C.D. Logroñés</a></li>
+          <li><small data-en="27 Sep 1984">27 sep 1984</small><a href="../partidos/deportivo-turon-real-oviedo-1984-09-27.html">Deportivo Turón 0-1 Real Oviedo</a></li>
+          <li><small data-en="23 May 1984">23 may 1984</small><a href="../partidos/palencia-cf-real-oviedo-1984-05-23.html">Palencia C.F. 1-0 Real Oviedo</a></li>
+          <li><small data-en="20 May 1984">20 may 1984</small><a href="../partidos/real-oviedo-rc-recreativo-de-huelva-1984-05-20.html">Real Oviedo 0-1 R.C. Recreativo de Huelva</a></li>
+          <li><small data-en="15 May 1984">15 may 1984</small><a href="../partidos/real-oviedo-palencia-cf-1984-05-15.html">Real Oviedo 6-0 Palencia C.F.</a></li>
+          <li><small data-en="12 May 1984">12 may 1984</small><a href="../partidos/castilla-cf-real-oviedo-1984-05-12.html">Castilla C.F. 3-2 Real Oviedo</a></li>
+          <li><small data-en="6 May 1984">6 may 1984</small><a href="../partidos/real-oviedo-ud-las-palmas-1984-05-06.html">Real Oviedo 1-0 U.D. Las Palmas</a></li>
+          <li><small data-en="29 Apr 1984">29 abr 1984</small><a href="../partidos/palencia-cf-real-oviedo-1984-04-29.html">Palencia C.F. 1-1 Real Oviedo</a></li>
+          <li><small data-en="15 Apr 1984">15 abr 1984</small><a href="../partidos/real-oviedo-rayo-vallecano-1984-04-15.html">Real Oviedo 1-1 Rayo Vallecano</a></li>
+          <li><small data-en="8 Apr 1984">8 abr 1984</small><a href="../partidos/hercules-cf-real-oviedo-1984-04-08.html">Hércules C.F. 3-1 Real Oviedo</a></li>
+          <li><small data-en="1 Apr 1984">1 abr 1984</small><a href="../partidos/real-oviedo-bilbao-athletic-1984-04-01.html">Real Oviedo 1-2 Bilbao Athletic</a></li>
+          <li><small data-en="25 Mar 1984">25 mar 1984</small><a href="../partidos/cartagena-fc-real-oviedo-1984-03-25.html">Cartagena F.C. 0-1 Real Oviedo</a></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer" id="footer-placeholder"></footer>
+
+    <!-- Scripts (Rutas con ../) -->
+    <script src="../js/i18n.js?nocache=20270101v5"></script>
+    <script src="../js/data-club.js?nocache=20270101v5"></script>
+    <script src="../js/data-jugadores.js?nocache=20270101v5"></script>
+    <script src="../js/busqueda.js?nocache=20270101v5"></script>
+    <script src="../js/data-temporada-actual.js?nocache=20270101v5"></script>
+    <script src="../js/data-historico.js?nocache=20270101v5"></script>
+    <script src="../js/data-utils.js?nocache=20270101v5"></script>
+    <script src="../js/data-indice-partidos.js?nocache=20270101v5"></script>
+    <script src="../js/data-resumenes.js?nocache=20270101v5"></script>
+    <script src="../js/app.js?nocache=20270101v5"></script>
+    <script src="../js/script.js?nocache=20270101v5"></script>
+    <script src="../js/main.js?nocache=20270101v5"></script>
+  </body>
+</html>

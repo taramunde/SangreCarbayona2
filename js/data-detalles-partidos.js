@@ -12,6 +12,414 @@
 /* global CLUB_DATA */
 
 CLUB_DATA.detallesPartidos = {
+  '1983-09-04': {
+    estadio: 'Castalia',
+    arbitro: 'Calvo Córdova',
+    tarjetas: [
+      { jugador: 'Huertas', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Ibeas', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Fontana', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Viña', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Antuña', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'luis-manuel-garcia-antuna' },
+    ],
+  },
+  '1983-09-11': {
+    estadio: 'Hermanos Antuña',
+    arbitro: 'Medín Prego',
+    tarjetas: [
+      { jugador: 'Boro', minuto: "45'", tipo: 'roja', equipo: 'local', codigo: 'salvador-alegre-mena' },
+      { jugador: 'Malavert', minuto: "45'", tipo: 'roja', equipo: 'visitante' },
+      { jugador: 'Asián', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1983-09-14': {
+    estadio: 'Santa Bárbara, Avilés',
+    arbitro: 'Bello Blanco',
+    tarjetas: [],
+  },
+  '1983-09-18': {
+    estadio: 'Manuel Martínez Valero',
+    arbitro: 'Esquerdo Guerrero',
+    espectadores: 17000,
+    tarjetas: [
+      { jugador: 'Nando', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Prados', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jose-luis-prados-ramirez' },
+      { jugador: 'Vili', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'evilasio-sanchez-ibarguen' },
+      { jugador: 'Ré (entrenador)', minuto: '', tipo: 'amarilla', equipo: 'local', banquillo: true },
+    ],
+  },
+  '1983-09-25': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Arroyo Zorrilla',
+    tarjetas: [
+      { jugador: 'Antuña', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'luis-manuel-garcia-antuna' },
+      { jugador: 'Bautista', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Adriano Cano', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Pulido', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Nando Yosu (entrenador)', minuto: '', tipo: 'amarilla', equipo: 'visitante', banquillo: true },
+    ],
+  },
+  '1983-09-28': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Fernández Terente',
+    tarjetas: [],
+  },
+  '1983-10-02': {
+    estadio: 'Los Cármenes',
+    arbitro: 'Taboada Soto',
+    tarjetas: [
+      { jugador: 'Lina', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Merayo', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Lope Acosta', minuto: '', tipo: 'amarilla', equipo: 'local' },
+    ],
+  },
+  '1983-10-09': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Díaz Agüero',
+    tarjetas: [
+      { jugador: 'Rivas', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jose-luis-fontan-rivas' },
+      { jugador: 'Covelo', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Segarra', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1983-10-12': {
+    estadio: 'Anxo Carro',
+    arbitro: 'Sánchez Marín',
+    tarjetas: [
+      { jugador: 'Vili', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'evilasio-sanchez-ibarguen' },
+      { jugador: 'Camaño', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'alejandro-gustavo-camano-tolosa' },
+    ],
+  },
+  '1983-10-16': {
+    estadio: 'Vicente Calderón',
+    arbitro: 'Filgueira González',
+    tarjetas: [
+      { jugador: 'González', minuto: '', tipo: 'amarilla', equipo: 'local' },
+    ],
+  },
+  '1983-10-19': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Payesa Martín',
+    tarjetas: [
+      { jugador: 'Vili', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'evilasio-sanchez-ibarguen' },
+      { jugador: 'Geada', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Keita', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1983-10-23': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Montes Espigares',
+    tarjetas: [
+      { jugador: 'Rivas', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jose-luis-fontan-rivas' },
+      { jugador: 'Alba', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Roncal', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Chaparro', minuto: '', tipo: 'doble', equipo: 'visitante', minuto2: "25'" },
+    ],
+  },
+  '1983-10-30': {
+    estadio: 'Riazor',
+    arbitro: 'García Prieto',
+    espectadores: 9000,
+    tarjetas: [
+      { jugador: 'Jorge', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Silvi', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Vicente', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Lonardi', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'daniel-lujan-lonardi-tarquini' },
+      { jugador: 'Uría', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'francisco-javier-alvarez-uria' },
+    ],
+  },
+  '1983-11-01': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Urizar Azpitarte',
+    tarjetas: [
+      { jugador: 'Uría', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'francisco-javier-alvarez-uria' },
+      { jugador: 'Pineda', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1983-11-06': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Alcaide Crespín',
+    tarjetas: [
+      { jugador: 'Boro', minuto: "49'", tipo: 'amarilla', equipo: 'local', codigo: 'salvador-alegre-mena' },
+    ],
+  },
+  '1983-11-13': {
+    estadio: 'San Mamés',
+    arbitro: 'Rubio Valdivieso',
+    tarjetas: [
+      { jugador: 'Patxi Salinas', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Joseba Aguirre', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Vili', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'evilasio-sanchez-ibarguen' },
+      { jugador: 'Segundo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'segundo-garcia-cordero' },
+    ],
+  },
+  '1983-11-20': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Abucide Ferreiro',
+    tarjetas: [
+      { jugador: 'Prados', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jose-luis-prados-ramirez' },
+      { jugador: 'Merayo', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'carlos-merayo-delgado' },
+      { jugador: 'Rastrojo', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1983-11-23': {
+    estadio: 'Santiago Bernabéu',
+    arbitro: 'Damín Rendón',
+    tarjetas: [
+      { jugador: 'Segundo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'segundo-garcia-cordero' },
+    ],
+  },
+  '1983-11-27': {
+    estadio: 'Estadio de Vallecas',
+    arbitro: 'Taboada Soto',
+    espectadores: 8000,
+    tarjetas: [
+      { jugador: 'Juan', minuto: "72'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Prados', minuto: "59'", tipo: 'amarilla', equipo: 'visitante', codigo: 'jose-luis-prados-ramirez' },
+      { jugador: 'Cárdeno', minuto: "59'", tipo: 'doble', equipo: 'visitante', minuto2: "65'", codigo: 'jose-luis-garcia-cardeno' },
+      { jugador: 'Boro', minuto: "46'", tipo: 'amarilla', equipo: 'visitante', codigo: 'salvador-alegre-mena' },
+    ],
+  },
+  '1983-12-04': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Lage Sánchez',
+    tarjetas: [
+      { jugador: 'Mini', minuto: "41'", tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Alberto', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Lasaosa', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1983-12-11': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Sánchez Moreno',
+    tarjetas: [
+      { jugador: 'Vili', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'evilasio-sanchez-ibarguen' },
+      { jugador: 'Merayo', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'carlos-merayo-delgado' },
+      { jugador: 'Tocornal', minuto: '', tipo: 'doble', equipo: 'visitante', minuto2: "66'" },
+      { jugador: 'Vega', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Luis Costa (entrenador)', minuto: '', tipo: 'amarilla', equipo: 'local', banquillo: true },
+    ],
+  },
+  '1983-12-17': {
+    estadio: 'Estadio Insular',
+    arbitro: 'Montes Espigares',
+    tarjetas: [
+      { jugador: 'Felipe', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Julio Durán', minuto: "53'", tipo: 'doble', equipo: 'local', minuto2: "71'" },
+      { jugador: 'Saavedra', minuto: "62'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Pepe Juan', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Contreras', minuto: "35'", tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Segundo', minuto: "16'", tipo: 'amarilla', equipo: 'visitante', codigo: 'segundo-garcia-cordero' },
+      { jugador: 'Villacreces', minuto: "70'", tipo: 'amarilla', equipo: 'visitante', codigo: 'jose-villacreces-lopez' },
+      { jugador: 'Vili', minuto: "52'", tipo: 'amarilla', equipo: 'visitante', codigo: 'evilasio-sanchez-ibarguen' },
+    ],
+  },
+  '1983-12-31': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Garagorri Lángara',
+    tarjetas: [
+      { jugador: 'Viti', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'victor-manuel-garcia-rodriguez' },
+      { jugador: 'Martos', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1984-01-08': {
+    estadio: 'Colombino',
+    arbitro: 'Panadero Martínez',
+    tarjetas: [
+      { jugador: 'Merayo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'carlos-merayo-delgado' },
+    ],
+  },
+  '1984-01-15': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Aparicio González',
+    tarjetas: [
+      { jugador: 'Boro', minuto: "73'", tipo: 'amarilla', equipo: 'local', codigo: 'salvador-alegre-mena' },
+    ],
+  },
+  '1984-01-22': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'De Burgos Núñez',
+    tarjetas: [
+      { jugador: 'Pantoja', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'antonio-pantoja-castaneda' },
+      { jugador: 'García Hernández', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Lozano', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'García Siani', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'luis-alberto-garcia-siani' },
+    ],
+  },
+  '1984-01-29': {
+    estadio: 'El Mirador',
+    arbitro: 'Gramage Ferrando',
+    tarjetas: [
+      { jugador: 'Ocaña', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Quintero', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Prados', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jose-luis-prados-ramirez' },
+      { jugador: 'Braojos', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'pedro-pablo-braojos-de-santiago' },
+      { jugador: 'Pantoja', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'antonio-pantoja-castaneda' },
+    ],
+  },
+  '1984-02-05': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Falero Pérez',
+    tarjetas: [
+      { jugador: 'Prados', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jose-luis-prados-ramirez' },
+      { jugador: 'Villacreces', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'jose-villacreces-lopez' },
+      { jugador: 'Nery', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+      { jugador: 'Pantoja', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'antonio-pantoja-castaneda' },
+    ],
+  },
+  '1984-02-12': {
+    estadio: 'Linarejos',
+    arbitro: 'Sus Barluenga',
+    tarjetas: [
+      { jugador: 'Pulido', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Preciado', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Chuchi García', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Luis', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Merayo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'carlos-merayo-delgado' },
+      { jugador: 'Cárdeno', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jose-luis-garcia-cardeno' },
+      { jugador: 'Uría', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'francisco-javier-alvarez-uria' },
+    ],
+  },
+  '1984-02-19': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Peraita Ibáñez',
+    tarjetas: [
+      { jugador: 'García Siani', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'luis-alberto-garcia-siani' },
+      { jugador: 'Cárdeno', minuto: "75'", tipo: 'roja', equipo: 'local', codigo: 'jose-luis-garcia-cardeno' },
+      { jugador: 'Kostić', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1984-02-25': {
+    estadio: 'Miniestadi',
+    arbitro: 'Taboada Soto',
+    tarjetas: [
+      { jugador: 'Uría', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'francisco-javier-alvarez-uria' },
+      { jugador: 'Merayo', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'carlos-merayo-delgado' },
+      { jugador: 'Quique', minuto: '', tipo: 'doble', equipo: 'visitante', minuto2: "50'", codigo: 'enrique-yague-nieto' },
+    ],
+  },
+  '1984-03-04': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Alfonso Álvarez',
+    tarjetas: [
+      { jugador: 'Vili', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'evilasio-sanchez-ibarguen' },
+      { jugador: 'González', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1984-03-11': {
+    estadio: 'El Sardinero',
+    arbitro: 'Riera Morro',
+    tarjetas: [],
+  },
+  '1984-03-18': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Pascual Segura',
+    tarjetas: [
+      { jugador: 'Vili', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'evilasio-sanchez-ibarguen' },
+      { jugador: 'Silvi', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1984-03-25': {
+    estadio: 'El Almarjal',
+    arbitro: 'Rubio Valdivieso',
+    tarjetas: [
+      { jugador: 'Huertas', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Huezo', minuto: "87'", tipo: 'roja', equipo: 'local' },
+      { jugador: 'Braojos', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'pedro-pablo-braojos-de-santiago' },
+      { jugador: 'Rivas', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'jose-luis-fontan-rivas' },
+    ],
+  },
+  '1984-04-01': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Pérez Sánchez',
+    tarjetas: [],
+  },
+  '1984-04-08': {
+    estadio: 'José Rico Pérez',
+    arbitro: 'Mazorra Freire',
+    espectadores: 10000,
+    tarjetas: [
+      { jugador: 'Reces', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Javi Fernández', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'García Siani', minuto: "43'", tipo: 'roja', equipo: 'visitante', codigo: 'luis-alberto-garcia-siani' },
+      { jugador: 'Boro', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'salvador-alegre-mena' },
+    ],
+  },
+  '1984-04-15': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Sus Barluenga',
+    tarjetas: [
+      { jugador: 'Quique', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'enrique-yague-nieto' },
+      { jugador: 'Boro', minuto: '', tipo: 'amarilla', equipo: 'local', codigo: 'salvador-alegre-mena' },
+    ],
+  },
+  '1984-04-22': {
+    estadio: 'Heliodoro Rodríguez López',
+    arbitro: 'Montes Espigares',
+    tarjetas: [
+      { jugador: 'Voro', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Mini', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Maradiaga', minuto: '', tipo: 'amarilla', equipo: 'local' },
+    ],
+  },
+  '1984-04-29': {
+    estadio: 'La Balastera',
+    arbitro: 'Martín Díez',
+    tarjetas: [],
+  },
+  '1984-05-06': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Díez Frías',
+    tarjetas: [],
+  },
+  '1984-05-12': {
+    estadio: 'Ciudad Deportiva del Real Madrid',
+    arbitro: 'Pérez Sánchez',
+    tarjetas: [
+      { jugador: 'Vili', minuto: '', tipo: 'doble', equipo: 'visitante', minuto2: "88'", codigo: 'evilasio-sanchez-ibarguen' },
+      { jugador: 'Uría', minuto: '', tipo: 'doble', equipo: 'visitante', minuto2: "88'", codigo: 'francisco-javier-alvarez-uria' },
+      { jugador: 'Quique', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'enrique-yague-nieto' },
+    ],
+  },
+  '1984-05-15': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'González Lecue',
+    tarjetas: [
+      { jugador: 'Marco Antonio', minuto: '', tipo: 'amarilla', equipo: 'visitante' },
+    ],
+  },
+  '1984-05-20': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Díaz Agüero',
+    tarjetas: [],
+  },
+  '1984-05-23': {
+    estadio: 'La Balastera',
+    arbitro: 'Medín Prego',
+    tarjetas: [],
+  },
+  '1984-05-27': {
+    estadio: 'Balaídos',
+    arbitro: 'Jiménez Muñoz',
+    tarjetas: [
+      { jugador: 'Alvelo', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Vicente', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Uría', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'francisco-javier-alvarez-uria' },
+    ],
+  },
+  '1984-06-03': {
+    estadio: 'San Mamés',
+    arbitro: 'Garagorri Lángara',
+    tarjetas: [
+      { jugador: 'González Etxebarria', minuto: '', tipo: 'amarilla', equipo: 'local' },
+      { jugador: 'Uría', minuto: '', tipo: 'amarilla', equipo: 'visitante', codigo: 'francisco-javier-alvarez-uria' },
+    ],
+  },
+  '1984-06-06': {
+    estadio: 'Carlos Tartiere',
+    arbitro: 'Medín Prego',
+    tarjetas: [],
+  },
   '1984-09-02': {
     estadio: 'Carlos Tartiere',
     arbitro: 'Taboada Soto',
