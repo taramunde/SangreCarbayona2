@@ -97,6 +97,7 @@ const PAGINAS_ESTATICAS = [
     priority: '0.4',
   },
   { loc: '/juegos/autodefinido.html', changefreq: 'monthly', priority: '0.4' },
+  { loc: '/juegos/ahorcado.html', changefreq: 'monthly', priority: '0.4' },
   // Nota: ficha-jugador.html y derbi.html NO se incluyen a propósito:
   // ambas llevan noindex,nofollow porque son plantillas dinámicas sin
   // versión estática (las fichas de jugador sí tienen su versión

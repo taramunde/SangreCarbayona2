@@ -336,6 +336,14 @@ const CLUB_DATA = {
       enlace: 'juegos/autodefinido.html',
       esEspecial: false,
     },
+    {
+      id: 'ahorcado',
+      titulo: 'Ahorcado Carbayón',
+      descripcion: 'Adivina letra a letra jugadores, entrenadores, rivales, campos y peñas del Real Oviedo.',
+      imagen: 'img/varios/AhorcadoRealOviedo.webp',
+      enlace: 'juegos/ahorcado.html',
+      esEspecial: false,
+    },
   ],
 };
 

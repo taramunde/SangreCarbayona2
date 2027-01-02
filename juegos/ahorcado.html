@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/webp" href="../img/varios/LogoSangreCarbayona.webp" />
+    <title>Ahorcado Carbayón | Sangre Carbayona</title>
+
+    <!-- Rutas relativas subiendo un nivel con ../ -->
+    <link rel="stylesheet" href="../css/styles.css?nocache=20270102v2" />
+    <link rel="stylesheet" href="../css/equipo-styles.css?nocache=20270102v2" />
+    <link rel="stylesheet" href="../css/ahorcado.css?nocache=20270102v2" />
+
+    <!-- Fuentes y FontAwesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <meta
+      name="description"
+      content="El ahorcado del Real Oviedo: adivina jugadores, entrenadores, rivales, campos, historia y peñas del Oviedo letra a letra."
+    />
+    <meta property="og:title" content="Ahorcado Carbayón | Sangre Carbayona" />
+    <meta property="og:description" content="¿Cuántos nombres del Real Oviedo eres capaz de adivinar seguidos?" />
+    <meta
+      property="og:image"
+      content="https://taramunde.github.io/SangreCarbayona2/img/varios/AhorcadoRealOviedo.webp"
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <!-- Header Principal Dinámico -->
+    <header class="main-header" id="header-placeholder"></header>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+      <div class="search-container">
+        <form class="search-form">
+          <input type="text" data-i18n="buscar" placeholder="Buscar en la web..." aria-label="Buscar en la web" />
+          <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <button class="close-search" id="closeSearch">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+    </div>
+
+    <section class="page-header">
+      <div class="page-header-bg jg-cabecera">
+        <img src="../img/varios/cabeceraahorcado.webp" alt="Dibujo del ahorcado con la camiseta azul del Real Oviedo" />
+      </div>
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="../index.html">Inicio</a><span>/</span>
+          <a href="../juegos.html">Juegos</a><span>/</span>
+          <span class="current">Ahorcado Carbayón</span>
+        </div>
+        <h1 class="page-title">Ahorcado Carbayón</h1>
+      </div>
+    </section>
+
+    <!-- ZONA DEL JUEGO -->
+    <section class="ah-seccion">
+      <div class="container">
+        <div class="ah-panel">
+          <div class="ah-cabecera">
+            <div>
+              <h2>¿Quién o qué es?</h2>
+              <p class="ah-sub">
+                Adivina el nombre letra a letra antes de que se complete el dibujo. Todo es del Real Oviedo.
+              </p>
+            </div>
+            <div class="ah-stats" aria-label="Marcador">
+              <span title="Aciertos seguidos"><i class="fas fa-fire" aria-hidden="true"></i> Racha <b id="ahRacha">0</b></span>
+              <span title="Mejor racha"><i class="fas fa-trophy" aria-hidden="true"></i> Récord <b id="ahRecord">0</b></span>
+              <span title="Nombres acertados en total"><i class="fas fa-check" aria-hidden="true"></i> Aciertos <b id="ahAciertos">0</b></span>
+            </div>
+          </div>
+          <div class="ah-controles">
+            <label class="ah-categoria">
+              <span>Categoría</span>
+              <select id="ahCategoria">
+                <option value="todo">Todo</option>
+                <option value="jugador">Jugadores</option>
+                <option value="entrenador">Entrenadores</option>
+                <option value="rival">Rivales</option>
+                <option value="campo">Campos</option>
+                <option value="historia">Historia</option>
+                <option value="pena">Peñas</option>
+              </select>
+            </label>
+            <button type="button" id="ahNuevo" class="ah-btn ah-btn--oro"><i class="fas fa-shuffle" aria-hidden="true"></i> Otro nombre</button>
+            <button type="button" id="ahPistaBtn" class="ah-btn"><i class="fas fa-lightbulb" aria-hidden="true"></i> Pista</button>
+            <button type="button" id="ahRendirse" class="ah-btn ah-btn--suave"><i class="fas fa-flag" aria-hidden="true"></i> Me rindo</button>
+          </div>
+        </div>
+
+        <div class="ah-juego">
+          <div class="ah-dibujo-caja">
+            <svg id="ahDibujo" class="ah-dibujo" viewBox="0 0 220 250" role="img" aria-label="Dibujo del ahorcado">
+              <line class="ah-p" data-paso="1" x1="10" y1="240" x2="210" y2="240" />
+              <line class="ah-p" data-paso="2" x1="50" y1="240" x2="50" y2="20" />
+              <line class="ah-p" data-paso="3" x1="46" y1="22" x2="150" y2="22" />
+              <line class="ah-p ah-p--fino" data-paso="3" x1="50" y1="60" x2="88" y2="22" />
+              <line class="ah-p ah-p--cuerda" data-paso="4" x1="150" y1="22" x2="150" y2="58" />
+              <circle class="ah-p ah-cabeza" data-paso="5" cx="150" cy="76" r="18" />
+              <path class="ah-p ah-camiseta" data-paso="6" d="M136 96 h28 l4 4 v52 h-36 v-52 z" />
+              <line class="ah-p" data-paso="7" x1="136" y1="100" x2="114" y2="132" />
+              <line class="ah-p" data-paso="8" x1="164" y1="100" x2="186" y2="132" />
+              <line class="ah-p" data-paso="9" x1="142" y1="152" x2="128" y2="196" />
+              <line class="ah-p" data-paso="10" x1="158" y1="152" x2="172" y2="196" />
+              <g class="ah-p ah-cara" data-paso="10">
+                <path d="M142 70 l6 6 M148 70 l-6 6 M152 70 l6 6 M158 70 l-6 6" />
+              </g>
+              <text class="ah-dorsal ah-p" data-paso="6" x="150" y="132">1926</text>
+            </svg>
+            <div class="ah-fallos" aria-live="polite">Fallos: <b id="ahFallos">0</b> de <span id="ahMax">10</span></div>
+          </div>
+
+          <div class="ah-derecha">
+            <div id="ahCategoriaTxt" class="ah-etiqueta"></div>
+            <div id="ahPalabra" class="ah-palabra" aria-live="polite" aria-label="Nombre por adivinar"></div>
+            <ul id="ahPistas" class="ah-pistas" aria-live="polite"></ul>
+            <div id="ahTeclado" class="ah-teclado" aria-label="Teclado"></div>
+          </div>
+        </div>
+
+        <details class="ah-ayuda">
+          <summary>Cómo se juega</summary>
+          <ul>
+            <li>Elige letras con el teclado de la pantalla o con el del ordenador. Las tildes no cuentan: la A vale para la Á; la Ñ es una letra aparte.</li>
+            <li>Cada letra que no está suma un fallo. Con 10 fallos se completa el dibujo y pierdes.</li>
+            <li>La primera pista sale gratis. Puedes pedir más cuando quieras, pero cada una cuenta como un fallo.</li>
+            <li>Los nombres salen de los datos de la web: plantillas de cada temporada, entrenadores, rivales, campos, peñas e historia del club.</li>
+            <li>La racha y el récord se guardan en este navegador.</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <!-- Ventana del final -->
+    <div id="ahFinal" class="ah-modal hidden" role="dialog" aria-modal="true" aria-labelledby="ahFinalTitulo">
+      <div class="ah-modal-caja">
+        <h2 id="ahFinalTitulo"></h2>
+        <p id="ahFinalTexto"></p>
+        <p class="ah-final-respuesta" id="ahFinalRespuesta"></p>
+        <div class="ah-modal-botones">
+          <button type="button" id="ahOtro" class="ah-btn ah-btn--oro"><i class="fas fa-shuffle" aria-hidden="true"></i> Otro nombre</button>
+          <a id="ahFicha" class="ah-btn ah-btn--suave hidden" href="#"><i class="fas fa-id-card" aria-hidden="true"></i> Ver ficha</a>
+          <button type="button" id="ahCompartir" class="ah-btn ah-btn--suave"><i class="fas fa-share-nodes" aria-hidden="true"></i> Compartir</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Compartir página -->
+    <div class="container">
+      <div class="page-share">
+        <p data-i18n="compartir_pagina">Comparte esta página</p>
+        <div class="page-share-buttons" id="pageShareButtons"></div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer" id="footer-placeholder"></footer>
+
+    <!-- Scripts con ../ y nocache -->
+    <script src="../js/i18n.js?nocache=20270102v2"></script>
+    <script src="../js/seo.js?nocache=20270102v2"></script>
+    <script src="../js/data-club.js?nocache=20270102v2"></script>
+    <script src="../js/data-jugadores.js?nocache=20270102v2"></script>
+    <script src="../js/busqueda.js?nocache=20270102v2"></script>
+    <script src="../js/data-temporada-actual.js?nocache=20270102v2"></script>
+    <script src="../js/data-utils.js?nocache=20270102v2"></script>
+    <script src="../js/app.js?nocache=20270102v2"></script>
+    <script src="../js/script.js?nocache=20270102v2"></script>
+    <script src="../js/compartir-pagina.js?nocache=20270102v2"></script>
+    <script src="../js/main.js?nocache=20270102v2"></script>
+
+    <!-- Ahorcado: nombres y juego -->
+    <script src="../js/ahorcado/banco-ahorcado.js?nocache=20270102v2"></script>
+    <script src="../js/ahorcado/juego.js?nocache=20270102v2"></script>
+  </body>
+</html>

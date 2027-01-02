@@ -585,6 +585,9 @@ const translations = {
     juego_autodefinido_titulo: 'Autodefinido Carbayón',
     juego_autodefinido_desc:
       'Un autodefinido nuevo cada vez, solo del Real Oviedo: jugadores, historia, rivales y campos.',
+    juego_ahorcado_titulo: 'Ahorcado Carbayón',
+    juego_ahorcado_desc:
+      'Adivina letra a letra jugadores, entrenadores, rivales, campos y peñas del Real Oviedo.',
 
     // ============================================
     // VÍDEOS
@@ -1229,6 +1232,9 @@ const translations = {
     juego_autodefinido_titulo: 'Autodefinido Carbayón',
     juego_autodefinido_desc:
       'A new Spanish-style crossword every time, all about Real Oviedo: players, history, rivals and grounds.',
+    juego_ahorcado_titulo: 'Carbayón Hangman',
+    juego_ahorcado_desc:
+      'Guess Real Oviedo players, coaches, rivals, grounds and supporters\' clubs letter by letter.',
 
     // ============================================
     // VIDEOS

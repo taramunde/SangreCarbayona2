@@ -1,0 +1,469 @@
+/* ===================================
+   AHORCADO CARBAYÓN - ESTILOS
+   (juegos/ahorcado.html, juego en js/ahorcado/juego.js)
+   =================================== */
+
+.ah-seccion {
+  padding: 30px 0 50px;
+}
+
+/* ── Cabecera de la partida: título, marcador y botones ── */
+.ah-panel {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0, 26, 110, 0.08);
+  padding: 18px 20px;
+  margin-bottom: 14px;
+}
+
+.ah-cabecera {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.ah-cabecera h2 {
+  margin: 0;
+  font-family: var(--font-heading, 'Oswald', sans-serif);
+  color: var(--primary-color, #001a6e);
+  font-size: clamp(1.2rem, 3vw, 1.6rem);
+}
+
+.ah-sub {
+  margin: 4px 0 0;
+  color: #5b6478;
+  font-size: 0.95rem;
+  max-width: 60ch;
+}
+
+.ah-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-weight: 600;
+  color: var(--primary-color, #001a6e);
+  white-space: nowrap;
+}
+
+.ah-stats i {
+  color: #fdb913;
+}
+
+.ah-controles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+  align-items: center;
+}
+
+.ah-categoria {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  color: #444;
+  margin-right: 4px;
+}
+
+.ah-categoria select {
+  padding: 9px 10px;
+  border-radius: 8px;
+  border: 2px solid var(--primary-color, #001a6e);
+  font-family: inherit;
+  font-weight: 600;
+  color: var(--primary-color, #001a6e);
+  background: #fff;
+  cursor: pointer;
+}
+
+.ah-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 14px;
+  border-radius: 8px;
+  border: 2px solid var(--primary-color, #001a6e);
+  background: var(--primary-color, #001a6e);
+  color: #fff;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    color 0.15s,
+    transform 0.1s;
+}
+
+.ah-btn:hover {
+  background: #0a2d9a;
+  color: #fff;
+}
+
+.ah-btn:active {
+  transform: scale(0.97);
+}
+
+.ah-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.ah-btn:focus-visible,
+.ah-categoria select:focus-visible,
+.ah-tecla:focus-visible {
+  outline: 3px solid #fdb913;
+  outline-offset: 2px;
+}
+
+.ah-btn--oro {
+  background: #fdb913;
+  border-color: #fdb913;
+  color: #001a6e;
+}
+
+.ah-btn--oro:hover {
+  background: #ffc93c;
+  color: #001a6e;
+}
+
+.ah-btn--suave {
+  background: #fff;
+  color: var(--primary-color, #001a6e);
+}
+
+.ah-btn--suave:hover {
+  background: #eef2ff;
+  color: var(--primary-color, #001a6e);
+}
+
+/* ── Zona de juego: dibujo a la izquierda, nombre y teclado a la derecha ── */
+.ah-juego {
+  display: grid;
+  grid-template-columns: minmax(200px, 300px) 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+.ah-dibujo-caja,
+.ah-derecha {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0, 26, 110, 0.08);
+  padding: 16px;
+}
+
+.ah-dibujo {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  margin: 0 auto;
+}
+
+/* Cada trazo aparece con un fallo (data-paso); el JS le pone .ah-visto */
+.ah-p {
+  stroke: #0a1b3a;
+  stroke-width: 5;
+  stroke-linecap: round;
+  fill: none;
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+
+.ah-p.ah-visto {
+  opacity: 1;
+}
+
+.ah-p--fino {
+  stroke-width: 3;
+}
+
+.ah-p--cuerda {
+  stroke: #8b6b3d;
+  stroke-width: 3;
+}
+
+.ah-cabeza {
+  fill: #f6d7b8;
+  stroke-width: 3;
+}
+
+.ah-camiseta {
+  fill: var(--primary-color, #001a6e);
+  stroke-width: 2;
+}
+
+.ah-cara path {
+  stroke: #0a1b3a;
+  stroke-width: 2;
+}
+
+.ah-dorsal {
+  fill: #fdb913;
+  stroke: none;
+  font-family: var(--font-heading, 'Oswald', sans-serif);
+  font-size: 11px;
+  font-weight: 700;
+  text-anchor: middle;
+}
+
+.ah-fallos {
+  text-align: center;
+  margin-top: 8px;
+  font-weight: 600;
+  color: #444;
+}
+
+.ah-fallos b {
+  color: #c62828;
+}
+
+.ah-etiqueta {
+  display: inline-block;
+  background: #eef2ff;
+  color: var(--primary-color, #001a6e);
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+/* El nombre: una caja por letra; las palabras no se parten */
+.ah-palabra {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin: 18px 0 14px;
+  min-height: 52px;
+}
+
+.ah-trozo {
+  display: inline-flex;
+  gap: 4px;
+}
+
+.ah-letra {
+  width: 30px;
+  height: 42px;
+  border-bottom: 3px solid var(--primary-color, #001a6e);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading, 'Oswald', sans-serif);
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--primary-color, #001a6e);
+  text-transform: uppercase;
+}
+
+.ah-letra--signo {
+  width: auto;
+  min-width: 10px;
+  border-bottom-color: transparent;
+}
+
+.ah-letra--nueva {
+  animation: ah-aparece 0.35s ease-out;
+}
+
+.ah-letra--falta {
+  color: #c62828;
+}
+
+@keyframes ah-aparece {
+  from {
+    transform: translateY(-8px);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+.ah-pistas {
+  list-style: none;
+  margin: 0 0 14px;
+  padding: 0;
+}
+
+.ah-pistas li {
+  background: #fff8e1;
+  border-left: 4px solid #fdb913;
+  border-radius: 6px;
+  padding: 8px 12px;
+  margin-bottom: 6px;
+  color: #3d3d3d;
+}
+
+.ah-pistas li i {
+  color: #e0a100;
+  margin-right: 6px;
+}
+
+/* Teclado */
+.ah-teclado {
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  gap: 6px;
+}
+
+.ah-tecla {
+  padding: 10px 0;
+  border-radius: 8px;
+  border: 2px solid #cfd6ea;
+  background: #f7f9ff;
+  color: var(--primary-color, #001a6e);
+  font-family: var(--font-heading, 'Oswald', sans-serif);
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    transform 0.1s;
+}
+
+.ah-tecla:hover:not(:disabled) {
+  background: #e3e9ff;
+}
+
+.ah-tecla:active:not(:disabled) {
+  transform: scale(0.94);
+}
+
+.ah-tecla--si {
+  background: #2e7d32;
+  border-color: #2e7d32;
+  color: #fff;
+}
+
+.ah-tecla--no {
+  background: #e0e0e0;
+  border-color: #e0e0e0;
+  color: #9e9e9e;
+}
+
+.ah-tecla:disabled {
+  cursor: default;
+}
+
+.ah-ayuda {
+  margin-top: 18px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0, 26, 110, 0.08);
+  padding: 14px 20px;
+}
+
+.ah-ayuda summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--primary-color, #001a6e);
+}
+
+.ah-ayuda li {
+  margin: 6px 0;
+  color: #444;
+}
+
+/* Ventana del final */
+.ah-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 16px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.ah-modal-caja {
+  background: #fff;
+  padding: 28px;
+  border-radius: 16px;
+  text-align: center;
+  width: min(440px, 100%);
+}
+
+.ah-modal-caja h2 {
+  font-family: var(--font-heading, 'Oswald', sans-serif);
+  color: var(--primary-color, #001a6e);
+  margin: 0 0 10px;
+}
+
+.ah-modal-caja p {
+  color: #444;
+  margin: 0 0 12px;
+}
+
+.ah-final-respuesta {
+  font-family: var(--font-heading, 'Oswald', sans-serif);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary-color, #001a6e) !important;
+  text-transform: uppercase;
+}
+
+.ah-modal-botones {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+/* ── Móvil ── */
+@media (max-width: 760px) {
+  .ah-juego {
+    grid-template-columns: 1fr;
+  }
+
+  /* En el móvil el dibujo va pequeño y al lado del contador */
+  .ah-dibujo-caja {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    padding: 10px 16px;
+  }
+
+  .ah-dibujo {
+    width: 120px;
+    margin: 0;
+  }
+
+  .ah-fallos {
+    margin-top: 0;
+  }
+
+  .ah-letra {
+    width: 22px;
+    height: 34px;
+    font-size: 1.25rem;
+  }
+
+  .ah-palabra {
+    gap: 8px 12px;
+    justify-content: center;
+  }
+
+  .ah-teclado {
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+  }
+
+  .ah-tecla {
+    padding: 11px 0;
+  }
+}

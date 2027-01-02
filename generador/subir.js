@@ -69,6 +69,8 @@ function generar() {
   run('node generador/generar-ligas-copas.js');
   // Palabras del Oviedo para el autodefinido (jugadores, rivales, campos…).
   run('node generador/generar-autodefinido.js');
+  // Nombres del Oviedo para el ahorcado (jugadores, entrenadores, rivales…).
+  run('node generador/generar-ahorcado.js');
 }
 
 function archivosEnConflicto() {

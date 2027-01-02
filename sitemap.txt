@@ -28,6 +28,7 @@ https://taramunde.github.io/SangreCarbayona2/videos.html
 https://taramunde.github.io/SangreCarbayona2/juegos/quiz.html
 https://taramunde.github.io/SangreCarbayona2/juegos/puzzlecarbayon.html
 https://taramunde.github.io/SangreCarbayona2/juegos/autodefinido.html
+https://taramunde.github.io/SangreCarbayona2/juegos/ahorcado.html
 https://taramunde.github.io/SangreCarbayona2/fichas/victor-manuel-garcia-rodriguez.html
 https://taramunde.github.io/SangreCarbayona2/fichas/jose-antonio-fernandez-balan.html
 https://taramunde.github.io/SangreCarbayona2/fichas/jose-enrique-heres-garcia.html
